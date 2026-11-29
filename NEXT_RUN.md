@@ -1,6 +1,6 @@
 # Next run
 
-## V87 — generalized policy and calibrated lifecycle drafts
-- V86 integrated actual pending resource claims and population due events; extend synthetic policy beyond fixed V84 identifiers, include explicit prey boundary mortality, sex-balanced maturation and predator recruitment, renewable limits and demographic viability checks. Test policy search truncation vs infeasibility and joint cycle signatures including pending due relative times. No automatic source execution.
-- Continue quantitative resource evidence and reconcile units, especially prey equivalents, processing versus consumption, production costs and resource alternatives. Consider a narrowly scoped, explicitly assumed calibration pilot separate from published evidence. No campaign-specific data.
-- Run persisted standalone validators where possible, report actual execution, update state and verify commit. No PDF in Git.
+## V88 — perturbation viability and scoped calibration
+- Use V87 general policy with actual integrated ledger; test robustness across seasonal renewal, mortality and reproductive constraints, explicit lifespan or age transitions, and alternative policy objectives. Distinguish repeating stock states, demographic criteria and resilience; no maximum capacity inference without search proof. Address occupancy-aware candidate validation and pending cancellation policies without bypassing V64.
+- Extend source-linked calibration pilots (winged serpent approximate mass ratio with explicit assumed body mass; wyvern prey-equivalent units; crimson death counted victims) and quantitative evidence. Separate source facts from assumptions, no default actual creature placement or density. Reconcile remaining dependency coverage.
+- Run standalone validators where available; record actual execution and verify commit. No PDF in Git.

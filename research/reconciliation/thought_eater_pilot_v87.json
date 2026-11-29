@@ -1,0 +1,274 @@
+{
+  "input": {
+    "scope": "conditional_arithmetic_not_placement",
+    "horizon_hours": 240,
+    "individuals": [
+      {
+        "id": "no_food_101",
+        "capacity": 101,
+        "initial": 101,
+        "pulses": []
+      },
+      {
+        "id": "no_food_200",
+        "capacity": 200,
+        "initial": 200,
+        "pulses": []
+      },
+      {
+        "id": "daily_72",
+        "capacity": 150,
+        "initial": 150,
+        "pulses": [
+          {
+            "hour": 24,
+            "amount": 72
+          },
+          {
+            "hour": 48,
+            "amount": 72
+          },
+          {
+            "hour": 72,
+            "amount": 72
+          },
+          {
+            "hour": 96,
+            "amount": 72
+          },
+          {
+            "hour": 120,
+            "amount": 72
+          },
+          {
+            "hour": 144,
+            "amount": 72
+          },
+          {
+            "hour": 168,
+            "amount": 72
+          },
+          {
+            "hour": 192,
+            "amount": 72
+          },
+          {
+            "hour": 216,
+            "amount": 72
+          }
+        ]
+      },
+      {
+        "id": "daily_60",
+        "capacity": 150,
+        "initial": 150,
+        "pulses": [
+          {
+            "hour": 24,
+            "amount": 60
+          },
+          {
+            "hour": 48,
+            "amount": 60
+          },
+          {
+            "hour": 72,
+            "amount": 60
+          },
+          {
+            "hour": 96,
+            "amount": 60
+          },
+          {
+            "hour": 120,
+            "amount": 60
+          },
+          {
+            "hour": 144,
+            "amount": 60
+          },
+          {
+            "hour": 168,
+            "amount": 60
+          },
+          {
+            "hour": 192,
+            "amount": 60
+          },
+          {
+            "hour": 216,
+            "amount": 60
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "scope": "conditional_arithmetic_not_placement",
+    "source_rate_psp_per_hour": 3,
+    "source_edges": [
+      "RES-030",
+      "RES-082",
+      "RES-083"
+    ],
+    "assumptions": [
+      "Listed PSP total interpreted as capacity; initial reserve independently supplied.",
+      "Exogenous replenishment pulses are assumed available and assigned to individuals; no prey or feeding success model.",
+      "Continuous depletion between instantaneous pulses; death at zero occurs before a simultaneous pulse.",
+      "No other expenditure, recovery, or resurrection."
+    ],
+    "rows": [
+      {
+        "id": "no_food_101",
+        "death_hour": 33.666666666666664,
+        "alive_at_horizon": false,
+        "closing_reserve": 0,
+        "events": []
+      },
+      {
+        "id": "no_food_200",
+        "death_hour": 66.66666666666667,
+        "alive_at_horizon": false,
+        "closing_reserve": 0,
+        "events": []
+      },
+      {
+        "id": "daily_72",
+        "death_hour": null,
+        "alive_at_horizon": true,
+        "closing_reserve": 78,
+        "events": [
+          {
+            "hour": 24,
+            "before": 78,
+            "credited": 72,
+            "spill": 0,
+            "after": 150
+          },
+          {
+            "hour": 48,
+            "before": 78,
+            "credited": 72,
+            "spill": 0,
+            "after": 150
+          },
+          {
+            "hour": 72,
+            "before": 78,
+            "credited": 72,
+            "spill": 0,
+            "after": 150
+          },
+          {
+            "hour": 96,
+            "before": 78,
+            "credited": 72,
+            "spill": 0,
+            "after": 150
+          },
+          {
+            "hour": 120,
+            "before": 78,
+            "credited": 72,
+            "spill": 0,
+            "after": 150
+          },
+          {
+            "hour": 144,
+            "before": 78,
+            "credited": 72,
+            "spill": 0,
+            "after": 150
+          },
+          {
+            "hour": 168,
+            "before": 78,
+            "credited": 72,
+            "spill": 0,
+            "after": 150
+          },
+          {
+            "hour": 192,
+            "before": 78,
+            "credited": 72,
+            "spill": 0,
+            "after": 150
+          },
+          {
+            "hour": 216,
+            "before": 78,
+            "credited": 72,
+            "spill": 0,
+            "after": 150
+          },
+          {
+            "hour": 240,
+            "before": 78,
+            "credited": 0,
+            "spill": 0,
+            "after": 78
+          }
+        ]
+      },
+      {
+        "id": "daily_60",
+        "death_hour": 190,
+        "alive_at_horizon": false,
+        "closing_reserve": 0,
+        "events": [
+          {
+            "hour": 24,
+            "before": 78,
+            "credited": 60,
+            "spill": 0,
+            "after": 138
+          },
+          {
+            "hour": 48,
+            "before": 66,
+            "credited": 60,
+            "spill": 0,
+            "after": 126
+          },
+          {
+            "hour": 72,
+            "before": 54,
+            "credited": 60,
+            "spill": 0,
+            "after": 114
+          },
+          {
+            "hour": 96,
+            "before": 42,
+            "credited": 60,
+            "spill": 0,
+            "after": 102
+          },
+          {
+            "hour": 120,
+            "before": 30,
+            "credited": 60,
+            "spill": 0,
+            "after": 90
+          },
+          {
+            "hour": 144,
+            "before": 18,
+            "credited": 60,
+            "spill": 0,
+            "after": 78
+          },
+          {
+            "hour": 168,
+            "before": 6,
+            "credited": 60,
+            "spill": 0,
+            "after": 66
+          }
+        ]
+      }
+    ],
+    "regional_density": null,
+    "placement": "not_authorized"
+  }
+}

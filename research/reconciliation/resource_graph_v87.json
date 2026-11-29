@@ -1,0 +1,5840 @@
+{
+  "scope": "Evidence only",
+  "additions": [
+    {
+      "profile_id": "S0449",
+      "printed_page": 341,
+      "pdf_page_1_indexed": 344,
+      "resource": "psionic_strength_points",
+      "phase": "feeding",
+      "flow": "consumed",
+      "necessity": "conditional",
+      "note": "Absorbs ten psionic points per round during feeding; range and defensive conditions apply. Not hourly maintenance or guaranteed resource inflow.",
+      "quantity": {
+        "value": 10,
+        "unit": "PSP/round",
+        "kind": "feeding_processing_rate",
+        "basis": "active thought eater feeding"
+      },
+      "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+      "verification": "fresh extracted primary prose; no new image verification",
+      "authority": "evidence_only_not_executable",
+      "rate_authorized": false
+    },
+    {
+      "profile_id": "S0449",
+      "printed_page": 341,
+      "pdf_page_1_indexed": 344,
+      "resource": "spell_energy",
+      "phase": "feeding",
+      "flow": "nonmaterial",
+      "necessity": "conditional",
+      "note": "Absorbed cast or memorized spell energy yields five points per spell level; not generic magic conversion.",
+      "quantity": {
+        "value": 5,
+        "unit": "PSP/spell level",
+        "kind": "conditional_conversion",
+        "basis": "thought eater absorbing spell energy"
+      },
+      "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+      "verification": "fresh extracted primary prose; no new image verification",
+      "authority": "evidence_only_not_executable",
+      "rate_authorized": false
+    },
+    {
+      "profile_id": "S0449",
+      "printed_page": 341,
+      "pdf_page_1_indexed": 344,
+      "resource": "psionic_reserve",
+      "phase": "maintenance",
+      "flow": "internal_stock",
+      "necessity": "supported",
+      "note": "Listed PSPs 101–200 (1d100+100), feeding satiation at own PSP value. Treat reserve capacity as scenario interpretation; no assertion of full initial reserve.",
+      "quantity": {
+        "dice": {
+          "n": 1,
+          "sides": 100,
+          "offset": 100
+        },
+        "bounds": [
+          101,
+          200
+        ],
+        "unit": "PSP",
+        "kind": "listed_reserve_range",
+        "basis": "individual thought eater"
+      },
+      "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+      "verification": "fresh extracted primary prose; no new image verification",
+      "authority": "evidence_only_not_executable",
+      "rate_authorized": false
+    },
+    {
+      "profile_id": "S0449",
+      "printed_page": 341,
+      "pdf_page_1_indexed": 344,
+      "resource": "psionic_reserve",
+      "phase": "deprivation",
+      "flow": "condition",
+      "necessity": "required",
+      "note": "On running out of points, falls into Prime Material Plane and dies immediately. Prior RES-030 note mentioned emergence but omitted death.",
+      "quantity": null,
+      "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+      "verification": "fresh extracted primary prose; no new image verification",
+      "authority": "evidence_only_not_executable",
+      "rate_authorized": false
+    }
+  ],
+  "graph": {
+    "edges": [
+      {
+        "profile_id": "S0161",
+        "printed_page": 125,
+        "pdf_page_1_indexed": 128,
+        "subject": "Gargoyle",
+        "resource": "ordinary_nourishment",
+        "phase": "maintenance",
+        "flow": "exemption",
+        "necessity": "not_required",
+        "note": "Gargoyle attacks for pleasure, not sustenance. Applies to gargoyle; no automatic inheritance by margoyle.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-001",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0275",
+        "printed_page": 212,
+        "pdf_page_1_indexed": 215,
+        "subject": "Ki-rin",
+        "resource": "food",
+        "phase": "self_provision",
+        "flow": "self_provided",
+        "necessity": "scoped_prose",
+        "note": "Creates its own food and drink; external food supply not established as necessary.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-002",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0275",
+        "printed_page": 212,
+        "pdf_page_1_indexed": 215,
+        "subject": "Ki-rin",
+        "resource": "drink",
+        "phase": "self_provision",
+        "flow": "self_provided",
+        "necessity": "scoped_prose",
+        "note": "Creates its own food and drink; external food supply not established as necessary.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-003",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0275",
+        "printed_page": 212,
+        "pdf_page_1_indexed": 215,
+        "subject": "Ki-rin",
+        "resource": "magical_creation",
+        "phase": "self_provision",
+        "flow": "self_provided",
+        "necessity": "scoped_prose",
+        "note": "Creates its own food and drink; external food supply not established as necessary.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-004",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0337",
+        "printed_page": 269,
+        "pdf_page_1_indexed": 272,
+        "subject": "Nightmare",
+        "resource": "ordinary_nourishment",
+        "phase": "maintenance",
+        "flow": "exemption",
+        "necessity": "not_required",
+        "note": "Consumes fallen foes opportunistically; prose denies food need and conjectures evil service as strength source. Summoning oats are a separate service condition.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-005",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0482",
+        "printed_page": 365,
+        "pdf_page_1_indexed": 368,
+        "subject": "Wraith",
+        "resource": "ordinary_nourishment",
+        "phase": "maintenance",
+        "flow": "exemption",
+        "necessity": "not_required",
+        "note": "Kills from hatred of life; energy drain not proof of nutritional dependence.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-006",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "V6A005",
+        "printed_page": 255,
+        "pdf_page_1_indexed": 258,
+        "subject": "Mold, Brown",
+        "resource": "heat",
+        "phase": "maintenance",
+        "flow": "unspecified",
+        "necessity": "scoped_prose",
+        "note": "Feeds by absorbing heat including body heat. Combat damage is not an energy unit or intake rate.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-007",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0455",
+        "printed_page": 346,
+        "pdf_page_1_indexed": 349,
+        "subject": "Treant",
+        "resource": "sunlight",
+        "phase": "maintenance",
+        "flow": "unspecified",
+        "necessity": "scoped_prose",
+        "note": "Photosynthesis, rooting during sleep for water/minerals; no quantified intake.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-008",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0455",
+        "printed_page": 346,
+        "pdf_page_1_indexed": 349,
+        "subject": "Treant",
+        "resource": "water",
+        "phase": "maintenance",
+        "flow": "unspecified",
+        "necessity": "scoped_prose",
+        "note": "Photosynthesis, rooting during sleep for water/minerals; no quantified intake.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-009",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0455",
+        "printed_page": 346,
+        "pdf_page_1_indexed": 349,
+        "subject": "Treant",
+        "resource": "soil_minerals",
+        "phase": "maintenance",
+        "flow": "unspecified",
+        "necessity": "scoped_prose",
+        "note": "Photosynthesis, rooting during sleep for water/minerals; no quantified intake.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-010",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0484",
+        "printed_page": 367,
+        "pdf_page_1_indexed": 370,
+        "subject": "Xorn",
+        "resource": "stone",
+        "phase": "maintenance",
+        "flow": "unspecified",
+        "necessity": "scoped_prose",
+        "note": "Native-plane gathers stone and minerals; visitors on Prime. No intake rate.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-011",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0484",
+        "printed_page": 367,
+        "pdf_page_1_indexed": 370,
+        "subject": "Xorn",
+        "resource": "minerals",
+        "phase": "maintenance",
+        "flow": "unspecified",
+        "necessity": "scoped_prose",
+        "note": "Native-plane gathers stone and minerals; visitors on Prime. No intake rate.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-012",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0485",
+        "printed_page": 367,
+        "pdf_page_1_indexed": 370,
+        "subject": "Xaren",
+        "resource": "magical_metal",
+        "phase": "maintenance",
+        "flow": "unspecified",
+        "necessity": "scoped_prose",
+        "note": "Magical metal required even after full growth; ordinary ores eaten but not stated sufficient. HP gains per enchantment plus are growth effects, not mass/energy conversion.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-013",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0485",
+        "printed_page": 367,
+        "pdf_page_1_indexed": 370,
+        "subject": "Xaren",
+        "resource": "metallic_ore",
+        "phase": "maintenance",
+        "flow": "unspecified",
+        "necessity": "scoped_prose",
+        "note": "Magical metal required even after full growth; ordinary ores eaten but not stated sufficient. HP gains per enchantment plus are growth effects, not mass/energy conversion.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-014",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0416",
+        "printed_page": 322,
+        "pdf_page_1_indexed": 325,
+        "subject": "Snake, Winged",
+        "resource": "fruit",
+        "phase": "maintenance",
+        "flow": "unspecified",
+        "necessity": "supported",
+        "note": "Typical daily fruit consumption roughly ten times own body weight. Separate monthly market cost about 100 gp; no mass-price conversion or universal price.",
+        "quantity": {
+          "value": 10,
+          "unit": "mass of fruit per body mass per day",
+          "precision": "approximate",
+          "denominator": "typical winged serpent; body mass unknown",
+          "basis": "typical winged serpent; body mass unknown",
+          "kind": "approximate_mass_ratio"
+        },
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-015",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0371",
+        "printed_page": 292,
+        "pdf_page_1_indexed": 295,
+        "subject": "Plant, Dangerous: Yellow Musk Zombie",
+        "resource": "living_humanoid_host",
+        "phase": "recruitment",
+        "flow": "identity_transfer",
+        "necessity": "scoped_prose",
+        "note": "Converted host serves about two months before departure/death and seedling development. Not true undead. Host conversion not ordinary consumption; nil table diet does not establish absence of host dependency.",
+        "quantity": null,
+        "verification": "inherited V80 recorded verification; not independently rechecked",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-016",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "V5004",
+        "printed_page": 23,
+        "pdf_page_1_indexed": 26,
+        "subject": "gauth",
+        "resource": "magic_item_energy",
+        "phase": "maintenance",
+        "flow": "consumed",
+        "necessity": "preferred_alternative",
+        "note": "Can survive on meat; prefers magical objects. Charged objects lose one charge per turn in stomach; permanent objects rendered inoperative after one day; artifacts neither affected nor nourishing.",
+        "quantity": null,
+        "verification": "fresh extracted prose; no new table image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-017",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "V5004",
+        "printed_page": 23,
+        "pdf_page_1_indexed": 26,
+        "subject": "gauth",
+        "resource": "meat",
+        "phase": "maintenance",
+        "flow": "consumed",
+        "necessity": "alternative_sufficient",
+        "note": "Meat sustains gauth; no intake quantity or conversion between meat and magical energy.",
+        "quantity": null,
+        "verification": "fresh extracted prose; no new table image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-018",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "V5004",
+        "printed_page": 23,
+        "pdf_page_1_indexed": 26,
+        "subject": "gauth",
+        "resource": "magic_item_charge",
+        "phase": "processing",
+        "flow": "consumed",
+        "necessity": "conditional",
+        "note": "One charge lost per turn while charged item in stomach; processing rate, not total maintenance requirement.",
+        "quantity": {
+          "value": 1,
+          "unit": "charge/turn",
+          "basis": "charged object in stomach",
+          "kind": "processing_rate"
+        },
+        "verification": "fresh extracted prose; no new table image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-019",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0038",
+        "printed_page": 29,
+        "pdf_page_1_indexed": 32,
+        "subject": "brain mole",
+        "resource": "psionic_activity",
+        "phase": "maintenance",
+        "flow": "consumed",
+        "necessity": "required",
+        "note": "Feeds on psionic activity; must feed at least weekly or die; amount per successful feeding unknown.",
+        "quantity": {
+          "value": 1,
+          "unit": "feeding event/week",
+          "basis": "individual",
+          "kind": "minimum_event_frequency"
+        },
+        "verification": "fresh extracted prose; no new table image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-020",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0130",
+        "printed_page": 101,
+        "pdf_page_1_indexed": 104,
+        "subject": "aerial servant",
+        "resource": "home_plane_wind",
+        "phase": "maintenance",
+        "flow": "consumed",
+        "necessity": "required",
+        "note": "Must feed on winds of home plane monthly; after 30 days without feeding suffers 1d8 damage per day. No wind volume or energy rate.",
+        "quantity": {
+          "value": 30,
+          "unit": "days without feeding",
+          "basis": "individual",
+          "kind": "deprivation_threshold"
+        },
+        "verification": "fresh extracted prose; no new table image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-021",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0147",
+        "printed_page": 116,
+        "pdf_page_1_indexed": 119,
+        "subject": "feyr",
+        "resource": "negative_emotions",
+        "phase": "maintenance",
+        "flow": "nonmaterial",
+        "necessity": "supported",
+        "note": "Feyrs enrich themselves on fear/emotions; no quantified consumption.",
+        "quantity": null,
+        "verification": "fresh extracted prose; no new table image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-022",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0147",
+        "printed_page": 116,
+        "pdf_page_1_indexed": 119,
+        "subject": "feyr",
+        "resource": "collective_emotions",
+        "phase": "formation",
+        "flow": "nonmaterial",
+        "necessity": "supported",
+        "note": "Common feyrs form from emotions of masses; no formation threshold or rate.",
+        "quantity": null,
+        "verification": "fresh extracted prose; no new table image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-023",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0148",
+        "printed_page": 116,
+        "pdf_page_1_indexed": 119,
+        "subject": "great feyr",
+        "resource": "negative_emotions",
+        "phase": "maintenance",
+        "flow": "nonmaterial",
+        "necessity": "supported",
+        "note": "Can use stronger emotions to stay alive; no rate.",
+        "quantity": null,
+        "verification": "fresh extracted prose; no new table image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-024",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0148",
+        "printed_page": 116,
+        "pdf_page_1_indexed": 119,
+        "subject": "great feyr",
+        "resource": "lesser_feyr",
+        "phase": "formation",
+        "flow": "identity_transfer",
+        "necessity": "supported",
+        "note": "Forms when several common feyrs combine; multiplicity unspecified, no additive birth.",
+        "quantity": null,
+        "verification": "fresh extracted prose; no new table image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-025",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0270",
+        "printed_page": 207,
+        "pdf_page_1_indexed": 210,
+        "subject": "ustilagor",
+        "resource": "psionic_creature_brain",
+        "phase": "maturation",
+        "flow": "consumed",
+        "necessity": "required",
+        "note": "Larval intellect devourer becomes adult by consuming brain of psionic creature; no maturation probability or schedule.",
+        "quantity": null,
+        "verification": "fresh extracted prose; no new table image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-026",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0327",
+        "printed_page": 260,
+        "pdf_page_1_indexed": 263,
+        "subject": "mudman",
+        "resource": "dweomer",
+        "phase": "maintenance",
+        "flow": "nonmaterial",
+        "necessity": "supported",
+        "note": "Dormant mudmen feed on pool's dweomer, slowly absorb materials to extract dweomer. No numerical consumption rate.",
+        "quantity": null,
+        "verification": "original page image inspected",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-027",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0327",
+        "printed_page": 260,
+        "pdf_page_1_indexed": 263,
+        "subject": "mudman",
+        "resource": "concentrated_dweomer_in_mud",
+        "phase": "formation",
+        "flow": "environmental_condition",
+        "necessity": "supported",
+        "note": "Forms where enchanted streams collect and concentrate magical energy; not a production rate.",
+        "quantity": null,
+        "verification": "original page image inspected",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-028",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0391",
+        "printed_page": 305,
+        "pdf_page_1_indexed": 308,
+        "subject": "rust monster",
+        "resource": "metal",
+        "phase": "maintenance",
+        "flow": "consumed",
+        "necessity": "supported",
+        "note": "Consumes ore and prefers refined metal; one-round feeding time irrespective of meal size is not a mass rate.",
+        "quantity": null,
+        "verification": "fresh extracted prose; no new table image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-029",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0449",
+        "printed_page": 341,
+        "pdf_page_1_indexed": 344,
+        "subject": "thought eater",
+        "resource": "psionic_strength_points",
+        "phase": "maintenance",
+        "flow": "consumed",
+        "necessity": "required",
+        "note": "Processes 3 PSP per hour to remain ethereal; depletion causes emergence on Prime. No conversion to food mass.",
+        "quantity": {
+          "value": 3,
+          "unit": "PSP/hour",
+          "basis": "individual",
+          "kind": "maintenance_rate"
+        },
+        "verification": "fresh extracted prose; no new table image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-030",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0449",
+        "printed_page": 341,
+        "pdf_page_1_indexed": 344,
+        "subject": "thought eater",
+        "resource": "intelligence",
+        "phase": "feeding",
+        "flow": "nonmaterial",
+        "necessity": "conditional",
+        "note": "Converts one Intelligence point to 10 PSP; destructive feeding pathway, not a universal resource conversion.",
+        "quantity": {
+          "value": 10,
+          "unit": "PSP/Intelligence point",
+          "basis": "thought eater feeding mechanism",
+          "kind": "conditional_conversion"
+        },
+        "verification": "fresh extracted prose; no new table image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-031",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "V49A007",
+        "printed_page": 364,
+        "pdf_page_1_indexed": 367,
+        "subject": "bookworm",
+        "resource": "dead_book_material",
+        "phase": "feeding",
+        "flow": "consumed",
+        "necessity": "supported",
+        "note": "Eats book materials, cannot eat living matter; 3 inches per round is burrowing distance, not intake mass.",
+        "quantity": {
+          "value": 3,
+          "unit": "inches/round",
+          "basis": "burrowing through dead book material",
+          "kind": "movement_not_intake"
+        },
+        "verification": "fresh extracted prose; no new table image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "edge_id": "RES-032",
+        "rate_authorized": false
+      },
+      {
+        "profile_id": "S0128",
+        "printed_page": 100,
+        "pdf_page_1_indexed": 103,
+        "resource": "liquid_shell",
+        "phase": "summoning",
+        "flow": "environmental_condition",
+        "necessity": "required",
+        "note": "At least 1000 cubic feet of watery liquid needed for conjured shell; not a recurring intake.",
+        "quantity": {
+          "value": 1000,
+          "unit": "cubic feet",
+          "kind": "minimum_manifestation_volume",
+          "basis": "summoned water elemental"
+        },
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Elemental, Water",
+        "edge_id": "RES-033"
+      },
+      {
+        "profile_id": "S0126",
+        "printed_page": 99,
+        "pdf_page_1_indexed": 102,
+        "resource": "earth_or_stone",
+        "phase": "summoning",
+        "flow": "environmental_condition",
+        "necessity": "required",
+        "note": "Can be conjured in earth or stone; cannot traverse water; not a measured ingestion requirement.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Elemental, Earth",
+        "edge_id": "RES-034"
+      },
+      {
+        "profile_id": "S0203",
+        "printed_page": 164,
+        "pdf_page_1_indexed": 167,
+        "resource": "magic_and_elemental_force",
+        "phase": "formation",
+        "flow": "production_input",
+        "necessity": "supported",
+        "note": "Artificial construction involves magic and elemental forces; specific material/spell requirements vary.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Golem, General",
+        "edge_id": "RES-035"
+      },
+      {
+        "profile_id": "S0204",
+        "printed_page": 166,
+        "pdf_page_1_indexed": 169,
+        "resource": "ordinary_food",
+        "phase": "maintenance",
+        "flow": "exemption",
+        "necessity": "not_required",
+        "note": "Greater golem ecology explicitly excludes feeding and sleep.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Golem, Greater: Stone",
+        "edge_id": "RES-036"
+      },
+      {
+        "profile_id": "S0205",
+        "printed_page": 166,
+        "pdf_page_1_indexed": 169,
+        "resource": "ordinary_food",
+        "phase": "maintenance",
+        "flow": "exemption",
+        "necessity": "not_required",
+        "note": "Greater golem ecology explicitly excludes feeding and sleep.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Golem, Greater: Iron",
+        "edge_id": "RES-037"
+      },
+      {
+        "profile_id": "S0269",
+        "printed_page": 207,
+        "pdf_page_1_indexed": 210,
+        "resource": "psionic_creature",
+        "phase": "feeding",
+        "flow": "predation",
+        "necessity": "supported",
+        "note": "Stalks psionic creatures, sometimes consumes brain and occupies corpse after killing. No rate.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Intellect Devourer, Adult",
+        "edge_id": "RES-038"
+      },
+      {
+        "profile_id": "S0269",
+        "printed_page": 207,
+        "pdf_page_1_indexed": 210,
+        "resource": "own_young",
+        "phase": "feeding",
+        "flow": "predation",
+        "necessity": "conditional",
+        "note": "May consume young; not universal offspring mortality.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Intellect Devourer, Adult",
+        "edge_id": "RES-039"
+      },
+      {
+        "profile_id": "V7A002",
+        "printed_page": 225,
+        "pdf_page_1_indexed": 228,
+        "resource": "corpses",
+        "phase": "formation",
+        "flow": "production_input",
+        "necessity": "required",
+        "note": "Mage-created wall requires at least three corpses; exact spell method unknown; separate Ravenloft mechanism.",
+        "quantity": {
+          "value": 3,
+          "unit": "corpses",
+          "kind": "minimum_production_input",
+          "basis": "mage-created living wall"
+        },
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Living Wall",
+        "edge_id": "RES-040"
+      },
+      {
+        "profile_id": "V7A002",
+        "printed_page": 225,
+        "pdf_page_1_indexed": 228,
+        "resource": "nearby_corpses",
+        "phase": "growth",
+        "flow": "assimilation",
+        "necessity": "conditional",
+        "note": "Ravenloft cursed wall assimilates nearby corpses within 100 yards; initial prior-month window, subsequent deaths also assimilated. Not ordinary maintenance.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Living Wall",
+        "edge_id": "RES-041"
+      },
+      {
+        "profile_id": "V6A006",
+        "printed_page": 255,
+        "pdf_page_1_indexed": 258,
+        "resource": "dead_infected_host",
+        "phase": "recruitment",
+        "flow": "identity_transfer",
+        "necessity": "conditional",
+        "note": "Fatal spore infection produces mold growth on dead victim; do not treat damage as moisture intake.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Mold, Russet",
+        "edge_id": "RES-042"
+      },
+      {
+        "profile_id": "S0374",
+        "printed_page": 294,
+        "pdf_page_1_indexed": 297,
+        "resource": "sunlight",
+        "phase": "reproduction",
+        "flow": "environmental_condition",
+        "necessity": "required",
+        "note": "Sunlight triggers spore reproduction; no light needed for growth.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Plant, Intelligent: Obliviax",
+        "edge_id": "RES-043"
+      },
+      {
+        "profile_id": "S0374",
+        "printed_page": 294,
+        "pdf_page_1_indexed": 297,
+        "resource": "memories",
+        "phase": "feeding",
+        "flow": "nonmaterial",
+        "necessity": "supported",
+        "note": "Steals previous 24 hours of memories on successful attack; stops attacking for 24 hours after success. No energy equivalence.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Plant, Intelligent: Obliviax",
+        "edge_id": "RES-044"
+      },
+      {
+        "profile_id": "S0375",
+        "printed_page": 294,
+        "pdf_page_1_indexed": 297,
+        "resource": "spell_energy",
+        "phase": "defense",
+        "flow": "nonmaterial",
+        "necessity": "conditional",
+        "note": "Absorbed spell energy can power fear response; not evidence of recurring nutritional requirement.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Plant, Intelligent: Quickwood",
+        "edge_id": "RES-045"
+      },
+      {
+        "profile_id": "S0381",
+        "printed_page": 297,
+        "pdf_page_1_indexed": 300,
+        "resource": "organic_matter",
+        "phase": "feeding",
+        "flow": "consumed",
+        "necessity": "supported",
+        "note": "Black pudding hunts animals and consumes vegetation; also dissolves metal, but no maintenance rate.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Deadly Pudding, Black",
+        "edge_id": "RES-046"
+      },
+      {
+        "profile_id": "S0382",
+        "printed_page": 297,
+        "pdf_page_1_indexed": 300,
+        "resource": "ice",
+        "phase": "maintenance",
+        "flow": "consumed",
+        "necessity": "alternative_sufficient",
+        "note": "White pudding can subsist on ice; also eats animal or vegetable material.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Deadly Pudding, White",
+        "edge_id": "RES-047"
+      },
+      {
+        "profile_id": "S0382",
+        "printed_page": 297,
+        "pdf_page_1_indexed": 300,
+        "resource": "animal_or_plant_matter",
+        "phase": "feeding",
+        "flow": "consumed",
+        "necessity": "supported",
+        "note": "White pudding consumes animal or plant matter; no equivalence to ice.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Deadly Pudding, White",
+        "edge_id": "RES-048"
+      },
+      {
+        "profile_id": "S0383",
+        "printed_page": 297,
+        "pdf_page_1_indexed": 300,
+        "resource": "metal",
+        "phase": "feeding",
+        "flow": "consumed",
+        "necessity": "supported",
+        "note": "Dun pudding consumes metals; dissolution rate not nutritional intake.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Deadly Pudding, Dun",
+        "edge_id": "RES-049"
+      },
+      {
+        "profile_id": "S0384",
+        "printed_page": 297,
+        "pdf_page_1_indexed": 300,
+        "resource": "organic_matter",
+        "phase": "feeding",
+        "flow": "consumed",
+        "necessity": "supported",
+        "note": "Brown pudding dissolves leather and wood, not metals; no intake mass.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Deadly Pudding, Brown",
+        "edge_id": "RES-050"
+      },
+      {
+        "profile_id": "V7A007",
+        "printed_page": 311,
+        "pdf_page_1_indexed": 314,
+        "resource": "fish_shellfish_crustaceans_seaweed",
+        "phase": "feeding",
+        "flow": "consumed",
+        "necessity": "preferred",
+        "note": "Selkies omnivorous, prefer listed aquatic resources; not simultaneous mandatory foods.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Selkie",
+        "edge_id": "RES-051"
+      },
+      {
+        "profile_id": "V7A007",
+        "printed_page": 311,
+        "pdf_page_1_indexed": 314,
+        "resource": "air_filled_nursery",
+        "phase": "development",
+        "flow": "environmental_condition",
+        "necessity": "required",
+        "note": "Young raised in air-filled environment approximately first year; leader profile scoped to general selkie biology.",
+        "quantity": {
+          "value": 1,
+          "unit": "year",
+          "kind": "approximate_development_duration",
+          "basis": "selkie young, not leader-specific"
+        },
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Selkie",
+        "edge_id": "RES-052"
+      },
+      {
+        "profile_id": "S0144",
+        "printed_page": 113,
+        "pdf_page_1_indexed": 116,
+        "resource": "blood",
+        "phase": "feeding",
+        "flow": "consumed",
+        "necessity": "preferred",
+        "note": "Driders favor blood over other foods; no strict exclusive diet.",
+        "quantity": null,
+        "verification": "fresh extracted primary prose; no new image verification",
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Drider",
+        "edge_id": "RES-053"
+      },
+      {
+        "profile_id": "C0010",
+        "printed_page": 28,
+        "pdf_page_1_indexed": 31,
+        "resource": "rodents_small_lizards_insects",
+        "phase": "feeding",
+        "flow": "predation",
+        "necessity": "supported",
+        "note": "Ordinary owl hunts these prey; attacks on humans are defensive or compelled, not evidence of human prey dependence.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; not individual table verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Bird, Owl",
+        "edge_id": "RES-054"
+      },
+      {
+        "profile_id": "S0074",
+        "printed_page": 51,
+        "pdf_page_1_indexed": 54,
+        "resource": "corpse",
+        "phase": "formation",
+        "flow": "production_input",
+        "necessity": "required",
+        "note": "Creation spell animates a single corpse in the guarded tomb. One crypt thing per tomb; no manufacture rate.",
+        "quantity": {
+          "value": 1,
+          "unit": "corpse",
+          "kind": "production_input_count",
+          "basis": "one crypt thing creation"
+        },
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; not individual table verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Crypt Thing",
+        "edge_id": "RES-055"
+      },
+      {
+        "profile_id": "S0074",
+        "printed_page": 51,
+        "pdf_page_1_indexed": 54,
+        "resource": "guarded_tomb",
+        "phase": "formation",
+        "flow": "environmental_condition",
+        "necessity": "required",
+        "note": "Creation only within burial site to be guarded; one guardian per tomb.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; not individual table verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Crypt Thing",
+        "edge_id": "RES-056"
+      },
+      {
+        "profile_id": "S0239",
+        "printed_page": 186,
+        "pdf_page_1_indexed": 189,
+        "resource": "humans_and_demihumans",
+        "phase": "feeding_or_attack",
+        "flow": "predation",
+        "necessity": "scoped",
+        "note": "Prose identifies these as the only prey; force of will sustains presence. No nutrition rate or proof that victims are necessary to persist.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; not individual table verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Haunt",
+        "edge_id": "RES-057"
+      },
+      {
+        "profile_id": "S0289",
+        "printed_page": 223,
+        "pdf_page_1_indexed": 226,
+        "resource": "phylactery",
+        "phase": "formation",
+        "flow": "production_input",
+        "necessity": "required",
+        "note": "Wizard must prepare enchanted object before potion and transformation; value at least 1500 gp per wizard level, not an annual maintenance charge.",
+        "quantity": {
+          "value": 1500,
+          "unit": "gp/wizard level",
+          "kind": "minimum_production_value",
+          "basis": "wizard lich phylactery"
+        },
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; not individual table verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Lich",
+        "edge_id": "RES-058"
+      },
+      {
+        "profile_id": "S0289",
+        "printed_page": 223,
+        "pdf_page_1_indexed": 226,
+        "resource": "enchanted_potion",
+        "phase": "formation",
+        "flow": "production_input",
+        "necessity": "required",
+        "note": "Special potion and full-moon timing; survival check, failure fatal. No ordinary natal recruitment.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; not individual table verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Lich",
+        "edge_id": "RES-059"
+      },
+      {
+        "profile_id": "S0290",
+        "printed_page": 223,
+        "pdf_page_1_indexed": 226,
+        "resource": "lich",
+        "phase": "formation",
+        "flow": "identity_transfer",
+        "necessity": "supported",
+        "note": "Later stage of lich as physical form deteriorates; no independent manufacture or birth rate.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; not individual table verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Demilich",
+        "edge_id": "RES-060"
+      },
+      {
+        "profile_id": "V6A004",
+        "printed_page": 261,
+        "pdf_page_1_indexed": 264,
+        "resource": "corpse_preservatives_spices_resins",
+        "phase": "formation",
+        "flow": "production_input",
+        "necessity": "supported",
+        "note": "Corpse preparation, preservative treatment for several weeks and spices/resins; not sufficient proof of animation.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; not individual table verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Mummy",
+        "edge_id": "RES-061"
+      },
+      {
+        "profile_id": "S0491",
+        "printed_page": 373,
+        "pdf_page_1_indexed": 376,
+        "resource": "corpse",
+        "phase": "formation",
+        "flow": "production_input",
+        "necessity": "required",
+        "note": "Ordinary zombie is animated corpse; source corpse condition retained.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; not individual table verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Zombie, Common",
+        "edge_id": "RES-062"
+      },
+      {
+        "profile_id": "S0493",
+        "printed_page": 373,
+        "pdf_page_1_indexed": 376,
+        "resource": "living_man_sized_humanoid",
+        "phase": "formation",
+        "flow": "identity_transfer",
+        "necessity": "required",
+        "note": "Wizard drains life force via energy drain spell to create ju-ju zombie; transformation not an additive living birth.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; not individual table verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Zombie, Ju-ju",
+        "edge_id": "RES-063"
+      },
+      {
+        "profile_id": "S0344",
+        "printed_page": 275,
+        "pdf_page_1_indexed": 278,
+        "resource": "female_orc_and_male_ogre",
+        "phase": "formation",
+        "flow": "reproductive_dependency",
+        "necessity": "required",
+        "note": "Directional parentage; ogrillon sterile. Distinguish opposite cross producing orog.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; not individual table verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Ogrillon",
+        "edge_id": "RES-064"
+      },
+      {
+        "profile_id": "S0002",
+        "printed_page": 6,
+        "pdf_page_1_indexed": 9,
+        "resource": "algae_and_microorganisms",
+        "phase": "feeding",
+        "flow": "consumed",
+        "necessity": "usual",
+        "note": "Ordinary food described as algae and microorganisms; no intake quantity.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no new image verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Aboleth",
+        "edge_id": "RES-065"
+      },
+      {
+        "profile_id": "S0002",
+        "printed_page": 6,
+        "pdf_page_1_indexed": 9,
+        "resource": "intelligent_prey",
+        "phase": "feeding",
+        "flow": "predation",
+        "necessity": "preferred",
+        "note": "Intelligent prey provides both nutrients and acquired knowledge; no obligatory intelligent prey intake established.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no new image verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Aboleth",
+        "edge_id": "RES-066"
+      },
+      {
+        "profile_id": "S0003",
+        "printed_page": 7,
+        "pdf_page_1_indexed": 10,
+        "resource": "local_food_supply",
+        "phase": "feeding",
+        "flow": "consumed",
+        "necessity": "supported",
+        "note": "Ankhegs relocate after exhausting local food supply; no quantified depletion rate.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no new image verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Ankheg",
+        "edge_id": "RES-067"
+      },
+      {
+        "profile_id": "S0003",
+        "printed_page": 7,
+        "pdf_page_1_indexed": 10,
+        "resource": "stored_shell_nutrients",
+        "phase": "dormancy",
+        "flow": "internal_stock",
+        "necessity": "supported",
+        "note": "Hibernating ankheg requires no external food, subsisting on nutrients stored in shell. No duration-specific amount.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no new image verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Ankheg",
+        "edge_id": "RES-068"
+      },
+      {
+        "profile_id": "S0272",
+        "printed_page": 209,
+        "pdf_page_1_indexed": 212,
+        "resource": "living_prey",
+        "phase": "feeding",
+        "flow": "predation",
+        "necessity": "supported",
+        "note": "Predation on a broad range of living creatures; local overhunting can trigger relocation, not a quantified population feedback.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no new image verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Ixitxachitl",
+        "edge_id": "RES-069"
+      },
+      {
+        "profile_id": "S0335",
+        "printed_page": 268,
+        "pdf_page_1_indexed": 271,
+        "resource": "other_neogi_juveniles",
+        "phase": "juvenile_feeding",
+        "flow": "predation",
+        "necessity": "conditional",
+        "note": "Newly emerged brood fight and consume one another; only about 3–6 of 20–40 survive. These are emergence and survival counts, not food mass or independent per-capita predation probability.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no new image verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Neogi",
+        "edge_id": "RES-070"
+      },
+      {
+        "profile_id": "S0358",
+        "printed_page": 284,
+        "pdf_page_1_indexed": 287,
+        "resource": "rabbits_bears_trolls_snakes_reptiles",
+        "phase": "feeding",
+        "flow": "predation",
+        "necessity": "supported",
+        "note": "Examples of owlbear prey span rabbits, bears, trolls and reptiles. Not an exhaustive list or mandatory diet bundle.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no new image verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Owlbear",
+        "edge_id": "RES-071"
+      },
+      {
+        "profile_id": "S0458",
+        "printed_page": 349,
+        "pdf_page_1_indexed": 352,
+        "resource": "living_prey",
+        "phase": "feeding",
+        "flow": "predation",
+        "necessity": "supported",
+        "note": "Broad prey spectrum excluding most powerful creatures; appetite and hunting behaviour do not quantify maintenance demand.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no new image verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Troll",
+        "edge_id": "RES-072"
+      },
+      {
+        "profile_id": "S0005",
+        "printed_page": 9,
+        "pdf_page_1_indexed": 12,
+        "resource": "moving_creatures",
+        "phase": "feeding",
+        "flow": "predation",
+        "necessity": "supported",
+        "note": "Feeds until number of consumed creatures equals twice own HD; then digestion for two hours per HD. Not mass or daily consumption.",
+        "quantity": {
+          "value": 2,
+          "unit": "creatures/HD/feeding bout",
+          "kind": "bout_target",
+          "basis": "argos"
+        },
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no original image check",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Argos",
+        "edge_id": "RES-073"
+      },
+      {
+        "profile_id": "S0005",
+        "printed_page": 9,
+        "pdf_page_1_indexed": 12,
+        "resource": "food_deprivation",
+        "phase": "maintenance",
+        "flow": "condition",
+        "necessity": "conditional",
+        "note": "After a week without food loses one HD weekly down to 5 HD; then may hibernate up to a year. HD loss not death count.",
+        "quantity": {
+          "value": 1,
+          "unit": "HD/week",
+          "kind": "deprivation_effect",
+          "basis": "after week without food, until 5 HD"
+        },
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no original image check",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Argos",
+        "edge_id": "RES-074"
+      },
+      {
+        "profile_id": "S0322",
+        "printed_page": 253,
+        "pdf_page_1_indexed": 256,
+        "resource": "victim",
+        "phase": "maintenance",
+        "flow": "predation",
+        "necessity": "usual",
+        "note": "Normally needs one victim per week; humanoids preferred; additional opportunistic feeding possible.",
+        "quantity": {
+          "value": 1,
+          "unit": "victim/week",
+          "kind": "typical_counted_intake",
+          "basis": "individual crimson death"
+        },
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no original image check",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Mist, Crimson Death",
+        "edge_id": "RES-075"
+      },
+      {
+        "profile_id": "S0360",
+        "printed_page": 286,
+        "pdf_page_1_indexed": 289,
+        "resource": "fresh_beating_heart",
+        "phase": "reproduction",
+        "flow": "consumed",
+        "necessity": "required",
+        "note": "Female requires fresh beating heart, human preferred; fertility 3d6 hours after consumption. No probability of conception.",
+        "quantity": {
+          "value": 1,
+          "unit": "heart/fertility event",
+          "kind": "reproductive_input",
+          "basis": "female peryton"
+        },
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no original image check",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Peryton",
+        "edge_id": "RES-076"
+      },
+      {
+        "profile_id": "S0360",
+        "printed_page": 286,
+        "pdf_page_1_indexed": 289,
+        "resource": "fresh_beating_heart",
+        "phase": "fertility_window",
+        "flow": "condition",
+        "necessity": "conditional",
+        "note": "Fertility duration 3d6 hours after eating heart; not gestation time.",
+        "quantity": {
+          "dice": {
+            "n": 3,
+            "sides": 6
+          },
+          "unit": "hours",
+          "kind": "conditional_duration",
+          "basis": "female after heart consumption"
+        },
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no original image check",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Peryton",
+        "edge_id": "RES-077"
+      },
+      {
+        "profile_id": "S0483",
+        "printed_page": 366,
+        "pdf_page_1_indexed": 369,
+        "resource": "man_sized_to_large_prey_equivalent",
+        "phase": "maintenance",
+        "flow": "consumed",
+        "necessity": "usual",
+        "note": "Adult eats equivalent of one man-sized to large creature daily; examples horse, pig, several sheep; bones and metal not digested. No kg conversion.",
+        "quantity": {
+          "value": 1,
+          "unit": "man-sized to large prey equivalent/day",
+          "kind": "typical_intake",
+          "basis": "adult wyvern"
+        },
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no original image check",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Wyvern",
+        "edge_id": "RES-078"
+      },
+      {
+        "profile_id": "S0207",
+        "printed_page": 164,
+        "pdf_page_1_indexed": 167,
+        "resource": "clay_block",
+        "phase": "formation",
+        "flow": "production_input",
+        "necessity": "required",
+        "note": "Single clay block at least 1000 pounds, sculpting roughly one month; special priest/spell inputs separately required. Vestments reusable.",
+        "quantity": {
+          "value": 1000,
+          "unit": "lb clay",
+          "kind": "minimum_production_input",
+          "basis": "one clay golem; general golem production prose"
+        },
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no original image check",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Golem, Lesser: Clay",
+        "edge_id": "RES-079"
+      },
+      {
+        "profile_id": "S0449",
+        "printed_page": 341,
+        "pdf_page_1_indexed": 344,
+        "resource": "psionic_strength_points",
+        "phase": "feeding",
+        "flow": "consumed",
+        "necessity": "conditional",
+        "note": "Absorbs ten psionic points per round during feeding; range and defensive conditions apply. Not hourly maintenance or guaranteed resource inflow.",
+        "quantity": {
+          "value": 10,
+          "unit": "PSP/round",
+          "kind": "feeding_processing_rate",
+          "basis": "active thought eater feeding"
+        },
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no new image verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Thought-Eater",
+        "edge_id": "RES-080"
+      },
+      {
+        "profile_id": "S0449",
+        "printed_page": 341,
+        "pdf_page_1_indexed": 344,
+        "resource": "spell_energy",
+        "phase": "feeding",
+        "flow": "nonmaterial",
+        "necessity": "conditional",
+        "note": "Absorbed cast or memorized spell energy yields five points per spell level; not generic magic conversion.",
+        "quantity": {
+          "value": 5,
+          "unit": "PSP/spell level",
+          "kind": "conditional_conversion",
+          "basis": "thought eater absorbing spell energy"
+        },
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no new image verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Thought-Eater",
+        "edge_id": "RES-081"
+      },
+      {
+        "profile_id": "S0449",
+        "printed_page": 341,
+        "pdf_page_1_indexed": 344,
+        "resource": "psionic_reserve",
+        "phase": "maintenance",
+        "flow": "internal_stock",
+        "necessity": "supported",
+        "note": "Listed PSPs 101–200 (1d100+100), feeding satiation at own PSP value. Treat reserve capacity as scenario interpretation; no assertion of full initial reserve.",
+        "quantity": {
+          "dice": {
+            "n": 1,
+            "sides": 100,
+            "offset": 100
+          },
+          "bounds": [
+            101,
+            200
+          ],
+          "unit": "PSP",
+          "kind": "listed_reserve_range",
+          "basis": "individual thought eater"
+        },
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no new image verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Thought-Eater",
+        "edge_id": "RES-082"
+      },
+      {
+        "profile_id": "S0449",
+        "printed_page": 341,
+        "pdf_page_1_indexed": 344,
+        "resource": "psionic_reserve",
+        "phase": "deprivation",
+        "flow": "condition",
+        "necessity": "required",
+        "note": "On running out of points, falls into Prime Material Plane and dies immediately. Prior RES-030 note mentioned emergence but omitted death.",
+        "quantity": null,
+        "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+        "verification": "fresh extracted primary prose; no new image verification",
+        "authority": "evidence_only_not_executable",
+        "rate_authorized": false,
+        "subject": "Thought-Eater",
+        "edge_id": "RES-083"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "DEP-001",
+        "profile_id": "V5004",
+        "phase": "maintenance",
+        "expression": {
+          "op": "any",
+          "edges": [
+            "RES-017",
+            "RES-018"
+          ]
+        },
+        "note": "Qualitative alternative foods; neither amount nor exchange ratio established.",
+        "execution": "blocked"
+      },
+      {
+        "id": "DEP-002",
+        "profile_id": "S0455",
+        "phase": "maintenance",
+        "expression": {
+          "op": "all",
+          "edges": [
+            "RES-008",
+            "RES-009",
+            "RES-010"
+          ]
+        },
+        "note": "Photosynthesis and water/mineral uptake across activity/sleep cycle; not simultaneous instantaneous rates.",
+        "execution": "blocked"
+      },
+      {
+        "id": "DEP-003",
+        "profile_id": "S0485",
+        "phase": "maintenance",
+        "expression": {
+          "op": "required_with_supplement",
+          "edges": [
+            "RES-013",
+            "RES-014"
+          ]
+        },
+        "note": "Magical metal indispensable, ore supplementary; no substitution.",
+        "execution": "blocked"
+      }
+    ],
+    "activeDiet": [
+      {
+        "id": "S0001",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0002",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0003",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0004",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0005",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0006",
+        "raw": "Carnivore (see below)",
+        "active": "Carnivore (see below)",
+        "correction": null
+      },
+      {
+        "id": "S0007",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0008",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0009",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0010",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0011",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0012",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0013",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0014",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0015",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0016",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0017",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0018",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0019",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0020",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0021",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0022",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0023",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0024",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0025",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0026",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0027",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0028",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0029",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0030",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0031",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "V5001",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "V5002",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "V5003",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "V5004",
+        "raw": "Magic",
+        "active": "Magic",
+        "correction": null
+      },
+      {
+        "id": "V5005",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "V5006",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0032",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0033",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0034",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0035",
+        "raw": "Insectivore",
+        "active": "Insectivore",
+        "correction": null
+      },
+      {
+        "id": "S0036",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0037",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "S0038",
+        "raw": "Psionic energy",
+        "active": "Psionic energy",
+        "correction": null
+      },
+      {
+        "id": "S0039",
+        "raw": "Varies",
+        "active": "Varies",
+        "correction": null
+      },
+      {
+        "id": "S25A001",
+        "raw": "Varies",
+        "active": "Varies",
+        "correction": null
+      },
+      {
+        "id": "V6A032",
+        "raw": "Vegetarian",
+        "active": "Vegetarian",
+        "correction": null
+      },
+      {
+        "id": "V6A033",
+        "raw": "Omnivore, scavenger",
+        "active": "Omnivore, scavenger",
+        "correction": null
+      },
+      {
+        "id": "S0040",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0041",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0042",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0043",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0044",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0045",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0046",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0047",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0048",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0049",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0050",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0051",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0052",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0053",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0054",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0055",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0056",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0057",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0058",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0059",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0060",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0061",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0062",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0063",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0064",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0065",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0066",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0067",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0068",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0069",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0070",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0071",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0072",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0073",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0555",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0074",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0075",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "V7A001",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0076",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0077",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0078",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0079",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0080",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0081",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0082",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0083",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0084",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0085",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0086",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0087",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0088",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0089",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0090",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0091",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0092",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0093",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0094",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0095",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0096",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0097",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "V32A001",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0098",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0099",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0100",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "V32A002",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0101",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0102",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0103",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0104",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0105",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0106",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0107",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0108",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0109",
+        "raw": "Carnivorous",
+        "active": "Carnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0110",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0111",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0112",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0113",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0114",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0115",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0116",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0117",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0118",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0119",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0120",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0121",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0122",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0123",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0124",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0125",
+        "raw": "Air",
+        "active": "Air",
+        "correction": null
+      },
+      {
+        "id": "S0126",
+        "raw": "Earth, metal, or gem",
+        "active": "Earth, metal, or gem",
+        "correction": null
+      },
+      {
+        "id": "S0127",
+        "raw": "Any combustible",
+        "active": "Any combustible",
+        "correction": null
+      },
+      {
+        "id": "S0128",
+        "raw": "Any liquid",
+        "active": "Any liquid",
+        "correction": null
+      },
+      {
+        "id": "S0129",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0130",
+        "raw": "Wind",
+        "active": "Wind",
+        "correction": null
+      },
+      {
+        "id": "S0131",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0132",
+        "raw": "Minerals",
+        "active": "Minerals",
+        "correction": null
+      },
+      {
+        "id": "V6A034",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "V6A035",
+        "raw": "Fire",
+        "active": "Fire",
+        "correction": null
+      },
+      {
+        "id": "S0133",
+        "raw": "Clean water",
+        "active": "Clean water",
+        "correction": null
+      },
+      {
+        "id": "S0134",
+        "raw": "See below",
+        "active": "See below",
+        "correction": null
+      },
+      {
+        "id": "S0135",
+        "raw": "See below",
+        "active": "See below",
+        "correction": null
+      },
+      {
+        "id": "S0136",
+        "raw": "See below",
+        "active": "See below",
+        "correction": null
+      },
+      {
+        "id": "S0137",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0138",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0139",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0140",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0141",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0142",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0143",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0144",
+        "raw": "See below",
+        "active": "See below",
+        "correction": null
+      },
+      {
+        "id": "S0145",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0146",
+        "raw": "None known",
+        "active": "None known",
+        "correction": null
+      },
+      {
+        "id": "S0147",
+        "raw": "Emotions",
+        "active": "Emotions",
+        "correction": null
+      },
+      {
+        "id": "S0148",
+        "raw": "Emotions",
+        "active": "Emotions",
+        "correction": null
+      },
+      {
+        "id": "S0149",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0150",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0151",
+        "raw": "Insectivore",
+        "active": "Insectivore",
+        "correction": null
+      },
+      {
+        "id": "S0152",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "S0153",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "S0154",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "S0155",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "S0156",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "S0157",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0158",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0159",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0160",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0161",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0162",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0163",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0164",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0165",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0166",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0167",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0168",
+        "raw": "None",
+        "active": "None",
+        "correction": null
+      },
+      {
+        "id": "S0169",
+        "raw": "Corpses",
+        "active": "Corpses",
+        "correction": null
+      },
+      {
+        "id": "S0170",
+        "raw": "Corpses",
+        "active": "Corpses",
+        "correction": null
+      },
+      {
+        "id": "S0171",
+        "raw": "Corpses",
+        "active": "Corpses",
+        "correction": null
+      },
+      {
+        "id": "S0172",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0173",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0174",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0175",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0176",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0177",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0178",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0179",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0180",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0181",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0182",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0183",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0184",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0185",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0186",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "V7A005",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "V7A006",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0187",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "V6A001",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0188",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0189",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0190",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0191",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0192",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0193",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0194",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0195",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0196",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0197",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0198",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0199",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0200",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0201",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0202",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0203",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0204",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0205",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0206",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0207",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0208",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0209",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0210",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0211",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0212",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0213",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0214",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0215",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0216",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0217",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0218",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0219",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0220",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0221",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0222",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0223",
+        "raw": "Blood",
+        "active": "Blood",
+        "correction": null
+      },
+      {
+        "id": "S0224",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0225",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0226",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0227",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0228",
+        "raw": "Carnivorous (human flesh)",
+        "active": "Carnivorous (human flesh)",
+        "correction": null
+      },
+      {
+        "id": "S0229",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0230",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0231",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0232",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0233",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0234",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0235",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0236",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0237",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0238",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0239",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0240",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0241",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0242",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0243",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0244",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0245",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0246",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0247",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0248",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0249",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0250",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0251",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0252",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0253",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0254",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "V6A008",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A009",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A010",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A011",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A012",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A013",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A014",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A015",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A016",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A017",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A018",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A019",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A020",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A021",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A022",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A023",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A024",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A025",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A026",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A027",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A028",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A029",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A030",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "V6A031",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "S0255",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0256",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0257",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0258",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0259",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0260",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0261",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0262",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0263",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0264",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0265",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0266",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0267",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0268",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0269",
+        "raw": "Mental energy",
+        "active": "Mental energy",
+        "correction": null
+      },
+      {
+        "id": "S0270",
+        "raw": "Emotions",
+        "active": "Emotions",
+        "correction": null
+      },
+      {
+        "id": "S0271",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0272",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0273",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0274",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0275",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0276",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0277",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0278",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0279",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0280",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0281",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0282",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0283",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0284",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0285",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0286",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0287",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0288",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0289",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0290",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "V7A002",
+        "raw": "Assimilation",
+        "active": "Assimilation",
+        "correction": null
+      },
+      {
+        "id": "S0291",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0292",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0293",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0294",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "V7A003",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "V7A004",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0295",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0296",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0297",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0298",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0299",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0300",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0301",
+        "raw": "Blood",
+        "active": "Blood",
+        "correction": null
+      },
+      {
+        "id": "S0302",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0303",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0304",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0305",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "S0306",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0307",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0308",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0309",
+        "raw": "N/A (aggregate heading; member-specific values)",
+        "active": "N/A (aggregate heading; member-specific values)",
+        "correction": null
+      },
+      {
+        "id": "S0310",
+        "raw": "Not provided at aggregate level",
+        "active": "Not provided at aggregate level",
+        "correction": null
+      },
+      {
+        "id": "S0311",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0312",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0313",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0314",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0315",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0316",
+        "raw": "Not applicable",
+        "active": "Not applicable",
+        "correction": null
+      },
+      {
+        "id": "S0317",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0318",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0319",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0320",
+        "raw": "Carnivore (brains)",
+        "active": "Carnivore (brains)",
+        "correction": null
+      },
+      {
+        "id": "S0321",
+        "raw": "Carnivore (man-eater)",
+        "active": "Carnivore (man-eater)",
+        "correction": null
+      },
+      {
+        "id": "S0322",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0323",
+        "raw": "Blood",
+        "active": "Blood",
+        "correction": null
+      },
+      {
+        "id": "V6A005",
+        "raw": "Heat",
+        "active": "Heat",
+        "correction": null
+      },
+      {
+        "id": "V6A006",
+        "raw": "Moisture",
+        "active": "Moisture",
+        "correction": null
+      },
+      {
+        "id": "V6A007",
+        "raw": "Mental Energy",
+        "active": "Mental Energy",
+        "correction": null
+      },
+      {
+        "id": "S0324",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0325",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "V6A002",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0326",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0327",
+        "raw": "Eweomer",
+        "active": "Dweomer",
+        "correction": "V81 original image p260"
+      },
+      {
+        "id": "V6A004",
+        "raw": "None",
+        "active": "None",
+        "correction": null
+      },
+      {
+        "id": "S0329",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0330",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0331",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0332",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0333",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0334",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0335",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0336",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0337",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0338",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0339",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0340",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0341",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0342",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0343",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0344",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0345",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "S0346",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0347",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "S0348",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "S0349",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0350",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0351",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0352",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0556",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0353",
+        "raw": "Living plasma",
+        "active": "Living plasma",
+        "correction": null
+      },
+      {
+        "id": "S0354",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0355",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0356",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0357",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0358",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0359",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0360",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0361",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0362",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0363",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0364",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0365",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0366",
+        "raw": "Sun, soil",
+        "active": "Sun, soil",
+        "correction": null
+      },
+      {
+        "id": "S0367",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0368",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0369",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0370",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0371",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0372",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0373",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0374",
+        "raw": "Soil, water, memories",
+        "active": "Soil, water, memories",
+        "correction": null
+      },
+      {
+        "id": "S0375",
+        "raw": "Soil, water",
+        "active": "Soil, water",
+        "correction": null
+      },
+      {
+        "id": "S0376",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0377",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0378",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0379",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0380",
+        "raw": "None",
+        "active": "None",
+        "correction": null
+      },
+      {
+        "id": "S0381",
+        "raw": "Any",
+        "active": "Any",
+        "correction": null
+      },
+      {
+        "id": "S0382",
+        "raw": "Any",
+        "active": "Any",
+        "correction": null
+      },
+      {
+        "id": "S0383",
+        "raw": "Any",
+        "active": "Any",
+        "correction": null
+      },
+      {
+        "id": "S0384",
+        "raw": "Any",
+        "active": "Any",
+        "correction": null
+      },
+      {
+        "id": "S0385",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0386",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0387",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "V7A011",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "V7A012",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0388",
+        "raw": "Not applicable",
+        "active": "Not applicable",
+        "correction": null
+      },
+      {
+        "id": "S0389",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0390",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0391",
+        "raw": "Metalavore",
+        "active": "Metalavore",
+        "correction": null
+      },
+      {
+        "id": "S0392",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0393",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0394",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0395",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "V7A007",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0396",
+        "raw": "Living beings",
+        "active": "Living beings",
+        "correction": null
+      },
+      {
+        "id": "S0397",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0398",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0399",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0400",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0401",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0402",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0403",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "V7A008",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0404",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0405",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0406",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0407",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0408",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0409",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0410",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0411",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0412",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0413",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0414",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0415",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0416",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0417",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0418",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0419",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0420",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0421",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0422",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0423",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0424",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0425",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0426",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0427",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0428",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0429",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0430",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0431",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0432",
+        "raw": "Fish",
+        "active": "Fish",
+        "correction": null
+      },
+      {
+        "id": "S0433",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0434",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "S0435",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0436",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "V10A001",
+        "raw": "Blood",
+        "active": "Blood",
+        "correction": null
+      },
+      {
+        "id": "S0438",
+        "raw": "Omnivorous",
+        "active": "Omnivorous",
+        "correction": null
+      },
+      {
+        "id": "S0439",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0440",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0441",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0442",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0443",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0444",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0445",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0446",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0447",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0448",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0449",
+        "raw": "Mental energy",
+        "active": "Mental energy",
+        "correction": null
+      },
+      {
+        "id": "V7A019",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0450",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0451",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0452",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0453",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0454",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0455",
+        "raw": "Photosynthesis",
+        "active": "Photosynthesis",
+        "correction": null
+      },
+      {
+        "id": "S0456",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0457",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0458",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0459",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0460",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0461",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0462",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0463",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0464",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0465",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0466",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0467",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0468",
+        "raw": "Herbivorous",
+        "active": "Herbivorous",
+        "correction": null
+      },
+      {
+        "id": "V7A013",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "V7A014",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "V7A015",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "V7A016",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "V7A017",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "V7A018",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "S0469",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0470",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0471",
+        "raw": "Plankton",
+        "active": "Plankton",
+        "correction": null
+      },
+      {
+        "id": "S0472",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0473",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0474",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0475",
+        "raw": "Fish",
+        "active": "Fish",
+        "correction": null
+      },
+      {
+        "id": "S0476",
+        "raw": "See below",
+        "active": "See below",
+        "correction": null
+      },
+      {
+        "id": "S0477",
+        "raw": "See below",
+        "active": "See below",
+        "correction": null
+      },
+      {
+        "id": "S0478",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0479",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0480",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "V17A001",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0481",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0482",
+        "raw": "Special",
+        "active": "Special",
+        "correction": null
+      },
+      {
+        "id": "S0483",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0484",
+        "raw": "Minerals",
+        "active": "Minerals",
+        "correction": null
+      },
+      {
+        "id": "S0485",
+        "raw": "Minerals and magical metal",
+        "active": "Minerals and magical metal",
+        "correction": null
+      },
+      {
+        "id": "S0486",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0487",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "S0488",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0489",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0490",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "V7A009",
+        "raw": "Omnivore",
+        "active": "Omnivore",
+        "correction": null
+      },
+      {
+        "id": "S0491",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0492",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0493",
+        "raw": "Nil",
+        "active": "Nil",
+        "correction": null
+      },
+      {
+        "id": "S0494",
+        "raw": "Carrion",
+        "active": "Carrion",
+        "correction": null
+      },
+      {
+        "id": "S0495",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "V49A001",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "V49A002",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "V49A003",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "V49A004",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "V49A005",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "V49A006",
+        "raw": "Blood",
+        "active": "Blood",
+        "correction": null
+      },
+      {
+        "id": "V49A007",
+        "raw": "Books",
+        "active": "Books",
+        "correction": null
+      },
+      {
+        "id": "V49A008",
+        "raw": "Scavenger",
+        "active": "Scavenger",
+        "correction": null
+      },
+      {
+        "id": "V49A009",
+        "raw": "Carnivore",
+        "active": "Carnivore",
+        "correction": null
+      },
+      {
+        "id": "C0001",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0002",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0003",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0004",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0005",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0006",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0007",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0008",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0009",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0010",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0011",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0012",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0013",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0014",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0015",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0016",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0017",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0018",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0019",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0020",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0021",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0022",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0023",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0024",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0025",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0026",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0027",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0028",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0029",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0030",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0031",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0032",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0033",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0034",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0035",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0036",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0037",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0038",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0039",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0040",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0041",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0042",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0043",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0044",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0045",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0046",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0047",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0048",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0049",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0050",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0051",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0052",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0053",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0054",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0055",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0056",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0057",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0058",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0059",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0060",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0061",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0062",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0063",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0064",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0065",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0066",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0067",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0068",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0069",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0070",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0071",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0072",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0073",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0074",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0075",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0076",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0077",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0078",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0079",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0080",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0081",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0082",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0083",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0084",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0085",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0086",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0087",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0088",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0089",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0090",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0091",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0092",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0093",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0094",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0095",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0096",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0097",
+        "raw": "",
+        "active": "",
+        "correction": null
+      },
+      {
+        "id": "C0098",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "C0099",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "C0100",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "C0101",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "C0102",
+        "raw": "Herbivore",
+        "active": "Herbivore",
+        "correction": null
+      },
+      {
+        "id": "C0103",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0104",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0105",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0106",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0107",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0108",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0109",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0110",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0111",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0112",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0113",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0114",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0115",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0116",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0117",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0118",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0119",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0120",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0121",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0122",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0123",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0124",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0125",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      },
+      {
+        "id": "C0126",
+        "raw": "Not separately stated",
+        "active": "Not separately stated",
+        "correction": null
+      }
+    ],
+    "profile_count": 56,
+    "quantified_edges": 22,
+    "qualifications": [
+      {
+        "target": "RES-030",
+        "addition": "RES-083",
+        "note": "Depletion implies immediate death, not merely planar displacement; historical note retained."
+      }
+    ]
+  }
+}
