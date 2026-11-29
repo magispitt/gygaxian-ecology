@@ -8,7 +8,7 @@ A private, independent research and software project. The primary source is AD&D
 
 Read [AGENTS.md](AGENTS.md), [PROJECT_STATE.json](PROJECT_STATE.json), and [NEXT_RUN.md](NEXT_RUN.md). Follow [methodology](docs/METHODOLOGY.md) and the [source registry](research/source_registry.csv).
 
-V53 active baseline: 693 statistical profiles (567 full, 126 compact), all prose reviewed; 884 demographic observations. Systematic main-table completeness audit: printed pp. 5–204 visually inspected, 376 independent statistical profiles matched, no omissions found in audited blocks. Nine prior omissions resolved in V49. Remaining source audit, taxonomy and deduplication unfinished; V38 remains migration baseline.
+V54 active baseline: 693 catalogue records (567 full-schema, 126 compact), all prose reviewed; 884 demographic observations. Main-table completeness audit completed for printed pp. 5–374 (370 pages); every existing ID matched, including three shared templates; no additional omissions identified after the nine V49 restorations. Prose-only variants, taxonomy, field-level fidelity and evidence deduplication remain unfinished. V38 remains migration baseline.
 
 ## Layout
 

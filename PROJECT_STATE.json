@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V53",
-  "phase": "catalogue completeness reconciliation",
+  "baseline": "V54",
+  "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -36,8 +36,7 @@
     "description": "Source-grounded fantasy ecology, demographic reconstruction, and persistent hexcrawl world generation."
   },
   "open_priorities": [
-    "Systematically audit all printed full-table columns and compact-table rows against active catalogue",
-    "Reconcile prose-only forms, aggregates and historical flags",
+    "Reconcile prose-only forms, aggregates and historical flags; build stable evidence-linked candidate registry",
     "Deduplicate demographic evidence and integrate 27 legacy observations",
     "Review source conflicts and population identity",
     "Normalize habitat without erasing printed wording",
@@ -77,11 +76,11 @@
       355,
       374
     ],
-    "scope": "V53 recomputed SHA-256 and inspected original full-page layouts and enlarged table headings on pp. 125–204, including complete enlarged Human and Insect tables. Profile identity audit only, not field-by-field or prose fidelity review.",
+    "scope": "V54 recomputed SHA-256; inspected original page layouts and enlarged table headings pp.205–374, including complete mammal tables on pp.241 and 244. All catalogue IDs accounted for across cumulative audit; no blanket field or prose verification.",
     "completeness_image_audit_ranges": [
       [
         5,
-        204
+        374
       ]
     ]
   },
@@ -143,24 +142,29 @@
     }
   ],
   "completeness_audit": {
-    "status": "in progress",
-    "scope": "Main-table profile identity and page coverage only; not field-by-field verification or biological taxonomy. Prose-only variants and supplemental combat/reference tables excluded from primary count.",
+    "status": "main-table audit complete",
+    "scope": "Main-table profile identity and page coverage; 693 catalogue records include three shared templates. Not field-level fidelity, prose-only completeness, or biological taxonomy.",
     "first_printed_page": 5,
-    "next_printed_page": 205,
+    "next_printed_page": 375,
     "verified_added_profiles": 9,
     "evidence_crosswalk_rows": 12,
     "audited_printed_page_range": [
       5,
-      204
+      374
     ],
-    "pages_audited": 200,
-    "table_pages": 161,
-    "continuation_pages": 39,
-    "matched_full_profiles": 308,
-    "matched_compact_profiles": 68,
-    "matched_statistical_profiles": 376,
+    "pages_audited": 370,
+    "table_pages": 300,
+    "continuation_pages": 70,
+    "matched_full_profiles": 567,
+    "matched_compact_profiles": 126,
+    "matched_statistical_profiles": 693,
     "explicit_cross_references": 1,
     "unmatched_printed_statistical_profiles": 0,
-    "unmatched_catalogue_records": 0
+    "unmatched_catalogue_records": 0,
+    "shared_template_record_ids": [
+      "S0203",
+      "S0309",
+      "S0310"
+    ]
   }
 }
