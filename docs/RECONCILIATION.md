@@ -16,3 +16,6 @@ V55 independently recomputed the registered source checksum. Selected extracted 
 
 ## Next
 Adjudicate candidates and resolve source issues against the original source; complete semantic duplicate review and define typed population identities, transition relations and controlled observation units before estimating density.
+
+## V56 extension
+variant_candidates_v56.csv retains V55 columns and appends a source-adjudication overlay; original IDs and labels preserved. The checked page field records the actual source locator. Source-supported operational relationship is not a biological species determination. The eight unresolved and three pending candidates remain open; grouped leads may need expansion even after child entries are added. Source issue dispositions are a historical triage, not 144 fresh source checks. duplicate_screen_v56.csv records all collision groups using normalized creature/page/measure or creature/page/value keys; only the two earlier Crabman duplicate pairs are established. More semantic duplicates may remain. No raw observations suppressed beyond V55.

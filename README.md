@@ -8,7 +8,7 @@ A private, independent research and software project. The primary source is AD&D
 
 Read [AGENTS.md](AGENTS.md), [PROJECT_STATE.json](PROJECT_STATE.json), and [NEXT_RUN.md](NEXT_RUN.md). Follow [methodology](docs/METHODOLOGY.md) and the [source registry](research/source_registry.csv).
 
-V55 active baseline: 693 catalogue records, all prose-reviewed; 884 raw demographic observations. Main-table completeness audit complete. Initial reconciliation: 319 historical flag/issue rows indexed, 108 candidate entries/groups, 83 relationship edges, 27 legacy links and two internal duplicate pairs marked. Canonical tables unchanged; further candidate adjudication, semantic deduplication and formal ontology remain open.
+V56 active baseline: 693 catalogue records, all prose-reviewed; 884 raw demographic observations. Main-table audit complete. 131 variant candidates/groups, 100 existing candidate checks and 23 additions in V56; 144 historical source issues triaged; exact-key duplicate screening of all 884 observations. Raw data unchanged; semantic reconciliation and formal ontology unfinished.
 
 ## Layout
 

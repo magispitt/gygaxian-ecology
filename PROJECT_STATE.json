@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V55",
+  "baseline": "V56",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -36,11 +36,11 @@
     "description": "Source-grounded fantasy ecology, demographic reconstruction, and persistent hexcrawl world generation."
   },
   "open_priorities": [
-    "Adjudicate 75 historical candidates and 26 text-corroborated candidates; verify ambiguous names, parent links, partial profiles and additional prose-only forms against original pages",
-    "Review historical source issues for resolution versus outstanding conflict, including quantitative gaps",
-    "Complete semantic evidence deduplication and stable observation linkage; preserve separate Myconid table lair count",
-    "Develop formal population identities and explicit transition schema from reviewed relationships",
-    "Normalize habitat and develop tested encounter calibration"
+    "Resolve 8 unresolved text-checked candidates and 3 pending checks; expand source leads and review remaining named variants",
+    "Audit source-issue policy constraints and quantitative gaps against original source",
+    "Extend semantic duplicate search beyond matching names/pages/measures/values",
+    "Develop formal typed population identities and lifecycle transitions; validate computational ontology",
+    "Normalize habitats and calibrate encounters before estimating densities"
   ],
   "latest_source_verification": {
     "source_id": "MM2E_1994",
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V55 recomputed primary PDF SHA-256, reviewed extracted text at selected pages 26,27,47,106,109,111,195,244,264,265,268,284,300,318,353,364,369. No new page-image checks in this iteration; prior verification levels preserved.",
+    "scope": "V56 recomputed registered SHA-256 from local PDF; selected primary prose re-read; original images pp.26,55,344 inspected. No new full statistical transcription.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -171,11 +171,13 @@
     "historical_flag_rows": 175,
     "source_issue_rows": 144,
     "source_files_consolidated": 27,
-    "variant_candidates": 108,
+    "variant_candidates": 131,
     "variant_status_counts": {
-      "historical_candidate_pending_primary_check": 75,
-      "text_corroborated_candidate": 26,
-      "existing_catalogue_treatment": 7
+      "source_supported_operational_relation": 109,
+      "unresolved_after_text_check": 8,
+      "existing_catalogue_treatment": 7,
+      "source_qualified_rumor": 4,
+      "pending_primary_check": 3
     },
     "source_text_rechecks": 28,
     "profile_relationship_edges": 83,
@@ -188,6 +190,17 @@
       "context": 2,
       "distinct_table_claim": 1
     },
-    "scope": "Historical consolidation and initial adjudication only. No full prose-only source audit or comprehensive semantic deduplication. Canonical tables unchanged; observation index and links are derived views."
+    "scope": "V56 candidate source checks and targeted expansion; raw tables unchanged. Full prose-only audit and semantic deduplication unfinished.",
+    "v56_candidate_decisions": 100,
+    "v56_new_candidates": 23,
+    "source_issue_disposition_counts": {
+      "open_or_policy_constraint": 112,
+      "superseded_by_V41": 5,
+      "partially_resolved": 2,
+      "historical_coverage_metadata": 9,
+      "resolution_record": 7,
+      "resolved_in_V49": 9
+    },
+    "duplicate_screen_groups": 7
   }
 }
