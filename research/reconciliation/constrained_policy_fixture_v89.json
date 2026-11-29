@@ -1,0 +1,713 @@
+{
+  "occupancy": {
+    "config": {
+      "scope": "synthetic",
+      "region": "r",
+      "period": "day",
+      "population": {
+        "scope": "synthetic",
+        "stocks": [
+          {
+            "id": "host",
+            "identity": "host",
+            "region": "r",
+            "stage": "adult",
+            "sex": "unknown",
+            "ageBand": "adult",
+            "state": "ordinary"
+          },
+          {
+            "id": "occupant",
+            "identity": "occupant",
+            "region": "r",
+            "stage": "adult",
+            "sex": "unknown",
+            "ageBand": "adult",
+            "state": "ordinary"
+          }
+        ],
+        "rules": [
+          {
+            "id": "hostDeath",
+            "authority": "SYNTHETIC:hostDeath",
+            "legs": [
+              {
+                "kind": "destroy",
+                "from": "host",
+                "cause": "death",
+                "factor": 1
+              }
+            ],
+            "reserve": []
+          },
+          {
+            "id": "jointDeath",
+            "authority": "SYNTHETIC:jointDeath",
+            "legs": [
+              {
+                "kind": "destroy",
+                "from": "host",
+                "cause": "death",
+                "factor": 1
+              },
+              {
+                "kind": "destroy",
+                "from": "occupant",
+                "cause": "death",
+                "factor": 1
+              }
+            ],
+            "reserve": []
+          }
+        ],
+        "occupancy": [
+          {
+            "occupant": "occupant",
+            "bins": [
+              {
+                "host": "host",
+                "load": 1
+              }
+            ]
+          }
+        ]
+      },
+      "resources": [
+        {
+          "id": "food",
+          "unit": "kg",
+          "capacity": 10,
+          "reserve": 0
+        }
+      ],
+      "maintenance": [
+        {
+          "stock": "host",
+          "assumption": "synthetic",
+          "demands": []
+        },
+        {
+          "stock": "occupant",
+          "assumption": "synthetic",
+          "demands": []
+        }
+      ],
+      "bindings": [
+        {
+          "rule": "hostDeath",
+          "assumption": "synthetic",
+          "costs": [],
+          "harvest": null
+        },
+        {
+          "rule": "jointDeath",
+          "assumption": "synthetic",
+          "costs": [],
+          "harvest": null
+        }
+      ]
+    },
+    "counts": {
+      "host": 2,
+      "occupant": 2
+    },
+    "stocks": {
+      "food": 0
+    },
+    "input": {
+      "scope": "synthetic",
+      "objective": "maximize_closing_population",
+      "max_attempts": 10,
+      "cancellable_ids": [],
+      "renewal": [],
+      "candidates": [
+        {
+          "id": "host_only",
+          "boundary": [
+            {
+              "rule": "hostDeath",
+              "count": 1,
+              "id": "h",
+              "authority": "SYNTHETIC:hostDeath"
+            }
+          ],
+          "events": [],
+          "cancel_ids": []
+        },
+        {
+          "id": "joint",
+          "boundary": [
+            {
+              "rule": "jointDeath",
+              "count": 1,
+              "id": "j",
+              "authority": "SYNTHETIC:jointDeath"
+            }
+          ],
+          "events": [],
+          "cancel_ids": []
+        }
+      ]
+    },
+    "expected": {
+      "status": "selected",
+      "objective": "maximize_closing_population",
+      "evaluated": [
+        {
+          "id": "host_only",
+          "status": "population_constraint_rejected",
+          "reason": "occupancy mismatch"
+        },
+        {
+          "id": "joint",
+          "status": "feasible",
+          "score": [
+            2,
+            0
+          ]
+        }
+      ],
+      "search_truncated": false,
+      "unknown_candidates": false,
+      "optimal_within_declared_candidates": true,
+      "selected": {
+        "id": "joint",
+        "score": [
+          2,
+          0
+        ],
+        "command": {
+          "kind": "period",
+          "expected_revision": 0,
+          "boundary": [
+            {
+              "rule": "jointDeath",
+              "count": 1,
+              "id": "j",
+              "authority": "SYNTHETIC:jointDeath"
+            }
+          ],
+          "events": [],
+          "cancel_ids": [],
+          "renewal": []
+        },
+        "state": {
+          "scope": "synthetic_only",
+          "revision": 1,
+          "population": {
+            "tick": 1,
+            "revision": 2,
+            "counts": {
+              "host": 1,
+              "occupant": 1
+            },
+            "used": [
+              "j"
+            ],
+            "pending": [],
+            "journal": [
+              {
+                "command": {
+                  "kind": "immediate",
+                  "events": [
+                    {
+                      "rule": "jointDeath",
+                      "count": 1,
+                      "id": "j",
+                      "authority": "SYNTHETIC:jointDeath"
+                    }
+                  ],
+                  "cancel_ids": [],
+                  "expected_revision": 0
+                },
+                "results": [
+                  {
+                    "tick": 0,
+                    "ids": [
+                      "j"
+                    ],
+                    "accounting": {
+                      "host": {
+                        "opening": 2,
+                        "birth": 0,
+                        "manufacture": 0,
+                        "immigration": 0,
+                        "death": 1,
+                        "emigration": 0,
+                        "transferred": 0,
+                        "closing": 1,
+                        "net": -1
+                      },
+                      "occupant": {
+                        "opening": 2,
+                        "birth": 0,
+                        "manufacture": 0,
+                        "immigration": 0,
+                        "death": 1,
+                        "emigration": 0,
+                        "transferred": 0,
+                        "closing": 1,
+                        "net": -1
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "command": {
+                  "kind": "advance",
+                  "to": 1,
+                  "expected_revision": 1
+                },
+                "results": []
+              }
+            ]
+          },
+          "resources": {
+            "food": 0
+          },
+          "journal": [
+            {
+              "command": {
+                "kind": "period",
+                "expected_revision": 0,
+                "boundary": [
+                  {
+                    "rule": "jointDeath",
+                    "count": 1,
+                    "id": "j",
+                    "authority": "SYNTHETIC:jointDeath"
+                  }
+                ],
+                "events": [],
+                "cancel_ids": [],
+                "renewal": []
+              },
+              "held_before": {
+                "food": 0
+              },
+              "held_after": {
+                "food": 0
+              },
+              "accounting": {
+                "after_boundary": {
+                  "host": 1,
+                  "occupant": 1
+                },
+                "due_ids": [],
+                "resources": [
+                  {
+                    "resource": "food",
+                    "unit": "kg",
+                    "opening": 0,
+                    "renewal": 0,
+                    "harvest": 0,
+                    "spill": 0,
+                    "maintenance": 0,
+                    "immediate_cost": 0,
+                    "due_cost": 0,
+                    "closing": 0
+                  }
+                ]
+              },
+              "population_revision": 2
+            }
+          ]
+        }
+      },
+      "capacity_proof": false
+    }
+  },
+  "cancellation": {
+    "input": {
+      "scope": "synthetic",
+      "objective": "preserve_commitments",
+      "max_attempts": 10,
+      "cancellable_ids": [
+        "delayed"
+      ],
+      "renewal": [
+        {
+          "resource": "plants",
+          "unit": "kg_plant",
+          "amount": 8
+        }
+      ],
+      "candidates": [
+        {
+          "id": "keep",
+          "boundary": [],
+          "events": [
+            {
+              "rule": "hunt",
+              "count": 2,
+              "id": "keep",
+              "authority": "SYNTHETIC:hunt"
+            }
+          ],
+          "cancel_ids": []
+        },
+        {
+          "id": "cancel",
+          "boundary": [],
+          "events": [
+            {
+              "rule": "hunt",
+              "count": 2,
+              "id": "cancel",
+              "authority": "SYNTHETIC:hunt"
+            },
+            {
+              "rule": "recruit",
+              "count": 1,
+              "id": "extra",
+              "authority": "SYNTHETIC:recruit"
+            }
+          ],
+          "cancel_ids": [
+            "delayed"
+          ]
+        },
+        {
+          "id": "overclaim",
+          "boundary": [],
+          "events": [
+            {
+              "rule": "hunt",
+              "count": 2,
+              "id": "over",
+              "authority": "SYNTHETIC:hunt"
+            },
+            {
+              "rule": "recruit",
+              "count": 1,
+              "id": "birth",
+              "authority": "SYNTHETIC:recruit"
+            }
+          ],
+          "cancel_ids": []
+        }
+      ]
+    },
+    "expected": {
+      "status": "selected",
+      "objective": "preserve_commitments",
+      "evaluated": [
+        {
+          "id": "keep",
+          "status": "feasible",
+          "score": [
+            0,
+            11
+          ]
+        },
+        {
+          "id": "cancel",
+          "status": "feasible",
+          "score": [
+            -1,
+            11
+          ]
+        },
+        {
+          "id": "overclaim",
+          "status": "population_constraint_rejected",
+          "reason": "unavailable stock preyMale"
+        }
+      ],
+      "search_truncated": false,
+      "unknown_candidates": false,
+      "optimal_within_declared_candidates": true,
+      "selected": {
+        "id": "keep",
+        "score": [
+          0,
+          11
+        ],
+        "command": {
+          "kind": "period",
+          "expected_revision": 1,
+          "boundary": [],
+          "events": [
+            {
+              "rule": "hunt",
+              "count": 2,
+              "id": "keep",
+              "authority": "SYNTHETIC:hunt"
+            }
+          ],
+          "cancel_ids": [],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "state": {
+          "scope": "synthetic_only",
+          "revision": 2,
+          "population": {
+            "tick": 1,
+            "revision": 3,
+            "counts": {
+              "preyFemale": 3,
+              "preyMale": 1,
+              "preyYoung": 4,
+              "predator": 2,
+              "hostFree": 1,
+              "hostChanged": 0
+            },
+            "used": [
+              "delayed",
+              "keep"
+            ],
+            "pending": [],
+            "journal": [
+              {
+                "command": {
+                  "kind": "schedule",
+                  "job": {
+                    "rule": "recruit",
+                    "count": 1,
+                    "id": "delayed",
+                    "authority": "SYNTHETIC:recruit",
+                    "due": 1
+                  },
+                  "expected_revision": 0
+                },
+                "results": []
+              },
+              {
+                "command": {
+                  "kind": "immediate",
+                  "events": [
+                    {
+                      "rule": "hunt",
+                      "count": 2,
+                      "id": "keep",
+                      "authority": "SYNTHETIC:hunt"
+                    }
+                  ],
+                  "expected_revision": 1
+                },
+                "results": [
+                  {
+                    "tick": 0,
+                    "ids": [
+                      "keep"
+                    ],
+                    "accounting": {
+                      "prey": {
+                        "opening": 8,
+                        "birth": 0,
+                        "manufacture": 0,
+                        "immigration": 0,
+                        "death": 2,
+                        "emigration": 0,
+                        "transferred": 0,
+                        "closing": 6,
+                        "net": -2
+                      },
+                      "predator": {
+                        "opening": 2,
+                        "birth": 0,
+                        "manufacture": 0,
+                        "immigration": 0,
+                        "death": 0,
+                        "emigration": 0,
+                        "transferred": 0,
+                        "closing": 2,
+                        "net": 0
+                      },
+                      "host": {
+                        "opening": 1,
+                        "birth": 0,
+                        "manufacture": 0,
+                        "immigration": 0,
+                        "death": 0,
+                        "emigration": 0,
+                        "transferred": 0,
+                        "closing": 1,
+                        "net": 0
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "command": {
+                  "kind": "advance",
+                  "to": 1,
+                  "expected_revision": 2
+                },
+                "results": [
+                  {
+                    "tick": 1,
+                    "ids": [
+                      "delayed"
+                    ],
+                    "accounting": {
+                      "prey": {
+                        "opening": 6,
+                        "birth": 2,
+                        "manufacture": 0,
+                        "immigration": 0,
+                        "death": 0,
+                        "emigration": 0,
+                        "transferred": 0,
+                        "closing": 8,
+                        "net": 2
+                      },
+                      "predator": {
+                        "opening": 2,
+                        "birth": 0,
+                        "manufacture": 0,
+                        "immigration": 0,
+                        "death": 0,
+                        "emigration": 0,
+                        "transferred": 0,
+                        "closing": 2,
+                        "net": 0
+                      },
+                      "host": {
+                        "opening": 1,
+                        "birth": 0,
+                        "manufacture": 0,
+                        "immigration": 0,
+                        "death": 0,
+                        "emigration": 0,
+                        "transferred": 0,
+                        "closing": 1,
+                        "net": 0
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "resources": {
+            "plants": 18,
+            "meat": 2,
+            "ritual": 1
+          },
+          "journal": [
+            {
+              "command": {
+                "kind": "schedule",
+                "expected_revision": 0,
+                "job": {
+                  "rule": "recruit",
+                  "count": 1,
+                  "id": "delayed",
+                  "authority": "SYNTHETIC:recruit",
+                  "due": 1
+                }
+              },
+              "held_before": {
+                "plants": 0,
+                "meat": 0,
+                "ritual": 0
+              },
+              "held_after": {
+                "plants": 2,
+                "meat": 0,
+                "ritual": 0
+              },
+              "accounting": null,
+              "population_revision": 1
+            },
+            {
+              "command": {
+                "kind": "period",
+                "expected_revision": 1,
+                "boundary": [],
+                "events": [
+                  {
+                    "rule": "hunt",
+                    "count": 2,
+                    "id": "keep",
+                    "authority": "SYNTHETIC:hunt"
+                  }
+                ],
+                "cancel_ids": [],
+                "renewal": [
+                  {
+                    "resource": "plants",
+                    "unit": "kg_plant",
+                    "amount": 8
+                  }
+                ]
+              },
+              "held_before": {
+                "plants": 2,
+                "meat": 0,
+                "ritual": 0
+              },
+              "held_after": {
+                "plants": 0,
+                "meat": 0,
+                "ritual": 0
+              },
+              "accounting": {
+                "after_boundary": {
+                  "preyFemale": 3,
+                  "preyMale": 3,
+                  "preyYoung": 2,
+                  "predator": 2,
+                  "hostFree": 1,
+                  "hostChanged": 0
+                },
+                "due_ids": [
+                  "delayed"
+                ],
+                "resources": [
+                  {
+                    "resource": "plants",
+                    "unit": "kg_plant",
+                    "opening": 20,
+                    "renewal": 8,
+                    "harvest": 0,
+                    "spill": 0,
+                    "maintenance": 8,
+                    "immediate_cost": 0,
+                    "due_cost": 2,
+                    "closing": 18
+                  },
+                  {
+                    "resource": "meat",
+                    "unit": "kg_edible",
+                    "opening": 0,
+                    "renewal": 0,
+                    "harvest": 6,
+                    "spill": 0,
+                    "maintenance": 4,
+                    "immediate_cost": 0,
+                    "due_cost": 0,
+                    "closing": 2
+                  },
+                  {
+                    "resource": "ritual",
+                    "unit": "tokens",
+                    "opening": 1,
+                    "renewal": 0,
+                    "harvest": 0,
+                    "spill": 0,
+                    "maintenance": 0,
+                    "immediate_cost": 0,
+                    "due_cost": 0,
+                    "closing": 1
+                  }
+                ]
+              },
+              "population_revision": 3
+            }
+          ]
+        }
+      },
+      "capacity_proof": false
+    }
+  }
+}

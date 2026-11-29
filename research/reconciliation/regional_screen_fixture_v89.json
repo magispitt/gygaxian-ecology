@@ -1,0 +1,694 @@
+{
+  "source": {
+    "printed_page": 322,
+    "pdf_page": 325,
+    "verification": "original image inspected and extracted prose, exact checksum matched",
+    "habitat": "Tropical/Forests",
+    "frequency": "Rare",
+    "organization": "Flocks",
+    "number_appearing": "2-8",
+    "note": "Wilderness encounter size not resident flock size."
+  },
+  "variants": [
+    {
+      "id": "reference",
+      "input": {
+        "scope": "conditional_regional_scenario",
+        "profile_id": "S0416",
+        "region_area_sqmi": 100,
+        "patches": [
+          {
+            "id": "forest",
+            "area_sqmi": 40,
+            "habitat_match": true,
+            "gross_kg_per_sqmi_day": 10,
+            "accessible_fraction": 0.5
+          },
+          {
+            "id": "other",
+            "area_sqmi": 60,
+            "habitat_match": false,
+            "gross_kg_per_sqmi_day": null,
+            "accessible_fraction": null
+          }
+        ],
+        "assumed_body_mass_kg": 1,
+        "other_kg_day": 20,
+        "protected_kg_day": 20,
+        "demography": {
+          "individuals_per_group": 4,
+          "minimum_groups": 2,
+          "per_group_partitions": [
+            {
+              "id": "adult_female",
+              "count": 1
+            },
+            {
+              "id": "adult_male",
+              "count": 1
+            },
+            {
+              "id": "juvenile",
+              "count": 2
+            }
+          ],
+          "recruitment_model": "not_calibrated",
+          "mortality_model": "not_calibrated"
+        },
+        "survey": {
+          "assumption": "independent_poisson_homogeneous_within_suitable_area",
+          "area_basis": "known_suitable_area",
+          "confidence": 0.95,
+          "observations": [
+            {
+              "id": "survey1",
+              "events": 2,
+              "effort_sqmi": 40,
+              "availability": [
+                0.5,
+                0.5
+              ],
+              "detection": [
+                0.5,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "small_mass",
+      "input": {
+        "scope": "conditional_regional_scenario",
+        "profile_id": "S0416",
+        "region_area_sqmi": 100,
+        "patches": [
+          {
+            "id": "forest",
+            "area_sqmi": 40,
+            "habitat_match": true,
+            "gross_kg_per_sqmi_day": 10,
+            "accessible_fraction": 0.5
+          },
+          {
+            "id": "other",
+            "area_sqmi": 60,
+            "habitat_match": false,
+            "gross_kg_per_sqmi_day": null,
+            "accessible_fraction": null
+          }
+        ],
+        "assumed_body_mass_kg": 0.5,
+        "other_kg_day": 20,
+        "protected_kg_day": 20,
+        "demography": {
+          "individuals_per_group": 4,
+          "minimum_groups": 2,
+          "per_group_partitions": [
+            {
+              "id": "adult_female",
+              "count": 1
+            },
+            {
+              "id": "adult_male",
+              "count": 1
+            },
+            {
+              "id": "juvenile",
+              "count": 2
+            }
+          ],
+          "recruitment_model": "not_calibrated",
+          "mortality_model": "not_calibrated"
+        },
+        "survey": {
+          "assumption": "independent_poisson_homogeneous_within_suitable_area",
+          "area_basis": "known_suitable_area",
+          "confidence": 0.95,
+          "observations": [
+            {
+              "id": "survey1",
+              "events": 2,
+              "effort_sqmi": 40,
+              "availability": [
+                0.5,
+                0.5
+              ],
+              "detection": [
+                0.5,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "large_mass",
+      "input": {
+        "scope": "conditional_regional_scenario",
+        "profile_id": "S0416",
+        "region_area_sqmi": 100,
+        "patches": [
+          {
+            "id": "forest",
+            "area_sqmi": 40,
+            "habitat_match": true,
+            "gross_kg_per_sqmi_day": 10,
+            "accessible_fraction": 0.5
+          },
+          {
+            "id": "other",
+            "area_sqmi": 60,
+            "habitat_match": false,
+            "gross_kg_per_sqmi_day": null,
+            "accessible_fraction": null
+          }
+        ],
+        "assumed_body_mass_kg": 2,
+        "other_kg_day": 20,
+        "protected_kg_day": 20,
+        "demography": {
+          "individuals_per_group": 4,
+          "minimum_groups": 2,
+          "per_group_partitions": [
+            {
+              "id": "adult_female",
+              "count": 1
+            },
+            {
+              "id": "adult_male",
+              "count": 1
+            },
+            {
+              "id": "juvenile",
+              "count": 2
+            }
+          ],
+          "recruitment_model": "not_calibrated",
+          "mortality_model": "not_calibrated"
+        },
+        "survey": {
+          "assumption": "independent_poisson_homogeneous_within_suitable_area",
+          "area_basis": "known_suitable_area",
+          "confidence": 0.95,
+          "observations": [
+            {
+              "id": "survey1",
+              "events": 2,
+              "effort_sqmi": 40,
+              "availability": [
+                0.5,
+                0.5
+              ],
+              "detection": [
+                0.5,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "high_encounters",
+      "input": {
+        "scope": "conditional_regional_scenario",
+        "profile_id": "S0416",
+        "region_area_sqmi": 100,
+        "patches": [
+          {
+            "id": "forest",
+            "area_sqmi": 40,
+            "habitat_match": true,
+            "gross_kg_per_sqmi_day": 10,
+            "accessible_fraction": 0.5
+          },
+          {
+            "id": "other",
+            "area_sqmi": 60,
+            "habitat_match": false,
+            "gross_kg_per_sqmi_day": null,
+            "accessible_fraction": null
+          }
+        ],
+        "assumed_body_mass_kg": 1,
+        "other_kg_day": 20,
+        "protected_kg_day": 20,
+        "demography": {
+          "individuals_per_group": 4,
+          "minimum_groups": 2,
+          "per_group_partitions": [
+            {
+              "id": "adult_female",
+              "count": 1
+            },
+            {
+              "id": "adult_male",
+              "count": 1
+            },
+            {
+              "id": "juvenile",
+              "count": 2
+            }
+          ],
+          "recruitment_model": "not_calibrated",
+          "mortality_model": "not_calibrated"
+        },
+        "survey": {
+          "assumption": "independent_poisson_homogeneous_within_suitable_area",
+          "area_basis": "known_suitable_area",
+          "confidence": 0.95,
+          "observations": [
+            {
+              "id": "survey1",
+              "events": 20,
+              "effort_sqmi": 40,
+              "availability": [
+                0.5,
+                0.5
+              ],
+              "detection": [
+                0.5,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "zero_lower_detection",
+      "input": {
+        "scope": "conditional_regional_scenario",
+        "profile_id": "S0416",
+        "region_area_sqmi": 100,
+        "patches": [
+          {
+            "id": "forest",
+            "area_sqmi": 40,
+            "habitat_match": true,
+            "gross_kg_per_sqmi_day": 10,
+            "accessible_fraction": 0.5
+          },
+          {
+            "id": "other",
+            "area_sqmi": 60,
+            "habitat_match": false,
+            "gross_kg_per_sqmi_day": null,
+            "accessible_fraction": null
+          }
+        ],
+        "assumed_body_mass_kg": 1,
+        "other_kg_day": 20,
+        "protected_kg_day": 20,
+        "demography": {
+          "individuals_per_group": 4,
+          "minimum_groups": 2,
+          "per_group_partitions": [
+            {
+              "id": "adult_female",
+              "count": 1
+            },
+            {
+              "id": "adult_male",
+              "count": 1
+            },
+            {
+              "id": "juvenile",
+              "count": 2
+            }
+          ],
+          "recruitment_model": "not_calibrated",
+          "mortality_model": "not_calibrated"
+        },
+        "survey": {
+          "assumption": "independent_poisson_homogeneous_within_suitable_area",
+          "area_basis": "known_suitable_area",
+          "confidence": 0.95,
+          "observations": [
+            {
+              "id": "survey1",
+              "events": 2,
+              "effort_sqmi": 40,
+              "availability": [
+                0.5,
+                0.5
+              ],
+              "detection": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "unknown_habitat",
+      "input": {
+        "scope": "conditional_regional_scenario",
+        "profile_id": "S0416",
+        "region_area_sqmi": 100,
+        "patches": [
+          {
+            "id": "forest",
+            "area_sqmi": 40,
+            "habitat_match": true,
+            "gross_kg_per_sqmi_day": 10,
+            "accessible_fraction": 0.5
+          },
+          {
+            "id": "other",
+            "area_sqmi": 60,
+            "habitat_match": null,
+            "gross_kg_per_sqmi_day": null,
+            "accessible_fraction": null
+          }
+        ],
+        "assumed_body_mass_kg": 1,
+        "other_kg_day": 20,
+        "protected_kg_day": 20,
+        "demography": {
+          "individuals_per_group": 4,
+          "minimum_groups": 2,
+          "per_group_partitions": [
+            {
+              "id": "adult_female",
+              "count": 1
+            },
+            {
+              "id": "adult_male",
+              "count": 1
+            },
+            {
+              "id": "juvenile",
+              "count": 2
+            }
+          ],
+          "recruitment_model": "not_calibrated",
+          "mortality_model": "not_calibrated"
+        },
+        "survey": {
+          "assumption": "independent_poisson_homogeneous_within_suitable_area",
+          "area_basis": "known_suitable_area",
+          "confidence": 0.95,
+          "observations": [
+            {
+              "id": "survey1",
+              "events": 2,
+              "effort_sqmi": 40,
+              "availability": [
+                0.5,
+                0.5
+              ],
+              "detection": [
+                0.5,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "reference",
+      "result": {
+        "scope": "conditional_regional_scenario",
+        "source_edge": "RES-015",
+        "known_suitable_sqmi": 40,
+        "unknown_habitat_sqmi": 0,
+        "gross_accessible_fruit_kg_day": 200,
+        "net_fruit_kg_day": 160,
+        "reference_intake_kg_day": 10,
+        "food_only_individual_ceiling": 16,
+        "food_only_complete_group_ceiling": 4,
+        "survey": {
+          "events": 2,
+          "effective_effort_bounds": [
+            10,
+            20
+          ],
+          "conditional_density_interval_envelope": [
+            0.012110463927198226,
+            0.7224687667723959
+          ],
+          "integer_group_screen": [
+            1,
+            28
+          ],
+          "confidence": 0.95
+        },
+        "demographic_minimum_groups": 2,
+        "status": "conditional_overlap",
+        "joint_known_habitat_groups": [
+          2,
+          4
+        ],
+        "joint_known_habitat_individuals": [
+          8,
+          16
+        ],
+        "assumptions": [
+          "Patch areas are supplied disjoint and exhaustive; habitat labels are scenario inputs, not an automated eligibility decision.",
+          "Typical approximate intake treated as fixed reference. Recurring fruit available after other demand and protection. No stock subsidy.",
+          "Resident groups assumed fixed size with stipulated sex/age composition and minimum count; not derived from Number Appearing. No natal or survival rates.",
+          "Survey envelope is union of conditional Poisson intervals across assumed exposure bounds, not joint confidence interval; overlap is a screening result, not posterior or calibrated estimate."
+        ],
+        "placement": "not_authorized",
+        "biological_carrying_capacity": null
+      }
+    },
+    {
+      "id": "small_mass",
+      "result": {
+        "scope": "conditional_regional_scenario",
+        "source_edge": "RES-015",
+        "known_suitable_sqmi": 40,
+        "unknown_habitat_sqmi": 0,
+        "gross_accessible_fruit_kg_day": 200,
+        "net_fruit_kg_day": 160,
+        "reference_intake_kg_day": 5,
+        "food_only_individual_ceiling": 32,
+        "food_only_complete_group_ceiling": 8,
+        "survey": {
+          "events": 2,
+          "effective_effort_bounds": [
+            10,
+            20
+          ],
+          "conditional_density_interval_envelope": [
+            0.012110463927198226,
+            0.7224687667723959
+          ],
+          "integer_group_screen": [
+            1,
+            28
+          ],
+          "confidence": 0.95
+        },
+        "demographic_minimum_groups": 2,
+        "status": "conditional_overlap",
+        "joint_known_habitat_groups": [
+          2,
+          8
+        ],
+        "joint_known_habitat_individuals": [
+          8,
+          32
+        ],
+        "assumptions": [
+          "Patch areas are supplied disjoint and exhaustive; habitat labels are scenario inputs, not an automated eligibility decision.",
+          "Typical approximate intake treated as fixed reference. Recurring fruit available after other demand and protection. No stock subsidy.",
+          "Resident groups assumed fixed size with stipulated sex/age composition and minimum count; not derived from Number Appearing. No natal or survival rates.",
+          "Survey envelope is union of conditional Poisson intervals across assumed exposure bounds, not joint confidence interval; overlap is a screening result, not posterior or calibrated estimate."
+        ],
+        "placement": "not_authorized",
+        "biological_carrying_capacity": null
+      }
+    },
+    {
+      "id": "large_mass",
+      "result": {
+        "scope": "conditional_regional_scenario",
+        "source_edge": "RES-015",
+        "known_suitable_sqmi": 40,
+        "unknown_habitat_sqmi": 0,
+        "gross_accessible_fruit_kg_day": 200,
+        "net_fruit_kg_day": 160,
+        "reference_intake_kg_day": 20,
+        "food_only_individual_ceiling": 8,
+        "food_only_complete_group_ceiling": 2,
+        "survey": {
+          "events": 2,
+          "effective_effort_bounds": [
+            10,
+            20
+          ],
+          "conditional_density_interval_envelope": [
+            0.012110463927198226,
+            0.7224687667723959
+          ],
+          "integer_group_screen": [
+            1,
+            28
+          ],
+          "confidence": 0.95
+        },
+        "demographic_minimum_groups": 2,
+        "status": "conditional_overlap",
+        "joint_known_habitat_groups": [
+          2,
+          2
+        ],
+        "joint_known_habitat_individuals": [
+          8,
+          8
+        ],
+        "assumptions": [
+          "Patch areas are supplied disjoint and exhaustive; habitat labels are scenario inputs, not an automated eligibility decision.",
+          "Typical approximate intake treated as fixed reference. Recurring fruit available after other demand and protection. No stock subsidy.",
+          "Resident groups assumed fixed size with stipulated sex/age composition and minimum count; not derived from Number Appearing. No natal or survival rates.",
+          "Survey envelope is union of conditional Poisson intervals across assumed exposure bounds, not joint confidence interval; overlap is a screening result, not posterior or calibrated estimate."
+        ],
+        "placement": "not_authorized",
+        "biological_carrying_capacity": null
+      }
+    },
+    {
+      "id": "high_encounters",
+      "result": {
+        "scope": "conditional_regional_scenario",
+        "source_edge": "RES-015",
+        "known_suitable_sqmi": 40,
+        "unknown_habitat_sqmi": 0,
+        "gross_accessible_fruit_kg_day": 200,
+        "net_fruit_kg_day": 160,
+        "reference_intake_kg_day": 10,
+        "food_only_individual_ceiling": 16,
+        "food_only_complete_group_ceiling": 4,
+        "survey": {
+          "events": 20,
+          "effective_effort_bounds": [
+            10,
+            20
+          ],
+          "conditional_density_interval_envelope": [
+            0.6108259792701949,
+            3.0888377902674584
+          ],
+          "integer_group_screen": [
+            25,
+            123
+          ],
+          "confidence": 0.95
+        },
+        "demographic_minimum_groups": 2,
+        "status": "conditional_constraints_conflict",
+        "joint_known_habitat_groups": null,
+        "joint_known_habitat_individuals": null,
+        "assumptions": [
+          "Patch areas are supplied disjoint and exhaustive; habitat labels are scenario inputs, not an automated eligibility decision.",
+          "Typical approximate intake treated as fixed reference. Recurring fruit available after other demand and protection. No stock subsidy.",
+          "Resident groups assumed fixed size with stipulated sex/age composition and minimum count; not derived from Number Appearing. No natal or survival rates.",
+          "Survey envelope is union of conditional Poisson intervals across assumed exposure bounds, not joint confidence interval; overlap is a screening result, not posterior or calibrated estimate."
+        ],
+        "placement": "not_authorized",
+        "biological_carrying_capacity": null
+      }
+    },
+    {
+      "id": "zero_lower_detection",
+      "result": {
+        "scope": "conditional_regional_scenario",
+        "source_edge": "RES-015",
+        "known_suitable_sqmi": 40,
+        "unknown_habitat_sqmi": 0,
+        "gross_accessible_fruit_kg_day": 200,
+        "net_fruit_kg_day": 160,
+        "reference_intake_kg_day": 10,
+        "food_only_individual_ceiling": 16,
+        "food_only_complete_group_ceiling": 4,
+        "survey": {
+          "events": 2,
+          "effective_effort_bounds": [
+            0,
+            20
+          ],
+          "conditional_density_interval_envelope": [
+            0.012110463927198226,
+            null
+          ],
+          "integer_group_screen": [
+            1,
+            null
+          ],
+          "confidence": 0.95
+        },
+        "demographic_minimum_groups": 2,
+        "status": "conditional_overlap",
+        "joint_known_habitat_groups": [
+          2,
+          4
+        ],
+        "joint_known_habitat_individuals": [
+          8,
+          16
+        ],
+        "assumptions": [
+          "Patch areas are supplied disjoint and exhaustive; habitat labels are scenario inputs, not an automated eligibility decision.",
+          "Typical approximate intake treated as fixed reference. Recurring fruit available after other demand and protection. No stock subsidy.",
+          "Resident groups assumed fixed size with stipulated sex/age composition and minimum count; not derived from Number Appearing. No natal or survival rates.",
+          "Survey envelope is union of conditional Poisson intervals across assumed exposure bounds, not joint confidence interval; overlap is a screening result, not posterior or calibrated estimate."
+        ],
+        "placement": "not_authorized",
+        "biological_carrying_capacity": null
+      }
+    },
+    {
+      "id": "unknown_habitat",
+      "result": {
+        "scope": "conditional_regional_scenario",
+        "source_edge": "RES-015",
+        "known_suitable_sqmi": 40,
+        "unknown_habitat_sqmi": 60,
+        "gross_accessible_fruit_kg_day": 200,
+        "net_fruit_kg_day": 160,
+        "reference_intake_kg_day": 10,
+        "food_only_individual_ceiling": 16,
+        "food_only_complete_group_ceiling": 4,
+        "survey": {
+          "events": 2,
+          "effective_effort_bounds": [
+            10,
+            20
+          ],
+          "conditional_density_interval_envelope": [
+            0.012110463927198226,
+            0.7224687667723959
+          ],
+          "integer_group_screen": [
+            1,
+            28
+          ],
+          "confidence": 0.95
+        },
+        "demographic_minimum_groups": 2,
+        "status": "partial_habitat_undetermined",
+        "joint_known_habitat_groups": null,
+        "joint_known_habitat_individuals": null,
+        "assumptions": [
+          "Patch areas are supplied disjoint and exhaustive; habitat labels are scenario inputs, not an automated eligibility decision.",
+          "Typical approximate intake treated as fixed reference. Recurring fruit available after other demand and protection. No stock subsidy.",
+          "Resident groups assumed fixed size with stipulated sex/age composition and minimum count; not derived from Number Appearing. No natal or survival rates.",
+          "Survey envelope is union of conditional Poisson intervals across assumed exposure bounds, not joint confidence interval; overlap is a screening result, not posterior or calibrated estimate."
+        ],
+        "placement": "not_authorized",
+        "biological_carrying_capacity": null
+      }
+    }
+  ]
+}

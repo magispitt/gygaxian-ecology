@@ -1,6 +1,6 @@
 # Next run
 
-## V89 — scoped regional calibration and robust policy constraints
-- V88 tested five perturbation scenarios and finite age cohorts. Integrate explicit occupancy-aware candidate validation and pending cancellation policies; compare policy objectives and report uncertainty, no default biological mortality. Preserve exact transaction replay.
-- Begin a small conditional regional calibration case: explicitly specify habitat area, accessible renewable resource production and units, demographic assumptions and encounter exposure. Use source-linked consumption reference ceilings (V88) as only one constraint; don't claim source-derived density or actual world placement. Include sensitivity and identify missing data needed for authorization.
-- Expand quantitative source evidence where helpful, run persisted validators where available, update state and verify commit. No PDF in Git.
+## V90 — regional demographic and spatial feasibility
+- Extend V89 regional screen to a declared stage/sex recruitment and mortality model, using explicit synthetic rates/assumptions and actual V86 ledger where possible. Compare food-only bounds, survey constraints and reproductive persistence; no actual source-derived density. Include spatial patch assignment, accessibility and shared resources without double counting, and sensitivity across assumptions.
+- Broaden finite candidate comparison to a cancellation-aware generated search; validate occupancy constraints against V64, including shared host scope and delayed commitments. Distinguish candidate exhaustion from global infeasibility.
+- Continue quantitative source evidence selectively; source facts separate from assumptions. Run standalone validators where possible, report actual execution, update state and verify commit. No PDF in Git.
