@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V54",
+  "baseline": "V55",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -36,11 +36,11 @@
     "description": "Source-grounded fantasy ecology, demographic reconstruction, and persistent hexcrawl world generation."
   },
   "open_priorities": [
-    "Reconcile prose-only forms, aggregates and historical flags; build stable evidence-linked candidate registry",
-    "Deduplicate demographic evidence and integrate 27 legacy observations",
-    "Review source conflicts and population identity",
-    "Normalize habitat without erasing printed wording",
-    "Develop and test formal ontology and models only with explicit assumptions"
+    "Adjudicate 75 historical candidates and 26 text-corroborated candidates; verify ambiguous names, parent links, partial profiles and additional prose-only forms against original pages",
+    "Review historical source issues for resolution versus outstanding conflict, including quantitative gaps",
+    "Complete semantic evidence deduplication and stable observation linkage; preserve separate Myconid table lair count",
+    "Develop formal population identities and explicit transition schema from reviewed relationships",
+    "Normalize habitat and develop tested encounter calibration"
   ],
   "latest_source_verification": {
     "source_id": "MM2E_1994",
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V54 recomputed SHA-256; inspected original page layouts and enlarged table headings pp.205–374, including complete mammal tables on pp.241 and 244. All catalogue IDs accounted for across cumulative audit; no blanket field or prose verification.",
+    "scope": "V55 recomputed primary PDF SHA-256, reviewed extracted text at selected pages 26,27,47,106,109,111,195,244,264,265,268,284,300,318,353,364,369. No new page-image checks in this iteration; prior verification levels preserved.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -166,5 +166,28 @@
       "S0309",
       "S0310"
     ]
+  },
+  "reconciliation": {
+    "historical_flag_rows": 175,
+    "source_issue_rows": 144,
+    "source_files_consolidated": 27,
+    "variant_candidates": 108,
+    "variant_status_counts": {
+      "historical_candidate_pending_primary_check": 75,
+      "text_corroborated_candidate": 26,
+      "existing_catalogue_treatment": 7
+    },
+    "source_text_rechecks": 28,
+    "profile_relationship_edges": 83,
+    "observation_ids": 884,
+    "confirmed_internal_duplicate_pairs": 2,
+    "legacy_links": 27,
+    "legacy_link_counts": {
+      "equivalent": 20,
+      "contained": 4,
+      "context": 2,
+      "distinct_table_claim": 1
+    },
+    "scope": "Historical consolidation and initial adjudication only. No full prose-only source audit or comprehensive semantic deduplication. Canonical tables unchanged; observation index and links are derived views."
   }
 }
