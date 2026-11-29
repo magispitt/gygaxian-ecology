@@ -31,7 +31,7 @@
   "migration": {
     "core_csvs": "Git blob hashes matched local originals normalized to UTF-8 LF without BOM",
     "historical_workbooks": "retained outside Git in V38 audit package",
-    "historical_verification_logs": "partial migration; additional logs still need importing",
+    "historical_verification_logs": "V14–V28 field-check CSVs now represented for every version; historical correction, taxonomy, completeness, and supporting evidence logs also restored. See research/historical/README.md. Older extraction-stage records and all intermediate snapshots are not exhaustively migrated.",
     "source_files": "local or user-provided; PDFs and page scans not stored in Git",
     "description": "Source-grounded fantasy ecology, demographic reconstruction, and persistent hexcrawl world generation."
   },
