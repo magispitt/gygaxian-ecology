@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V56",
+  "baseline": "V57",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -201,6 +201,27 @@
       "resolution_record": 7,
       "resolved_in_V49": 9
     },
-    "duplicate_screen_groups": 7
+    "duplicate_screen_groups": 7,
+    "v57_typed_relationships": {
+      "rows": 214,
+      "v55_edges": 83,
+      "v56_candidates": 131,
+      "semantic_counts": {
+        "reference_only": 50,
+        "nonadditive_category": 32,
+        "identity_state": 22,
+        "identity_unresolved": 66,
+        "reproductive_relation": 12,
+        "shared_population": 7,
+        "production_dependency": 1,
+        "association": 2,
+        "unresolved": 15,
+        "individual_reference": 7
+      },
+      "synthetic_event_assertions_passed": 13,
+      "primary_source_rechecked": false,
+      "executable_source_rules": 0,
+      "scope": "Derived non-executable registry; no canonical data changes"
+    }
   }
 }
