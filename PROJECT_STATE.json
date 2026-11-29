@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V52",
+  "baseline": "V53",
   "phase": "catalogue completeness reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -77,11 +77,11 @@
       355,
       374
     ],
-    "scope": "V52 recomputed SHA-256 and inspected original full-page layouts and enlarged table headings on pp. 85–124, including entire compact fish table. Matched main statistical entries to catalogue IDs; not a field-by-field or prose fidelity review.",
+    "scope": "V53 recomputed SHA-256 and inspected original full-page layouts and enlarged table headings on pp. 125–204, including complete enlarged Human and Insect tables. Profile identity audit only, not field-by-field or prose fidelity review.",
     "completeness_image_audit_ranges": [
       [
         5,
-        124
+        204
       ]
     ]
   },
@@ -146,19 +146,19 @@
     "status": "in progress",
     "scope": "Main-table profile identity and page coverage only; not field-by-field verification or biological taxonomy. Prose-only variants and supplemental combat/reference tables excluded from primary count.",
     "first_printed_page": 5,
-    "next_printed_page": 125,
+    "next_printed_page": 205,
     "verified_added_profiles": 9,
     "evidence_crosswalk_rows": 12,
     "audited_printed_page_range": [
       5,
-      124
+      204
     ],
-    "pages_audited": 120,
-    "table_pages": 97,
-    "continuation_pages": 23,
-    "matched_full_profiles": 175,
-    "matched_compact_profiles": 40,
-    "matched_statistical_profiles": 215,
+    "pages_audited": 200,
+    "table_pages": 161,
+    "continuation_pages": 39,
+    "matched_full_profiles": 308,
+    "matched_compact_profiles": 68,
+    "matched_statistical_profiles": 376,
     "explicit_cross_references": 1,
     "unmatched_printed_statistical_profiles": 0,
     "unmatched_catalogue_records": 0
