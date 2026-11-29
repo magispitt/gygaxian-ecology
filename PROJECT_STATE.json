@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V84",
+  "baseline": "V85",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -40,7 +40,7 @@
     "Audit source-issue policy constraints and quantitative gaps against original source",
     "V67 active view rebuilt, V66 candidates adjudicated; extend semantic review for embedded quantities and scope.",
     "V69 blocked rule slots and conditional hierarchy defined; extend authority to explicit user-approved scenarios only, no execution before scope and missing parameter resolution.",
-    "V84 coupled synthetic ledger; extend to explicit delayed events and renewable prey recruitment, dynamic policies and capacity cycles without assuming real rates."
+    "V85 independent synthetic policy and escrow contract; integrate policy with V84/V64 transaction semantics and delayed reservation lifecycle; resume primary resource evidence extraction."
   ],
   "latest_source_verification": {
     "source_id": "MM2E_1994",
@@ -735,6 +735,21 @@
       "synthetic_coupled_periods": 2,
       "authorized_resource_rates": 0,
       "scope": "Atomic immediate V64 population events coupled to explicit resource stocks, synthetic only."
+    },
+    "v85": {
+      "resource_edges": 72,
+      "resource_profiles": 51,
+      "new_source_edges": 0,
+      "assertions_passed": 22,
+      "policy_status": "policy_cycle",
+      "policy_cycle": {
+        "start": 15,
+        "length": 1
+      },
+      "policy_periods": 16,
+      "delayed_resource_escrow": "independent contract only; not integrated with V64",
+      "authorized_resource_rates": 0,
+      "scope": "Synthetic bounded deterministic policy and resource reservation prototype; no real creature rules."
     }
   }
 }

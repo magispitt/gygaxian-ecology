@@ -1,5 +1,6 @@
 # Next run
 
-## V85 — dynamic synthetic food-web policies and delayed commitments
-- V84 couples immediate V64 population events to resource stocks with explicit edible yield and recruitment cost. Add endogenous synthetic prey recruitment/mortality policy with bounded integer decisions, evaluate multi-period trajectories and joint stock/population cycles; distinguish policy simulation from capacity proof. Respect parent availability and per-partition maintenance. Add explicit starvation/mortality decisions rather than silently forcing feasibility. Investigate delayed V64 events with coupled resource reservations; don't allow uncharged scheduled recruitment.
-- Expand source-backed dependency evidence and quantitative inputs, prioritizing explicit body mass/food requirements and stage-specific rates; avoid implied prey links or defaults. Keep evidence blocked and no campaign data. Run persisted tests and catalogue validation where possible; report actual execution. No PDF in Git.
+## V86 — integrate policy and delayed reservations
+- V85 independent synthetic policy proves deterministic cycles and explicit boundary mortality, but differs from V84 maintenance timing. Reconcile boundary phase with V64/V84, implement policy-generated commands and joint population/resource transaction replay; avoid silent cull or opening-stock bypass. Integrate delayed resource escrow with actual V64 pending claims and atomic settlement/cancellation, no fake receipts or uncharged birth.
+- Resume primary resource evidence extraction (unchanged 72 edges), body mass/food amounts and production dependencies. Use exact PDF only if available; record actual checks. No source rates or campaign data.
+- Run persisted validators where possible, report actual execution, update state and verify commit. No PDF in Git.

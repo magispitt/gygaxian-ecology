@@ -1,0 +1,56 @@
+{
+  "input": {
+    "config": {
+      "scope": "synthetic",
+      "resources": [
+        {
+          "id": "food",
+          "unit": "kg",
+          "reserve": 2,
+          "capacity": 20
+        }
+      ]
+    },
+    "stock": {
+      "food": 10
+    },
+    "commands": [
+      {
+        "kind": "reserve",
+        "id": "birth1",
+        "tick": 0,
+        "due": 2,
+        "costs": [
+          {
+            "resource": "food",
+            "unit": "kg",
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "kind": "spend",
+        "tick": 1,
+        "resource": "food",
+        "unit": "kg",
+        "amount": 4
+      },
+      {
+        "kind": "settle",
+        "id": "birth1",
+        "tick": 2,
+        "syntheticReceipt": "confirmed_test_only"
+      }
+    ]
+  },
+  "expected": {
+    "stock": {
+      "food": 2
+    },
+    "pending": [],
+    "used": [
+      "birth1"
+    ],
+    "tick": 2
+  }
+}

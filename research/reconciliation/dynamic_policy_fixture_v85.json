@@ -1,0 +1,776 @@
+{
+  "input": {
+    "config": {
+      "scope": "synthetic",
+      "assumption": "bounded_counted_foodweb",
+      "period": "day",
+      "plantCapacity": 30,
+      "plantReserve": 2,
+      "meatCapacity": 12,
+      "plantRenewal": 12,
+      "plantPerPrey": 1,
+      "meatPerPredator": 2,
+      "ediblePerKill": 3,
+      "birthPlantCost": 2,
+      "maxPairs": 2,
+      "maxHuntsPerPredator": 1,
+      "maxMaturePerSex": 2,
+      "maxBoundaryDeaths": 100,
+      "maxPopulation": 50
+    },
+    "population": {
+      "females": 4,
+      "males": 4,
+      "youngFemale": 1,
+      "youngMale": 1,
+      "predators": 2
+    },
+    "plants": 20,
+    "meat": 0,
+    "horizon": 100
+  },
+  "expected": {
+    "status": "policy_cycle",
+    "cycle": {
+      "start": 15,
+      "length": 1
+    },
+    "state": {
+      "scope": "synthetic_only",
+      "tick": 16,
+      "population": {
+        "females": 10,
+        "males": 0,
+        "youngFemale": 0,
+        "youngMale": 0,
+        "predators": 0
+      },
+      "plants": 20,
+      "meat": 0,
+      "journal": [
+        {
+          "tick": 0,
+          "opening": {
+            "females": 4,
+            "males": 4,
+            "youngFemale": 1,
+            "youngMale": 1,
+            "predators": 2
+          },
+          "afterBoundary": {
+            "females": 4,
+            "males": 4,
+            "youngFemale": 1,
+            "youngMale": 1,
+            "predators": 2
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "hunts": 2,
+          "birthPairs": 2,
+          "births": 4,
+          "matureFemale": 1,
+          "matureMale": 1,
+          "plantRenewal": 12,
+          "plantSpill": 2,
+          "plantMaintenance": 10,
+          "birthCost": 4,
+          "harvest": 6,
+          "meatSpill": 0,
+          "meatMaintenance": 4,
+          "closing": {
+            "females": 5,
+            "males": 3,
+            "youngFemale": 2,
+            "youngMale": 2,
+            "predators": 2
+          },
+          "plants": 16,
+          "meat": 2
+        },
+        {
+          "tick": 1,
+          "opening": {
+            "females": 5,
+            "males": 3,
+            "youngFemale": 2,
+            "youngMale": 2,
+            "predators": 2
+          },
+          "afterBoundary": {
+            "females": 5,
+            "males": 3,
+            "youngFemale": 2,
+            "youngMale": 2,
+            "predators": 2
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "hunts": 1,
+          "birthPairs": 2,
+          "births": 4,
+          "matureFemale": 2,
+          "matureMale": 2,
+          "plantRenewal": 12,
+          "plantSpill": 0,
+          "plantMaintenance": 12,
+          "birthCost": 4,
+          "harvest": 3,
+          "meatSpill": 0,
+          "meatMaintenance": 4,
+          "closing": {
+            "females": 7,
+            "males": 4,
+            "youngFemale": 2,
+            "youngMale": 2,
+            "predators": 2
+          },
+          "plants": 12,
+          "meat": 1
+        },
+        {
+          "tick": 2,
+          "opening": {
+            "females": 7,
+            "males": 4,
+            "youngFemale": 2,
+            "youngMale": 2,
+            "predators": 2
+          },
+          "afterBoundary": {
+            "females": 7,
+            "males": 4,
+            "youngFemale": 2,
+            "youngMale": 2,
+            "predators": 2
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "hunts": 1,
+          "birthPairs": 2,
+          "births": 4,
+          "matureFemale": 2,
+          "matureMale": 2,
+          "plantRenewal": 12,
+          "plantSpill": 0,
+          "plantMaintenance": 15,
+          "birthCost": 4,
+          "harvest": 3,
+          "meatSpill": 0,
+          "meatMaintenance": 4,
+          "closing": {
+            "females": 9,
+            "males": 5,
+            "youngFemale": 2,
+            "youngMale": 2,
+            "predators": 2
+          },
+          "plants": 5,
+          "meat": 0
+        },
+        {
+          "tick": 3,
+          "opening": {
+            "females": 9,
+            "males": 5,
+            "youngFemale": 2,
+            "youngMale": 2,
+            "predators": 2
+          },
+          "afterBoundary": {
+            "females": 9,
+            "males": 5,
+            "youngFemale": 1,
+            "youngMale": 0,
+            "predators": 2
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 1,
+            "youngMale": 2,
+            "predators": 0
+          },
+          "hunts": 2,
+          "birthPairs": 0,
+          "births": 0,
+          "matureFemale": 1,
+          "matureMale": 0,
+          "plantRenewal": 12,
+          "plantSpill": 0,
+          "plantMaintenance": 15,
+          "birthCost": 0,
+          "harvest": 6,
+          "meatSpill": 0,
+          "meatMaintenance": 4,
+          "closing": {
+            "females": 10,
+            "males": 3,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 2
+          },
+          "plants": 2,
+          "meat": 2
+        },
+        {
+          "tick": 4,
+          "opening": {
+            "females": 10,
+            "males": 3,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 2
+          },
+          "afterBoundary": {
+            "females": 10,
+            "males": 2,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 2
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 1,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "hunts": 1,
+          "birthPairs": 0,
+          "births": 0,
+          "matureFemale": 0,
+          "matureMale": 0,
+          "plantRenewal": 12,
+          "plantSpill": 0,
+          "plantMaintenance": 12,
+          "birthCost": 0,
+          "harvest": 3,
+          "meatSpill": 0,
+          "meatMaintenance": 4,
+          "closing": {
+            "females": 10,
+            "males": 1,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 2
+          },
+          "plants": 2,
+          "meat": 1
+        },
+        {
+          "tick": 5,
+          "opening": {
+            "females": 10,
+            "males": 1,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 2
+          },
+          "afterBoundary": {
+            "females": 10,
+            "males": 1,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 2
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "hunts": 1,
+          "birthPairs": 0,
+          "births": 0,
+          "matureFemale": 0,
+          "matureMale": 0,
+          "plantRenewal": 12,
+          "plantSpill": 0,
+          "plantMaintenance": 11,
+          "birthCost": 0,
+          "harvest": 3,
+          "meatSpill": 0,
+          "meatMaintenance": 4,
+          "closing": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 2
+          },
+          "plants": 3,
+          "meat": 0
+        },
+        {
+          "tick": 6,
+          "opening": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 2
+          },
+          "afterBoundary": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 2
+          },
+          "hunts": 0,
+          "birthPairs": 0,
+          "births": 0,
+          "matureFemale": 0,
+          "matureMale": 0,
+          "plantRenewal": 12,
+          "plantSpill": 0,
+          "plantMaintenance": 10,
+          "birthCost": 0,
+          "harvest": 0,
+          "meatSpill": 0,
+          "meatMaintenance": 0,
+          "closing": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "plants": 5,
+          "meat": 0
+        },
+        {
+          "tick": 7,
+          "opening": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "afterBoundary": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "hunts": 0,
+          "birthPairs": 0,
+          "births": 0,
+          "matureFemale": 0,
+          "matureMale": 0,
+          "plantRenewal": 12,
+          "plantSpill": 0,
+          "plantMaintenance": 10,
+          "birthCost": 0,
+          "harvest": 0,
+          "meatSpill": 0,
+          "meatMaintenance": 0,
+          "closing": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "plants": 7,
+          "meat": 0
+        },
+        {
+          "tick": 8,
+          "opening": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "afterBoundary": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "hunts": 0,
+          "birthPairs": 0,
+          "births": 0,
+          "matureFemale": 0,
+          "matureMale": 0,
+          "plantRenewal": 12,
+          "plantSpill": 0,
+          "plantMaintenance": 10,
+          "birthCost": 0,
+          "harvest": 0,
+          "meatSpill": 0,
+          "meatMaintenance": 0,
+          "closing": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "plants": 9,
+          "meat": 0
+        },
+        {
+          "tick": 9,
+          "opening": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "afterBoundary": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "hunts": 0,
+          "birthPairs": 0,
+          "births": 0,
+          "matureFemale": 0,
+          "matureMale": 0,
+          "plantRenewal": 12,
+          "plantSpill": 0,
+          "plantMaintenance": 10,
+          "birthCost": 0,
+          "harvest": 0,
+          "meatSpill": 0,
+          "meatMaintenance": 0,
+          "closing": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "plants": 11,
+          "meat": 0
+        },
+        {
+          "tick": 10,
+          "opening": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "afterBoundary": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "hunts": 0,
+          "birthPairs": 0,
+          "births": 0,
+          "matureFemale": 0,
+          "matureMale": 0,
+          "plantRenewal": 12,
+          "plantSpill": 0,
+          "plantMaintenance": 10,
+          "birthCost": 0,
+          "harvest": 0,
+          "meatSpill": 0,
+          "meatMaintenance": 0,
+          "closing": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "plants": 13,
+          "meat": 0
+        },
+        {
+          "tick": 11,
+          "opening": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "afterBoundary": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "hunts": 0,
+          "birthPairs": 0,
+          "births": 0,
+          "matureFemale": 0,
+          "matureMale": 0,
+          "plantRenewal": 12,
+          "plantSpill": 0,
+          "plantMaintenance": 10,
+          "birthCost": 0,
+          "harvest": 0,
+          "meatSpill": 0,
+          "meatMaintenance": 0,
+          "closing": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "plants": 15,
+          "meat": 0
+        },
+        {
+          "tick": 12,
+          "opening": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "afterBoundary": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "hunts": 0,
+          "birthPairs": 0,
+          "births": 0,
+          "matureFemale": 0,
+          "matureMale": 0,
+          "plantRenewal": 12,
+          "plantSpill": 0,
+          "plantMaintenance": 10,
+          "birthCost": 0,
+          "harvest": 0,
+          "meatSpill": 0,
+          "meatMaintenance": 0,
+          "closing": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "plants": 17,
+          "meat": 0
+        },
+        {
+          "tick": 13,
+          "opening": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "afterBoundary": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "hunts": 0,
+          "birthPairs": 0,
+          "births": 0,
+          "matureFemale": 0,
+          "matureMale": 0,
+          "plantRenewal": 12,
+          "plantSpill": 0,
+          "plantMaintenance": 10,
+          "birthCost": 0,
+          "harvest": 0,
+          "meatSpill": 0,
+          "meatMaintenance": 0,
+          "closing": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "plants": 19,
+          "meat": 0
+        },
+        {
+          "tick": 14,
+          "opening": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "afterBoundary": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "hunts": 0,
+          "birthPairs": 0,
+          "births": 0,
+          "matureFemale": 0,
+          "matureMale": 0,
+          "plantRenewal": 12,
+          "plantSpill": 1,
+          "plantMaintenance": 10,
+          "birthCost": 0,
+          "harvest": 0,
+          "meatSpill": 0,
+          "meatMaintenance": 0,
+          "closing": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "plants": 20,
+          "meat": 0
+        },
+        {
+          "tick": 15,
+          "opening": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "afterBoundary": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "boundaryDeaths": {
+            "females": 0,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "hunts": 0,
+          "birthPairs": 0,
+          "births": 0,
+          "matureFemale": 0,
+          "matureMale": 0,
+          "plantRenewal": 12,
+          "plantSpill": 2,
+          "plantMaintenance": 10,
+          "birthCost": 0,
+          "harvest": 0,
+          "meatSpill": 0,
+          "meatMaintenance": 0,
+          "closing": {
+            "females": 10,
+            "males": 0,
+            "youngFemale": 0,
+            "youngMale": 0,
+            "predators": 0
+          },
+          "plants": 20,
+          "meat": 0
+        }
+      ]
+    },
+    "capacity_proof": false,
+    "placement": "not_authorized"
+  }
+}
