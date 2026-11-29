@@ -1,13 +1,12 @@
 # Next run
 
-## V70 — finish historical issue reconciliation and start habitat field normalization
-- Use V69 parameter additions and blocked rule specs; expand selectively, address missing assumptions transparently, no automatic creature execution. Run scripts/validate_rule_specs_v69.mjs if available.
-- Continue historical issue audit from V46 onward and earlier unchecked quantitative gaps; use V59–V69 overlays. Cross-reference prior resolutions and coverage metadata. Prioritize contradictions, nixie census and scope-dependent habitat/diet statements. Review source images for numeric/statistical corrections.
-- Begin inventory of existing habitat/climate/terrain fields and proposed normalized vocabulary with exact raw-value crosswalk, no density calibration or source-inferred new parameters yet. Continue embedded-measure/prose-only completeness.
-- Run standalone validators where available, record actual checks, update state and verify commit. No PDF in Git.
+## V71 — manual habitat clause normalization and remaining source audit
+- V70 inventory covers all 693 profiles and 282 raw strings. Read habitat_inventory_v70.json and docs/V70_HABITAT_INVENTORY.md. Lexical mentions are not suitability. Manually adjudicate high-frequency values, exclusions, preference vs requirement, alternatives vs intersections, planar scope, and compact missing fields. Do not assign missing values from templates without primary evidence. Preserve raw strings and stable profile IDs.
+- Continue source issue audit V46-005/008, V47 onward and earlier unchecked gaps; use overlays V59–V70 and cross-reference historical resolutions. Prioritize quantitative discrepancies and actual source images. No blanket completeness claims.
+- Continue blocked rule/parameter development as needed; avoid unsupported rates or densities. Run standalone validators when possible; report actual execution, update state and verify commit.
 
 ## If source unavailable
-Use existing evidence and validation only; no fresh source claims.
+Use existing evidence and validation only; no new primary-source claims.
 
 ## Later
-Normalize habitats, calibrate encounters, develop food webs, carrying capacity and dynamic spatial generation.
+Finish habitat suitability normalization, calibrate encounters, develop food webs, carrying capacity and dynamic spatial generation.

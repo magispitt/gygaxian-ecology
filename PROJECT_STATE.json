@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V69",
+  "baseline": "V70",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -40,7 +40,7 @@
     "Audit source-issue policy constraints and quantitative gaps against original source",
     "V67 active view rebuilt, V66 candidates adjudicated; extend semantic review for embedded quantities and scope.",
     "V69 blocked rule slots and conditional hierarchy defined; extend authority to explicit user-approved scenarios only, no execution before scope and missing parameter resolution.",
-    "Normalize habitats and calibrate encounters before estimating densities"
+    "V70 reversible lexical habitat inventory available; manually adjudicate composite clauses, qualifiers, setting/plane scope and missing compact data before habitat suitability/density."
   ],
   "latest_source_verification": {
     "source_id": "MM2E_1994",
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V69 independently recomputed registered SHA-256, 391 pages; extracted prose pp275,282,291–295,297,300,304,306–308; no fresh image inspection.",
+    "scope": "V70 independently recomputed SHA-256 matching 391-page PDF; extracted pp312,313,315,316,318,320–322,324–329,331,332; original images inspected pp325,329.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -123,6 +123,10 @@
     "v68_original_page_images_inspected": [
       299,
       311
+    ],
+    "v70_original_page_images_inspected": [
+      325,
+      329
     ]
   },
   "confirmed_missing_profiles": [],
@@ -435,6 +439,25 @@
       "historical_issue_image_checks": 0,
       "executable_catalogue_rules": 0,
       "scope": "Parameter additions and blocked rule completeness/conditional hierarchy prototype"
+    },
+    "v70": {
+      "habitat_profile_rows": 693,
+      "distinct_raw_habitat_values": 282,
+      "missing_compact_fields": 97,
+      "habitat_status_counts": {
+        "missing_not_supplied": 97,
+        "lexical_mentions_only": 463,
+        "broad_any_unresolved_domain": 75,
+        "unmapped_literal": 5,
+        "context_unresolved": 53
+      },
+      "habitat_assertions_passed": 14,
+      "historical_issue_checks": 10,
+      "image_based": 2,
+      "mixed": 1,
+      "text_only": 7,
+      "executable_habitat_rules": 0,
+      "scope": "Reversible lexical inventory; no habitat suitability evaluation or population density."
     }
   }
 }
