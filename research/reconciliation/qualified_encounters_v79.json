@@ -1,0 +1,1173 @@
+{
+  "scope": "Evidence only; no source execution",
+  "frequency_specs": [
+    [
+      "S0072",
+      "conditional_unspecified",
+      "Image p49: frequency spans very rare to common; prose says rarer than smaller crocodiles, commonly associated with saltwater or prehistoric settings. No exact branch assignment.",
+      49,
+      "image"
+    ],
+    [
+      "S0138",
+      "setting_condition_conflict",
+      "Image p107: common in Pleistocene, table very rare otherwise; prose calls it rare outside Pleistocene. Retain rare/very rare conflict, no forced correction.",
+      107,
+      "image"
+    ],
+    [
+      "S0139",
+      "setting_condition_conflict",
+      "Image p107: common in Pleistocene, table very rare otherwise; prose calls it rare outside Pleistocene. Retain rare/very rare conflict.",
+      107,
+      "image"
+    ],
+    [
+      "S0261",
+      "mission_not_frequency",
+      "Text p202: 5% of missions sent to Prime; not 5% of encounters, no frequency or size distribution established.",
+      202,
+      "text"
+    ],
+    [
+      "S0262",
+      "mission_not_frequency",
+      "Text p202: 5% of missions sent to Prime; not 5% of encounters, no frequency or size distribution established.",
+      202,
+      "text"
+    ],
+    [
+      "S0263",
+      "mission_not_frequency",
+      "Text p202: 5% of missions sent to Prime; not 5% of encounters, no frequency or size distribution established.",
+      202,
+      "text"
+    ],
+    [
+      "S0264",
+      "mission_not_frequency",
+      "Text p202: 5% of missions sent to Prime; not 5% of encounters, no frequency or size distribution established.",
+      202,
+      "text"
+    ],
+    [
+      "S0265",
+      "mission_not_frequency",
+      "Text p202: 5% of missions sent to Prime; not 5% of encounters, no frequency or size distribution established.",
+      202,
+      "text"
+    ],
+    [
+      "S0266",
+      "mission_not_frequency",
+      "Text p202: 5% of missions sent to Prime; not 5% of encounters, no frequency or size distribution established.",
+      202,
+      "text"
+    ],
+    [
+      "S0399",
+      "explicit_environment_labels",
+      "Image p314: rare in saltwater, very rare in freshwater; no probability of saltwater versus freshwater encounter or global abundance.",
+      314,
+      "image"
+    ]
+  ],
+  "category_specs": [
+    [
+      "ambiguous_parenthetical",
+      [
+        "1 (1-6)",
+        "1 (1-12)",
+        "1 (2-5)",
+        "1 (1-4)",
+        "1 (2-4)",
+        "1 (2)",
+        "1 (2-8)",
+        "1-4 (5-30)",
+        "1-100 (5-50)",
+        "1 (2d4)",
+        "1-2 (10-40)"
+      ]
+    ],
+    [
+      "explicit_context",
+      [
+        "1-12 (1-30 in lair)",
+        "1 (50% chance of 1-8 in nests)",
+        "1-4 (with Ghoul packs)",
+        "20-40/As ship crew",
+        "2-8 (away from lair)",
+        "1-12; 20-200 in lair"
+      ]
+    ],
+    [
+      "alternatives_without_mass",
+      [
+        "1 to 2-12",
+        "1 or 2-8 (see below)",
+        "1 or 1-6",
+        "2-9 or 201-300",
+        "1 or 1-4",
+        "1-4 or 4-16",
+        "1-6 or 5-30",
+        "1 or 2-5",
+        "6-24 or 30-300",
+        "1 or 12-30",
+        "1 or 1-3"
+      ]
+    ],
+    [
+      "qualitative_frequency",
+      [
+        "1-4 (rarely 1-6)",
+        "1-3 (usually 1)"
+      ]
+    ],
+    [
+      "explicit_branch_mass",
+      [
+        "1 (90%) or 2-4 (10%)",
+        "1 (10% 1-6)"
+      ]
+    ],
+    [
+      "reference_or_variable",
+      [
+        "Variable",
+        "See below",
+        "1 (see below)"
+      ]
+    ],
+    [
+      "host_capacity_not_count_distribution",
+      [
+        "1 per 2 flowers (10 or better)"
+      ]
+    ],
+    [
+      "ambiguous_probability",
+      [
+        "2-12 (1/1%)"
+      ]
+    ],
+    [
+      "contradiction_or_malformed",
+      [
+        "5-50 (5d6)",
+        "2-24(2d12)1-6"
+      ]
+    ]
+  ],
+  "size_checks": [
+    {
+      "ids": [
+        "S0072"
+      ],
+      "page": 49,
+      "mode": "image",
+      "note": "Printed single or range wording retained; no probability of branch or dice."
+    },
+    {
+      "ids": [
+        "S0375"
+      ],
+      "page": 293,
+      "mode": "image",
+      "note": "90% one, 10% group of 2–4. Conditional range distribution unknown.",
+      "branches": [
+        {
+          "mass": 0.9,
+          "bounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "mass": 0.1,
+          "bounds": [
+            2,
+            4
+          ]
+        }
+      ],
+      "interpretation": "explicit disjoint alternatives"
+    },
+    {
+      "ids": [
+        "S0462"
+      ],
+      "page": 349,
+      "mode": "image",
+      "note": "Single with parenthetical 10% 1–6. Treat as provisional 90% default singleton, 10% range including one; no internal distribution assumed.",
+      "branches": [
+        {
+          "mass": 0.9,
+          "bounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "mass": 0.1,
+          "bounds": [
+            1,
+            6
+          ]
+        }
+      ],
+      "interpretation": "provisional interpretation of parenthesis"
+    },
+    {
+      "ids": [
+        "S0399"
+      ],
+      "page": 314,
+      "mode": "image",
+      "note": "Single or 2d4, solitary/family and age-related sociality in prose. No branch mass."
+    },
+    {
+      "ids": [
+        "S0478"
+      ],
+      "page": 362,
+      "mode": "image",
+      "note": "Table 2–12 (1/1%); prose gives 1% rabid if a lone wolf encountered. This does not establish unconditional probability of lone encounter. Preserve ambiguity."
+    },
+    {
+      "ids": [
+        "S0261",
+        "S0262",
+        "S0263",
+        "S0264",
+        "S0265",
+        "S0266"
+      ],
+      "page": 202,
+      "mode": "text",
+      "note": "Creation and mission description; 5% Prime destination not count or detection. Gating not baseline encounter size."
+    },
+    {
+      "ids": [
+        "S0094",
+        "S0095",
+        "S0096",
+        "S0097",
+        "V32A001",
+        "S0098",
+        "S0099",
+        "S0100",
+        "V32A002",
+        "S0101",
+        "S0102",
+        "S0103",
+        "S0104",
+        "S0105",
+        "S0106",
+        "S0107",
+        "S0108",
+        "S0109",
+        "S0110",
+        "S0111",
+        "S0112"
+      ],
+      "page": 63,
+      "mode": "text",
+      "note": "General dragon prose describes multiple dragons generally as mated pair and young, older pairs split. General scope only, not individual table image confirmation or numerical probability."
+    }
+  ],
+  "result": {
+    "frequency": [
+      {
+        "id": "S0072",
+        "raw": "Very rare to common",
+        "status": "conditional_unspecified",
+        "note": "Image p49: frequency spans very rare to common; prose says rarer than smaller crocodiles, commonly associated with saltwater or prehistoric settings. No exact branch assignment.",
+        "printed_page": 49,
+        "pdf_page_1_indexed": 52,
+        "verification": "direct original page image; checksum matched",
+        "probability": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0138",
+        "raw": "Very rare (Common)",
+        "status": "setting_condition_conflict",
+        "note": "Image p107: common in Pleistocene, table very rare otherwise; prose calls it rare outside Pleistocene. Retain rare/very rare conflict, no forced correction.",
+        "printed_page": 107,
+        "pdf_page_1_indexed": 110,
+        "verification": "direct original page image; checksum matched",
+        "probability": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0139",
+        "raw": "Very rare (Common)",
+        "status": "setting_condition_conflict",
+        "note": "Image p107: common in Pleistocene, table very rare otherwise; prose calls it rare outside Pleistocene. Retain rare/very rare conflict.",
+        "printed_page": 107,
+        "pdf_page_1_indexed": 110,
+        "verification": "direct original page image; checksum matched",
+        "probability": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0261",
+        "raw": "See below",
+        "status": "mission_not_frequency",
+        "note": "Text p202: 5% of missions sent to Prime; not 5% of encounters, no frequency or size distribution established.",
+        "printed_page": 202,
+        "pdf_page_1_indexed": 205,
+        "verification": "extracted text; checksum matched",
+        "probability": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0262",
+        "raw": "See below",
+        "status": "mission_not_frequency",
+        "note": "Text p202: 5% of missions sent to Prime; not 5% of encounters, no frequency or size distribution established.",
+        "printed_page": 202,
+        "pdf_page_1_indexed": 205,
+        "verification": "extracted text; checksum matched",
+        "probability": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0263",
+        "raw": "See below",
+        "status": "mission_not_frequency",
+        "note": "Text p202: 5% of missions sent to Prime; not 5% of encounters, no frequency or size distribution established.",
+        "printed_page": 202,
+        "pdf_page_1_indexed": 205,
+        "verification": "extracted text; checksum matched",
+        "probability": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0264",
+        "raw": "See below",
+        "status": "mission_not_frequency",
+        "note": "Text p202: 5% of missions sent to Prime; not 5% of encounters, no frequency or size distribution established.",
+        "printed_page": 202,
+        "pdf_page_1_indexed": 205,
+        "verification": "extracted text; checksum matched",
+        "probability": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0265",
+        "raw": "See below",
+        "status": "mission_not_frequency",
+        "note": "Text p202: 5% of missions sent to Prime; not 5% of encounters, no frequency or size distribution established.",
+        "printed_page": 202,
+        "pdf_page_1_indexed": 205,
+        "verification": "extracted text; checksum matched",
+        "probability": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0266",
+        "raw": "See below",
+        "status": "mission_not_frequency",
+        "note": "Text p202: 5% of missions sent to Prime; not 5% of encounters, no frequency or size distribution established.",
+        "printed_page": 202,
+        "pdf_page_1_indexed": 205,
+        "verification": "extracted text; checksum matched",
+        "probability": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0399",
+        "raw": "Rare (salt water) or very rare (fresh water)",
+        "status": "explicit_environment_labels",
+        "note": "Image p314: rare in saltwater, very rare in freshwater; no probability of saltwater versus freshwater encounter or global abundance.",
+        "printed_page": 314,
+        "pdf_page_1_indexed": 317,
+        "verification": "direct original page image; checksum matched",
+        "probability": null,
+        "authority": "evidence_only"
+      }
+    ],
+    "size_triage": [
+      {
+        "id": "S0004",
+        "raw": "1 (1-6)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0019",
+        "raw": "1-12 (1-30 in lair)",
+        "category": "explicit_context",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0053",
+        "raw": "1 (1-12)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0054",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0072",
+        "raw": "1 to 2-12",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0087",
+        "raw": "Variable",
+        "category": "reference_or_variable",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0090",
+        "raw": "1 or 2-8 (see below)",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0094",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0095",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0096",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0097",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "V32A001",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0098",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0099",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0100",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "V32A002",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0101",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0102",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0103",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0104",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0105",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0106",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0107",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0108",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0109",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0110",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0111",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0112",
+        "raw": "1 (2-5)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0114",
+        "raw": "1 (1-4)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0118",
+        "raw": "1 (50% chance of 1-8 in nests)",
+        "category": "explicit_context",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0120",
+        "raw": "1 or 1-6",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0124",
+        "raw": "2-9 or 201-300",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0144",
+        "raw": "1 or 1-4",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0170",
+        "raw": "2-24(2d12)1-6",
+        "category": "contradiction_or_malformed",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0171",
+        "raw": "1-4 (with Ghoul packs)",
+        "category": "explicit_context",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0176",
+        "raw": "1 or 1-4",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0177",
+        "raw": "1-4 or 4-16",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0179",
+        "raw": "1-4 (rarely 1-6)",
+        "category": "qualitative_frequency",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0183",
+        "raw": "1 or 1-6",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0185",
+        "raw": "1 or 1-4",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "V7A005",
+        "raw": "1 (2-4)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "V7A006",
+        "raw": "1-6 or 5-30",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0190",
+        "raw": "20-40/As ship crew",
+        "category": "explicit_context",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0191",
+        "raw": "2-8 (away from lair)",
+        "category": "explicit_context",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0192",
+        "raw": "2-8 (away from lair)",
+        "category": "explicit_context",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0237",
+        "raw": "1 or 2-5",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0253",
+        "raw": "5-50 (5d6)",
+        "category": "contradiction_or_malformed",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0261",
+        "raw": "See below",
+        "category": "reference_or_variable",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0262",
+        "raw": "See below",
+        "category": "reference_or_variable",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0263",
+        "raw": "See below",
+        "category": "reference_or_variable",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0264",
+        "raw": "See below",
+        "category": "reference_or_variable",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0265",
+        "raw": "See below",
+        "category": "reference_or_variable",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0266",
+        "raw": "See below",
+        "category": "reference_or_variable",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0267",
+        "raw": "See below",
+        "category": "reference_or_variable",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0268",
+        "raw": "See below",
+        "category": "reference_or_variable",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0296",
+        "raw": "1 (1-4)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0304",
+        "raw": "1 (see below)",
+        "category": "reference_or_variable",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0324",
+        "raw": "6-24 or 30-300",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0330",
+        "raw": "1-12; 20-200 in lair",
+        "category": "explicit_context",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0334",
+        "raw": "1-3 (usually 1)",
+        "category": "qualitative_frequency",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0344",
+        "raw": "1-4 (5-30)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0356",
+        "raw": "1 (2)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0358",
+        "raw": "1 (2-8)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0371",
+        "raw": "1 per 2 flowers (10 or better)",
+        "category": "host_capacity_not_count_distribution",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0375",
+        "raw": "1 (90%) or 2-4 (10%)",
+        "category": "explicit_branch_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0381",
+        "raw": "1 (1-4)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0382",
+        "raw": "1 (1-4)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0383",
+        "raw": "1 (1-4)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0384",
+        "raw": "1 (1-4)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "V7A011",
+        "raw": "1-100 (5-50)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "V7A007",
+        "raw": "1 or 12-30",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0399",
+        "raw": "1 (2d4)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0439",
+        "raw": "1 or 2-5",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0462",
+        "raw": "1 (10% 1-6)",
+        "category": "explicit_branch_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0477",
+        "raw": "1 or 1-3",
+        "category": "alternatives_without_mass",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "S0478",
+        "raw": "2-12 (1/1%)",
+        "category": "ambiguous_probability",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "V49A007",
+        "raw": "1-2 (10-40)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      },
+      {
+        "id": "C0010",
+        "raw": "1 (2)",
+        "category": "ambiguous_parenthetical",
+        "status": "catalogue_wording_triage",
+        "resident_group_size": null,
+        "authority": "evidence_only"
+      }
+    ],
+    "source_checks": [
+      {
+        "ids": [
+          "S0072"
+        ],
+        "page": 49,
+        "mode": "image",
+        "note": "Printed single or range wording retained; no probability of branch or dice.",
+        "pdf_page_1_indexed": 52,
+        "verification": "direct original page image; checksum matched",
+        "expected_size_bounds": null,
+        "execution": "blocked"
+      },
+      {
+        "ids": [
+          "S0375"
+        ],
+        "page": 293,
+        "mode": "image",
+        "note": "90% one, 10% group of 2–4. Conditional range distribution unknown.",
+        "branches": [
+          {
+            "mass": 0.9,
+            "bounds": [
+              1,
+              1
+            ]
+          },
+          {
+            "mass": 0.1,
+            "bounds": [
+              2,
+              4
+            ]
+          }
+        ],
+        "interpretation": "explicit disjoint alternatives",
+        "pdf_page_1_indexed": 296,
+        "verification": "direct original page image; checksum matched",
+        "expected_size_bounds": [
+          1.1,
+          1.3
+        ],
+        "execution": "blocked"
+      },
+      {
+        "ids": [
+          "S0462"
+        ],
+        "page": 349,
+        "mode": "image",
+        "note": "Single with parenthetical 10% 1–6. Treat as provisional 90% default singleton, 10% range including one; no internal distribution assumed.",
+        "branches": [
+          {
+            "mass": 0.9,
+            "bounds": [
+              1,
+              1
+            ]
+          },
+          {
+            "mass": 0.1,
+            "bounds": [
+              1,
+              6
+            ]
+          }
+        ],
+        "interpretation": "provisional interpretation of parenthesis",
+        "pdf_page_1_indexed": 352,
+        "verification": "direct original page image; checksum matched",
+        "expected_size_bounds": [
+          1,
+          1.5
+        ],
+        "execution": "blocked"
+      },
+      {
+        "ids": [
+          "S0399"
+        ],
+        "page": 314,
+        "mode": "image",
+        "note": "Single or 2d4, solitary/family and age-related sociality in prose. No branch mass.",
+        "pdf_page_1_indexed": 317,
+        "verification": "direct original page image; checksum matched",
+        "expected_size_bounds": null,
+        "execution": "blocked"
+      },
+      {
+        "ids": [
+          "S0478"
+        ],
+        "page": 362,
+        "mode": "image",
+        "note": "Table 2–12 (1/1%); prose gives 1% rabid if a lone wolf encountered. This does not establish unconditional probability of lone encounter. Preserve ambiguity.",
+        "pdf_page_1_indexed": 365,
+        "verification": "direct original page image; checksum matched",
+        "expected_size_bounds": null,
+        "execution": "blocked"
+      },
+      {
+        "ids": [
+          "S0261",
+          "S0262",
+          "S0263",
+          "S0264",
+          "S0265",
+          "S0266"
+        ],
+        "page": 202,
+        "mode": "text",
+        "note": "Creation and mission description; 5% Prime destination not count or detection. Gating not baseline encounter size.",
+        "pdf_page_1_indexed": 205,
+        "verification": "extracted text; checksum matched",
+        "expected_size_bounds": null,
+        "execution": "blocked"
+      },
+      {
+        "ids": [
+          "S0094",
+          "S0095",
+          "S0096",
+          "S0097",
+          "V32A001",
+          "S0098",
+          "S0099",
+          "S0100",
+          "V32A002",
+          "S0101",
+          "S0102",
+          "S0103",
+          "S0104",
+          "S0105",
+          "S0106",
+          "S0107",
+          "S0108",
+          "S0109",
+          "S0110",
+          "S0111",
+          "S0112"
+        ],
+        "page": 63,
+        "mode": "text",
+        "note": "General dragon prose describes multiple dragons generally as mated pair and young, older pairs split. General scope only, not individual table image confirmation or numerical probability.",
+        "pdf_page_1_indexed": 66,
+        "verification": "extracted text; checksum matched",
+        "expected_size_bounds": null,
+        "execution": "blocked"
+      }
+    ],
+    "frequency_count": 10,
+    "size_count": 78,
+    "distinct_size_values": 39,
+    "source_checked_size_profiles": 32
+  }
+}

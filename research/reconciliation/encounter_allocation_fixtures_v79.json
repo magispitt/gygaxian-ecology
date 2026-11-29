@@ -1,0 +1,245 @@
+{
+  "allocations": [
+    {
+      "input": {
+        "scope": "synthetic",
+        "mode": "class_mass",
+        "check_probability": 0.2,
+        "class_masses": {
+          "common": 0.65,
+          "uncommon": 0.2,
+          "rare": 0.11,
+          "very_rare": 0.04
+        },
+        "events": [
+          {
+            "id": "A",
+            "class": "common",
+            "weight": 1,
+            "alternatives": [
+              {
+                "profile": "A1",
+                "share": 0.6
+              },
+              {
+                "profile": "A2",
+                "share": 0.4
+              }
+            ]
+          },
+          {
+            "id": "B",
+            "class": "common",
+            "weight": 3,
+            "alternatives": [
+              {
+                "profile": "B1",
+                "share": 1
+              }
+            ]
+          },
+          {
+            "id": "C",
+            "class": "rare",
+            "weight": 1,
+            "alternatives": [
+              {
+                "profile": "C1",
+                "share": 1
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "scope": "synthetic_only",
+        "mode": "class_mass",
+        "events": [
+          {
+            "event_id": "A",
+            "class": "common",
+            "conditional_mass": 0.1625,
+            "per_check_mass": 0.0325,
+            "alternatives": [
+              {
+                "profile": "A1",
+                "conditional_within_event": 0.6,
+                "per_check_mass": 0.0195
+              },
+              {
+                "profile": "A2",
+                "conditional_within_event": 0.4,
+                "per_check_mass": 0.013000000000000001
+              }
+            ]
+          },
+          {
+            "event_id": "B",
+            "class": "common",
+            "conditional_mass": 0.48750000000000004,
+            "per_check_mass": 0.09750000000000002,
+            "alternatives": [
+              {
+                "profile": "B1",
+                "conditional_within_event": 1,
+                "per_check_mass": 0.09750000000000002
+              }
+            ]
+          },
+          {
+            "event_id": "C",
+            "class": "rare",
+            "conditional_mass": 0.11,
+            "per_check_mass": 0.022000000000000002,
+            "alternatives": [
+              {
+                "profile": "C1",
+                "conditional_within_event": 1,
+                "per_check_mass": 0.022000000000000002
+              }
+            ]
+          }
+        ],
+        "no_encounter_mass": 0.8,
+        "unresolved_encounter_mass": 0.04800000000000001,
+        "total_mass": 1,
+        "placement": "not_authorized"
+      }
+    },
+    {
+      "input": {
+        "scope": "synthetic",
+        "mode": "explicit_weights",
+        "check_probability": 0.2,
+        "class_masses": null,
+        "events": [
+          {
+            "id": "A",
+            "class": "common",
+            "weight": 1,
+            "alternatives": [
+              {
+                "profile": "A1",
+                "share": 0.6
+              },
+              {
+                "profile": "A2",
+                "share": 0.4
+              }
+            ]
+          },
+          {
+            "id": "B",
+            "class": "common",
+            "weight": 3,
+            "alternatives": [
+              {
+                "profile": "B1",
+                "share": 1
+              }
+            ]
+          },
+          {
+            "id": "C",
+            "class": "rare",
+            "weight": 1,
+            "alternatives": [
+              {
+                "profile": "C1",
+                "share": 1
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "scope": "synthetic_only",
+        "mode": "explicit_weights",
+        "events": [
+          {
+            "event_id": "A",
+            "class": "common",
+            "conditional_mass": 0.2,
+            "per_check_mass": 0.04000000000000001,
+            "alternatives": [
+              {
+                "profile": "A1",
+                "conditional_within_event": 0.6,
+                "per_check_mass": 0.024000000000000004
+              },
+              {
+                "profile": "A2",
+                "conditional_within_event": 0.4,
+                "per_check_mass": 0.016000000000000004
+              }
+            ]
+          },
+          {
+            "event_id": "B",
+            "class": "common",
+            "conditional_mass": 0.6,
+            "per_check_mass": 0.12,
+            "alternatives": [
+              {
+                "profile": "B1",
+                "conditional_within_event": 1,
+                "per_check_mass": 0.12
+              }
+            ]
+          },
+          {
+            "event_id": "C",
+            "class": "rare",
+            "conditional_mass": 0.2,
+            "per_check_mass": 0.04000000000000001,
+            "alternatives": [
+              {
+                "profile": "C1",
+                "conditional_within_event": 1,
+                "per_check_mass": 0.04000000000000001
+              }
+            ]
+          }
+        ],
+        "no_encounter_mass": 0.8,
+        "unresolved_encounter_mass": 0,
+        "total_mass": 1,
+        "placement": "not_authorized"
+      }
+    }
+  ],
+  "sensitivity": {
+    "input": [
+      {
+        "id": "s1",
+        "count": 3,
+        "effort": [
+          30,
+          40
+        ],
+        "availability": [
+          0.4,
+          0.6
+        ],
+        "detection": [
+          0.5,
+          0.8
+        ]
+      }
+    ],
+    "expected": {
+      "scope": "synthetic_only",
+      "count": 3,
+      "exposure_bounds": [
+        6,
+        19.200000000000003
+      ],
+      "conditional_mle_bounds": [
+        0.15624999999999997,
+        0.5
+      ],
+      "note": "Sensitivity envelope over assumed exposure bounds, not a confidence interval. Zero lower exposure permits unbounded positive-count MLE; zero-count case at zero exposure is unidentifiable.",
+      "placement": "not_authorized"
+    }
+  }
+}

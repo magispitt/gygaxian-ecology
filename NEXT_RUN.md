@@ -1,6 +1,6 @@
 # Next run
 
-## V79 — qualified encounter evidence and table allocation
-- Review V78 encounter_field_inventory_v78.json. Adjudicate qualified frequency and size expressions using original page images where needed; preserve contradictions and missing compact fields. Do not infer dice from plain ranges. Check context-specific exceptions (lair vs wilderness, alternate forms, nonindividual counts).
-- Build explicit synthetic encounter-table allocation modes (class mass vs user-supplied weights) and test conservation, empty classes, shared-profile identity, alternative encounters and no encounter. No default source rule or automatic density conversion. The manual refers to DMG Chapter 11; use exact edition only if available, otherwise flag missing authority.
-- Extend uncertainty to detection/availability and heterogeneous effort with synthetic scenarios; continue broader prose-only completeness. Run standalone validators where available, record actual execution, update state and verify commit. No PDF in Git.
+## V80 — finish encounter context review and start resource inventory
+- Use V79 qualified encounter registry; prioritize source checks for remaining size alternatives, explicit lair/ship/nest exceptions, and profile-specific contradictions. Preserve general dragon scope; do not count general prose as individual statistical image verification. Exact AD&D 2e DMG Chapter 11 not inspected; review only if authorized exact edition available. No default class probability allocation or regional density.
+- V79 synthetic allocation conserves class, event, alternative, unresolved and no-encounter masses. Refine identity constraints and survey exposure uncertainty (combine conditional Poisson intervals with assumed exposure bounds, label sensitivity). No automatic creature execution.
+- Begin reversible diet/resource-field inventory across full and compact profiles, distinguish maintenance needs, prey, magical resources, host/production requirements and nonfeeding creatures. Do not infer intake rates from diet labels. Run standalone validators where available, record actual execution, update state and verify commit. No PDF in Git.
