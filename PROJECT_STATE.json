@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V40",
+  "baseline": "V41",
   "phase": "systematic ecological prose review",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -8,9 +8,9 @@
     "compact_profiles": 126,
     "total_profiles": 684,
     "population_classifications": 684,
-    "reviewed_profiles": 400,
-    "remaining_reviews": 284,
-    "demographic_evidence_rows": 500,
+    "reviewed_profiles": 421,
+    "remaining_reviews": 263,
+    "demographic_evidence_rows": 549,
     "legacy_population_rows": 12,
     "legacy_territory_rows": 15,
     "construct_production_rows": 13,
@@ -18,9 +18,9 @@
   },
   "reviewed_printed_page_range": [
     5,
-    203
+    240
   ],
-  "next_printed_page": 204,
+  "next_printed_page": 241,
   "source_pdf_page_offset": 3,
   "inherited_queue": {
     "original": 2637,
@@ -43,17 +43,20 @@
     "Normalize habitat without erasing printed wording",
     "Develop and test models only with explicit assumptions"
   ],
-  "partial_sequential_review": {
-    "printed_pages": [
+  "latest_source_verification": {
+    "source_id": "MM2E_1994",
+    "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "matched_registry": true,
+    "pdf_pages": 391,
+    "original_page_images_inspected": [
       204,
-      225
+      205,
+      209
     ],
-    "reviewed_records": 52,
-    "unreviewed_record_ids": [
-      "C0068"
+    "latest_text_review_range": [
+      226,
+      240
     ],
-    "checkpoint_held_reason": "Original p. 205 remains inaccessible as an image; C0068 and flagged readings unresolved. Extracted prose reviewed through p. 225 with limitations recorded in V39 and V40 source issues.",
-    "source_access": "Matching Library filename; 391-page extracted text accessible; original checksum and images not independently verified.",
-    "next_unreviewed_block_printed_page": 226
+    "scope": "Sequential prose coverage, not blanket image verification or resolution of all historical source flags."
   }
 }
