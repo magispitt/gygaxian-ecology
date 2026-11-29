@@ -1,12 +1,12 @@
 # Next run
 
-## Primary task: V42
-V41 verified the uploaded primary PDF SHA-256 against the registry, resolved the earlier insect review gap and flagged quantitative readings, corrected C0058 to Fyrefly without changing its ID, and reviewed printed pp. 226–240 (text only). Continuous prose coverage now extends through p. 240; unresolved historical uncertainties remain tracked separately.
+## Primary task: V43
+V42 reviewed printed pp. 241–251, all 58 remaining mammal compact profiles, two mammal aggregate templates and ten full profiles from Manscorpion to Mind Flayer. Added 70 reviews and 42 observations. Continuous prose coverage reaches p. 251. See research/source_issues/v42.csv.
 
-- Resume printed p. 241 (PDF p. 244), Mammal compact entries. Aim for a coherent block of roughly 20 printed pages, finishing any multi-page entry before advancing.
-- Use the checksum-matched source PDF supplied externally when available. Inspect original images for uncertain readings and distinguish text-only from visual verification.
-- Preserve the distinctions between inherited, infected, induced and cursed lycanthropy, including entry-specific exceptions. See research/source_issues/v41.csv.
-- Match stable profile IDs, update population units, reviews and demographic evidence; preserve compact-table and aggregate distinctions and flag omissions or contradictions. Recalculate counts, run validation, commit and verify.
+- Resume printed p. 252 (PDF p. 255), Minotaur, aiming for a coherent block of roughly 20 pages. Use the registered external PDF; distinguish extracted text from actual image inspection.
+- Inspect p. 251 image when possible to resolve the corrupted mind-flayer city population upper bound; do not import later-edition reproduction. Review flagged uncertainties without duplicating observations.
+- Preserve aggregate, breed, sex, managed/feral, hybrid ancestry and transformation distinctions; maintain stable IDs and flag prose-only forms. Do not equate encounter counts with populations.
+- Update classifications, reviews, demographic evidence, source issues and project state; run validation and commit/verify.
 
 ## If source PDF unavailable
 Do not advance the sequential coverage checkpoint. Reconcile legacy evidence and historical flags/verification logs from the owner's archived audit packages, document duplicates and unresolved source issues, or improve validation/export tooling. Do not assume access to a private source from an automation environment.

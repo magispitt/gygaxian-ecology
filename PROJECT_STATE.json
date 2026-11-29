@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V41",
+  "baseline": "V42",
   "phase": "systematic ecological prose review",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -8,9 +8,9 @@
     "compact_profiles": 126,
     "total_profiles": 684,
     "population_classifications": 684,
-    "reviewed_profiles": 421,
-    "remaining_reviews": 263,
-    "demographic_evidence_rows": 549,
+    "reviewed_profiles": 491,
+    "remaining_reviews": 193,
+    "demographic_evidence_rows": 591,
     "legacy_population_rows": 12,
     "legacy_territory_rows": 15,
     "construct_production_rows": 13,
@@ -18,9 +18,9 @@
   },
   "reviewed_printed_page_range": [
     5,
-    240
+    251
   ],
-  "next_printed_page": 241,
+  "next_printed_page": 252,
   "source_pdf_page_offset": 3,
   "inherited_queue": {
     "original": 2637,
@@ -54,9 +54,9 @@
       209
     ],
     "latest_text_review_range": [
-      226,
-      240
+      241,
+      251
     ],
-    "scope": "Sequential prose coverage, not blanket image verification or resolution of all historical source flags."
+    "scope": "V41 checksum and image checks retained; V42 extracted prose review from the same uploaded file; no new checksum computation or image inspection. Sequential prose coverage is not blanket source verification."
   }
 }
