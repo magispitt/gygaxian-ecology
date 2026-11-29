@@ -1,0 +1,2458 @@
+{
+  "config": {
+    "scope": "synthetic",
+    "region": "west",
+    "period": "day",
+    "population": {
+      "scope": "synthetic",
+      "stocks": [
+        {
+          "id": "preyFemale",
+          "identity": "prey",
+          "region": "west",
+          "stage": "adult",
+          "sex": "female",
+          "ageBand": "adult",
+          "state": "ordinary"
+        },
+        {
+          "id": "preyMale",
+          "identity": "prey",
+          "region": "west",
+          "stage": "adult",
+          "sex": "male",
+          "ageBand": "adult",
+          "state": "ordinary"
+        },
+        {
+          "id": "preyYoung",
+          "identity": "prey",
+          "region": "west",
+          "stage": "juvenile",
+          "sex": "unknown",
+          "ageBand": "juvenile",
+          "state": "ordinary"
+        },
+        {
+          "id": "predator",
+          "identity": "predator",
+          "region": "west",
+          "stage": "adult",
+          "sex": "unknown",
+          "ageBand": "adult",
+          "state": "ordinary"
+        },
+        {
+          "id": "hostFree",
+          "identity": "host",
+          "region": "west",
+          "stage": "adult",
+          "sex": "unknown",
+          "ageBand": "adult",
+          "state": "free"
+        },
+        {
+          "id": "hostChanged",
+          "identity": "host",
+          "region": "west",
+          "stage": "adult",
+          "sex": "unknown",
+          "ageBand": "adult",
+          "state": "changed"
+        }
+      ],
+      "rules": [
+        {
+          "id": "hunt",
+          "authority": "SYNTHETIC:hunt",
+          "legs": [
+            {
+              "kind": "destroy",
+              "from": "preyMale",
+              "cause": "death",
+              "factor": 1
+            }
+          ],
+          "reserve": [
+            {
+              "stock": "predator",
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "id": "recruit",
+          "authority": "SYNTHETIC:recruit",
+          "legs": [
+            {
+              "kind": "create",
+              "to": "preyYoung",
+              "cause": "birth",
+              "factor": 2
+            }
+          ],
+          "reserve": [
+            {
+              "stock": "preyFemale",
+              "factor": 1
+            },
+            {
+              "stock": "preyMale",
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "id": "mature",
+          "authority": "SYNTHETIC:mature",
+          "legs": [
+            {
+              "kind": "transfer",
+              "from": "preyYoung",
+              "to": "preyFemale",
+              "factor": 1
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "id": "change",
+          "authority": "SYNTHETIC:change",
+          "legs": [
+            {
+              "kind": "transfer",
+              "from": "hostFree",
+              "to": "hostChanged",
+              "factor": 1
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "id": "loss",
+          "authority": "SYNTHETIC:loss",
+          "legs": [
+            {
+              "kind": "destroy",
+              "from": "predator",
+              "cause": "death",
+              "factor": 1
+            }
+          ],
+          "reserve": []
+        }
+      ]
+    },
+    "resources": [
+      {
+        "id": "plants",
+        "unit": "kg_plant",
+        "capacity": 100,
+        "reserve": 2
+      },
+      {
+        "id": "meat",
+        "unit": "kg_edible",
+        "capacity": 30,
+        "reserve": 0
+      },
+      {
+        "id": "ritual",
+        "unit": "tokens",
+        "capacity": 10,
+        "reserve": 0
+      }
+    ],
+    "maintenance": [
+      {
+        "stock": "preyFemale",
+        "assumption": "synthetic period demand",
+        "demands": [
+          {
+            "resource": "plants",
+            "unit": "kg_plant",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "stock": "preyMale",
+        "assumption": "synthetic period demand",
+        "demands": [
+          {
+            "resource": "plants",
+            "unit": "kg_plant",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "stock": "preyYoung",
+        "assumption": "synthetic period demand",
+        "demands": [
+          {
+            "resource": "plants",
+            "unit": "kg_plant",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "stock": "predator",
+        "assumption": "synthetic period demand",
+        "demands": [
+          {
+            "resource": "meat",
+            "unit": "kg_edible",
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "stock": "hostFree",
+        "assumption": "synthetic period demand",
+        "demands": []
+      },
+      {
+        "stock": "hostChanged",
+        "assumption": "synthetic period demand",
+        "demands": []
+      }
+    ],
+    "bindings": [
+      {
+        "rule": "hunt",
+        "assumption": "synthetic counted prey mortality and edible yield",
+        "costs": [],
+        "harvest": {
+          "prey": "preyMale",
+          "hunter": "predator",
+          "resource": "meat",
+          "unit": "kg_edible",
+          "edible_kg_per_death": 3,
+          "assumption": "3 edible kg per killed prey; not an inferred body mass"
+        }
+      },
+      {
+        "rule": "recruit",
+        "assumption": "synthetic additional reproduction cost",
+        "costs": [
+          {
+            "resource": "plants",
+            "unit": "kg_plant",
+            "amount": 2
+          }
+        ],
+        "harvest": null
+      },
+      {
+        "rule": "mature",
+        "assumption": "synthetic maturation",
+        "costs": [],
+        "harvest": null
+      },
+      {
+        "rule": "change",
+        "assumption": "synthetic host state transfer",
+        "costs": [
+          {
+            "resource": "ritual",
+            "unit": "tokens",
+            "amount": 1
+          }
+        ],
+        "harvest": null
+      },
+      {
+        "rule": "loss",
+        "assumption": "synthetic non-predation mortality",
+        "costs": [],
+        "harvest": null
+      }
+    ]
+  },
+  "counts": {
+    "preyFemale": 3,
+    "preyMale": 3,
+    "preyYoung": 2,
+    "predator": 2,
+    "hostFree": 1,
+    "hostChanged": 0
+  },
+  "stocks": {
+    "plants": 20,
+    "meat": 0,
+    "ritual": 1
+  },
+  "commands": [
+    {
+      "kind": "schedule",
+      "expected_revision": 0,
+      "job": {
+        "rule": "recruit",
+        "count": 1,
+        "id": "delayed",
+        "authority": "SYNTHETIC:recruit",
+        "due": 1
+      }
+    },
+    {
+      "kind": "period",
+      "expected_revision": 1,
+      "boundary": [],
+      "events": [
+        {
+          "rule": "hunt",
+          "count": 2,
+          "id": "hunt0",
+          "authority": "SYNTHETIC:hunt"
+        }
+      ],
+      "renewal": [
+        {
+          "resource": "plants",
+          "unit": "kg_plant",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "kind": "period",
+      "expected_revision": 2,
+      "boundary": [],
+      "events": [
+        {
+          "rule": "hunt",
+          "count": 1,
+          "id": "hunt1",
+          "authority": "SYNTHETIC:hunt"
+        },
+        {
+          "rule": "mature",
+          "count": 2,
+          "id": "mature1",
+          "authority": "SYNTHETIC:mature"
+        }
+      ],
+      "renewal": [
+        {
+          "resource": "plants",
+          "unit": "kg_plant",
+          "amount": 8
+        }
+      ]
+    }
+  ],
+  "expected": {
+    "scope": "synthetic_only",
+    "revision": 3,
+    "population": {
+      "tick": 2,
+      "revision": 5,
+      "counts": {
+        "preyFemale": 5,
+        "preyMale": 0,
+        "preyYoung": 2,
+        "predator": 2,
+        "hostFree": 1,
+        "hostChanged": 0
+      },
+      "used": [
+        "delayed",
+        "hunt0",
+        "hunt1",
+        "mature1"
+      ],
+      "pending": [],
+      "journal": [
+        {
+          "command": {
+            "kind": "schedule",
+            "job": {
+              "rule": "recruit",
+              "count": 1,
+              "id": "delayed",
+              "authority": "SYNTHETIC:recruit",
+              "due": 1
+            },
+            "expected_revision": 0
+          },
+          "results": []
+        },
+        {
+          "command": {
+            "kind": "immediate",
+            "events": [
+              {
+                "rule": "hunt",
+                "count": 2,
+                "id": "hunt0",
+                "authority": "SYNTHETIC:hunt"
+              }
+            ],
+            "expected_revision": 1
+          },
+          "results": [
+            {
+              "tick": 0,
+              "ids": [
+                "hunt0"
+              ],
+              "accounting": {
+                "prey": {
+                  "opening": 8,
+                  "birth": 0,
+                  "manufacture": 0,
+                  "immigration": 0,
+                  "death": 2,
+                  "emigration": 0,
+                  "transferred": 0,
+                  "closing": 6,
+                  "net": -2
+                },
+                "predator": {
+                  "opening": 2,
+                  "birth": 0,
+                  "manufacture": 0,
+                  "immigration": 0,
+                  "death": 0,
+                  "emigration": 0,
+                  "transferred": 0,
+                  "closing": 2,
+                  "net": 0
+                },
+                "host": {
+                  "opening": 1,
+                  "birth": 0,
+                  "manufacture": 0,
+                  "immigration": 0,
+                  "death": 0,
+                  "emigration": 0,
+                  "transferred": 0,
+                  "closing": 1,
+                  "net": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "command": {
+            "kind": "advance",
+            "to": 1,
+            "expected_revision": 2
+          },
+          "results": [
+            {
+              "tick": 1,
+              "ids": [
+                "delayed"
+              ],
+              "accounting": {
+                "prey": {
+                  "opening": 6,
+                  "birth": 2,
+                  "manufacture": 0,
+                  "immigration": 0,
+                  "death": 0,
+                  "emigration": 0,
+                  "transferred": 0,
+                  "closing": 8,
+                  "net": 2
+                },
+                "predator": {
+                  "opening": 2,
+                  "birth": 0,
+                  "manufacture": 0,
+                  "immigration": 0,
+                  "death": 0,
+                  "emigration": 0,
+                  "transferred": 0,
+                  "closing": 2,
+                  "net": 0
+                },
+                "host": {
+                  "opening": 1,
+                  "birth": 0,
+                  "manufacture": 0,
+                  "immigration": 0,
+                  "death": 0,
+                  "emigration": 0,
+                  "transferred": 0,
+                  "closing": 1,
+                  "net": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "command": {
+            "kind": "immediate",
+            "events": [
+              {
+                "rule": "hunt",
+                "count": 1,
+                "id": "hunt1",
+                "authority": "SYNTHETIC:hunt"
+              },
+              {
+                "rule": "mature",
+                "count": 2,
+                "id": "mature1",
+                "authority": "SYNTHETIC:mature"
+              }
+            ],
+            "expected_revision": 3
+          },
+          "results": [
+            {
+              "tick": 1,
+              "ids": [
+                "hunt1",
+                "mature1"
+              ],
+              "accounting": {
+                "prey": {
+                  "opening": 8,
+                  "birth": 0,
+                  "manufacture": 0,
+                  "immigration": 0,
+                  "death": 1,
+                  "emigration": 0,
+                  "transferred": 2,
+                  "closing": 7,
+                  "net": -1
+                },
+                "predator": {
+                  "opening": 2,
+                  "birth": 0,
+                  "manufacture": 0,
+                  "immigration": 0,
+                  "death": 0,
+                  "emigration": 0,
+                  "transferred": 0,
+                  "closing": 2,
+                  "net": 0
+                },
+                "host": {
+                  "opening": 1,
+                  "birth": 0,
+                  "manufacture": 0,
+                  "immigration": 0,
+                  "death": 0,
+                  "emigration": 0,
+                  "transferred": 0,
+                  "closing": 1,
+                  "net": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "command": {
+            "kind": "advance",
+            "to": 2,
+            "expected_revision": 4
+          },
+          "results": []
+        }
+      ]
+    },
+    "resources": {
+      "plants": 18,
+      "meat": 1,
+      "ritual": 1
+    },
+    "journal": [
+      {
+        "command": {
+          "kind": "schedule",
+          "expected_revision": 0,
+          "job": {
+            "rule": "recruit",
+            "count": 1,
+            "id": "delayed",
+            "authority": "SYNTHETIC:recruit",
+            "due": 1
+          }
+        },
+        "held_before": {
+          "plants": 0,
+          "meat": 0,
+          "ritual": 0
+        },
+        "held_after": {
+          "plants": 2,
+          "meat": 0,
+          "ritual": 0
+        },
+        "accounting": null,
+        "population_revision": 1
+      },
+      {
+        "command": {
+          "kind": "period",
+          "expected_revision": 1,
+          "boundary": [],
+          "events": [
+            {
+              "rule": "hunt",
+              "count": 2,
+              "id": "hunt0",
+              "authority": "SYNTHETIC:hunt"
+            }
+          ],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "held_before": {
+          "plants": 2,
+          "meat": 0,
+          "ritual": 0
+        },
+        "held_after": {
+          "plants": 0,
+          "meat": 0,
+          "ritual": 0
+        },
+        "accounting": {
+          "after_boundary": {
+            "preyFemale": 3,
+            "preyMale": 3,
+            "preyYoung": 2,
+            "predator": 2,
+            "hostFree": 1,
+            "hostChanged": 0
+          },
+          "due_ids": [
+            "delayed"
+          ],
+          "resources": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "opening": 20,
+              "renewal": 8,
+              "harvest": 0,
+              "spill": 0,
+              "maintenance": 8,
+              "immediate_cost": 0,
+              "due_cost": 2,
+              "closing": 18
+            },
+            {
+              "resource": "meat",
+              "unit": "kg_edible",
+              "opening": 0,
+              "renewal": 0,
+              "harvest": 6,
+              "spill": 0,
+              "maintenance": 4,
+              "immediate_cost": 0,
+              "due_cost": 0,
+              "closing": 2
+            },
+            {
+              "resource": "ritual",
+              "unit": "tokens",
+              "opening": 1,
+              "renewal": 0,
+              "harvest": 0,
+              "spill": 0,
+              "maintenance": 0,
+              "immediate_cost": 0,
+              "due_cost": 0,
+              "closing": 1
+            }
+          ]
+        },
+        "population_revision": 3
+      },
+      {
+        "command": {
+          "kind": "period",
+          "expected_revision": 2,
+          "boundary": [],
+          "events": [
+            {
+              "rule": "hunt",
+              "count": 1,
+              "id": "hunt1",
+              "authority": "SYNTHETIC:hunt"
+            },
+            {
+              "rule": "mature",
+              "count": 2,
+              "id": "mature1",
+              "authority": "SYNTHETIC:mature"
+            }
+          ],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "held_before": {
+          "plants": 0,
+          "meat": 0,
+          "ritual": 0
+        },
+        "held_after": {
+          "plants": 0,
+          "meat": 0,
+          "ritual": 0
+        },
+        "accounting": {
+          "after_boundary": {
+            "preyFemale": 3,
+            "preyMale": 1,
+            "preyYoung": 4,
+            "predator": 2,
+            "hostFree": 1,
+            "hostChanged": 0
+          },
+          "due_ids": [],
+          "resources": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "opening": 18,
+              "renewal": 8,
+              "harvest": 0,
+              "spill": 0,
+              "maintenance": 8,
+              "immediate_cost": 0,
+              "due_cost": 0,
+              "closing": 18
+            },
+            {
+              "resource": "meat",
+              "unit": "kg_edible",
+              "opening": 2,
+              "renewal": 0,
+              "harvest": 3,
+              "spill": 0,
+              "maintenance": 4,
+              "immediate_cost": 0,
+              "due_cost": 0,
+              "closing": 1
+            },
+            {
+              "resource": "ritual",
+              "unit": "tokens",
+              "opening": 1,
+              "renewal": 0,
+              "harvest": 0,
+              "spill": 0,
+              "maintenance": 0,
+              "immediate_cost": 0,
+              "due_cost": 0,
+              "closing": 1
+            }
+          ]
+        },
+        "population_revision": 5
+      }
+    ]
+  },
+  "renewal": [
+    {
+      "resource": "plants",
+      "unit": "kg_plant",
+      "amount": 8
+    }
+  ],
+  "limits": {
+    "max_pairs": 2,
+    "max_mature": 2,
+    "max_boundary_predator_deaths": 2
+  },
+  "policy_expected": {
+    "rows": [
+      {
+        "tick": 0,
+        "status": "selected",
+        "attempts": 7,
+        "command": {
+          "kind": "period",
+          "expected_revision": 0,
+          "boundary": [],
+          "events": [
+            {
+              "rule": "hunt",
+              "count": 2,
+              "id": "p0:hunt",
+              "authority": "SYNTHETIC:hunt"
+            },
+            {
+              "rule": "recruit",
+              "count": 1,
+              "id": "p0:recruit",
+              "authority": "SYNTHETIC:recruit"
+            },
+            {
+              "rule": "mature",
+              "count": 2,
+              "id": "p0:mature",
+              "authority": "SYNTHETIC:mature"
+            }
+          ],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "counts": {
+          "preyFemale": 5,
+          "preyMale": 1,
+          "preyYoung": 2,
+          "predator": 2,
+          "hostFree": 1,
+          "hostChanged": 0
+        },
+        "resources": {
+          "plants": 18,
+          "meat": 2,
+          "ritual": 1
+        }
+      },
+      {
+        "tick": 1,
+        "status": "selected",
+        "attempts": 3,
+        "command": {
+          "kind": "period",
+          "expected_revision": 1,
+          "boundary": [],
+          "events": [
+            {
+              "rule": "hunt",
+              "count": 1,
+              "id": "p1:hunt",
+              "authority": "SYNTHETIC:hunt"
+            },
+            {
+              "rule": "mature",
+              "count": 2,
+              "id": "p1:mature",
+              "authority": "SYNTHETIC:mature"
+            }
+          ],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "counts": {
+          "preyFemale": 7,
+          "preyMale": 0,
+          "preyYoung": 0,
+          "predator": 2,
+          "hostFree": 1,
+          "hostChanged": 0
+        },
+        "resources": {
+          "plants": 18,
+          "meat": 1,
+          "ritual": 1
+        }
+      },
+      {
+        "tick": 2,
+        "status": "selected",
+        "attempts": 3,
+        "command": {
+          "kind": "period",
+          "expected_revision": 2,
+          "boundary": [
+            {
+              "rule": "loss",
+              "count": 2,
+              "id": "p2:loss",
+              "authority": "SYNTHETIC:loss"
+            }
+          ],
+          "events": [],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "counts": {
+          "preyFemale": 7,
+          "preyMale": 0,
+          "preyYoung": 0,
+          "predator": 0,
+          "hostFree": 1,
+          "hostChanged": 0
+        },
+        "resources": {
+          "plants": 19,
+          "meat": 1,
+          "ritual": 1
+        }
+      },
+      {
+        "tick": 3,
+        "status": "selected",
+        "attempts": 1,
+        "command": {
+          "kind": "period",
+          "expected_revision": 3,
+          "boundary": [],
+          "events": [],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "counts": {
+          "preyFemale": 7,
+          "preyMale": 0,
+          "preyYoung": 0,
+          "predator": 0,
+          "hostFree": 1,
+          "hostChanged": 0
+        },
+        "resources": {
+          "plants": 20,
+          "meat": 1,
+          "ritual": 1
+        }
+      },
+      {
+        "tick": 4,
+        "status": "selected",
+        "attempts": 1,
+        "command": {
+          "kind": "period",
+          "expected_revision": 4,
+          "boundary": [],
+          "events": [],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "counts": {
+          "preyFemale": 7,
+          "preyMale": 0,
+          "preyYoung": 0,
+          "predator": 0,
+          "hostFree": 1,
+          "hostChanged": 0
+        },
+        "resources": {
+          "plants": 21,
+          "meat": 1,
+          "ritual": 1
+        }
+      },
+      {
+        "tick": 5,
+        "status": "selected",
+        "attempts": 1,
+        "command": {
+          "kind": "period",
+          "expected_revision": 5,
+          "boundary": [],
+          "events": [],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "counts": {
+          "preyFemale": 7,
+          "preyMale": 0,
+          "preyYoung": 0,
+          "predator": 0,
+          "hostFree": 1,
+          "hostChanged": 0
+        },
+        "resources": {
+          "plants": 22,
+          "meat": 1,
+          "ritual": 1
+        }
+      },
+      {
+        "tick": 6,
+        "status": "selected",
+        "attempts": 1,
+        "command": {
+          "kind": "period",
+          "expected_revision": 6,
+          "boundary": [],
+          "events": [],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "counts": {
+          "preyFemale": 7,
+          "preyMale": 0,
+          "preyYoung": 0,
+          "predator": 0,
+          "hostFree": 1,
+          "hostChanged": 0
+        },
+        "resources": {
+          "plants": 23,
+          "meat": 1,
+          "ritual": 1
+        }
+      },
+      {
+        "tick": 7,
+        "status": "selected",
+        "attempts": 1,
+        "command": {
+          "kind": "period",
+          "expected_revision": 7,
+          "boundary": [],
+          "events": [],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "counts": {
+          "preyFemale": 7,
+          "preyMale": 0,
+          "preyYoung": 0,
+          "predator": 0,
+          "hostFree": 1,
+          "hostChanged": 0
+        },
+        "resources": {
+          "plants": 24,
+          "meat": 1,
+          "ritual": 1
+        }
+      },
+      {
+        "tick": 8,
+        "status": "selected",
+        "attempts": 1,
+        "command": {
+          "kind": "period",
+          "expected_revision": 8,
+          "boundary": [],
+          "events": [],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "counts": {
+          "preyFemale": 7,
+          "preyMale": 0,
+          "preyYoung": 0,
+          "predator": 0,
+          "hostFree": 1,
+          "hostChanged": 0
+        },
+        "resources": {
+          "plants": 25,
+          "meat": 1,
+          "ritual": 1
+        }
+      },
+      {
+        "tick": 9,
+        "status": "selected",
+        "attempts": 1,
+        "command": {
+          "kind": "period",
+          "expected_revision": 9,
+          "boundary": [],
+          "events": [],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "counts": {
+          "preyFemale": 7,
+          "preyMale": 0,
+          "preyYoung": 0,
+          "predator": 0,
+          "hostFree": 1,
+          "hostChanged": 0
+        },
+        "resources": {
+          "plants": 26,
+          "meat": 1,
+          "ritual": 1
+        }
+      },
+      {
+        "tick": 10,
+        "status": "selected",
+        "attempts": 1,
+        "command": {
+          "kind": "period",
+          "expected_revision": 10,
+          "boundary": [],
+          "events": [],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "counts": {
+          "preyFemale": 7,
+          "preyMale": 0,
+          "preyYoung": 0,
+          "predator": 0,
+          "hostFree": 1,
+          "hostChanged": 0
+        },
+        "resources": {
+          "plants": 27,
+          "meat": 1,
+          "ritual": 1
+        }
+      },
+      {
+        "tick": 11,
+        "status": "selected",
+        "attempts": 1,
+        "command": {
+          "kind": "period",
+          "expected_revision": 11,
+          "boundary": [],
+          "events": [],
+          "renewal": [
+            {
+              "resource": "plants",
+              "unit": "kg_plant",
+              "amount": 8
+            }
+          ]
+        },
+        "counts": {
+          "preyFemale": 7,
+          "preyMale": 0,
+          "preyYoung": 0,
+          "predator": 0,
+          "hostFree": 1,
+          "hostChanged": 0
+        },
+        "resources": {
+          "plants": 28,
+          "meat": 1,
+          "ritual": 1
+        }
+      }
+    ],
+    "state": {
+      "scope": "synthetic_only",
+      "revision": 12,
+      "population": {
+        "tick": 12,
+        "revision": 15,
+        "counts": {
+          "preyFemale": 7,
+          "preyMale": 0,
+          "preyYoung": 0,
+          "predator": 0,
+          "hostFree": 1,
+          "hostChanged": 0
+        },
+        "used": [
+          "p0:hunt",
+          "p0:recruit",
+          "p0:mature",
+          "p1:hunt",
+          "p1:mature",
+          "p2:loss"
+        ],
+        "pending": [],
+        "journal": [
+          {
+            "command": {
+              "kind": "immediate",
+              "events": [
+                {
+                  "rule": "hunt",
+                  "count": 2,
+                  "id": "p0:hunt",
+                  "authority": "SYNTHETIC:hunt"
+                },
+                {
+                  "rule": "recruit",
+                  "count": 1,
+                  "id": "p0:recruit",
+                  "authority": "SYNTHETIC:recruit"
+                },
+                {
+                  "rule": "mature",
+                  "count": 2,
+                  "id": "p0:mature",
+                  "authority": "SYNTHETIC:mature"
+                }
+              ],
+              "expected_revision": 0
+            },
+            "results": [
+              {
+                "tick": 0,
+                "ids": [
+                  "p0:hunt",
+                  "p0:recruit",
+                  "p0:mature"
+                ],
+                "accounting": {
+                  "prey": {
+                    "opening": 8,
+                    "birth": 2,
+                    "manufacture": 0,
+                    "immigration": 0,
+                    "death": 2,
+                    "emigration": 0,
+                    "transferred": 2,
+                    "closing": 8,
+                    "net": 0
+                  },
+                  "predator": {
+                    "opening": 2,
+                    "birth": 0,
+                    "manufacture": 0,
+                    "immigration": 0,
+                    "death": 0,
+                    "emigration": 0,
+                    "transferred": 0,
+                    "closing": 2,
+                    "net": 0
+                  },
+                  "host": {
+                    "opening": 1,
+                    "birth": 0,
+                    "manufacture": 0,
+                    "immigration": 0,
+                    "death": 0,
+                    "emigration": 0,
+                    "transferred": 0,
+                    "closing": 1,
+                    "net": 0
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 1,
+              "expected_revision": 1
+            },
+            "results": []
+          },
+          {
+            "command": {
+              "kind": "immediate",
+              "events": [
+                {
+                  "rule": "hunt",
+                  "count": 1,
+                  "id": "p1:hunt",
+                  "authority": "SYNTHETIC:hunt"
+                },
+                {
+                  "rule": "mature",
+                  "count": 2,
+                  "id": "p1:mature",
+                  "authority": "SYNTHETIC:mature"
+                }
+              ],
+              "expected_revision": 2
+            },
+            "results": [
+              {
+                "tick": 1,
+                "ids": [
+                  "p1:hunt",
+                  "p1:mature"
+                ],
+                "accounting": {
+                  "prey": {
+                    "opening": 8,
+                    "birth": 0,
+                    "manufacture": 0,
+                    "immigration": 0,
+                    "death": 1,
+                    "emigration": 0,
+                    "transferred": 2,
+                    "closing": 7,
+                    "net": -1
+                  },
+                  "predator": {
+                    "opening": 2,
+                    "birth": 0,
+                    "manufacture": 0,
+                    "immigration": 0,
+                    "death": 0,
+                    "emigration": 0,
+                    "transferred": 0,
+                    "closing": 2,
+                    "net": 0
+                  },
+                  "host": {
+                    "opening": 1,
+                    "birth": 0,
+                    "manufacture": 0,
+                    "immigration": 0,
+                    "death": 0,
+                    "emigration": 0,
+                    "transferred": 0,
+                    "closing": 1,
+                    "net": 0
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 2,
+              "expected_revision": 3
+            },
+            "results": []
+          },
+          {
+            "command": {
+              "kind": "immediate",
+              "events": [
+                {
+                  "rule": "loss",
+                  "count": 2,
+                  "id": "p2:loss",
+                  "authority": "SYNTHETIC:loss"
+                }
+              ],
+              "cancel_ids": [],
+              "expected_revision": 4
+            },
+            "results": [
+              {
+                "tick": 2,
+                "ids": [
+                  "p2:loss"
+                ],
+                "accounting": {
+                  "prey": {
+                    "opening": 7,
+                    "birth": 0,
+                    "manufacture": 0,
+                    "immigration": 0,
+                    "death": 0,
+                    "emigration": 0,
+                    "transferred": 0,
+                    "closing": 7,
+                    "net": 0
+                  },
+                  "predator": {
+                    "opening": 2,
+                    "birth": 0,
+                    "manufacture": 0,
+                    "immigration": 0,
+                    "death": 2,
+                    "emigration": 0,
+                    "transferred": 0,
+                    "closing": 0,
+                    "net": -2
+                  },
+                  "host": {
+                    "opening": 1,
+                    "birth": 0,
+                    "manufacture": 0,
+                    "immigration": 0,
+                    "death": 0,
+                    "emigration": 0,
+                    "transferred": 0,
+                    "closing": 1,
+                    "net": 0
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 3,
+              "expected_revision": 5
+            },
+            "results": []
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 4,
+              "expected_revision": 6
+            },
+            "results": []
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 5,
+              "expected_revision": 7
+            },
+            "results": []
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 6,
+              "expected_revision": 8
+            },
+            "results": []
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 7,
+              "expected_revision": 9
+            },
+            "results": []
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 8,
+              "expected_revision": 10
+            },
+            "results": []
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 9,
+              "expected_revision": 11
+            },
+            "results": []
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 10,
+              "expected_revision": 12
+            },
+            "results": []
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 11,
+              "expected_revision": 13
+            },
+            "results": []
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 12,
+              "expected_revision": 14
+            },
+            "results": []
+          }
+        ]
+      },
+      "resources": {
+        "plants": 28,
+        "meat": 1,
+        "ritual": 1
+      },
+      "journal": [
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 0,
+            "boundary": [],
+            "events": [
+              {
+                "rule": "hunt",
+                "count": 2,
+                "id": "p0:hunt",
+                "authority": "SYNTHETIC:hunt"
+              },
+              {
+                "rule": "recruit",
+                "count": 1,
+                "id": "p0:recruit",
+                "authority": "SYNTHETIC:recruit"
+              },
+              {
+                "rule": "mature",
+                "count": 2,
+                "id": "p0:mature",
+                "authority": "SYNTHETIC:mature"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "held_before": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "held_after": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "preyFemale": 3,
+              "preyMale": 3,
+              "preyYoung": 2,
+              "predator": 2,
+              "hostFree": 1,
+              "hostChanged": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "opening": 20,
+                "renewal": 8,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 8,
+                "immediate_cost": 2,
+                "due_cost": 0,
+                "closing": 18
+              },
+              {
+                "resource": "meat",
+                "unit": "kg_edible",
+                "opening": 0,
+                "renewal": 0,
+                "harvest": 6,
+                "spill": 0,
+                "maintenance": 4,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 2
+              },
+              {
+                "resource": "ritual",
+                "unit": "tokens",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              }
+            ]
+          },
+          "population_revision": 2
+        },
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 1,
+            "boundary": [],
+            "events": [
+              {
+                "rule": "hunt",
+                "count": 1,
+                "id": "p1:hunt",
+                "authority": "SYNTHETIC:hunt"
+              },
+              {
+                "rule": "mature",
+                "count": 2,
+                "id": "p1:mature",
+                "authority": "SYNTHETIC:mature"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "held_before": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "held_after": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "preyFemale": 5,
+              "preyMale": 1,
+              "preyYoung": 2,
+              "predator": 2,
+              "hostFree": 1,
+              "hostChanged": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "opening": 18,
+                "renewal": 8,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 8,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 18
+              },
+              {
+                "resource": "meat",
+                "unit": "kg_edible",
+                "opening": 2,
+                "renewal": 0,
+                "harvest": 3,
+                "spill": 0,
+                "maintenance": 4,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              },
+              {
+                "resource": "ritual",
+                "unit": "tokens",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              }
+            ]
+          },
+          "population_revision": 4
+        },
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 2,
+            "boundary": [
+              {
+                "rule": "loss",
+                "count": 2,
+                "id": "p2:loss",
+                "authority": "SYNTHETIC:loss"
+              }
+            ],
+            "events": [],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "held_before": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "held_after": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "preyFemale": 7,
+              "preyMale": 0,
+              "preyYoung": 0,
+              "predator": 0,
+              "hostFree": 1,
+              "hostChanged": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "opening": 18,
+                "renewal": 8,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 7,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 19
+              },
+              {
+                "resource": "meat",
+                "unit": "kg_edible",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              },
+              {
+                "resource": "ritual",
+                "unit": "tokens",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              }
+            ]
+          },
+          "population_revision": 6
+        },
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 3,
+            "boundary": [],
+            "events": [],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "held_before": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "held_after": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "preyFemale": 7,
+              "preyMale": 0,
+              "preyYoung": 0,
+              "predator": 0,
+              "hostFree": 1,
+              "hostChanged": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "opening": 19,
+                "renewal": 8,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 7,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 20
+              },
+              {
+                "resource": "meat",
+                "unit": "kg_edible",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              },
+              {
+                "resource": "ritual",
+                "unit": "tokens",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              }
+            ]
+          },
+          "population_revision": 7
+        },
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 4,
+            "boundary": [],
+            "events": [],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "held_before": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "held_after": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "preyFemale": 7,
+              "preyMale": 0,
+              "preyYoung": 0,
+              "predator": 0,
+              "hostFree": 1,
+              "hostChanged": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "opening": 20,
+                "renewal": 8,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 7,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 21
+              },
+              {
+                "resource": "meat",
+                "unit": "kg_edible",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              },
+              {
+                "resource": "ritual",
+                "unit": "tokens",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              }
+            ]
+          },
+          "population_revision": 8
+        },
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 5,
+            "boundary": [],
+            "events": [],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "held_before": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "held_after": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "preyFemale": 7,
+              "preyMale": 0,
+              "preyYoung": 0,
+              "predator": 0,
+              "hostFree": 1,
+              "hostChanged": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "opening": 21,
+                "renewal": 8,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 7,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 22
+              },
+              {
+                "resource": "meat",
+                "unit": "kg_edible",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              },
+              {
+                "resource": "ritual",
+                "unit": "tokens",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              }
+            ]
+          },
+          "population_revision": 9
+        },
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 6,
+            "boundary": [],
+            "events": [],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "held_before": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "held_after": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "preyFemale": 7,
+              "preyMale": 0,
+              "preyYoung": 0,
+              "predator": 0,
+              "hostFree": 1,
+              "hostChanged": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "opening": 22,
+                "renewal": 8,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 7,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 23
+              },
+              {
+                "resource": "meat",
+                "unit": "kg_edible",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              },
+              {
+                "resource": "ritual",
+                "unit": "tokens",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              }
+            ]
+          },
+          "population_revision": 10
+        },
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 7,
+            "boundary": [],
+            "events": [],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "held_before": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "held_after": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "preyFemale": 7,
+              "preyMale": 0,
+              "preyYoung": 0,
+              "predator": 0,
+              "hostFree": 1,
+              "hostChanged": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "opening": 23,
+                "renewal": 8,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 7,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 24
+              },
+              {
+                "resource": "meat",
+                "unit": "kg_edible",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              },
+              {
+                "resource": "ritual",
+                "unit": "tokens",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              }
+            ]
+          },
+          "population_revision": 11
+        },
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 8,
+            "boundary": [],
+            "events": [],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "held_before": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "held_after": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "preyFemale": 7,
+              "preyMale": 0,
+              "preyYoung": 0,
+              "predator": 0,
+              "hostFree": 1,
+              "hostChanged": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "opening": 24,
+                "renewal": 8,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 7,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 25
+              },
+              {
+                "resource": "meat",
+                "unit": "kg_edible",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              },
+              {
+                "resource": "ritual",
+                "unit": "tokens",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              }
+            ]
+          },
+          "population_revision": 12
+        },
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 9,
+            "boundary": [],
+            "events": [],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "held_before": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "held_after": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "preyFemale": 7,
+              "preyMale": 0,
+              "preyYoung": 0,
+              "predator": 0,
+              "hostFree": 1,
+              "hostChanged": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "opening": 25,
+                "renewal": 8,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 7,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 26
+              },
+              {
+                "resource": "meat",
+                "unit": "kg_edible",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              },
+              {
+                "resource": "ritual",
+                "unit": "tokens",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              }
+            ]
+          },
+          "population_revision": 13
+        },
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 10,
+            "boundary": [],
+            "events": [],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "held_before": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "held_after": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "preyFemale": 7,
+              "preyMale": 0,
+              "preyYoung": 0,
+              "predator": 0,
+              "hostFree": 1,
+              "hostChanged": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "opening": 26,
+                "renewal": 8,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 7,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 27
+              },
+              {
+                "resource": "meat",
+                "unit": "kg_edible",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              },
+              {
+                "resource": "ritual",
+                "unit": "tokens",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              }
+            ]
+          },
+          "population_revision": 14
+        },
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 11,
+            "boundary": [],
+            "events": [],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "held_before": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "held_after": {
+            "plants": 0,
+            "meat": 0,
+            "ritual": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "preyFemale": 7,
+              "preyMale": 0,
+              "preyYoung": 0,
+              "predator": 0,
+              "hostFree": 1,
+              "hostChanged": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "opening": 27,
+                "renewal": 8,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 7,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 28
+              },
+              {
+                "resource": "meat",
+                "unit": "kg_edible",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              },
+              {
+                "resource": "ritual",
+                "unit": "tokens",
+                "opening": 1,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 1
+              }
+            ]
+          },
+          "population_revision": 15
+        }
+      ]
+    },
+    "capacity_proof": false
+  }
+}

@@ -1,6 +1,6 @@
 # Next run
 
-## V86 — integrate policy and delayed reservations
-- V85 independent synthetic policy proves deterministic cycles and explicit boundary mortality, but differs from V84 maintenance timing. Reconcile boundary phase with V64/V84, implement policy-generated commands and joint population/resource transaction replay; avoid silent cull or opening-stock bypass. Integrate delayed resource escrow with actual V64 pending claims and atomic settlement/cancellation, no fake receipts or uncharged birth.
-- Resume primary resource evidence extraction (unchanged 72 edges), body mass/food amounts and production dependencies. Use exact PDF only if available; record actual checks. No source rates or campaign data.
-- Run persisted validators where possible, report actual execution, update state and verify commit. No PDF in Git.
+## V87 — generalized policy and calibrated lifecycle drafts
+- V86 integrated actual pending resource claims and population due events; extend synthetic policy beyond fixed V84 identifiers, include explicit prey boundary mortality, sex-balanced maturation and predator recruitment, renewable limits and demographic viability checks. Test policy search truncation vs infeasibility and joint cycle signatures including pending due relative times. No automatic source execution.
+- Continue quantitative resource evidence and reconcile units, especially prey equivalents, processing versus consumption, production costs and resource alternatives. Consider a narrowly scoped, explicitly assumed calibration pilot separate from published evidence. No campaign-specific data.
+- Run persisted standalone validators where possible, report actual execution, update state and verify commit. No PDF in Git.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V85",
+  "baseline": "V86",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -40,7 +40,7 @@
     "Audit source-issue policy constraints and quantitative gaps against original source",
     "V67 active view rebuilt, V66 candidates adjudicated; extend semantic review for embedded quantities and scope.",
     "V69 blocked rule slots and conditional hierarchy defined; extend authority to explicit user-approved scenarios only, no execution before scope and missing parameter resolution.",
-    "V85 independent synthetic policy and escrow contract; integrate policy with V84/V64 transaction semantics and delayed reservation lifecycle; resume primary resource evidence extraction."
+    "V86 integrated delayed ledger and fixture policy; broaden policy rules and lifecycle timing, address predator/prey demographic viability and source calibration."
   ],
   "latest_source_verification": {
     "source_id": "MM2E_1994",
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V84 recomputed SHA-256 matched, 391 pages; extracted prose pp6,7,209,268,284,349. No new image verification.",
+    "scope": "V86 independently recomputed matching SHA-256, 391 pages; extracted prose pp9,164,253,286,366; no fresh page images.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -750,6 +750,18 @@
       "delayed_resource_escrow": "independent contract only; not integrated with V64",
       "authorized_resource_rates": 0,
       "scope": "Synthetic bounded deterministic policy and resource reservation prototype; no real creature rules."
+    },
+    "v86": {
+      "resource_edges": 79,
+      "resource_profiles": 56,
+      "quantified_edges": 19,
+      "new_source_edges": 7,
+      "assertions_passed": 24,
+      "policy_committed_periods": 12,
+      "policy_terminal_status": "selected",
+      "delayed_resource_escrow": "integrated actual V64 pending claims and settlement",
+      "authorized_resource_rates": 0,
+      "scope": "Synthetic joint ledger, explicit boundary deaths, scheduled costs, bounded fixture policy"
     }
   }
 }
