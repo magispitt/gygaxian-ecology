@@ -1,0 +1,52 @@
+{
+  "site": {
+    "site_id": "synthetic-site",
+    "scale": "site",
+    "setting": "synthetic",
+    "snapshot_id": "t0",
+    "authority": "synthetic",
+    "area_sqmi": null,
+    "depth": null,
+    "facts": [
+      {
+        "axis": "terrain",
+        "term": "land",
+        "value": true,
+        "provenance": "synthetic fixture"
+      },
+      {
+        "axis": "terrain",
+        "term": "forest",
+        "value": true,
+        "provenance": "synthetic fixture"
+      },
+      {
+        "axis": "climate",
+        "term": "arctic",
+        "value": null,
+        "provenance": "synthetic unknown"
+      }
+    ]
+  },
+  "expected": {
+    "profile_id": "S0458",
+    "site_id": "synthetic-site",
+    "scale": "site",
+    "snapshot_id": "t0",
+    "setting": "synthetic",
+    "table_match": "match",
+    "table_status": "interpreted_table_clause",
+    "preference_match": "unknown",
+    "qualifications": [
+      {
+        "kind": "preference",
+        "note": "Can survive in all climates; prefers dense forest and subterranean sites. Lairs often near settlements or travelled roads but not too close; no numeric distance supplied.",
+        "printed_page": 349
+      }
+    ],
+    "residency": "not_evaluated",
+    "encounter": "not_evaluated",
+    "temporary_activity": "not_evaluated",
+    "placement": "not_authorized"
+  }
+}

@@ -1,12 +1,9 @@
 # Next run
 
-## V73 — environmental fact schema and source audit reconciliation
-- V72 covers all 282 raw habitat values and all 693 profiles; provisional expressions cover 453. Read habitat_clauses_v72.json and V72 report. Define explicit environmental facts (scale, climate classification, depth and plane, unknown vs false), separate residency, encounter, preference, temporary activity and source-specific scope. Review partial/ambiguous mappings and validate actual profile qualifiers. No suitability weights or automatic exclusion yet.
-- Reconcile source issue ledger coverage across V59–V72, including partial checks and existing historical resolutions; continue V47-004/008 and remaining V48, earlier gaps. Inspect original pages for statistical/numeric corrections. Do not count prior historical resolution as fresh review.
-- Run standalone validators where available; record actual execution, update state and verify commit. Continue broader prose-only completeness. No PDF in Git.
+## V74 — outstanding source queue and spatial evidence inventory
+- Use V73 coverage ledger to review awaiting_individual_review and partial records; prioritize whales/leviathan, wolves, titan, purple-worm variants and zombie lord. Inspect original pages for numeric/statistical corrections. Historical resolutions and metadata are not fresh checks.
+- Read environment_fact_fixture_v73.json and V73 report. Define explicit aggregation and scale semantics; refine profile-scoped residency/occurrence and ambiguous habitat clauses. Begin spatial evidence inventory from active V67 evidence (territory, lair, range, geometry, census). No inferred exclusive territories or population densities.
+- Run standalone validators where available, record actual execution, update state and verify commit. No PDF in Git.
 
 ## If source unavailable
-Use existing evidence and validation only; no new primary-source claims.
-
-## Later
-Calibrate encounter detection and spatial scales, habitat suitability, food webs, carrying capacity and dynamic population generation.
+Use existing evidence and validation only; no fresh source claims.
