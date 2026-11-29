@@ -1,0 +1,269 @@
+{
+  "scope": "Primary-source context checks",
+  "checks": [
+    {
+      "id": "S0019",
+      "printed_page": 15,
+      "pdf_page_1_indexed": 18,
+      "kind": "lair_context",
+      "note": "Extracted table corroborates 1–12 ordinary, 1–30 in lair; no dice or branch frequency specified.",
+      "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+      "authority": "evidence_only_not_executable"
+    },
+    {
+      "id": "S0118",
+      "printed_page": 91,
+      "pdf_page_1_indexed": 94,
+      "kind": "nest_context",
+      "note": "Table gives singleton and 50% chance 1–8 in nests; denominator/timing not clear enough to assign unconditional mixture. Prose solitary outside spring mating aggregations.",
+      "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+      "authority": "evidence_only_not_executable"
+    },
+    {
+      "id": "S0170",
+      "printed_page": 131,
+      "pdf_page_1_indexed": 134,
+      "kind": "malformed_retained",
+      "note": "Original table directly confirms concatenated 2–24(2d12)1–6. No correction or partial sampling.",
+      "verification": "direct original page image inspected; checksum matched",
+      "authority": "evidence_only_not_executable"
+    },
+    {
+      "id": "S0171",
+      "printed_page": 131,
+      "pdf_page_1_indexed": 134,
+      "kind": "association",
+      "note": "1–4 with ghoul packs; not additional independent encounter event by default. Prose usually found with ghouls.",
+      "verification": "direct original page image inspected; checksum matched",
+      "authority": "evidence_only_not_executable"
+    },
+    {
+      "id": "S0190",
+      "printed_page": 152,
+      "pdf_page_1_indexed": 155,
+      "kind": "crew_context",
+      "note": "20–40/as ship crew; roster scope, no ordinary independent resident group count.",
+      "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+      "authority": "evidence_only_not_executable"
+    },
+    {
+      "id": "S0191",
+      "printed_page": 153,
+      "pdf_page_1_indexed": 156,
+      "kind": "away_from_lair",
+      "note": "2–8 explicitly away from lair, distinct from stronghold population.",
+      "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+      "authority": "evidence_only_not_executable"
+    },
+    {
+      "id": "S0192",
+      "printed_page": 155,
+      "pdf_page_1_indexed": 158,
+      "kind": "away_from_lair",
+      "note": "2–8 away from lair, prose gives separate outside-lair roster. Not fortress census.",
+      "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+      "authority": "evidence_only_not_executable"
+    },
+    {
+      "id": "S0253",
+      "printed_page": 194,
+      "pdf_page_1_indexed": 197,
+      "kind": "contradiction_retained",
+      "note": "Riding horse 5–50(5d6) confirmed; wild horse separately 5–30(5d6). Do not assume which riding horse component is intended.",
+      "verification": "direct original page image inspected; checksum matched",
+      "authority": "evidence_only_not_executable"
+    },
+    {
+      "id": "S0330",
+      "printed_page": 264,
+      "pdf_page_1_indexed": 267,
+      "kind": "lair_context",
+      "note": "1–12 ordinary and 20–200 in lair; p265 work details outside colony, king/circle inconsistency retained separately.",
+      "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+      "authority": "evidence_only_not_executable"
+    },
+    {
+      "id": "S0358",
+      "printed_page": 284,
+      "pdf_page_1_indexed": 287,
+      "kind": "pair_and_young",
+      "note": "Prose confirms pairs, 25% lair chance of 1–6 eggs or young in addition to adults; conditional 20% eggs/80% young. Do not resolve table parenthesis to unconditional branch.",
+      "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+      "authority": "evidence_only_not_executable"
+    },
+    {
+      "id": "S0371",
+      "printed_page": 292,
+      "pdf_page_1_indexed": 295,
+      "kind": "host_capacity",
+      "note": "Converted living host serves creeper then dies and seedling grows. Table count per flowers is capacity, not general group-size distribution.",
+      "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+      "authority": "evidence_only_not_executable"
+    }
+  ],
+  "result": {
+    "rows": [
+      {
+        "id": "S0019",
+        "printed_page": 15,
+        "pdf_page_1_indexed": 18,
+        "kind": "lair_context",
+        "note": "Extracted table corroborates 1–12 ordinary, 1–30 in lair; no dice or branch frequency specified.",
+        "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+        "authority": "evidence_only_not_executable",
+        "raw": "1-12 (1-30 in lair)",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0118",
+        "printed_page": 91,
+        "pdf_page_1_indexed": 94,
+        "kind": "nest_context",
+        "note": "Table gives singleton and 50% chance 1–8 in nests; denominator/timing not clear enough to assign unconditional mixture. Prose solitary outside spring mating aggregations.",
+        "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+        "authority": "evidence_only_not_executable",
+        "raw": "1 (50% chance of 1-8 in nests)",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0170",
+        "printed_page": 131,
+        "pdf_page_1_indexed": 134,
+        "kind": "malformed_retained",
+        "note": "Original table directly confirms concatenated 2–24(2d12)1–6. No correction or partial sampling.",
+        "verification": "direct original page image inspected; checksum matched",
+        "authority": "evidence_only_not_executable",
+        "raw": "2-24(2d12)1-6",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0171",
+        "printed_page": 131,
+        "pdf_page_1_indexed": 134,
+        "kind": "association",
+        "note": "1–4 with ghoul packs; not additional independent encounter event by default. Prose usually found with ghouls.",
+        "verification": "direct original page image inspected; checksum matched",
+        "authority": "evidence_only_not_executable",
+        "raw": "1-4 (with Ghoul packs)",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0190",
+        "printed_page": 152,
+        "pdf_page_1_indexed": 155,
+        "kind": "crew_context",
+        "note": "20–40/as ship crew; roster scope, no ordinary independent resident group count.",
+        "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+        "authority": "evidence_only_not_executable",
+        "raw": "20-40/As ship crew",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0191",
+        "printed_page": 153,
+        "pdf_page_1_indexed": 156,
+        "kind": "away_from_lair",
+        "note": "2–8 explicitly away from lair, distinct from stronghold population.",
+        "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+        "authority": "evidence_only_not_executable",
+        "raw": "2-8 (away from lair)",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0192",
+        "printed_page": 155,
+        "pdf_page_1_indexed": 158,
+        "kind": "away_from_lair",
+        "note": "2–8 away from lair, prose gives separate outside-lair roster. Not fortress census.",
+        "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+        "authority": "evidence_only_not_executable",
+        "raw": "2-8 (away from lair)",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0253",
+        "printed_page": 194,
+        "pdf_page_1_indexed": 197,
+        "kind": "contradiction_retained",
+        "note": "Riding horse 5–50(5d6) confirmed; wild horse separately 5–30(5d6). Do not assume which riding horse component is intended.",
+        "verification": "direct original page image inspected; checksum matched",
+        "authority": "evidence_only_not_executable",
+        "raw": "5-50 (5d6)",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0330",
+        "printed_page": 264,
+        "pdf_page_1_indexed": 267,
+        "kind": "lair_context",
+        "note": "1–12 ordinary and 20–200 in lair; p265 work details outside colony, king/circle inconsistency retained separately.",
+        "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+        "authority": "evidence_only_not_executable",
+        "raw": "1-12; 20-200 in lair",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0358",
+        "printed_page": 284,
+        "pdf_page_1_indexed": 287,
+        "kind": "pair_and_young",
+        "note": "Prose confirms pairs, 25% lair chance of 1–6 eggs or young in addition to adults; conditional 20% eggs/80% young. Do not resolve table parenthesis to unconditional branch.",
+        "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+        "authority": "evidence_only_not_executable",
+        "raw": "1 (2-8)",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0371",
+        "printed_page": 292,
+        "pdf_page_1_indexed": 295,
+        "kind": "host_capacity",
+        "note": "Converted living host serves creeper then dies and seedling grows. Table count per flowers is capacity, not general group-size distribution.",
+        "verification": "fresh extracted primary prose/table corroboration; checksum matched; not image verification",
+        "authority": "evidence_only_not_executable",
+        "raw": "1 per 2 flowers (10 or better)",
+        "execution": "blocked"
+      }
+    ],
+    "previous_relevant_profiles": 32,
+    "new_relevant_profiles": 11,
+    "total_relevant_profiles": 43,
+    "remaining": [
+      "S0004",
+      "S0053",
+      "S0054",
+      "S0087",
+      "S0090",
+      "S0114",
+      "S0120",
+      "S0124",
+      "S0144",
+      "S0176",
+      "S0177",
+      "S0179",
+      "S0183",
+      "S0185",
+      "V7A005",
+      "V7A006",
+      "S0237",
+      "S0267",
+      "S0268",
+      "S0296",
+      "S0304",
+      "S0324",
+      "S0334",
+      "S0344",
+      "S0356",
+      "S0381",
+      "S0382",
+      "S0383",
+      "S0384",
+      "V7A011",
+      "V7A007",
+      "S0439",
+      "S0477",
+      "V49A007",
+      "C0010"
+    ]
+  }
+}

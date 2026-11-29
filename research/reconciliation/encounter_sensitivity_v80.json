@@ -1,0 +1,26 @@
+{
+  "input": {
+    "scope": "synthetic",
+    "count": 3,
+    "exposure_bounds": [
+      6,
+      19.2
+    ],
+    "confidence": 0.95
+  },
+  "expected": {
+    "scope": "synthetic_only",
+    "count": 3,
+    "exposure_bounds": [
+      6,
+      19.2
+    ],
+    "confidence": 0.95,
+    "conditional_interval_envelope": [
+      0.03222250640081253,
+      1.4612121782903873
+    ],
+    "interpretation": "Union envelope of conditional count intervals over assumed positive exposure values; not a joint confidence interval for uncertain exposure.",
+    "placement": "not_authorized"
+  }
+}
