@@ -1,9 +1,6 @@
 # Next run
 
-## V74 — outstanding source queue and spatial evidence inventory
-- Use V73 coverage ledger to review awaiting_individual_review and partial records; prioritize whales/leviathan, wolves, titan, purple-worm variants and zombie lord. Inspect original pages for numeric/statistical corrections. Historical resolutions and metadata are not fresh checks.
-- Read environment_fact_fixture_v73.json and V73 report. Define explicit aggregation and scale semantics; refine profile-scoped residency/occurrence and ambiguous habitat clauses. Begin spatial evidence inventory from active V67 evidence (territory, lair, range, geometry, census). No inferred exclusive territories or population densities.
-- Run standalone validators where available, record actual execution, update state and verify commit. No PDF in Git.
-
-## If source unavailable
-Use existing evidence and validation only; no fresh source claims.
+## V75 — spatial evidence normalization and scope
+- Use spatial_evidence_inventory_v74.json: review candidate groups, extend typed subset, distinguish territory, movement, influence, resource feature, social unit and temporary aggregation. Parse explicit areas and dice with qualifiers, do not infer circular geometry or exclusive occupancy. Preserve legacy links and raw values. Identify census/area pairs with genuinely matching denominators; no default density assumptions.
+- Review five partial/partial-resolution records in source_issue_coverage_v74.json (including wolves), remaining historical resolution and broader prose-only completeness. All seven V73 pending records revisited, not all issues resolved.
+- Develop explicit spatial scale and aggregation semantics with synthetic tests; no campaign-specific data. Run standalone validators where available, record actual execution, update state and verify commit. No PDF committed.

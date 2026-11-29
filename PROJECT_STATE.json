@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V73",
+  "baseline": "V74",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -40,7 +40,7 @@
     "Audit source-issue policy constraints and quantitative gaps against original source",
     "V67 active view rebuilt, V66 candidates adjudicated; extend semantic review for embedded quantities and scope.",
     "V69 blocked rule slots and conditional hierarchy defined; extend authority to explicit user-approved scenarios only, no execution before scope and missing parameter resolution.",
-    "V73 scoped environmental fact schema and match-only evaluation; address partial/ambiguous clauses, scale semantics and actual source-specific occurrence/residency before calibration."
+    "V74 spatial evidence inventory and typed subset; review candidate false positives/omissions, normalize explicit measures and geometry, define spatial scale and aggregation before density calibration."
   ],
   "latest_source_verification": {
     "source_id": "MM2E_1994",
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V73 independently recomputed registered SHA-256, 391 pages; extracted primary prose pp221,223,225,337–338,355–356,369; no fresh visual inspection. Other pages extracted but not adjudicated.",
+    "scope": "V74 recomputed matching SHA-256, 391 pages; extracted pp264–265,343–344,358–359,362–364,373–374; inspected original images pp265,358,359,364,374.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -516,6 +516,35 @@
       "assertions_passed": 21,
       "environment_schema": "explicit scale, snapshot, setting, provenance and tri-valued facts",
       "executable_habitat_rules": 0
+    },
+    "v74": {
+      "historical_issue_total": 144,
+      "revisited_distinct": 118,
+      "coverage_counts": {
+        "revisited_not_necessarily_resolved": 113,
+        "revisited_partial_or_partial_resolution": 5,
+        "historical_metadata": 9,
+        "historical_resolution_crossreferenced": 7,
+        "historical_resolution_not_freshly_rechecked": 1,
+        "historical_profile_restored": 9
+      },
+      "new_checks": 7,
+      "new_image_based_checks": 3,
+      "new_mixed_checks": 2,
+      "new_text_checks": 2,
+      "original_images_inspected": [
+        265,
+        358,
+        359,
+        364,
+        374
+      ],
+      "spatial_candidate_rows": 239,
+      "spatial_candidate_groups": 239,
+      "typed_spatial_rows": 48,
+      "legacy_territory_links": 15,
+      "assertions_passed": 15,
+      "executable_density_rules": 0
     }
   }
 }
