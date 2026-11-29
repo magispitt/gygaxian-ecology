@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "baseline": "V38",
+  "phase": "systematic ecological prose review",
+  "primary_source": "MM2E_1994",
+  "catalogue": {
+    "full_profiles": 558,
+    "compact_profiles": 126,
+    "total_profiles": 684,
+    "population_classifications": 684,
+    "reviewed_profiles": 348,
+    "remaining_reviews": 336,
+    "demographic_evidence_rows": 436,
+    "legacy_population_rows": 12,
+    "legacy_territory_rows": 15,
+    "construct_production_rows": 13,
+    "dragon_age_stages": 12
+  },
+  "reviewed_printed_page_range": [
+    5,
+    203
+  ],
+  "next_printed_page": 204,
+  "source_pdf_page_offset": 3,
+  "inherited_queue": {
+    "original": 2637,
+    "remaining": 0,
+    "closed_at": "V28",
+    "scope": "Inherited queue only; not a claim of completeness or correctness of all source data"
+  },
+  "migration": {
+    "core_csvs": "Git blob hashes matched local originals normalized to UTF-8 LF without BOM",
+    "historical_workbooks": "retained outside Git in V38 audit package",
+    "historical_verification_logs": "partial migration; additional logs still need importing",
+    "source_files": "local or user-provided; PDFs and page scans not stored in Git",
+    "description": "Source-grounded fantasy ecology, demographic reconstruction, and persistent hexcrawl world generation."
+  },
+  "open_priorities": [
+    "Continue sequential prose review",
+    "Reconcile all prose-only and missing profile flags",
+    "Deduplicate demographic evidence and integrate legacy data",
+    "Review source conflicts and population identity",
+    "Normalize habitat without erasing printed wording",
+    "Develop and test models only with explicit assumptions"
+  ]
+}

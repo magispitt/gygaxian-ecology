@@ -1,0 +1,21 @@
+# Operating instructions
+
+This repository is the working source of truth for Gygaxian Ecology. Read PROJECT_STATE.json, NEXT_RUN.md, docs/METHODOLOGY.md and the relevant files before acting. Inspect recent commits before editing. The project owner is the final authority.
+
+## Research rules
+- Primary source: AD&D 2e Monstrous Manual, TSR 2140, third printing, 1994. Verify edition and checksum where possible. Printed page p = PDF page p+3 (1-indexed). Other editions are separate comparative evidence.
+- Use original page images for statistical transcription; extracted text is corroboration, not image verification. For ecological prose, label extracted-text review separately from direct visual confirmation. Never claim a source check you did not perform.
+- Preserve printed values, contradictions, ambiguous dice expressions and uncertain in-world statements. Record interpretation separately. Do not invent missing values or remove uncertainty.
+- Statistical records are not species. Separate life stages, sexes, castes, breeds, transformations, summoned manifestations, manufactured beings, occupational profiles, aggregates, unique entities and genuine breeding populations. Social association is not evidence of reproductive identity.
+- Rarity measures encounter likelihood, not global population share. Number appearing is encounter size, not census, density or lair population. Distinguish natal output, hatching, recruitment and mortality; note denominators, conditions, units, geography and time.
+- Do not copy original copyrighted rulebooks, scans, substantial verbatim prose or illustrations into Git. Keep source references and concise factual paraphrases. Store files externally; source access must be authorized. If source unavailable, do not fake progress: work on reproducible validation, deduplication, completeness reconciliation of existing evidence or explicitly scoped modelling assumptions.
+- Keep stable record IDs; never silently drop or merge profiles. Record before/after values and evidence for corrections. Preserve older audit logs rather than overwriting them.
+- Keep campaign-specific material and unrelated game systems outside this repository.
+
+## Execution loop
+1. Read NEXT_RUN.md and state; select the first unfinished actionable task.
+2. Inspect only necessary source files; produce concrete source-grounded or tested work.
+3. Update canonical CSVs and evidence provenance, run scripts/validate_catalogue.py and relevant tests. Do not equate passing structural checks with source accuracy.
+4. Update PROJECT_STATE.json and NEXT_RUN.md to reflect actual completed work, unresolved issues and next checkpoint.
+5. Commit coherent changes; verify resulting SHA. Avoid needless history duplication or binary workbooks in Git. Report blockers and decisions transparently.
+6. Do not schedule or promise autonomous background work without explicit user authorization.

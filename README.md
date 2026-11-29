@@ -1,9 +1,22 @@
 # Gygaxian Ecology
 
-**Source-grounded fantasy ecology, demographic reconstruction, and persistent hexcrawl world generation.**
+Source-grounded fantasy ecology, demographic reconstruction, and persistent hexcrawl world generation.
 
-A private independent research project using AD&D 2e *Monstrous Manual* (TSR 2140, third printing, 1994) as the primary ecological authority. AD&D 1e and B/X material are separately attributed comparative sources, not silently merged.
+A private, independent research and software project. The primary source is AD&D 2e *Monstrous Manual*, TSR 2140, third printing (1994). AD&D 1e and B/X are comparative sources only. Do not mix this research with other campaigns.
 
-The goal is a reproducible catalogue of creature profiles, defensible population units and ecological constraints, followed by a tested regional population model and persistent sandbox generator. Encounter frequencies are not global abundance shares; profiles are not biological species.
+## Start here
 
-Start with `AGENTS.md`, `PROJECT_STATE.json` and `NEXT_RUN.md`. The V38 migration is in progress until the canonical data and validation checks are committed. Original rulebook PDFs and scans remain outside Git.
+Read [AGENTS.md](AGENTS.md), [PROJECT_STATE.json](PROJECT_STATE.json), and [NEXT_RUN.md](NEXT_RUN.md). Follow [methodology](docs/METHODOLOGY.md) and the [source registry](research/source_registry.csv).
+
+V38 migration baseline: 684 statistical profiles (558 full, 126 compact), 348 systematic prose reviews, 436 demographic observations, printed pages 5–203 reviewed. The old inherited verification queue is closed, but completeness, biological taxonomy and deduplication remain unfinished.
+
+## Layout
+
+- `data/`: current catalogue, population classifications, demographic evidence, age stages, construct production.
+- `research/`: source-linked reviews, source issues, legacy crosswalk and verification evidence.
+- `scripts/`: reproducible validation and workbook export.
+- `docs/`: methodology and roadmap.
+
+Run `python scripts/validate_catalogue.py` from the repository root. For a working Excel export, install artifact_tool in a supported environment and run `python scripts/export_workbook.py`. Git-tracked CSVs are authoritative; Excel is a generated view.
+
+Original rulebook PDFs, source scans and historical audit ZIPs are retained separately, not committed. Never reconstruct missing evidence from conversational memory. No distinct-species count or population-density estimate is established.
