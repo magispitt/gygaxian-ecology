@@ -8,7 +8,7 @@ A private, independent research and software project. The primary source is AD&D
 
 Read [AGENTS.md](AGENTS.md), [PROJECT_STATE.json](PROJECT_STATE.json), and [NEXT_RUN.md](NEXT_RUN.md). Follow [methodology](docs/METHODOLOGY.md) and the [source registry](research/source_registry.csv).
 
-V46 active baseline: 684 existing statistical profiles (558 full, 126 compact), 617 systematic prose reviews, 787 demographic observations. Continuous review of existing catalogue extends through printed p. 332; original-image verification is recorded separately. Four missing full profiles (Remorhaz and three scorpions) remain confirmed and queued for completeness reconciliation. V38 remains the migration baseline. The old inherited verification queue is closed, but completeness, biological taxonomy and deduplication remain unfinished.
+V47 active baseline: 684 existing statistical profiles (558 full, 126 compact), 655 systematic prose reviews, 840 demographic observations. Continuous review of existing catalogue extends through printed p. 354; original-image verification is recorded separately. Four missing full profiles (Remorhaz and three scorpions) remain confirmed and queued for completeness reconciliation. V38 remains the migration baseline. The old inherited verification queue is closed, but completeness, biological taxonomy and deduplication remain unfinished.
 
 ## Layout
 

@@ -1,12 +1,12 @@
 # Next run
 
-## Primary task: V47
-V46 reviewed all 43 existing profiles on printed pp. 312–332 (Shadow through Stirge), adding 41 observations. Original PDF checksum matched; images pp. 316, 325 and 329 inspected. Existing catalogue review reaches p. 332; four confirmed missing full profiles from V45 remain queued. See research/source_issues/v46.csv.
+## Primary task: V48
+V47 reviewed all 38 existing profiles on printed pp. 333–354 (Su-Monster through Urchin), adding 53 observations. Original PDF checksum matched; images pp. 339, 348, 349 and 354 inspected. Existing catalogue review reaches p. 354; 29 existing profiles remain, plus the four confirmed omissions from V45. See research/source_issues/v47.csv.
 
-- Resume printed p. 333 (PDF p. 336), Su-Monster. Aim for a coherent block of roughly 20 pages; finish multi-page entries.
-- Distinguish text review from actual original-image checks. Preserve competing interpretations and source wording where ambiguous.
-- Preserve the sphinx shared female reproductive pool and paternal-form-dependent offspring; distinguish undead conversion, artifact binding, planar transit and group fission from biological recruitment.
-- Reconcile Remorhaz and three scorpion profiles in completeness pass, with new stable IDs and image-verified statistical transcription; do not duplicate their V45 evidence.
+- Resume printed p. 355 (PDF p. 358), Vampire. Aim for a coherent block of roughly 20 printed pages, finishing multi-page entries. Check the final page and remaining profile IDs before declaring sequential completion.
+- Distinguish text review from original-image checks. Preserve source ambiguities and qualified hypotheses.
+- Keep regenerative fragments, undead conversion, inherited forms, artifact-dependent transformations and tribe fission distinct from births. Preserve source-specific reproductive rates rather than generalizing across related forms.
+- After sequential review, reconcile confirmed Remorhaz and scorpion omissions with image-verified statistical transcription, stable new IDs and no duplicate demographic evidence. Audit prose-only variants and all other omissions; denominator remains provisional.
 - Update classifications, reviews, demographic evidence, source issues and state; run validation, commit and verify.
 
 ## If source PDF unavailable
