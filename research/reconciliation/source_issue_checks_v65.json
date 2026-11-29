@@ -1,0 +1,122 @@
+{
+  "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "checks": [
+    {
+      "issue_id": "ISS-V41-009",
+      "printed_pages": "230;233",
+      "pdf_pages_1_indexed": "233;236",
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary text; SHA-256 matched; no fresh visual check",
+      "disposition": "scope_conflict_retained",
+      "note": "General entry restricts infection to true lycanthropes (1% per damage point); Ravenloft werebat text specifies 2% per point of natural-attack damage without a true-only qualifier. Two werebat parents (even infected) yield true offspring; mixed human/werebat pairing has 50% true and 25% infected. Separate entry-specific setting rules and preserve unstated remainder; no automatic universal override."
+    },
+    {
+      "issue_id": "ISS-V41-010",
+      "printed_pages": "232",
+      "pdf_pages_1_indexed": "235",
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary text; SHA-256 matched; no fresh visual check",
+      "disposition": "scope_unresolved",
+      "note": "Lesser seawolf discussion includes single-cub births, 5% adulthood survival and 25% conversion of mixed human/seawolf offspring at adolescence. Greater heading follows separately with combat description; no explicit extension of demographic rates to greater form."
+    },
+    {
+      "issue_id": "ISS-V41-013",
+      "printed_pages": "230",
+      "pdf_pages_1_indexed": "233",
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary text; SHA-256 matched; no fresh visual check",
+      "disposition": "prior_variant_resolution_corroborated",
+      "note": "Three werewolf secondary-form subspecies described; V58 candidates VAR-0132–0134 already enumerate them. Do not assume separate breeding pools."
+    },
+    {
+      "issue_id": "ISS-V42-001",
+      "printed_pages": "241;244",
+      "pdf_pages_1_indexed": "244;247",
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary text; SHA-256 matched; no fresh visual check",
+      "disposition": "identity_distinction_retained",
+      "note": "Giant boar named alothere; wild pig explicitly escaped domestic pig. No inference equating the boar and pig entries or giving giant boar independent fertility."
+    },
+    {
+      "issue_id": "ISS-V42-002",
+      "printed_pages": "241;242",
+      "pdf_pages_1_indexed": "244;245",
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary text; SHA-256 matched; no fresh visual check",
+      "disposition": "ancestry_not_rate",
+      "note": "Debbi baboon–hyena, losel orc–baboon, tyrg tiger–dog ancestry asserted. No recurrence of crosses, sex ratios, fertility or lineage proportions established."
+    },
+    {
+      "issue_id": "ISS-V42-003",
+      "printed_pages": "242",
+      "pdf_pages_1_indexed": "245",
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary text; SHA-256 matched; no fresh visual check",
+      "disposition": "nonadditive_sex_role",
+      "note": "Wild stags explicitly male deer; use same underlying deer population, not additional stock."
+    },
+    {
+      "issue_id": "ISS-V42-004",
+      "printed_pages": "242",
+      "pdf_pages_1_indexed": "245",
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary text; SHA-256 matched; no fresh visual check",
+      "disposition": "template_not_population",
+      "note": "Minimal and giant mammals described as half- and double-sized breeds with generic combat adjustments; templates not additional populations or rates."
+    },
+    {
+      "issue_id": "ISS-V42-005",
+      "printed_pages": "243",
+      "pdf_pages_1_indexed": "246",
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary text; SHA-256 matched; no fresh visual check",
+      "disposition": "aggregate_not_population",
+      "note": "Herd animals share a descriptive template and graze/migrate as resources deplete. Four buffalo family versus commercial flock of 1,000 sheep are distinct species/management examples, not universal herd bounds."
+    },
+    {
+      "issue_id": "ISS-V42-006",
+      "printed_pages": "244",
+      "pdf_pages_1_indexed": "247",
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary text; SHA-256 matched; no fresh visual check",
+      "disposition": "aggregate_not_population",
+      "note": "Monkey covers multiple small species; house cat described as domestic breed; parent template not additive. No automatic species mapping."
+    },
+    {
+      "issue_id": "ISS-V42-007",
+      "printed_pages": "244",
+      "pdf_pages_1_indexed": "247",
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary text; SHA-256 matched; no fresh visual check",
+      "disposition": "related_form_identity_unresolved",
+      "note": "Giant otters described as similar except size; no statement of shared breeding with ordinary or sea otters."
+    },
+    {
+      "issue_id": "ISS-V42-008",
+      "printed_pages": "245",
+      "pdf_pages_1_indexed": "248",
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary text; SHA-256 matched; no fresh visual check",
+      "disposition": "qualified_origin_retained",
+      "note": "Ancient curse on evil humans proposed as origin, not confirmed current transformation or reproduction pathway."
+    },
+    {
+      "issue_id": "ISS-V42-009",
+      "printed_pages": "247;248",
+      "pdf_pages_1_indexed": "250;251",
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary text; SHA-256 matched; no fresh visual check",
+      "disposition": "conditional_reproduction_retained",
+      "note": "Medusa/human mating yields 2–6 eggs and medusa daughters; medusa/maedar mating yields 25% male infants, of whom 1% are maedar (0.25% of all hatchlings conditional on this cross). Other infants die upon seeing mother; greater medusa 10% morph is not an inheritance rule. Glyptar is transferred maedar spirit, not offspring. No invented rates."
+    },
+    {
+      "issue_id": "ISS-V42-010",
+      "printed_pages": "250",
+      "pdf_pages_1_indexed": "253",
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary text; SHA-256 matched; no fresh visual check",
+      "disposition": "origin_and_reproduction_separate",
+      "note": "Wizard-created origin and subsequent reproduction by fission; full size in several years. Common and killer varieties described, no cross-form inheritance or fission interval supplied."
+    }
+  ]
+}

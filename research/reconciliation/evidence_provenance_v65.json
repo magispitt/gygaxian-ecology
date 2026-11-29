@@ -1,0 +1,18 @@
+{
+  "links": [
+    {
+      "observation_id": "V64-E001",
+      "source_file": "research/reconciliation/supplementary_evidence_v64.json",
+      "source_issue": "ISS-V41-008",
+      "related_observation": null,
+      "relationship": null
+    },
+    {
+      "observation_id": "V64-E002",
+      "source_file": "research/reconciliation/supplementary_evidence_v64.json",
+      "source_issue": "ISS-V41-011",
+      "related_observation": "OBS-00535",
+      "relationship": "conditional_context_not_duplicate"
+    }
+  ]
+}
