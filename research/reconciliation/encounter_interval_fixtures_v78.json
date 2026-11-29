@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "count": 0,
+      "exposure": 15,
+      "confidence": 0.95,
+      "expected": {
+        "scope": "synthetic_only",
+        "method": "equal-tailed exact Poisson count interval (Garwood)",
+        "confidence": 0.95,
+        "count": 0,
+        "effective_effort_sqmi": 15,
+        "group_density_mle": 0,
+        "group_density_interval": [
+          0,
+          0.245925296940929
+        ],
+        "assumes_known_exposure": true,
+        "includes_detection_uncertainty": false,
+        "placement": "not_authorized"
+      }
+    },
+    {
+      "count": 3,
+      "exposure": 15,
+      "confidence": 0.95,
+      "expected": {
+        "scope": "synthetic_only",
+        "method": "equal-tailed exact Poisson count interval (Garwood)",
+        "confidence": 0.95,
+        "count": 3,
+        "effective_effort_sqmi": 15,
+        "group_density_mle": 0.2,
+        "group_density_interval": [
+          0.04124480819304003,
+          0.5844848713161549
+        ],
+        "assumes_known_exposure": true,
+        "includes_detection_uncertainty": false,
+        "placement": "not_authorized"
+      }
+    }
+  ]
+}

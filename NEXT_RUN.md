@@ -1,6 +1,6 @@
 # Next run
 
-## V78 — encounter frequency and group-size evidence
-- V77 triaged all 239 original spatial candidate labels and added synthetic Poisson group-event model. Review printed frequency definitions in exact primary source; distinguish class-level encounter allocation, per-creature weights and conditional encounter tables. Do not assume direct rarity-density conversion.
-- Inventory catalogue frequency and number-appearing fields, parse defensible dice/point/range formats, preserve ambiguous/malformed and context-specific values; distinguish encounter size from resident group size. Validate against original images for any source corrections. No default biological rates.
-- Extend encounter calibration with synthetic uncertainty/identifiability tests and explicit survey effort assumptions. Review remaining compound spatial counts and omitted embedded measures as useful. Run standalone validators where possible; update state and verify commit. No PDF in Git.
+## V79 — qualified encounter evidence and table allocation
+- Review V78 encounter_field_inventory_v78.json. Adjudicate qualified frequency and size expressions using original page images where needed; preserve contradictions and missing compact fields. Do not infer dice from plain ranges. Check context-specific exceptions (lair vs wilderness, alternate forms, nonindividual counts).
+- Build explicit synthetic encounter-table allocation modes (class mass vs user-supplied weights) and test conservation, empty classes, shared-profile identity, alternative encounters and no encounter. No default source rule or automatic density conversion. The manual refers to DMG Chapter 11; use exact edition only if available, otherwise flag missing authority.
+- Extend uncertainty to detection/availability and heterogeneous effort with synthetic scenarios; continue broader prose-only completeness. Run standalone validators where available, record actual execution, update state and verify commit. No PDF in Git.
