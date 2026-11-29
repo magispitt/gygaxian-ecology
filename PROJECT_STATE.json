@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V45",
+  "baseline": "V46",
   "phase": "systematic ecological prose review",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -8,9 +8,9 @@
     "compact_profiles": 126,
     "total_profiles": 684,
     "population_classifications": 684,
-    "reviewed_profiles": 574,
-    "remaining_reviews": 110,
-    "demographic_evidence_rows": 746,
+    "reviewed_profiles": 617,
+    "remaining_reviews": 67,
+    "demographic_evidence_rows": 787,
     "legacy_population_rows": 12,
     "legacy_territory_rows": 15,
     "construct_production_rows": 13,
@@ -18,9 +18,9 @@
   },
   "reviewed_printed_page_range": [
     5,
-    311
+    332
   ],
-  "next_printed_page": 312,
+  "next_printed_page": 333,
   "source_pdf_page_offset": 3,
   "inherited_queue": {
     "original": 2637,
@@ -59,13 +59,16 @@
       289,
       301,
       307,
-      309
+      309,
+      316,
+      325,
+      329
     ],
     "latest_text_review_range": [
-      291,
-      311
+      312,
+      332
     ],
-    "scope": "V45 recomputed SHA-256; original images pp. 301, 307, 309 inspected. Other new reviews extracted-text only. Continuous coverage of existing catalogue does not establish completeness."
+    "scope": "V46 recomputed SHA-256; original images pp. 316, 325, 329 inspected. Other new reviews extracted-text only. Continuous coverage of existing catalogue does not establish completeness."
   },
   "confirmed_missing_profiles": [
     {

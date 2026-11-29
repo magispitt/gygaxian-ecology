@@ -1,13 +1,13 @@
 # Next run
 
-## Primary task: V46
-V45 reviewed existing catalogue profiles on printed pp. 291–311 (Dangerous Plants through Selkie), adding 35 reviews and 57 observations. Source checksum matched; images pp. 301, 307 and 309 inspected. Confirmed four missing full statistical profiles: Remorhaz (301) and large, huge and giant scorpions (309). These are logged in research/source_issues/v45.csv and project state; observations already recorded for remorhaz and giant scorpion. Do not duplicate those observations when adding profiles.
+## Primary task: V47
+V46 reviewed all 43 existing profiles on printed pp. 312–332 (Shadow through Stirge), adding 41 observations. Original PDF checksum matched; images pp. 316, 325 and 329 inspected. Existing catalogue review reaches p. 332; four confirmed missing full profiles from V45 remain queued. See research/source_issues/v46.csv.
 
-- Resume printed p. 312 (PDF p. 315), Shadow. Aim for a coherent block of roughly 20 pages, finishing multi-page entries.
-- Use the registered external PDF; distinguish text review from original-image checks. Preserve uncertain source readings and competing interpretations.
-- Reconcile the four confirmed missing full profiles in the completeness pass; use stable new IDs and image-verified transcription. Existing 684-profile denominator is provisional and must not be represented as a complete source census.
-- Preserve distinctions between plant individuals, organs, propagules and converted hosts; distinguish inherited castes, reproductive hypotheses and temporary spirits.
-- Update classifications, reviews, demographic evidence, source issues and project state; run validation and commit/verify.
+- Resume printed p. 333 (PDF p. 336), Su-Monster. Aim for a coherent block of roughly 20 pages; finish multi-page entries.
+- Distinguish text review from actual original-image checks. Preserve competing interpretations and source wording where ambiguous.
+- Preserve the sphinx shared female reproductive pool and paternal-form-dependent offspring; distinguish undead conversion, artifact binding, planar transit and group fission from biological recruitment.
+- Reconcile Remorhaz and three scorpion profiles in completeness pass, with new stable IDs and image-verified statistical transcription; do not duplicate their V45 evidence.
+- Update classifications, reviews, demographic evidence, source issues and state; run validation, commit and verify.
 
 ## If source PDF unavailable
 Do not advance the sequential coverage checkpoint. Reconcile legacy evidence and historical flags/verification logs from the owner's archived audit packages, document duplicates and unresolved source issues, or improve validation/export tooling. Do not assume access to a private source from an automation environment.
