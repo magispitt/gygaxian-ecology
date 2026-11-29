@@ -1,0 +1,158 @@
+{
+  "input": {
+    "scope": "synthetic",
+    "period": "day",
+    "resources": [
+      {
+        "id": "fruit",
+        "unit": "kg",
+        "opening": 100,
+        "external_inflow": 20,
+        "reserve": 10
+      },
+      {
+        "id": "metal",
+        "unit": "kg",
+        "opening": 8,
+        "external_inflow": 0,
+        "reserve": 2
+      },
+      {
+        "id": "hosts",
+        "unit": "host_slots",
+        "opening": 3,
+        "external_inflow": 0,
+        "reserve": 0
+      }
+    ],
+    "demands": [
+      {
+        "id": "d1",
+        "consumer": "A",
+        "resource": "fruit",
+        "unit": "kg",
+        "phase": "maintenance",
+        "count": 10,
+        "rate": 4
+      },
+      {
+        "id": "d2",
+        "consumer": "B",
+        "resource": "fruit",
+        "unit": "kg",
+        "phase": "maintenance",
+        "count": 5,
+        "rate": 6
+      },
+      {
+        "id": "d3",
+        "consumer": "A",
+        "resource": "fruit",
+        "unit": "kg",
+        "phase": "growth",
+        "count": 2,
+        "rate": 5
+      },
+      {
+        "id": "d4",
+        "consumer": "C",
+        "resource": "metal",
+        "unit": "kg",
+        "phase": "maintenance",
+        "count": 3,
+        "rate": 2
+      },
+      {
+        "id": "d5",
+        "consumer": "D",
+        "resource": "hosts",
+        "unit": "host_slots",
+        "phase": "recruitment",
+        "count": 2,
+        "rate": 1
+      }
+    ],
+    "gates": [
+      {
+        "id": "g1",
+        "consumer": "A",
+        "condition": "sunlight_available",
+        "satisfied": true
+      }
+    ]
+  },
+  "expected": {
+    "scope": "synthetic_only",
+    "status": "feasible",
+    "resources": [
+      {
+        "id": "fruit",
+        "unit": "kg",
+        "opening": 100,
+        "external_inflow": 20,
+        "reserve": 10,
+        "known_demand": 80,
+        "unknown_demands": 0,
+        "by_phase": {
+          "maintenance": 70,
+          "growth": 10,
+          "recruitment": 0
+        },
+        "available": 110,
+        "known_shortfall": 0,
+        "status": "sufficient",
+        "surplus": 30,
+        "closing": 40
+      },
+      {
+        "id": "metal",
+        "unit": "kg",
+        "opening": 8,
+        "external_inflow": 0,
+        "reserve": 2,
+        "known_demand": 6,
+        "unknown_demands": 0,
+        "by_phase": {
+          "maintenance": 6,
+          "growth": 0,
+          "recruitment": 0
+        },
+        "available": 6,
+        "known_shortfall": 0,
+        "status": "sufficient",
+        "surplus": 0,
+        "closing": 2
+      },
+      {
+        "id": "hosts",
+        "unit": "host_slots",
+        "opening": 3,
+        "external_inflow": 0,
+        "reserve": 0,
+        "known_demand": 2,
+        "unknown_demands": 0,
+        "by_phase": {
+          "maintenance": 0,
+          "growth": 0,
+          "recruitment": 2
+        },
+        "available": 3,
+        "known_shortfall": 0,
+        "status": "sufficient",
+        "surplus": 1,
+        "closing": 1
+      }
+    ],
+    "gates": [
+      {
+        "id": "g1",
+        "consumer": "A",
+        "condition": "sunlight_available",
+        "satisfied": true
+      }
+    ],
+    "execution": "synthetic_accounting_only",
+    "population_change": null,
+    "carrying_capacity": null
+  }
+}

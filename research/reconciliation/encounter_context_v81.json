@@ -1,0 +1,256 @@
+{
+  "specs": [
+    [
+      "S0004",
+      8,
+      "Arcane hires adventurer entourage in dangerous locations; not additional arcane individuals; parenthetical count unresolved."
+    ],
+    [
+      "S0114",
+      87,
+      "Yellow dragons solitary and separate after rare mating; no probabilities for parenthetical group."
+    ],
+    [
+      "S0120",
+      93,
+      "Up to six rarely encountered near neighboring oak trees; coincidental crossing not stable social group."
+    ],
+    [
+      "S0176",
+      135,
+      "Generally solitary, rare leader assembles 1d4 ettins; mated pair temporary after birth. No overall branch probability."
+    ],
+    [
+      "S0177",
+      136,
+      "Prose specifies 10% of encounters large 4d4 group en route to enclave; ordinary table range 1–4 remains distribution unknown."
+    ],
+    [
+      "S0179",
+      138,
+      "Hunting groups of 2–5 males, occasionally mixed cloud giant hunting party 3–7; do not equate these with table range branches."
+    ],
+    [
+      "S0185",
+      144,
+      "Often solitary, mate for life and disperse offspring at puberty; no branch mass."
+    ],
+    [
+      "V7A005",
+      146,
+      "Solitary habits and distinct guarded lairs; guards not storm giants. Parenthetical 2–4 not explicitly assigned probability."
+    ],
+    [
+      "V7A006",
+      147,
+      "Prose has three conditional mixed-encounter associations (30/50/20%), distinct from table 1–6 or 5–30; lair separate. No assumed correspondence."
+    ],
+    [
+      "S0237",
+      185,
+      "Juveniles commonly grouped before separating, adults solitary; age-conditioned association, not unconditional distribution."
+    ],
+    [
+      "S0296",
+      229,
+      "Solitary; hatchlings feed on vermin and develop flight. Parenthetical group meaning not resolved."
+    ],
+    [
+      "S0304",
+      236,
+      "Solitary with respect to own kind, enslaved humanoid servants/companions separate. See-below context does not imply additional foxwomen."
+    ],
+    [
+      "S0324",
+      256,
+      "Settled tribes with hunting parties and associated thornies; separate resident and visiting counts; exact table branch relation remains open."
+    ],
+    [
+      "S0334",
+      267,
+      "Generally loners; stable families of two or three possible. No family frequency."
+    ],
+    [
+      "S0477",
+      361,
+      "Prose rare groups up to three at fertile hunting grounds, 10% of time; denominator not necessarily encounter trials. No automatic table mixture."
+    ]
+  ],
+  "result": {
+    "rows": [
+      {
+        "id": "S0004",
+        "raw": "1 (1-6)",
+        "printed_page": 8,
+        "pdf_page_1_indexed": 11,
+        "note": "Arcane hires adventurer entourage in dangerous locations; not additional arcane individuals; parenthetical count unresolved.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0114",
+        "raw": "1 (1-4)",
+        "printed_page": 87,
+        "pdf_page_1_indexed": 90,
+        "note": "Yellow dragons solitary and separate after rare mating; no probabilities for parenthetical group.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0120",
+        "raw": "1 or 1-6",
+        "printed_page": 93,
+        "pdf_page_1_indexed": 96,
+        "note": "Up to six rarely encountered near neighboring oak trees; coincidental crossing not stable social group.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0176",
+        "raw": "1 or 1-4",
+        "printed_page": 135,
+        "pdf_page_1_indexed": 138,
+        "note": "Generally solitary, rare leader assembles 1d4 ettins; mated pair temporary after birth. No overall branch probability.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0177",
+        "raw": "1-4 or 4-16",
+        "printed_page": 136,
+        "pdf_page_1_indexed": 139,
+        "note": "Prose specifies 10% of encounters large 4d4 group en route to enclave; ordinary table range 1–4 remains distribution unknown.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0179",
+        "raw": "1-4 (rarely 1-6)",
+        "printed_page": 138,
+        "pdf_page_1_indexed": 141,
+        "note": "Hunting groups of 2–5 males, occasionally mixed cloud giant hunting party 3–7; do not equate these with table range branches.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0185",
+        "raw": "1 or 1-4",
+        "printed_page": 144,
+        "pdf_page_1_indexed": 147,
+        "note": "Often solitary, mate for life and disperse offspring at puberty; no branch mass.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "V7A005",
+        "raw": "1 (2-4)",
+        "printed_page": 146,
+        "pdf_page_1_indexed": 149,
+        "note": "Solitary habits and distinct guarded lairs; guards not storm giants. Parenthetical 2–4 not explicitly assigned probability.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "V7A006",
+        "raw": "1-6 or 5-30",
+        "printed_page": 147,
+        "pdf_page_1_indexed": 150,
+        "note": "Prose has three conditional mixed-encounter associations (30/50/20%), distinct from table 1–6 or 5–30; lair separate. No assumed correspondence.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0237",
+        "raw": "1 or 2-5",
+        "printed_page": 185,
+        "pdf_page_1_indexed": 188,
+        "note": "Juveniles commonly grouped before separating, adults solitary; age-conditioned association, not unconditional distribution.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0296",
+        "raw": "1 (1-4)",
+        "printed_page": 229,
+        "pdf_page_1_indexed": 232,
+        "note": "Solitary; hatchlings feed on vermin and develop flight. Parenthetical group meaning not resolved.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0304",
+        "raw": "1 (see below)",
+        "printed_page": 236,
+        "pdf_page_1_indexed": 239,
+        "note": "Solitary with respect to own kind, enslaved humanoid servants/companions separate. See-below context does not imply additional foxwomen.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0324",
+        "raw": "6-24 or 30-300",
+        "printed_page": 256,
+        "pdf_page_1_indexed": 259,
+        "note": "Settled tribes with hunting parties and associated thornies; separate resident and visiting counts; exact table branch relation remains open.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0334",
+        "raw": "1-3 (usually 1)",
+        "printed_page": 267,
+        "pdf_page_1_indexed": 270,
+        "note": "Generally loners; stable families of two or three possible. No family frequency.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0477",
+        "raw": "1 or 1-3",
+        "printed_page": 361,
+        "pdf_page_1_indexed": 364,
+        "note": "Prose rare groups up to three at fertile hunting grounds, 10% of time; denominator not necessarily encounter trials. No automatic table mixture.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      }
+    ],
+    "total_relevant_profiles": 58,
+    "remaining": [
+      "S0053",
+      "S0054",
+      "S0087",
+      "S0090",
+      "S0124",
+      "S0144",
+      "S0183",
+      "S0267",
+      "S0268",
+      "S0344",
+      "S0356",
+      "S0381",
+      "S0382",
+      "S0383",
+      "S0384",
+      "V7A011",
+      "V7A007",
+      "S0439",
+      "V49A007",
+      "C0010"
+    ]
+  }
+}
