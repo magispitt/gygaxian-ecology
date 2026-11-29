@@ -1,0 +1,26 @@
+{
+  "scope": "Image-verified additions pending integration; canonical 884 raw rows unchanged",
+  "observations": [
+    {
+      "id": "V64-E001",
+      "creature": "Lizard Man",
+      "printed_page": 227,
+      "measure": "Soft tribe population threshold",
+      "published_value": "Rarely more than 150 individuals",
+      "qualification": "Includes females and hatchlings; not a maximum or mean.",
+      "evidence": "Original page image; checksum matched",
+      "source_issue": "ISS-V41-008"
+    },
+    {
+      "id": "V64-E002",
+      "creature": "Foxwoman",
+      "printed_page": 236,
+      "measure": "Adopted daughter age",
+      "published_value": "1d8+5 years",
+      "qualification": "Conditional on daughter present (10%); ages 12–13 treated as adult profile for combat; otherwise noncombatant. No biological birth inferred.",
+      "evidence": "Original page image; checksum matched",
+      "source_issue": "ISS-V41-011",
+      "related_observation": "OBS-00535"
+    }
+  ]
+}

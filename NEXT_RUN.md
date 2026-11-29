@@ -1,13 +1,13 @@
 # Next run
 
-## Primary task: V64 — consolidate event engine and continue source-issue audit
-- V63 implemented synthetic scheduled events, cross-time exclusive reservations, occupancy bins and replay. See docs/V63_TIMED_LEDGER.md; integrate with V62 general identity-preserving leg accounting and distinguish gross transfer from births/deaths. Add explicit cancellation/expiry or partial cohort-loss policies and durable storage only with tests. Keep all catalogue rules blocked until explicit source authority and modelling assumptions.
-- Read research/reconciliation/lifecycle_rule_specs_v63.json. Four draft source rules rechecked; unknown survival, fertility, timing anchors and occupancy must not be invented. Develop conditional rules and parameters with provenance, no rates/densities invented.
-- Resume historical issue audit from V41 onward and earlier unresolved gaps; V63 rechecked ISS-V40-008 only. Extend related-name/page-range duplicate screening and prose-only completeness.
-- Run Python catalogue and Node ontology/evidence/ledger/scheduler validators when available; record actual executions. Update state and commit/verify.
+## Primary task: V65 — integrate supplementary evidence and accelerate source reconciliation
+- V64 consolidated V62/V63 into scripts/population_engine_v64.mjs; use this for future synthetic development. Define source-rule authority and parameter provenance, time units, cohort timing and cancellation policies before authorizing real simulation. Durable storage remains pending.
+- Integrate two V64 supplementary observations into a versioned canonical demographic index and normalized view (preserve frozen V55/V61 inputs or update with explicit versioned builder). Check V64 source issue overlay. Continue V41-009/010/013 and V42 onward; prior V41 resolutions link to V60 checks rather than duplicate auditing. Prioritize numerical and diet discrepancies.
+- Extend alias/page-range semantic duplicate screening; continue broader prose-only completeness. Keep source facts, inference and unknown parameters separate.
+- Run standalone Python and Node validators if available, update state, commit/verify. No PDF in Git.
 
 ## If source unavailable
-Use existing evidence for reproducible validation and modelling; no new primary claims or sequential coverage advancement.
+Use existing evidence for validation and modelling; no fresh source claims or sequential coverage advancement.
 
 ## Later
-Normalize habitats, calibrate encounters, develop carrying capacity, food webs, spatial generation and dynamic populations.
+Normalize habitats, calibrate encounters, develop food webs, carrying capacity and dynamic spatial population generation.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V63",
+  "baseline": "V64",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -39,7 +39,7 @@
     "Broader prose-only audit; active V59 ontology available, no executable source rules.",
     "Audit source-issue policy constraints and quantitative gaps against original source",
     "Normalized evidence view implemented; extend broader alias/page-range screening and confirm unresolved duplicate candidates.",
-    "V63 synthetic scheduler added; integrate with V62 general ledger and define source-rule authorization, clock semantics and mortality/cancellation policies before any real rules execute.",
+    "V64 unified synthetic engine available; define source-authority and parameter policy, time units, cohort scheduling and persistence before real rules execute.",
     "Normalize habitats and calibrate encounters before estimating densities"
   ],
   "latest_source_verification": {
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V63 recomputed matching SHA-256 from 391-page PDF; extracted primary text pp.6,7,23,205,220; visual inspection p.205 only.",
+    "scope": "V64 independently recomputed matching SHA-256; original images pp.227,236,251; extracted text pp.226,227,236,239,251. No new full profiles.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -109,6 +109,11 @@
     ],
     "v63_original_page_images_inspected": [
       205
+    ],
+    "v64_original_page_images_inspected": [
+      227,
+      236,
+      251
     ]
   },
   "confirmed_missing_profiles": [],
@@ -343,6 +348,15 @@
       "historical_issue_text_checks": 1,
       "executable_catalogue_rules": 0,
       "scope": "Synthetic delayed event scheduling, exclusive reservations, occupancy bins and replay; source-linked drafts remain blocked"
+    },
+    "v64": {
+      "synthetic_assertions_passed": 46,
+      "source_issue_checks": 6,
+      "image_checks": 3,
+      "text_checks": 3,
+      "supplementary_evidence_rows": 2,
+      "executable_catalogue_rules": 0,
+      "scope": "Consolidated generic synthetic event engine, explicit cancellation/reduction, typed accounting. Supplementary source observations pending canonical integration."
     }
   }
 }
