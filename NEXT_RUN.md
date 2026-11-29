@@ -1,10 +1,11 @@
 # Next run
 
-## Primary task: V62 — explicit demographic stock partitions and compound-event tests, continue source audit
-- V61 normalized evidence membership (882 groups from 884 demographic and 27 legacy rows) and reproducible hydration; use scripts/build_normalized_evidence_v61.mjs. Extend related-name/page-range duplicate screening without automatic merges. P009 is independent table claim linked to OBS-00623.
-- Continue source issue audit using V59–V61 check ledgers; V40-008 onward, earlier unresolved gaps including V40-001 historical retry metadata. V61 checked nine more via primary text; no new image checks. Preserve contradictions and policy constraints.
-- Implement typed, disjoint stock partition definitions and atomic compound events with explicit evidence authority; begin synthetic tests of natal output versus recruitment, transformation vs death/birth, and host occupancy, without inventing rates or authorizing unresolved relationships.
-- Continue broader prose-only completeness. Run existing Python and Node validators when available, including V61 normalized builder; report exactly what ran. Update state and commit/verify.
+## Primary task: V63 — source-issue reconciliation and lifecycle rule specifications
+- V62 synthetic stock ledger implemented; run scripts/population_ledger_v62.mjs and existing validators if environment permits. See docs/V62_POPULATION_LEDGER.md. No actual catalogue rules authorized.
+- Review four blocked drafts in research/reconciliation/lifecycle_rule_drafts_v62.json against exact source, explicitly separate evidence, unknowns and modelling choices. Develop time scheduling, cohort/age/sex partitions, multi-host/multi-egg occupancy, aggregate prerequisite reservations and durable event journal; do not invent rates.
+- Resume historical source issue audit from V40-008 onward and remaining earlier gaps (V40-001 historical retry metadata); review V59–V61 checks. V62 made no new source checks.
+- Extend related-name/page-range duplicate screening; preserve raw evidence and V61 normalized view. Continue broader prose-only completeness.
+- Validate, update state, commit and verify.
 
 ## If source unavailable
 Use existing evidence for reproducible validation and modelling; no new primary-source claims or sequential coverage advancement.

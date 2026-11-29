@@ -1,0 +1,81 @@
+{
+  "scope": "Blocked source-linked design drafts",
+  "drafts": [
+    {
+      "id": "DRAFT-ABOLETH",
+      "subject": "Aboleth",
+      "evidence": [
+        "OBS-00083",
+        "OBS-00084",
+        "OBS-00085"
+      ],
+      "proposal": "Distinguish laying, hatching and maturation clocks; retain mature parents during reproduction.",
+      "unresolved": [
+        "age-specific mortality",
+        "initial age distribution",
+        "laying schedule phase",
+        "hatching success"
+      ],
+      "authority": "unapproved_draft",
+      "execution": "blocked",
+      "basis": "existing V61 normalized evidence and prior source review; no new primary verification"
+    },
+    {
+      "id": "DRAFT-ANKHEG",
+      "subject": "Ankheg",
+      "evidence": [
+        "OBS-00086",
+        "OBS-00087",
+        "OBS-00088",
+        "OBS-00092"
+      ],
+      "proposal": "Mating-associated male death plus egg production; subsequent hatching and independence transitions are separate.",
+      "unresolved": [
+        "mating availability",
+        "interpretation of approximate hatch proportion",
+        "post-hatch survival",
+        "age at first reproduction"
+      ],
+      "authority": "unapproved_draft",
+      "execution": "blocked",
+      "basis": "existing V61 normalized evidence and prior source review; no new primary verification"
+    },
+    {
+      "id": "DRAFT-GAUTH",
+      "subject": "Gauth",
+      "evidence": [
+        "OBS-00110",
+        "OBS-00111"
+      ],
+      "proposal": "Natural death triggers delayed emergence of two young; distinguish death due to other causes.",
+      "unresolved": [
+        "natural-death identification",
+        "offspring survival",
+        "time distribution within week",
+        "lifespan uncertainty"
+      ],
+      "authority": "unapproved_draft",
+      "execution": "blocked",
+      "basis": "existing V61 normalized evidence and prior source review; no new primary verification"
+    },
+    {
+      "id": "DRAFT-EARSEEKER",
+      "subject": "Ear seeker",
+      "evidence": [
+        "OBS-00445",
+        "OBS-00446",
+        "OBS-00501"
+      ],
+      "proposal": "Host-linked clutch and incubation; separate conditional host mortality from insect survival.",
+      "unresolved": [
+        "multi-egg occupancy",
+        "host eligibility",
+        "mortality timing versus incubation",
+        "post-hatch survival"
+      ],
+      "authority": "unapproved_draft",
+      "execution": "blocked",
+      "basis": "existing V61 normalized evidence and prior source review; no new primary verification"
+    }
+  ]
+}

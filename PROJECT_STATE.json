@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V61",
+  "baseline": "V62",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -39,7 +39,7 @@
     "Broader prose-only audit; active V59 ontology available, no executable source rules.",
     "Audit source-issue policy constraints and quantitative gaps against original source",
     "Normalized evidence view implemented; extend broader alias/page-range screening and confirm unresolved duplicate candidates.",
-    "Develop formal typed population identities and lifecycle transitions; validate computational ontology",
+    "V62 synthetic ledger implemented; extend production schema with approved evidence authority, age/sex partitions, host multiplicity and time scheduling before source rules execute.",
     "Normalize habitats and calibrate encounters before estimating densities"
   ],
   "latest_source_verification": {
@@ -322,6 +322,15 @@
       "new_source_issue_image_rechecks": 0,
       "executable_rules": 0,
       "scope": "All raw rows and qualifications retained via reproducible hydrated evidence groups; no claims of unique biological facts."
+    },
+    "v62": {
+      "synthetic_assertions_passed": 27,
+      "synthetic_stocks": 10,
+      "synthetic_rules": 11,
+      "blocked_draft_rules": 4,
+      "executable_catalogue_rules": 0,
+      "new_source_checks": 0,
+      "scope": "Synthetic atomic stock ledger; no source-derived simulation rates or automatic execution."
     }
   }
 }
