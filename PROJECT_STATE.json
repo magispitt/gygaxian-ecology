@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V42",
+  "baseline": "V43",
   "phase": "systematic ecological prose review",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -8,9 +8,9 @@
     "compact_profiles": 126,
     "total_profiles": 684,
     "population_classifications": 684,
-    "reviewed_profiles": 491,
-    "remaining_reviews": 193,
-    "demographic_evidence_rows": 591,
+    "reviewed_profiles": 514,
+    "remaining_reviews": 170,
+    "demographic_evidence_rows": 640,
     "legacy_population_rows": 12,
     "legacy_territory_rows": 15,
     "construct_production_rows": 13,
@@ -18,9 +18,9 @@
   },
   "reviewed_printed_page_range": [
     5,
-    251
+    271
   ],
-  "next_printed_page": 252,
+  "next_printed_page": 272,
   "source_pdf_page_offset": 3,
   "inherited_queue": {
     "original": 2637,
@@ -51,12 +51,15 @@
     "original_page_images_inspected": [
       204,
       205,
-      209
+      209,
+      251,
+      258,
+      265
     ],
     "latest_text_review_range": [
-      241,
-      251
+      252,
+      271
     ],
-    "scope": "V41 checksum and image checks retained; V42 extracted prose review from the same uploaded file; no new checksum computation or image inspection. Sequential prose coverage is not blanket source verification."
+    "scope": "V43 independently recomputed SHA-256 of supplied PDF; directly inspected pp. 251, 258 and 265. Other new reviews are extracted-text only; continuous review is not blanket visual verification."
   }
 }

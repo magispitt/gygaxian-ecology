@@ -1,11 +1,11 @@
 # Next run
 
-## Primary task: V43
-V42 reviewed printed pp. 241–251, all 58 remaining mammal compact profiles, two mammal aggregate templates and ten full profiles from Manscorpion to Mind Flayer. Added 70 reviews and 42 observations. Continuous prose coverage reaches p. 251. See research/source_issues/v42.csv.
+## Primary task: V44
+V43 reviewed printed pp. 252–271 (Minotaur through Giant Octopus), adding 23 profile reviews and 49 demographic observations. Original page images pp. 251, 258 and 265 inspected; illithid city size resolved at 200–2,000. Source checksum matched. See research/source_issues/v43.csv.
 
-- Resume printed p. 252 (PDF p. 255), Minotaur, aiming for a coherent block of roughly 20 pages. Use the registered external PDF; distinguish extracted text from actual image inspection.
-- Inspect p. 251 image when possible to resolve the corrupted mind-flayer city population upper bound; do not import later-edition reproduction. Review flagged uncertainties without duplicating observations.
-- Preserve aggregate, breed, sex, managed/feral, hybrid ancestry and transformation distinctions; maintain stable IDs and flag prose-only forms. Do not equate encounter counts with populations.
+- Resume printed p. 272 (PDF p. 275), Ogre. Aim for a coherent block of roughly 20 pages, completing multi-page entries.
+- Use the registered external PDF; distinguish text review from original-image checks. Inspect ambiguous readings as necessary and preserve flags.
+- Preserve separate mechanisms of budding, fission, terminal reproduction, host conversion, undead formation and temporary manifestations. Retain population identity and role distinctions; do not infer shared breeding pools.
 - Update classifications, reviews, demographic evidence, source issues and project state; run validation and commit/verify.
 
 ## If source PDF unavailable
