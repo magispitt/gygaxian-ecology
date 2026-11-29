@@ -1,0 +1,47 @@
+{
+  "checks": [
+    {
+      "issue_id": "ISS-V35-002",
+      "printed_page": 131,
+      "disposition": "confirmed_printed_ambiguity",
+      "source_fact": "Lacedon encounter field is 2-24(2d12)1-6 with no separator; prose does not assign these to distinct settings.",
+      "model_constraint": "Retain verbatim field; do not sample either range or combine them until an explicit assumption or comparative clarification is supplied.",
+      "linked_observations": [],
+      "source_id": "MM2E_1994",
+      "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+      "pdf_page_1_indexed": 134,
+      "verification": "direct original page image inspection; recomputed SHA-256 matched"
+    },
+    {
+      "issue_id": "ISS-V36-001",
+      "printed_page": 146,
+      "disposition": "confirmed_incomplete_probability_mass",
+      "source_fact": "Cloud islands 60%, mountain peaks 20%, underwater 10%.",
+      "model_constraint": "Reserve remaining 10% as unknown; do not normalize listed values or assign it to a habitat. Conditional draw among known locations must be labelled as such.",
+      "linked_observations": [
+        "OBS-00303"
+      ],
+      "source_id": "MM2E_1994",
+      "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+      "pdf_page_1_indexed": 149,
+      "verification": "direct original page image inspection; recomputed SHA-256 matched"
+    },
+    {
+      "issue_id": "ISS-V36-002",
+      "printed_page": 158,
+      "disposition": "confirmed_denominator_with_leadership_uncertainty",
+      "source_fact": "20–200 adult males; females half male count; young twice all adults; at least one slave per ten adults. Leaders/chieftain/guards separately mentioned; inclusion unclear.",
+      "model_constraint": "For base male count M, females=M/2 and young=3M if leaders included in M or excluded from base subtotal; subtotal=4.5M before unspecified leader additions and slaves. Odd M rounding, role inclusion and exact slave count not specified. Never count slaves as gnoll recruits.",
+      "linked_observations": [
+        "OBS-00320",
+        "OBS-00321",
+        "OBS-00322",
+        "OBS-00323"
+      ],
+      "source_id": "MM2E_1994",
+      "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+      "pdf_page_1_indexed": 161,
+      "verification": "direct original page image inspection; recomputed SHA-256 matched"
+    }
+  ]
+}

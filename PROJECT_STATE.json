@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V58",
+  "baseline": "V59",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -36,7 +36,7 @@
     "description": "Source-grounded fantasy ecology, demographic reconstruction, and persistent hexcrawl world generation."
   },
   "open_priorities": [
-    "Apply V58 overlay and additions to active typed ontology; continue broader prose-only audit; five index-only leads have no body entry at indexed locator.",
+    "Broader prose-only audit; active V59 ontology available, no executable source rules.",
     "Audit source-issue policy constraints and quantitative gaps against original source",
     "Extend semantic duplicate search beyond matching names/pages/measures/values",
     "Develop formal typed population identities and lifecycle transitions; validate computational ontology",
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V58 computed SHA-256 from attached PDF; direct visual inspection of printed pp. 27,28,230,244,311,326,327,337,358,380,382. No complete new statistical profiles.",
+    "scope": "V59 recomputed registered SHA-256; original page images inspected pp. 131,146,158. No new statistical profiles.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -95,6 +95,11 @@
       358,
       380,
       382
+    ],
+    "v59_original_page_images_inspected": [
+      131,
+      146,
+      158
     ]
   },
   "confirmed_missing_profiles": [],
@@ -203,7 +208,7 @@
       "context": 2,
       "distinct_table_claim": 1
     },
-    "scope": "V58 reconciles all 11 V56 pending/unresolved candidate records and adds six source-supported leads; index-only records remain unresolved as populations; raw tables unchanged. Full prose-only audit, semantic deduplication and active ontology regeneration unfinished.",
+    "scope": "V59 active ontology regeneration and initial source issue audit; all raw rows retained. Semantic screen is candidate-only.",
     "v56_candidate_decisions": 100,
     "v56_new_candidates": 23,
     "source_issue_disposition_counts": {
@@ -255,6 +260,38 @@
       "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
       "source_match": true,
       "scope": "V56 frozen; apply variant_decisions_v58.csv as status/relationship overlay and append variant_additions_v58.csv. V57 typed registry remains historical, not active V58 projection."
+    },
+    "v59": {
+      "active_relationship_rows": 220,
+      "semantic_counts": {
+        "reference_only": 50,
+        "nonadditive_category": 39,
+        "identity_state": 23,
+        "identity_unresolved": 70,
+        "reproductive_relation": 12,
+        "shared_population": 7,
+        "production_dependency": 1,
+        "association": 2,
+        "unresolved": 9,
+        "individual_reference": 7
+      },
+      "candidate_status_counts": {
+        "source_supported_operational_relation": 118,
+        "index_only_confirmed": 5,
+        "existing_catalogue_treatment": 7,
+        "enumerated_group": 3,
+        "source_qualified_rumor": 4
+      },
+      "source_issues_newly_rechecked": 3,
+      "semantic_screen_pairs": 23,
+      "semantic_screen_reason_counts": {
+        "numeric_tokens_only": 20,
+        "measure_family": 3
+      },
+      "new_confirmed_duplicates": 0,
+      "rejection_tests_passed": 7,
+      "executable_source_rules": 0,
+      "scope": "V58 overlay projected; three source issues visually rechecked; duplicate screen candidates only"
     }
   }
 }
