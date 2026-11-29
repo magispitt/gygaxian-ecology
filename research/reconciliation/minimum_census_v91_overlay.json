@@ -1,0 +1,4815 @@
+{
+  "version": "V91",
+  "base": "V90",
+  "base_commit": "2d91642982f94271bfe271b5279e057c3d3c96a8",
+  "source": {
+    "id": "MM2E_1994",
+    "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "pdf_pages": 391,
+    "printed_pages_text_checked": [
+      111,
+      154,
+      156,
+      160,
+      206,
+      214,
+      251,
+      338,
+      357
+    ],
+    "fresh_image_checks": []
+  },
+  "scope": "Incremental high-impact census overlay; no world sum, no resolved global census or area",
+  "claims": [
+    {
+      "id": "CEN-0022",
+      "profile_id": "S0267",
+      "scope": "velvet ant migratory swarm",
+      "target": 100000,
+      "unit": "insects",
+      "kind": "finite_maximum",
+      "plane": "prime_material_candidate",
+      "printed_pages": [
+        206
+      ],
+      "evidence_ids": [
+        "OBS-00447",
+        "OBS-00448"
+      ],
+      "legacy_ids": [],
+      "note": "One maximum swarm, not a resident population or annual production.",
+      "verification": "fresh extracted primary prose; no fresh image inspection",
+      "aggregation": "not_additive_until_scope_reconciled",
+      "form": "velvet ant"
+    },
+    {
+      "id": "CEN-0023",
+      "profile_id": "S0268",
+      "scope": "grasshopper migratory swarm",
+      "target": 1000000,
+      "unit": "insects",
+      "kind": "finite_maximum",
+      "plane": "prime_material_candidate",
+      "printed_pages": [
+        206
+      ],
+      "evidence_ids": [
+        "OBS-00449",
+        "OBS-00450"
+      ],
+      "legacy_ids": [],
+      "note": "One maximum grasshopper swarm; shared statistical profile with locusts. Distinct form coverage, biological identity unresolved.",
+      "verification": "fresh extracted primary prose; no fresh image inspection",
+      "aggregation": "not_additive_until_scope_reconciled",
+      "form": "grasshopper"
+    },
+    {
+      "id": "CEN-0024",
+      "profile_id": "S0268",
+      "scope": "locust migratory swarm",
+      "target": 2000000,
+      "unit": "insects",
+      "kind": "finite_maximum",
+      "plane": "prime_material_candidate",
+      "printed_pages": [
+        206
+      ],
+      "evidence_ids": [
+        "OBS-00449",
+        "OBS-00450"
+      ],
+      "legacy_ids": [],
+      "note": "Twice grasshopper swarm count; source calls locusts a type of grasshopper. No proof of separate breeding species or additive requirement.",
+      "verification": "fresh extracted primary prose; no fresh image inspection",
+      "aggregation": "not_additive_until_scope_reconciled",
+      "form": "locust"
+    },
+    {
+      "id": "CEN-0025",
+      "profile_id": "S0470",
+      "scope": "pride base members",
+      "target": 52,
+      "unit": "wemics",
+      "kind": "derived_conditional",
+      "plane": "prime_material_candidate",
+      "printed_pages": [
+        357
+      ],
+      "evidence_ids": [
+        "OBS-00844"
+      ],
+      "legacy_ids": [],
+      "note": "16 adult males + 24 adult females + 12 cubs at joint dice maxima; leadership inclusion not explicit.",
+      "verification": "fresh extracted primary prose; no fresh image inspection",
+      "aggregation": "not_additive_until_scope_reconciled"
+    },
+    {
+      "id": "CEN-0026",
+      "profile_id": "S0470",
+      "scope": "tribe base members",
+      "target": 1560,
+      "unit": "wemics",
+      "kind": "derived_conditional",
+      "plane": "prime_material_candidate",
+      "printed_pages": [
+        357
+      ],
+      "evidence_ids": [
+        "OBS-00844",
+        "OBS-00845"
+      ],
+      "legacy_ids": [],
+      "note": "30 prides of 52; simultaneous maxima are a design scenario, not a directly printed census.",
+      "verification": "fresh extracted primary prose; no fresh image inspection",
+      "aggregation": "not_additive_until_scope_reconciled"
+    },
+    {
+      "id": "CEN-0027",
+      "profile_id": "S0470",
+      "scope": "clan or nation base members",
+      "target": 12480,
+      "unit": "wemics",
+      "kind": "derived_conditional",
+      "plane": "prime_material_candidate",
+      "printed_pages": [
+        357
+      ],
+      "evidence_ids": [
+        "OBS-00844",
+        "OBS-00845"
+      ],
+      "legacy_ids": [],
+      "note": "8 tribes of 30 prides each of 52; nested, not additive with smaller scopes. King and chieftains may already be members; leadership not added.",
+      "verification": "fresh extracted primary prose; no fresh image inspection",
+      "aggregation": "not_additive_until_scope_reconciled"
+    },
+    {
+      "id": "CEN-0028",
+      "profile_id": "S0191",
+      "scope": "Astral stronghold residents",
+      "target": 1081,
+      "unit": "githyanki",
+      "kind": "derived_conditional",
+      "plane": "Astral Plane",
+      "printed_pages": [
+        154
+      ],
+      "evidence_ids": [
+        "OBS-00315"
+      ],
+      "legacy_ids": [],
+      "note": "Supreme leader, 80 elite knights and up to 1000 lesser-status residents; source distinguishes ranks. No separate population for ranks.",
+      "verification": "fresh extracted primary prose; no fresh image inspection",
+      "aggregation": "not_additive_until_scope_reconciled"
+    },
+    {
+      "id": "CEN-0029",
+      "profile_id": "S0198",
+      "scope": "reported underground city",
+      "target": 1000,
+      "unit": "svirfneblin",
+      "kind": "reported_upper",
+      "plane": "prime_material_candidate",
+      "printed_pages": [
+        160
+      ],
+      "evidence_ids": [
+        "OBS-00331"
+      ],
+      "legacy_ids": [],
+      "note": "Reported city maximum, source hedges existence; not independent of mining parties or patrols.",
+      "verification": "fresh extracted primary prose; no fresh image inspection",
+      "aggregation": "not_additive_until_scope_reconciled"
+    },
+    {
+      "id": "CEN-0030",
+      "profile_id": "S0142",
+      "scope": "aquatic elf community",
+      "target": 400,
+      "unit": "normal inhabitants",
+      "kind": "finite_maximum",
+      "plane": "prime_material_candidate",
+      "printed_pages": [
+        111
+      ],
+      "evidence_ids": [
+        "OBS-00235"
+      ],
+      "legacy_ids": [],
+      "note": "3d100+100. Normal inhabitants; special offices and dependents not separately assumed.",
+      "verification": "fresh extracted primary prose; no fresh image inspection",
+      "aggregation": "not_additive_until_scope_reconciled"
+    },
+    {
+      "id": "CEN-0031",
+      "profile_id": "S0445",
+      "scope": "known balors",
+      "target": 24,
+      "unit": "balors",
+      "kind": "open_ended_minimum",
+      "plane": "Abyss",
+      "printed_pages": [
+        338
+      ],
+      "evidence_ids": [
+        "OBS-00792"
+      ],
+      "legacy_ids": [],
+      "note": "At least 24 known; not a maximum or a single settlement. Source describes itinerancy in Abyss.",
+      "verification": "fresh extracted primary prose; no fresh image inspection",
+      "aggregation": "not_additive_until_scope_reconciled"
+    },
+    {
+      "id": "CEN-0032",
+      "profile_id": "S0192",
+      "scope": "typical Limbo city",
+      "target": 100000,
+      "unit": "githzerai",
+      "kind": "open_ended_minimum",
+      "plane": "Limbo",
+      "printed_pages": [
+        156
+      ],
+      "evidence_ids": [],
+      "legacy_ids": [],
+      "note": "Typical city 100000 or more. Named capital may satisfy generic city scope; separate instantiation not imposed.",
+      "verification": "fresh extracted primary prose; no fresh image inspection",
+      "aggregation": "not_additive_until_scope_reconciled"
+    },
+    {
+      "id": "CEN-0033",
+      "profile_id": "S0277",
+      "scope": "conditional lair females",
+      "target": 200,
+      "unit": "females",
+      "kind": "derived_conditional",
+      "plane": "prime_material_candidate",
+      "printed_pages": [
+        214
+      ],
+      "evidence_ids": [
+        "OBS-00024",
+        "OBS-00025"
+      ],
+      "legacy_ids": [],
+      "note": "50% of males if maximum tribe of 400 adult males occupies same lair and denominator excludes separately listed guards; scope join remains unresolved.",
+      "verification": "fresh extracted primary prose; no fresh image inspection",
+      "aggregation": "not_additive_until_scope_reconciled"
+    },
+    {
+      "id": "CEN-0034",
+      "profile_id": "S0277",
+      "scope": "conditional lair young",
+      "target": 40,
+      "unit": "young",
+      "kind": "derived_conditional",
+      "plane": "prime_material_candidate",
+      "printed_pages": [
+        214
+      ],
+      "evidence_ids": [
+        "OBS-00024",
+        "OBS-00026"
+      ],
+      "legacy_ids": [],
+      "note": "10% of male count under same conditional 400-male base; do not equate young and egg stocks.",
+      "verification": "fresh extracted primary prose; no fresh image inspection",
+      "aggregation": "not_additive_until_scope_reconciled"
+    }
+  ],
+  "aliases": [
+    {
+      "group_id": "OBS-00447",
+      "profile_id": "S0267",
+      "kind": "source_context_alias",
+      "basis": "Primary prose and matching catalogue heading; not biological identity proof"
+    },
+    {
+      "group_id": "OBS-00448",
+      "profile_id": "S0267",
+      "kind": "source_context_alias",
+      "basis": "Primary prose and matching catalogue heading; not biological identity proof"
+    },
+    {
+      "group_id": "OBS-00449",
+      "profile_id": "S0268",
+      "kind": "source_context_alias",
+      "basis": "Primary prose and matching catalogue heading; not biological identity proof"
+    },
+    {
+      "group_id": "OBS-00450",
+      "profile_id": "S0268",
+      "kind": "source_context_alias",
+      "basis": "Primary prose and matching catalogue heading; not biological identity proof"
+    },
+    {
+      "group_id": "OBS-00331",
+      "profile_id": "S0198",
+      "kind": "source_context_alias",
+      "basis": "Primary prose and matching catalogue heading; not biological identity proof"
+    },
+    {
+      "group_id": "OBS-00235",
+      "profile_id": "S0142",
+      "kind": "source_context_alias",
+      "basis": "Primary prose and matching catalogue heading; not biological identity proof"
+    },
+    {
+      "group_id": "OBS-00792",
+      "profile_id": "S0445",
+      "kind": "source_context_alias",
+      "basis": "Primary prose and matching catalogue heading; not biological identity proof"
+    }
+  ],
+  "spatial": [
+    {
+      "claim_id": "CEN-0022",
+      "measure": "packed ground footprint",
+      "value": 1000,
+      "unit": "square feet",
+      "formula": "100000 / 100",
+      "basis": "approximate 100 insects per square foot, p206",
+      "scope": "instantaneous occupied footprint only"
+    },
+    {
+      "claim_id": "CEN-0023",
+      "measure": "packed ground footprint",
+      "value": 50000,
+      "unit": "square feet",
+      "formula": "1000000 / 20",
+      "basis": "approximate 20 insects per square foot, p206",
+      "scope": "instantaneous occupied footprint only"
+    },
+    {
+      "claim_id": "CEN-0024",
+      "measure": "packed ground footprint",
+      "value": 100000,
+      "unit": "square feet",
+      "formula": "2000000 / 20",
+      "basis": "approximate 20 insects per square foot, p206",
+      "scope": "instantaneous occupied footprint only"
+    },
+    {
+      "claim_id": "CEN-0023",
+      "measure": "flying swarm volume",
+      "value": 50000,
+      "unit": "cubic feet",
+      "formula": "1000000 / 20",
+      "basis": "source convenience approximation 20 insects per cubic foot, p206",
+      "scope": "instantaneous volume only"
+    },
+    {
+      "claim_id": "CEN-0024",
+      "measure": "flying swarm volume",
+      "value": 100000,
+      "unit": "cubic feet",
+      "formula": "2000000 / 20",
+      "basis": "source convenience approximation 20 insects per cubic foot, p206",
+      "scope": "instantaneous volume only"
+    }
+  ],
+  "queue": [
+    {
+      "group_id": "OBS-00001",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00002",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00003",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00635",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00636",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00006",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00007",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00008",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00009",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00010",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00011",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00012",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00013",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00014",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00015",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00016",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00017",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00018",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00019",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00020",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00021",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00022",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00023",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00024",
+      "priority": "structured_count",
+      "disposition": "linked_to_v91_scoped_claim_not_exhaustively_adjudicated"
+    },
+    {
+      "group_id": "OBS-00025",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "linked_to_v91_scoped_claim_not_exhaustively_adjudicated"
+    },
+    {
+      "group_id": "OBS-00026",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "linked_to_v91_scoped_claim_not_exhaustively_adjudicated"
+    },
+    {
+      "group_id": "OBS-00027",
+      "priority": "structured_count",
+      "disposition": "linked_to_v90_draft_claim"
+    },
+    {
+      "group_id": "OBS-00028",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00029",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00030",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00031",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00032",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00033",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00034",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00035",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00036",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00404",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00038",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00039",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00040",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00041",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00042",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00043",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00044",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00045",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00046",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00047",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00048",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00049",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00050",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00051",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00052",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00053",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00054",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00055",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00056",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00057",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00058",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00059",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00060",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00061",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00062",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00063",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00064",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00065",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00066",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00067",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00148",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00069",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00070",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00147",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00072",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00073",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00074",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00075",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00076",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00077",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00078",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00079",
+      "priority": "structured_count",
+      "disposition": "linked_to_v90_draft_claim"
+    },
+    {
+      "group_id": "OBS-00080",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00081",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00082",
+      "priority": "label_screen_candidate",
+      "disposition": "linked_to_v90_draft_claim"
+    },
+    {
+      "group_id": "OBS-00083",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00084",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00085",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00086",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00087",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00088",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00089",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00090",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00091",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00092",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00093",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00094",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00095",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00096",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00097",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00098",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00099",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00100",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00101",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00102",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00103",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00104",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00105",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00106",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00107",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00108",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00109",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00110",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00111",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00112",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00113",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00114",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00115",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00116",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00117",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00118",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00119",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00120",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00121",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00122",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00123",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00124",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00125",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00126",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00127",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00128",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00129",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00130",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00131",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00132",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00133",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00134",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00135",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00136",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00137",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00138",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00139",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00140",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00141",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00142",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00143",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00144",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00145",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00146",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00149",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00150",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00151",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00152",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00153",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00154",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00155",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00156",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00157",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00158",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00159",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00160",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00161",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00162",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00163",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00164",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00165",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00166",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00167",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00168",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00169",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00170",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00171",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00172",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00173",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00174",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00175",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00176",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00177",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00178",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00179",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00180",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00181",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00182",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00183",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00184",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00185",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00186",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00187",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00188",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00189",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00190",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00191",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00192",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00193",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00194",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00195",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00196",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00197",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00198",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00199",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00200",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00201",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00202",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00203",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00204",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00205",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00206",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00207",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00208",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00209",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00210",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00211",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00212",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00213",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00214",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00215",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00216",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00217",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00218",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00219",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00220",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00221",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00222",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00223",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00224",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00225",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00226",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00227",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00228",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00229",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00230",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00231",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00232",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00233",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00234",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00235",
+      "priority": "structured_count",
+      "disposition": "linked_to_v91_scoped_claim_not_exhaustively_adjudicated"
+    },
+    {
+      "group_id": "OBS-00236",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00237",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00238",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00239",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00240",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00241",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00242",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00243",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00244",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00245",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00246",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00247",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00248",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00249",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00250",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00251",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00252",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00253",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00254",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00255",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00256",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00257",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00258",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00259",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00260",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00261",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00262",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00263",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00264",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00265",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00266",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00267",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00268",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00269",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00270",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00271",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00272",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00273",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00274",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00275",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00276",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00277",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00278",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00279",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00280",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00281",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00282",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00283",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00284",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00285",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00286",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00287",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00288",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00289",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00290",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00291",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00292",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00293",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00294",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00295",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00296",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00297",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00298",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00299",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00300",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00301",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00302",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00303",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00304",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00305",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00306",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00307",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00308",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00309",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00310",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00311",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00312",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00313",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00314",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00315",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "linked_to_v91_scoped_claim_not_exhaustively_adjudicated"
+    },
+    {
+      "group_id": "OBS-00316",
+      "priority": "structured_count",
+      "disposition": "linked_to_v90_draft_claim"
+    },
+    {
+      "group_id": "OBS-00317",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00318",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00319",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00320",
+      "priority": "structured_count",
+      "disposition": "linked_to_v90_draft_claim"
+    },
+    {
+      "group_id": "OBS-00321",
+      "priority": "label_screen_candidate",
+      "disposition": "linked_to_v90_draft_claim"
+    },
+    {
+      "group_id": "OBS-00322",
+      "priority": "label_screen_candidate",
+      "disposition": "linked_to_v90_draft_claim"
+    },
+    {
+      "group_id": "OBS-00323",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "linked_to_v90_draft_claim"
+    },
+    {
+      "group_id": "OBS-00324",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00325",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00326",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00327",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00328",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00329",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00330",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00331",
+      "priority": "structured_count",
+      "disposition": "linked_to_v91_scoped_claim_not_exhaustively_adjudicated"
+    },
+    {
+      "group_id": "OBS-00332",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00333",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00334",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00335",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00336",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00337",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00338",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00339",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00340",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00341",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00342",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00343",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00344",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00345",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00346",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00347",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00348",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00349",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00350",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00351",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00352",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00353",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00354",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00355",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00356",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00357",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00358",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00359",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00360",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00361",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00362",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00363",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00364",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00365",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00366",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00367",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00368",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00369",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00370",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00371",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00372",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00373",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00374",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00375",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00376",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00377",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00378",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00379",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00380",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00381",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00382",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00383",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00384",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00385",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00386",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00387",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00388",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00389",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00390",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00391",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00392",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00393",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00394",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00395",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00396",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00397",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00398",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00399",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00400",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00401",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00402",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00403",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00405",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00406",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00407",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00408",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00409",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00410",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00411",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00412",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00413",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00414",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00415",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00416",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00417",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00418",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00419",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00420",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00421",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00422",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00423",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00424",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00425",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00426",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00427",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00428",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00429",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00430",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00431",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00432",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00433",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00434",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00435",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00436",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00437",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00438",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00439",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00440",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00441",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00442",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00443",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00444",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00445",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00446",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00447",
+      "priority": "label_screen_candidate",
+      "disposition": "linked_to_v91_scoped_claim_not_exhaustively_adjudicated"
+    },
+    {
+      "group_id": "OBS-00448",
+      "priority": "label_screen_candidate",
+      "disposition": "linked_to_v91_scoped_claim_not_exhaustively_adjudicated"
+    },
+    {
+      "group_id": "OBS-00449",
+      "priority": "label_screen_candidate",
+      "disposition": "linked_to_v91_scoped_claim_not_exhaustively_adjudicated"
+    },
+    {
+      "group_id": "OBS-00450",
+      "priority": "label_screen_candidate",
+      "disposition": "linked_to_v91_scoped_claim_not_exhaustively_adjudicated"
+    },
+    {
+      "group_id": "OBS-00451",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00452",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00453",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00454",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00455",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00456",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00457",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00458",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00459",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00460",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00461",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00462",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00463",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00464",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00465",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00466",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00467",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00468",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00469",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00470",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00471",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00472",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00473",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00474",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00475",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00476",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00477",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00478",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00479",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00480",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00481",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00482",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00483",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00484",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00485",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00486",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00487",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00488",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00489",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00490",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00491",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00492",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00493",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00494",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00495",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00496",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00497",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00498",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00499",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00500",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00501",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00502",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00503",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00504",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00505",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00506",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00507",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00508",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00509",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00510",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00511",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00512",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00513",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00514",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00515",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00516",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00517",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00518",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00519",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00520",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00521",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00522",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00523",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00524",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00525",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00526",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00527",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00528",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00529",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00530",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00531",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00532",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00533",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00534",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00535",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00536",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00537",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00538",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00539",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00540",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00541",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00542",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00543",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00544",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00545",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00546",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00547",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00548",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00549",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00550",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00551",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00552",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00553",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00554",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00555",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00556",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00557",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00558",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00559",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00560",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00561",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00562",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00563",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00564",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00565",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00566",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00567",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00568",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00569",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00570",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00571",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00572",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00573",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00574",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00575",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00576",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00577",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00578",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00579",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00580",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00581",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00582",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00583",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00584",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00585",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00586",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00587",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00588",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00589",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00590",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00591",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00592",
+      "priority": "label_screen_candidate",
+      "disposition": "linked_to_v90_draft_claim"
+    },
+    {
+      "group_id": "OBS-00593",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00594",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00595",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00596",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00597",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00598",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00599",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00600",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00601",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00602",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00603",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00604",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00605",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00606",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00607",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00608",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00609",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00610",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00611",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00612",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00613",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00614",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00615",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00616",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00617",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00618",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00619",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00620",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00621",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00622",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00623",
+      "priority": "structured_count",
+      "disposition": "linked_to_v90_draft_claim"
+    },
+    {
+      "group_id": "OBS-00624",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00625",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00626",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00627",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00628",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00629",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00630",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00631",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00632",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00633",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00634",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00637",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00638",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00639",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00640",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00641",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00642",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00643",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00644",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00645",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00646",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00647",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00648",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00649",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00650",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00651",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00652",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00653",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00654",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00655",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00656",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00657",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00658",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00659",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00660",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00661",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00662",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00663",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00664",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00665",
+      "priority": "label_screen_candidate",
+      "disposition": "linked_to_v90_draft_claim"
+    },
+    {
+      "group_id": "OBS-00666",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00667",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00668",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00669",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00670",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00671",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00672",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00673",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00674",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00675",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00676",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00677",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00678",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00679",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00680",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00681",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00682",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00683",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00684",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00685",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00686",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00687",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00688",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00689",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00690",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00691",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00692",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00693",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00694",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00695",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00696",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00697",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00698",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00699",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00700",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00701",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00702",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00703",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00704",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00705",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00706",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00707",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00708",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00709",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00710",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00711",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00712",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00713",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00714",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00715",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00716",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00717",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00718",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00719",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00720",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00721",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00722",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00723",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00724",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00725",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00726",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00727",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00728",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00729",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00730",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00731",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00732",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00733",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00734",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00735",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "linked_to_v90_draft_claim"
+    },
+    {
+      "group_id": "OBS-00736",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00737",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00738",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00739",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00740",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00741",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00742",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00743",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00744",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00745",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00746",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00747",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00748",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00749",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00750",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00751",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00752",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00753",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00754",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00755",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00756",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00757",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00758",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00759",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00760",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00761",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00762",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00763",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00764",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00765",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00766",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00767",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00768",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00769",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00770",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00771",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00772",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00773",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00774",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00775",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00776",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00777",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00778",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00779",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00780",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00781",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00782",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00783",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00784",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00785",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00786",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00787",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00788",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00789",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00790",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00791",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00792",
+      "priority": "label_screen_candidate",
+      "disposition": "linked_to_v91_scoped_claim_not_exhaustively_adjudicated"
+    },
+    {
+      "group_id": "OBS-00793",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00794",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00795",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00796",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00797",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00798",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00799",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00800",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00801",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00802",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00803",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00804",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00805",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00806",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00807",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00808",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00809",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00810",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00811",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00812",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00813",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00814",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00815",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00816",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00817",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00818",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00819",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00820",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00821",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00822",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00823",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00824",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00825",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00826",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00827",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00828",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00829",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00830",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00831",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00832",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00833",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00834",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00835",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00836",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00837",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00838",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00839",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00840",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00841",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00842",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00843",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00844",
+      "priority": "label_screen_candidate",
+      "disposition": "linked_to_v91_scoped_claim_not_exhaustively_adjudicated"
+    },
+    {
+      "group_id": "OBS-00845",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "linked_to_v91_scoped_claim_not_exhaustively_adjudicated"
+    },
+    {
+      "group_id": "OBS-00846",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00847",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00848",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00849",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00850",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00851",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00852",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00853",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00854",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00855",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00856",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00857",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00858",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00859",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00860",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00861",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00862",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00863",
+      "priority": "structured_count",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00864",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00865",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00866",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00867",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00868",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00869",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00870",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00871",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00872",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00873",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00874",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00875",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00876",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00877",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00878",
+      "priority": "label_screen_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00879",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00880",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00881",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00882",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00883",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "OBS-00884",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "V64-E001",
+      "priority": "prior_count_scope_candidate",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "V64-E002",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "V66-E001",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "V66-E002",
+      "priority": "other_evidence_not_excluded",
+      "disposition": "pending_individual_adjudication"
+    },
+    {
+      "group_id": "LEGACY:P009",
+      "priority": "label_screen_candidate",
+      "disposition": "linked_to_v90_draft_claim"
+    }
+  ],
+  "world_total": null,
+  "prime_area": null,
+  "assertions": [
+    "base profile count",
+    "base evidence count",
+    "base variant count",
+    "claim IDs unique",
+    "all claims have valid profile",
+    "all new evidence references valid",
+    "all new counts positive and typed",
+    "alias references valid",
+    "queue covers each group exactly once",
+    "swarm forms separate",
+    "swarm arithmetic",
+    "wemic nesting",
+    "Astral rank composition",
+    "no global aggregate",
+    "no additive claims",
+    "conditional kobold composition",
+    "spatial local references",
+    "packing arithmetic"
+  ]
+}

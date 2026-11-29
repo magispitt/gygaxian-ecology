@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V90",
-  "phase": "prose-only variants and population identity reconciliation",
+  "baseline": "V91",
+  "phase": "minimum-world scoped census adjudication",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V90 checksum independently matched, 391 pages; fresh extracted text pp5,6,156,158,214,251,264,265,282,307,339; no fresh original image inspection. OCR partial on p214 and p251 upper numeral.",
+    "scope": "V91 independently matched source SHA256; fresh extracted prose pp111,154,156,160,206,214,251,338,357; no fresh image inspection.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -915,6 +915,22 @@
       "global_census": null,
       "prime_area": null,
       "scope": "First census register and scoped draft obligations, objective refocus"
+    },
+    "v91": {
+      "new_scoped_claims": 13,
+      "cumulative_scoped_claims": 34,
+      "source_context_aliases": 7,
+      "local_packing_calculations": 5,
+      "evidence_queue_rows": 884,
+      "queue_dispositions": {
+        "pending_individual_adjudication": 858,
+        "linked_to_v91_scoped_claim_not_exhaustively_adjudicated": 13,
+        "linked_to_v90_draft_claim": 13
+      },
+      "assertions_passed": 18,
+      "global_census": null,
+      "prime_area": null,
+      "scope": "Partial high-impact source-text census overlay; V90 frozen, no full individual adjudication, no fresh visual checks. JS checks executed, Python catalogue validator not run."
     }
   },
   "objective": {
