@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "baseline": "V47",
-  "phase": "systematic ecological prose review",
+  "baseline": "V48",
+  "phase": "catalogue completeness reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 558,
     "compact_profiles": 126,
     "total_profiles": 684,
     "population_classifications": 684,
-    "reviewed_profiles": 655,
-    "remaining_reviews": 29,
-    "demographic_evidence_rows": 840,
+    "reviewed_profiles": 684,
+    "remaining_reviews": 0,
+    "demographic_evidence_rows": 884,
     "legacy_population_rows": 12,
     "legacy_territory_rows": 15,
     "construct_production_rows": 13,
@@ -18,9 +18,9 @@
   },
   "reviewed_printed_page_range": [
     5,
-    354
+    374
   ],
-  "next_printed_page": 355,
+  "next_printed_page": 375,
   "source_pdf_page_offset": 3,
   "inherited_queue": {
     "original": 2637,
@@ -36,12 +36,12 @@
     "description": "Source-grounded fantasy ecology, demographic reconstruction, and persistent hexcrawl world generation."
   },
   "open_priorities": [
-    "Continue sequential prose review",
-    "Reconcile all prose-only and missing profile flags",
-    "Deduplicate demographic evidence and integrate legacy data",
+    "Reconcile nine confirmed missing full profiles with image-verified transcription and stable new IDs",
+    "Audit catalogue against printed tables and reconcile prose-only forms and aggregates",
+    "Deduplicate demographic evidence and integrate 27 legacy observations",
     "Review source conflicts and population identity",
     "Normalize habitat without erasing printed wording",
-    "Develop and test models only with explicit assumptions"
+    "Develop and test formal ontology and models only with explicit assumptions"
   ],
   "latest_source_verification": {
     "source_id": "MM2E_1994",
@@ -66,13 +66,18 @@
       339,
       348,
       349,
-      354
+      354,
+      358,
+      359,
+      364,
+      370,
+      374
     ],
     "latest_text_review_range": [
-      333,
-      354
+      355,
+      374
     ],
-    "scope": "V47 recomputed SHA-256; original images pp. 339, 348, 349, 354 inspected. Other reviews extracted-text only. Coverage of existing catalogue does not establish completeness."
+    "scope": "V48 recomputed SHA-256; original images pp. 358, 359, 364, 370, 374 inspected. Other new reviews extracted-text only. All existing profile IDs reviewed; printed p. 375 begins blank-monster-form instructions, not another monster entry. Completeness and source fidelity remain open."
   },
   "confirmed_missing_profiles": [
     {
@@ -94,6 +99,31 @@
       "printed_page": 309,
       "creature": "Scorpion, Giant",
       "status": "Printed full stat block verified; absent from active full profile and population tables"
+    },
+    {
+      "printed_page": 364,
+      "creature": "Purple Worm",
+      "status": "Printed full stat block verified; absent from active full and compact profile tables; queued for reconciliation"
+    },
+    {
+      "printed_page": 364,
+      "creature": "Giant Bloodworm",
+      "status": "Printed full stat block verified; absent from active full and compact profile tables; queued for reconciliation"
+    },
+    {
+      "printed_page": 364,
+      "creature": "Bookworm",
+      "status": "Printed full stat block verified; absent from active full and compact profile tables; queued for reconciliation"
+    },
+    {
+      "printed_page": 364,
+      "creature": "Rot Grub",
+      "status": "Printed full stat block verified; absent from active full and compact profile tables; queued for reconciliation"
+    },
+    {
+      "printed_page": 370,
+      "creature": "Yuan-ti, Histachii",
+      "status": "Printed full stat block verified; absent from active full and compact profile tables; queued for reconciliation"
     }
   ]
 }
