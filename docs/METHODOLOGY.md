@@ -13,10 +13,5 @@ The published common/uncommon/rare/very rare 65/20/11/4 percentages concern enco
 ## Migration
 The canonical baseline uses V32 full profiles, V5 compact profiles, V38 population units, V38 prose review and demographic register, V37 construct production, and V32 dragon age stages. These reproduce the V38 workbook's active datasets. Current CSV contents are unchanged except UTF-8 BOM removal and LF line endings. Historical source images and workbooks remain in the owner's local audit archives. Some historical audit logs remain to be migrated. The closure of the V14 inherited queue at V28 is a historical claim, not independently re-audited by this migration.
 
-## Roadmap
-1. Complete sequential source-prose review (existing catalogue completed V48; nine added profiles reviewed V49).
-2. Audit all printed table columns and compact rows; reconcile omitted and prose-only profiles, taxonomy, conflicting source statements and duplicated evidence.
-3. Normalize habitat, spatial scales and conditional relationships.
-4. Derive and calibrate regional population densities with transparent uncertainty.
-5. Build and test food webs, carrying capacity, regional generation, and population dynamics.
-6. Generate persistent sandbox worlds with reproducible seeds and tracked consequences.
+## Roadmap (V90 user-confirmed refocus)
+See docs/MINIMUM_WORLD_OBJECTIVE.md. Census and identity scope first, then native planes/habitats, spatial and resource constraints, minimum area bounds, optimization and geography, then persistence testing. Previous V64–V89 tools remain available.

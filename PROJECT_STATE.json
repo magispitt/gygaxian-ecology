@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V89",
+  "baseline": "V90",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -36,11 +36,11 @@
     "description": "Source-grounded fantasy ecology, demographic reconstruction, and persistent hexcrawl world generation."
   },
   "open_priorities": [
-    "Broader prose-only audit; active V59 ontology available, no executable source rules.",
-    "Audit source-issue policy constraints and quantitative gaps against original source",
-    "V67 active view rebuilt, V66 candidates adjudicated; extend semantic review for embedded quantities and scope.",
-    "V69 blocked rule slots and conditional hierarchy defined; extend authority to explicit user-approved scenarios only, no execution before scope and missing parameter resolution.",
-    "V89 conditional regional screen; add explicit demographic scenarios and spatial patch allocation, expand source rates, generalize cancellation-aware search."
+    "Resolve minimum world census and distinct variants/identity scopes; largest named settlements and swarm sizes first.",
+    "Assign habitat/plane requirements and minimum necessary connections; separate Prime area and extraplanar contexts.",
+    "Derive spatial and resource constraints; identify assumptions and compute lower/feasible upper area bounds.",
+    "Optimize overlapping habitats, territories and resources, generate world and initial populations.",
+    "Reuse V64–V89 simulator for persistence and sensitivity after world constraints defined."
   ],
   "latest_source_verification": {
     "source_id": "MM2E_1994",
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V89 independently recomputed matching SHA-256, 391 pages; original image p322 inspected, extracted p322 prose. No new statistical correction.",
+    "scope": "V90 checksum independently matched, 391 pages; fresh extracted text pp5,6,156,158,214,251,264,265,282,307,339; no fresh original image inspection. OCR partial on p214 and p251 upper numeral.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -889,6 +889,57 @@
       "conditional_regional_calibration": true,
       "authorized_resource_rates": 0,
       "scope": "Conditional regional resource/survey screen and finite occupancy/cancellation candidate comparison"
+    },
+    "v90": {
+      "profiles": 693,
+      "variant_candidates": 137,
+      "normalized_evidence_groups": 884,
+      "observation_ids": 888,
+      "scoped_claims": 21,
+      "profiles_with_scoped_claims": 10,
+      "status_counts": {
+        "scoped_claims_drafted": 10,
+        "encounter_fallback_pending_prose_review": 600,
+        "unresolved_numeric_or_unit": 80,
+        "reference_template_no_independent_count": 3
+      },
+      "evidence_priority_counts": {
+        "other_evidence_not_excluded": 555,
+        "label_screen_candidate": 194,
+        "prior_count_scope_candidate": 78,
+        "structured_count": 57
+      },
+      "linked_evidence_groups": 517,
+      "unlinked_evidence_groups": 367,
+      "assertions_passed": 13,
+      "global_census": null,
+      "prime_area": null,
+      "scope": "First census register and scoped draft obligations, objective refocus"
     }
+  },
+  "objective": {
+    "scope": "generic AD&D 2e Monstrous Manual minimum-world design; no campaign data",
+    "user_decision": "Minimize physical Prime Material Plane world; establish minimum necessary extraplanar environments and connections separately. Initial world contains every creature/aspect and at least maximum listed population where applicable.",
+    "primary_objective": "minimize Prime Material surface area conditional on explicit geography, resource and demographic constraints; separately report subsurface and aquatic volume/depth, and necessary extraplanar environments and links",
+    "rules": [
+      "Treat largest finite published applicable population as initial design floor, not species-wide census cap.",
+      "Include named settlements and distinct setting/plane contexts as scoped obligations, do not silently merge or sum overlapping groups. Resolve whether each distinct settlement category needs separate instantiation before final census.",
+      "When only encounter size is available, use finite upper as design fallback, not resident density. Presence-only if no finite numeric basis; unique known one unless contradictory evidence. Unbounded counts remain unresolved, preserve finite lower/reference.",
+      "Profiles, states, variants and templates are not independent species; enforce membership/identity constraints, separate eggs, hosts, dependents and resources.",
+      "Use feasible long-run persistence where biology permits; finite lifespan and nonbreeding/unique creatures handled by appropriate model; do not require all profiles independently reproduce.",
+      "Keep source evidence distinct from design assumptions. No default placement, planetary size, or actual census claim until constraints evaluated.",
+      "Do not optimize away required extraplanar contexts by arbitrarily moving Prime-native populations; separately map required plane connections and transient visits."
+    ],
+    "roadmap": [
+      "A census and scope reconciliation",
+      "B habitat and plane allocation",
+      "C spatial/territorial constraints",
+      "D resource assumptions",
+      "E first lower and feasible upper area bounds",
+      "F optimize overlapping habitats and resources",
+      "G geographic world and population placement",
+      "H dynamic persistence tests",
+      "I refine limiting assumptions"
+    ]
   }
 }

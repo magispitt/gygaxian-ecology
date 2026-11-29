@@ -2,6 +2,9 @@
 
 This repository is the working source of truth for Gygaxian Ecology. Read PROJECT_STATE.json, NEXT_RUN.md, docs/METHODOLOGY.md and the relevant files before acting. Inspect recent commits before editing. The project owner is the final authority.
 
+## Confirmed minimum-world objective
+Follow docs/MINIMUM_WORLD_OBJECTIVE.md. Minimize the physical Prime Material world containing all applicable catalogue presence/population obligations, with separately accounted necessary extraplanar environments and connections. Prioritize census, habitat and spatial constraints before expanding generic simulation. No global totals from summing profiles.
+
 ## Research rules
 - Primary source: AD&D 2e Monstrous Manual, TSR 2140, third printing, 1994. Verify edition and checksum where possible. Printed page p = PDF page p+3 (1-indexed). Other editions are separate comparative evidence.
 - Use original page images for statistical transcription; extracted text is corroboration, not image verification. For ecological prose, label extracted-text review separately from direct visual confirmation. Never claim a source check you did not perform.

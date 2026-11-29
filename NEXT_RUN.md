@@ -1,6 +1,7 @@
 # Next run
 
-## V90 — regional demographic and spatial feasibility
-- Extend V89 regional screen to a declared stage/sex recruitment and mortality model, using explicit synthetic rates/assumptions and actual V86 ledger where possible. Compare food-only bounds, survey constraints and reproductive persistence; no actual source-derived density. Include spatial patch assignment, accessibility and shared resources without double counting, and sensitivity across assumptions.
-- Broaden finite candidate comparison to a cancellation-aware generated search; validate occupancy constraints against V64, including shared host scope and delayed commitments. Distinguish candidate exhaustion from global infeasibility.
-- Continue quantitative source evidence selectively; source facts separate from assumptions. Run standalone validators where possible, report actual execution, update state and verify commit. No PDF in Git.
+## V91 — adjudicate census obligations, largest populations first
+- The user confirmed the minimum Prime Material world objective with separate minimum extraplanar environments/connections. Read docs/MINIMUM_WORLD_OBJECTIVE.md and research/reconciliation/minimum_census_v90.json. Do not return to generic simulator development ahead of census/space work.
+- Resolve high-impact population obligations using all 884 normalized evidence groups (especially structured count and composition candidates), primary prose and original table images as needed. Expand beyond the 21 draft claims; prioritize named cities, civilizations, giant swarms, tribes, nested group hierarchies, dependent captives and same-identity stages. Resolve aliases and unlinked groups. Record scoped maxima, open-ended floors, distinct units and nonadditivity; do not sum profile fallbacks. Establish whether distinct settlement types need distinct physical sites and maintain setting labels.
+- Reconcile 137 variant candidates and 220 relationship records into explicit coverage/identity obligations, then assign required native planes, Prime visits and connections. Do not count templates or same-individual alternate forms twice. Initial presence is a design constraint, not a density inference. Begin preliminary spatial lower bounds only where scope and units are justified.
+- Run validators where available, update state and verify commit; no source PDF in Git.
