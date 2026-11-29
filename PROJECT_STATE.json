@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V50",
+  "baseline": "V51",
   "phase": "catalogue completeness reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -77,11 +77,11 @@
       355,
       374
     ],
-    "scope": "V50 recomputed SHA-256 and inspected original page images for pp. 5–44; matched full/compact statistical entries to catalogue IDs. Not a new field-by-field or prose fidelity review.",
+    "scope": "V51 recomputed SHA-256 and inspected original page images for pp. 45–84; matched main statistical entries to catalogue IDs. Not a new field-by-field or prose fidelity review.",
     "completeness_image_audit_ranges": [
       [
         5,
-        44
+        84
       ]
     ]
   },
@@ -146,19 +146,19 @@
     "status": "in progress",
     "scope": "Main-table profile identity and page coverage only; not field-by-field verification or biological taxonomy. Prose-only variants and supplemental combat/reference tables excluded from primary count.",
     "first_printed_page": 5,
-    "next_printed_page": 45,
+    "next_printed_page": 85,
     "verified_added_profiles": 9,
     "evidence_crosswalk_rows": 12,
     "audited_printed_page_range": [
       5,
-      44
+      84
     ],
-    "pages_audited": 40,
-    "table_pages": 31,
-    "continuation_pages": 9,
-    "matched_full_profiles": 74,
+    "pages_audited": 80,
+    "table_pages": 67,
+    "continuation_pages": 13,
+    "matched_full_profiles": 124,
     "matched_compact_profiles": 18,
-    "matched_statistical_profiles": 92,
+    "matched_statistical_profiles": 142,
     "explicit_cross_references": 1,
     "unmatched_printed_statistical_profiles": 0,
     "unmatched_catalogue_records": 0
