@@ -1,0 +1,7 @@
+# V58 targeted candidate audit
+
+Primary source MM2E_1994, attached PDF, 391 pages. Recomputed SHA-256: 3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977; matches registry. Direct original-page visual checks: printed pp. 27, 28, 230, 244, 311, 326, 327, 337, 358, 380, 382 (PDF page = printed + 3, one-indexed). No scans stored in Git.
+
+The V56 register is frozen for V57 reproducibility. Apply the 11 decisions in variant_decisions_v58.csv, then append the six new candidates in variant_additions_v58.csv. The five index-only leads are confirmed as printed index entries absent from their cited body entries, not globally disproved creatures. The three aggregate/group parents are retained non-additively. The existing 15 named tanar'ri and three whale child records were corroborated visually as groups; their V56 records remain intact. V58 does not assign reproductive isolation or invent full profile rows. The canonical 693 profiles and 884 demographic observations remain unchanged.
+
+Validation: in the connector execution isolate, checked all 11 old unresolved/pending IDs exactly once, all six new IDs unique and noncolliding, related profile IDs against population_units, parent candidate links, locators, and status totals. Python catalogue validator and Node ontology wrapper were not run in this environment. The latter validates frozen V57 inputs; active V58 ontology regeneration is pending. Source-issue and semantic duplicate audits are carried forward to V59.
