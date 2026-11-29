@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V67",
+  "baseline": "V68",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -39,7 +39,7 @@
     "Broader prose-only audit; active V59 ontology available, no executable source rules.",
     "Audit source-issue policy constraints and quantitative gaps against original source",
     "V67 active view rebuilt, V66 candidates adjudicated; extend semantic review for embedded quantities and scope.",
-    "V64 unified synthetic engine available; define source-authority and parameter policy, time units, cohort scheduling and persistence before real rules execute.",
+    "V68 parameter registry prototype available; expand typed parameters and explicit rule-level authority, resolution of conflicts, uncertainty and clock conversions; no source execution yet.",
     "Normalize habitats and calibrate encounters before estimating densities"
   ],
   "latest_source_verification": {
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V67 independently recomputed matching SHA-256; extracted text reviewed pp189,214,240,268,272–277,283–285,287,289,349–350; no new image checks.",
+    "scope": "V68 independently recomputed matching SHA-256 from 391-page PDF; extracted pp278–280,285,299,311; original page images inspected pp299,311. No new statistical profile.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -119,6 +119,10 @@
       255,
       256,
       269
+    ],
+    "v68_original_page_images_inspected": [
+      299,
+      311
     ]
   },
   "confirmed_missing_profiles": [],
@@ -400,6 +404,25 @@
       "assertions_passed": 10,
       "executable_catalogue_rules": 0,
       "scope": "Versioned active view; frozen raw source tables retained; new alias duplicates suppressed only in normalized view."
+    },
+    "v68": {
+      "parameter_records": 30,
+      "parameter_types": {
+        "exact": 5,
+        "approximate": 4,
+        "dice": 7,
+        "conditional_probability": 7,
+        "unknown": 1,
+        "range": 4,
+        "incomplete_distribution": 1,
+        "rumor": 1
+      },
+      "synthetic_parameter_assertions_passed": 26,
+      "source_issue_checks": 5,
+      "image_checks": 2,
+      "text_checks": 3,
+      "executable_catalogue_rules": 0,
+      "scope": "Typed evidence-only parameters, exact dice mass calculation, explicit conditional denominators and uncertainty. All execution blocked."
     }
   }
 }

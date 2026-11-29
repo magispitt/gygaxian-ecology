@@ -1,0 +1,701 @@
+{
+  "schema_version": 1,
+  "scope": "Evidence-only typed parameters; no execution",
+  "parameters": [
+    {
+      "id": "PAR-0001",
+      "subject": "Aboleth",
+      "quantity": "laying interval",
+      "type": "exact",
+      "value": 5,
+      "unit": "years",
+      "denominator": "mature individual",
+      "conditions": [
+        "mature"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00083",
+          "raw_value": "once every 5 years; one egg",
+          "printed_page": "6"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0002",
+      "subject": "Aboleth",
+      "quantity": "eggs per laying",
+      "type": "exact",
+      "value": 1,
+      "unit": "eggs",
+      "denominator": "laying event",
+      "conditions": [
+        "mature"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00083",
+          "raw_value": "once every 5 years; one egg",
+          "printed_page": "6"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0003",
+      "subject": "Aboleth",
+      "quantity": "embryonic development",
+      "type": "approximate",
+      "value": 5,
+      "unit": "years",
+      "denominator": "egg",
+      "conditions": [
+        "before hatching"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00084",
+          "raw_value": "about 5 years",
+          "printed_page": "6"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0004",
+      "subject": "Aboleth",
+      "quantity": "maturation duration",
+      "type": "approximate",
+      "value": 10,
+      "unit": "years",
+      "denominator": "newborn",
+      "conditions": [
+        "after birth"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00085",
+          "raw_value": "about 10 years",
+          "printed_page": "6"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0005",
+      "subject": "Ankheg",
+      "quantity": "clutch",
+      "type": "dice",
+      "value": "2d6",
+      "unit": "eggs",
+      "denominator": "fertilized clutch",
+      "conditions": [
+        "after mating"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00086",
+          "raw_value": "2d6",
+          "printed_page": "7"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0006",
+      "subject": "Ankheg",
+      "quantity": "hatch proportion",
+      "type": "conditional_probability",
+      "value": 0.75,
+      "unit": "probability",
+      "denominator": "eggs in clutch",
+      "conditions": [
+        "within a few weeks"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00087",
+          "raw_value": "about 75% within a few weeks",
+          "printed_page": "7"
+        }
+      ],
+      "precision": "approximate"
+    },
+    {
+      "id": "PAR-0007",
+      "subject": "Ankheg",
+      "quantity": "independence age",
+      "type": "exact",
+      "value": 1,
+      "unit": "years",
+      "denominator": "young",
+      "conditions": [
+        "independent feeding; not sexual maturity"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00088",
+          "raw_value": "1 year",
+          "printed_page": "7"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0008",
+      "subject": "Ankheg",
+      "quantity": "age at reproductive maturity",
+      "type": "unknown",
+      "value": null,
+      "unit": "years",
+      "denominator": "individual",
+      "conditions": [
+        "independence not evidence of sexual maturity"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00088",
+          "raw_value": "1 year",
+          "printed_page": "7"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0009",
+      "subject": "Gauth",
+      "quantity": "offspring at emergence",
+      "type": "exact",
+      "value": 2,
+      "unit": "offspring",
+      "denominator": "natural death event",
+      "conditions": [
+        "emerge within one week; premature death unresolved"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00110",
+          "raw_value": "2 within 1 week",
+          "printed_page": "23"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0010",
+      "subject": "Gauth",
+      "quantity": "emergence delay bound",
+      "type": "range",
+      "value": [
+        0,
+        7
+      ],
+      "unit": "days",
+      "denominator": "natural death event",
+      "conditions": [
+        "within one week; zero is lower mathematical bound not a stated observed delay"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00110",
+          "raw_value": "2 within 1 week",
+          "printed_page": "23"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0011",
+      "subject": "Gauth",
+      "quantity": "lifespan estimate",
+      "type": "approximate",
+      "value": 100,
+      "unit": "years",
+      "denominator": "individual",
+      "conditions": [
+        "in-world estimate, not mean or fixed death age"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00111",
+          "raw_value": "About a century",
+          "printed_page": "23"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0012",
+      "subject": "Ear seeker",
+      "quantity": "incubation",
+      "type": "dice",
+      "value": "4d6",
+      "unit": "hours",
+      "denominator": "egg clutch",
+      "conditions": [
+        "warm site; timing origin unresolved beyond deposition"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00445",
+          "raw_value": "4d6 hours",
+          "printed_page": "205"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0013",
+      "subject": "Ear seeker",
+      "quantity": "host mortality",
+      "type": "conditional_probability",
+      "value": 0.9,
+      "unit": "probability",
+      "denominator": "infested host",
+      "conditions": [
+        "infestation; absent successful cure"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00446",
+          "raw_value": "90% chance of dying in 1d4 days",
+          "printed_page": "205"
+        }
+      ],
+      "precision": "exact"
+    },
+    {
+      "id": "PAR-0014",
+      "subject": "Ear seeker",
+      "quantity": "host fatal delay",
+      "type": "dice",
+      "value": "1d4",
+      "unit": "days",
+      "denominator": "fatal infestation",
+      "conditions": [
+        "conditional on death; timing anchor unresolved"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00446",
+          "raw_value": "90% chance of dying in 1d4 days",
+          "printed_page": "205"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0015",
+      "subject": "Ear seeker",
+      "quantity": "clutch",
+      "type": "dice",
+      "value": "8+1d8",
+      "unit": "eggs",
+      "denominator": "laying event",
+      "conditions": [
+        "warm site"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00501",
+          "raw_value": "8+1d8 eggs",
+          "printed_page": "205"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0016",
+      "subject": "Storm Giant",
+      "quantity": "lair locations",
+      "type": "incomplete_distribution",
+      "value": [
+        {
+          "category": "cloud islands",
+          "probability": 0.6
+        },
+        {
+          "category": "mountain peaks",
+          "probability": 0.2
+        },
+        {
+          "category": "underwater",
+          "probability": 0.1
+        }
+      ],
+      "unit": "probability",
+      "denominator": "lairs",
+      "conditions": [
+        "printed lair distribution; remaining category unstated"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00303",
+          "raw_value": "60% cloud islands; 20% mountain peaks; 10% underwater",
+          "printed_page": "146"
+        }
+      ],
+      "unspecified_mass": 0.1
+    },
+    {
+      "id": "PAR-0017",
+      "subject": "Pegasus",
+      "quantity": "occupied nests",
+      "type": "conditional_probability",
+      "value": 0.2,
+      "unit": "probability",
+      "denominator": "nests in encountered lair",
+      "conditions": [
+        "snapshot not fertility"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00010",
+          "raw_value": "20%",
+          "printed_page": "285"
+        }
+      ],
+      "precision": "exact"
+    },
+    {
+      "id": "PAR-0018",
+      "subject": "Pegasus",
+      "quantity": "egg versus young conditional on occupied nest",
+      "type": "conditional_probability",
+      "value": 0.3,
+      "unit": "probability",
+      "denominator": "occupied nests",
+      "conditions": [
+        "egg branch; 70% young branch; no annual rate"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00010",
+          "raw_value": "20%",
+          "printed_page": "285"
+        }
+      ],
+      "precision": "exact"
+    },
+    {
+      "id": "PAR-0019",
+      "subject": "Greater Pegasus",
+      "quantity": "medusa origin",
+      "type": "rumor",
+      "value": "Legend of emergence after medusa beheading",
+      "unit": "claim",
+      "denominator": "beheading event",
+      "conditions": [
+        "legend; no deterministic origin rule"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00011",
+          "raw_value": "5%",
+          "printed_page": "285"
+        }
+      ],
+      "precision": "unconfirmed",
+      "note": "Underlying observation qualifies origin as legend; no numerical probability promoted."
+    },
+    {
+      "id": "PAR-0020",
+      "subject": "Rakshasa",
+      "quantity": "ruhk fraction",
+      "type": "conditional_probability",
+      "value": 0.15,
+      "unit": "probability",
+      "denominator": "all rakshasas",
+      "conditions": [
+        "approximate nested caste fraction"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00715",
+          "raw_value": "Ruhks 15% of all; rajahs 15% of ruhks; maharajahs 5% of rajahs",
+          "printed_page": "299"
+        }
+      ],
+      "precision": "approximate"
+    },
+    {
+      "id": "PAR-0021",
+      "subject": "Rakshasa",
+      "quantity": "rajah fraction",
+      "type": "conditional_probability",
+      "value": 0.15,
+      "unit": "probability",
+      "denominator": "ruhks",
+      "conditions": [
+        "approximate nested caste fraction"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00715",
+          "raw_value": "Ruhks 15% of all; rajahs 15% of ruhks; maharajahs 5% of rajahs",
+          "printed_page": "299"
+        }
+      ],
+      "precision": "approximate"
+    },
+    {
+      "id": "PAR-0022",
+      "subject": "Rakshasa",
+      "quantity": "maharajah fraction",
+      "type": "conditional_probability",
+      "value": 0.05,
+      "unit": "probability",
+      "denominator": "rajahs",
+      "conditions": [
+        "approximate nested caste fraction; outer-plane context"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00715",
+          "raw_value": "Ruhks 15% of all; rajahs 15% of ruhks; maharajahs 5% of rajahs",
+          "printed_page": "299"
+        }
+      ],
+      "precision": "approximate"
+    },
+    {
+      "id": "PAR-0023",
+      "subject": "Rakshasa",
+      "quantity": "generation interval",
+      "type": "exact",
+      "value": 100,
+      "unit": "years",
+      "denominator": "population replenishment event",
+      "conditions": [
+        "replacement of battle losses; no count specified"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00713",
+          "raw_value": "Every century to replace battle losses",
+          "printed_page": "299"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0024",
+      "subject": "Rakshasa",
+      "quantity": "female-to-male composition",
+      "type": "range",
+      "value": [
+        1,
+        3
+      ],
+      "unit": "females per male",
+      "denominator": "male",
+      "conditions": [
+        "age scope unspecified; no distribution"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00714",
+          "raw_value": "1–3 females per male",
+          "printed_page": "299"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0025",
+      "subject": "Gray ooze",
+      "quantity": "pod development",
+      "type": "range",
+      "value": [
+        2,
+        3
+      ],
+      "unit": "days",
+      "denominator": "pod",
+      "conditions": [
+        "after large meal; no uniform assumption"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00660",
+          "raw_value": "After large meal; pod matures in 2–3 days",
+          "printed_page": "278"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0026",
+      "subject": "Crystal ooze",
+      "quantity": "pod development",
+      "type": "range",
+      "value": [
+        7,
+        10
+      ],
+      "unit": "days",
+      "denominator": "pod",
+      "conditions": [
+        "usual range, not guaranteed"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00661",
+          "raw_value": "7–10 days",
+          "printed_page": "279"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0027",
+      "subject": "Russet mold",
+      "quantity": "fatal delay",
+      "type": "dice",
+      "value": "5d4",
+      "unit": "minutes",
+      "denominator": "host with failed poison save",
+      "conditions": [
+        "absent cure; conditional infection"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "V66-E002",
+          "raw_value": "5d4 minutes",
+          "printed_page": "255"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0028",
+      "subject": "Russet mold",
+      "quantity": "postmortem conversion delay",
+      "type": "dice",
+      "value": "1d4+20",
+      "unit": "hours",
+      "denominator": "host death from russet spores",
+      "conditions": [
+        "distinct 5-HD mold man pathway"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "V66-E001",
+          "raw_value": "1d4+20 hours",
+          "printed_page": "255"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0029",
+      "subject": "Lizard Man",
+      "quantity": "tribe threshold",
+      "type": "approximate",
+      "value": 150,
+      "unit": "individuals",
+      "denominator": "tribe",
+      "conditions": [
+        "rarely exceeds; not mean or cap; includes females and hatchlings"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "V64-E001",
+          "raw_value": "Rarely more than 150 individuals",
+          "printed_page": "227"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0030",
+      "subject": "Foxwoman",
+      "quantity": "adopted daughter age",
+      "type": "dice",
+      "value": "1d8+5",
+      "unit": "years",
+      "denominator": "daughter present",
+      "conditions": [
+        "conditional encounter; not natal recruitment"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "V64-E002",
+          "raw_value": "1d8+5 years",
+          "printed_page": "236"
+        }
+      ]
+    }
+  ]
+}

@@ -1,13 +1,12 @@
 # Next run
 
-## V68 — continue historical issue audit and formal parameter authority
-- V67 active 888 demographic rows, 884 groups, five duplicate links. Run scripts/build_normalized_evidence_v67.mjs [--export]; original V55/V61/V65 inputs frozen.
-- Continue V44-005/006/007/008/011, V45 onward; use V59–V67 overlays. Prioritize numerical and dietary inconsistencies; inspect original images when needed. Cross-reference existing resolutions rather than falsely count fresh source checks.
-- Design explicit source authority/parameter types (printed dice, exact values, approximate values, conditional proportions, rumors, unknowns, user assumptions). Keep V64 engine synthetic; test parameter parsing and scope without executing creature rates. Continue broader semantic audit including embedded measure overlaps and prose-only completeness.
-- Run standalone validators where available, report what ran, update state and verify commit. No PDF in Git.
+## V69 — source audit and parameter registry expansion
+- Read V68 parameter registry and docs; extend structured parameter evidence, scope/denominator/time semantics and blocked authority checks. Do not infer fertility/survival or execute actual creature rules. Add exact tests for conditional hierarchy and rule-level completeness, explicit assumption authorization policy.
+- Continue V44-007/008 and V45-001/002/003/005/007/008/009 onward; source-check remaining numerical/diet gaps. Cross-reference previously resolved issues and coverage metadata; preserve historical ledgers. V68 checked five issues. Reconcile selkie table diet with actual canonical profile if needed, record before/after and direct evidence.
+- Continue broader prose-only and embedded-measure review; use active V67 evidence builder. Run standalone validators if available, record actual tests, update state and verify commit.
 
 ## If source unavailable
-Use existing evidence and validation only; no new source verification claims.
+Use existing evidence and validation only, no new primary-source claims.
 
 ## Later
 Normalize habitats, calibrate encounters, develop food webs, carrying capacity and dynamic spatial generation.
