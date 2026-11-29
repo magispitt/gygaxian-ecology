@@ -1,0 +1,32 @@
+{
+  "scope": "Pending active integration",
+  "observations": [
+    {
+      "id": "V66-E001",
+      "creature": "Russet mold",
+      "printed_page": 255,
+      "measure": "Postmortem mold man conversion delay",
+      "published_value": "1d4+20 hours",
+      "qualification": "After death from russet spore sickness; resulting mold man 5 HD per p256. Not leader-spore pathway OBS-00604.",
+      "evidence": "Original page images pp255–256; checksum matched",
+      "source_issue": "ISS-V43-004",
+      "related_observations": [
+        "OBS-00603",
+        "OBS-00604"
+      ]
+    },
+    {
+      "id": "V66-E002",
+      "creature": "Russet mold",
+      "printed_page": 255,
+      "measure": "Spore sickness fatal delay",
+      "published_value": "5d4 minutes",
+      "qualification": "Conditional on failed poison save, absent cure disease; host death precedes conversion.",
+      "evidence": "Original page image p255; checksum matched",
+      "source_issue": "ISS-V43-004",
+      "related_observations": [
+        "V66-E001"
+      ]
+    }
+  ]
+}

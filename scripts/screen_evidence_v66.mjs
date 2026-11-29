@@ -1,0 +1,20 @@
+// Run node scripts/screen_evidence_v66.mjs from repo root.
+import fs from 'node:fs';
+function parse(s){let rows=[],r=[],v="",q=false;for(let i=0;i<s.length;i++){const c=s[i];if(q){if(c==='"'&&s[i+1]==='"'){v+='"';i++;}else if(c==='"')q=false;else v+=c;}else if(c==='"'&&!v)q=true;else if(c===','){r.push(v);v="";}else if(c==='\n'){r.push(v.replace(/\r$/,""));rows.push(r);r=[];v="";}else v+=c;}if(q)throw Error("unclosed quote");if(r.length||v){r.push(v);rows.push(r);}const h=rows.shift();return rows.map(r=>{if(r.length!==h.length)throw Error("width");return Object.fromEntries(h.map((k,i)=>[k,r[i]]));});}
+function screen(obs,legacy,aliases,old,dups){
+ const norm=s=>s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g," ").trim().split(/\s+/).sort().join(" ");
+ const amap=new Map();for(const a of aliases){const k=norm(a.names[0]);for(const name of a.names){const n=norm(name);if(amap.has(n)&&amap.get(n)!==k)throw Error("ambiguous alias");amap.set(n,k);}}
+ const name=s=>amap.get(norm(s))||norm(s);
+ const pages=s=>{let out=new Set();for(const m of s.matchAll(/(\d+)(?:\s*[-–—]\s*(\d+))?/g)){const a=+m[1],b=m[2]?+m[2]:a;if(a<1||b<a||b>391)throw Error("bad page range "+s);for(let p=a;p<=b;p++)out.add(p);}return [...out];};
+ const fam=s=>{s=s.toLowerCase();if(/lifespan|life span|longevity|life expectancy/.test(s))return "lifespan";if(/gestation|pregnancy/.test(s))return "gestation";if(/incubation|hatching time|embryonic development/.test(s))return "incubation";if(/matur|adulthood|independence/.test(s))return "development";if(/litter|clutch|brood|offspring per|eggs per|emerging offspring|birth output/.test(s))return "natal";if(/territory|home range|hunting range|roaming range|controlled area/.test(s))return "territory";if(/lair (size|population|count)|colony (size|population)|tribe (size|population)|community size/.test(s))return "group";return norm(s);};
+ const words=s=>s.toLowerCase().replace(/\b(one|two|three|four|five|six|seven|eight|nine|ten)\b/g,w=>String(["zero","one","two","three","four","five","six","seven","eight","nine","ten"].indexOf(w))).replace(/(?<=\d),(?=\d{3}\b)/g,"");
+ const nums=s=>words(s).match(/\d+(?:\.\d+)?/g)?.join("|")||"";
+ const key=(a,b)=>[a,b].sort().join("|"),known=new Set([...old.map(x=>key(x.observation_a,x.observation_b)),...dups.map(x=>key(x.duplicate_id,x.preferred_id)),...legacy.map(x=>key("LEGACY:"+x.legacy_id,x.related_observation_id))]);
+ const rows=[...obs.map(r=>({id:r.observation_id,creature:r.creature,page:r.printed_page,measure:r.measure,value:r.published_value,kind:"demographic"})),...legacy.map(r=>({id:"LEGACY:"+r.legacy_id,creature:r.legacy_creature,page:r.legacy_printed_page,measure:r.legacy_measure,value:r.legacy_value,kind:"legacy"}))].map(r=>({...r,n:name(r.creature),p:pages(r.page),f:fam(r.measure),v:nums(r.value)}));
+ if(new Set(rows.map(r=>r.id)).size!==rows.length)throw Error("duplicate ID");
+ const pairs=[];for(let i=0;i<rows.length;i++)for(let j=i+1;j<rows.length;j++){const a=rows[i],b=rows[j];if(a.n!==b.n||known.has(key(a.id,b.id))||!a.p.some(x=>b.p.some(y=>Math.abs(x-y)<=1)))continue;
+ const f=a.f===b.f,v=a.v!==""&&a.v===b.v;if(!f&&!v)continue;
+ pairs.push({a:a.id,b:b.id,creatures:[a.creature,b.creature],pages:[a.page,b.page],measures:[a.measure,b.measure],values:[a.value,b.value],name_match:norm(a.creature)===norm(b.creature)?"normalized_name":"explicit_alias",reason:f&&v?"family_and_number":f?"family":"number_only",disposition:"candidate_no_suppression"});}
+ return pairs;
+}
+const d='research/reconciliation/',csv=p=>parse(fs.readFileSync(d+p,'utf8')),json=p=>JSON.parse(fs.readFileSync(d+p,'utf8'));const obs=[...csv('observation_index_v55.csv'),...csv('observation_index_additions_v65.csv')],legacy=csv('legacy_evidence_links_v55.csv'),old=json('semantic_duplicate_decisions_v60.json').decisions,dups=csv('evidence_duplicates_v55.csv'),saved=json('semantic_alias_screen_v66.json');const pairs=screen(obs,legacy,saved.aliases,old,dups);if(JSON.stringify(pairs)!==JSON.stringify(saved.pairs))throw Error('screen parity');console.log({pairs:pairs.length});

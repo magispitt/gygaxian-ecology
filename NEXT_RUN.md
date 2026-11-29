@@ -1,14 +1,12 @@
 # Next run
 
-## Primary task: V66 — source discrepancy reconciliation and semantic alias screen
-- V65 active view contains 886 demographic rows, 884 normalized groups; original 884-row base remains frozen. Run scripts/build_normalized_evidence_v65.mjs (or --export). Supplementary source provenance and old IDs retained.
-- Continue source issue audit from V43 onward; earlier V41 resolution records can cross-reference existing checks without rechecking identical issues. Use source_issue_checks_v59–v65 and V56 disposition register. Prioritize mold conversion timing and other numerical gaps, verify images for uncertain values. Preserve setting-specific rules and uncertainty.
-- Extend semantic screen using explicit alias mappings and parsed page ranges, distinguish reference templates and aggregate categories; confirm any new duplicates against source before suppressing them. Continue broader prose-only completeness.
-- Develop source rule authority and parameter schema; keep V64 engine synthetic until explicit, scoped source rules and assumptions. No invented rates/densities.
-- Run standalone Python and Node validators when available; update state and commit/verify. No PDF in Git.
+## Primary task: V67 — adjudicate alias screen and integrate supplementary evidence
+- Review semantic_alias_screen_v66.json candidate pairs; inspect primary evidence before confirming any duplicate. Extend aliases only with documented scope. V66 screened 886 demographic and 27 legacy records, no suppression.
+- Integrate V66-E001/E002 using a new versioned active evidence builder; preserve V65 frozen view. Continue source issue audit from V44 onward, cross-reference previously resolved records, prioritize numerical discrepancies and diet exceptions.
+- Define source rule authority, parameter provenance and conditional scope; keep consolidated V64 engine synthetic. Continue prose-only audit. Run standalone validators where available; update state and verify commit.
 
 ## If source unavailable
-Use existing evidence for validation and modelling, no new source claims or coverage advancement.
+Use existing evidence and tests; no new source verification claims.
 
 ## Later
-Normalize habitats, calibrate encounters, develop food webs, carrying capacity and dynamic spatial population generation.
+Normalize habitats, calibrate encounters, develop food webs, carrying capacity and dynamic spatial generation.

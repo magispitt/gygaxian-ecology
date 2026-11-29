@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V65",
+  "baseline": "V66",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -38,7 +38,7 @@
   "open_priorities": [
     "Broader prose-only audit; active V59 ontology available, no executable source rules.",
     "Audit source-issue policy constraints and quantitative gaps against original source",
-    "Use V65 active evidence builder; extend related-name and page-range duplicate screen; no automatic suppression.",
+    "Review V66 candidate screen; integrate V66 supplemental evidence into active versioned view; preserve all original rows.",
     "V64 unified synthetic engine available; define source-authority and parameter policy, time units, cohort scheduling and persistence before real rules execute.",
     "Normalize habitats and calibrate encounters before estimating densities"
   ],
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V65 recomputed matching SHA-256 from 391-page PDF; extracted text pp.230,232,233,240–245,247,248,250; no new visual checks.",
+    "scope": "V66 independently recomputed registered SHA-256, 391 pages; original images pp255,256,269; extracted primary text pp252–256,261–263,266–269.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -114,6 +114,11 @@
       227,
       236,
       251
+    ],
+    "v66_original_page_images_inspected": [
+      255,
+      256,
+      269
     ]
   },
   "confirmed_missing_profiles": [],
@@ -368,6 +373,20 @@
       "rejection_tests_passed": 6,
       "executable_catalogue_rules": 0,
       "scope": "Active versioned evidence overlay; frozen canonical base retained for V55/V61 validation. V64 additions now active."
+    },
+    "v66": {
+      "source_issue_checks": 7,
+      "image_based": 2,
+      "text_based": 5,
+      "supplementary_evidence_rows": 2,
+      "screen_input_demographic": 886,
+      "screen_input_legacy": 27,
+      "explicit_alias_sets": 3,
+      "new_candidate_pairs": 8,
+      "alias_pairs": 2,
+      "tests_passed": 6,
+      "new_confirmed_duplicates": 0,
+      "executable_catalogue_rules": 0
     }
   }
 }
