@@ -1,11 +1,12 @@
 # Next run
 
-## Primary task: V45
-V44 reviewed printed pp. 272–290 (Ogre through Piercer), adding 25 profile reviews and 49 demographic observations. Original page images pp. 282 and 289 inspected; source checksum matched. See research/source_issues/v44.csv.
+## Primary task: V46
+V45 reviewed existing catalogue profiles on printed pp. 291–311 (Dangerous Plants through Selkie), adding 35 reviews and 57 observations. Source checksum matched; images pp. 301, 307 and 309 inspected. Confirmed four missing full statistical profiles: Remorhaz (301) and large, huge and giant scorpions (309). These are logged in research/source_issues/v45.csv and project state; observations already recorded for remorhaz and giant scorpion. Do not duplicate those observations when adding profiles.
 
-- Resume printed p. 291 (PDF p. 294), Plant, Dangerous; complete multi-page plant entries before advancing. Aim for a coherent block of roughly 20 pages.
-- Use the registered external PDF; distinguish text review from original-image checks. Inspect ambiguous readings as necessary and preserve flags.
-- Preserve distinctions between individual plants, patches, propagules, host conversion, hybrids and temporary manifestations; do not count every encounter form as a separate breeding population.
+- Resume printed p. 312 (PDF p. 315), Shadow. Aim for a coherent block of roughly 20 pages, finishing multi-page entries.
+- Use the registered external PDF; distinguish text review from original-image checks. Preserve uncertain source readings and competing interpretations.
+- Reconcile the four confirmed missing full profiles in the completeness pass; use stable new IDs and image-verified transcription. Existing 684-profile denominator is provisional and must not be represented as a complete source census.
+- Preserve distinctions between plant individuals, organs, propagules and converted hosts; distinguish inherited castes, reproductive hypotheses and temporary spirits.
 - Update classifications, reviews, demographic evidence, source issues and project state; run validation and commit/verify.
 
 ## If source PDF unavailable
