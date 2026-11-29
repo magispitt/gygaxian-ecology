@@ -1,13 +1,13 @@
 # Next run
 
-## Primary task: V61 — continue source-issue audit and build normalized evidence view
-- V60 adjudicated all 23 V59 screen pairs (1 confirmed duplicate, 22 distinct); combine evidence_duplicates_v55.csv and evidence_duplicate_links_v60.json into reproducible normalized evidence view, retaining qualifications and raw rows. Extend screening to related names and page ranges, especially legacy observations.
-- Read source_issue_checks_v59.json and source_issue_checks_v60.json; continue unresolved historical issue audit, prioritize remaining V35 items, V38-002/003, V39-002, and V40 onward. V60 rechecked 13 issues, several prior resolutions; no automatic issue closure.
-- Continue prose-only audit beyond V58 targeted queue. Develop disjoint stock partitions, directional conditional rules and atomic compound-event accounting tests. No unresolved evidence execution or invented densities.
-- Run scripts/validate_catalogue.py, scripts/validate_ontology.mjs, scripts/validate_active_ontology_v59.mjs and new reconciliation validation if available; record what actually ran. Update state and commit/verify.
+## Primary task: V62 — explicit demographic stock partitions and compound-event tests, continue source audit
+- V61 normalized evidence membership (882 groups from 884 demographic and 27 legacy rows) and reproducible hydration; use scripts/build_normalized_evidence_v61.mjs. Extend related-name/page-range duplicate screening without automatic merges. P009 is independent table claim linked to OBS-00623.
+- Continue source issue audit using V59–V61 check ledgers; V40-008 onward, earlier unresolved gaps including V40-001 historical retry metadata. V61 checked nine more via primary text; no new image checks. Preserve contradictions and policy constraints.
+- Implement typed, disjoint stock partition definitions and atomic compound events with explicit evidence authority; begin synthetic tests of natal output versus recruitment, transformation vs death/birth, and host occupancy, without inventing rates or authorizing unresolved relationships.
+- Continue broader prose-only completeness. Run existing Python and Node validators when available, including V61 normalized builder; report exactly what ran. Update state and commit/verify.
 
 ## If source unavailable
-Use reproducible validation and modelling design on existing evidence; no new primary-source claims or sequential coverage advancement.
+Use existing evidence for reproducible validation and modelling; no new primary-source claims or sequential coverage advancement.
 
 ## Later
-Normalize habitats, calibrate encounters, develop carrying capacity, food webs, spatial generation and population dynamics.
+Normalize habitats, calibrate encounters, develop carrying capacity, food webs, spatial generation and dynamic populations.

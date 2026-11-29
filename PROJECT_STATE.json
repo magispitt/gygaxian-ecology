@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V60",
+  "baseline": "V61",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -38,7 +38,7 @@
   "open_priorities": [
     "Broader prose-only audit; active V59 ontology available, no executable source rules.",
     "Audit source-issue policy constraints and quantitative gaps against original source",
-    "Integrate confirmed duplicate links into reproducible normalized view; extend screen to related names and measure ranges.",
+    "Normalized evidence view implemented; extend broader alias/page-range screening and confirm unresolved duplicate candidates.",
     "Develop formal typed population identities and lifecycle transitions; validate computational ontology",
     "Normalize habitats and calibrate encounters before estimating densities"
   ],
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V60 recomputed matching SHA-256; visually inspected printed pp.194,205,209,211; additional extracted prose checks. No new stat profiles.",
+    "scope": "V61 recomputed matching SHA-256 from attached 391-page PDF; extracted text inspected pp.125,129,195,196,204,212,213,217,218,264,265; no new image checks.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -214,7 +214,7 @@
       "context": 2,
       "distinct_table_claim": 1
     },
-    "scope": "V60 adjudicated V59 duplicate screen and rechecked 13 historical issues; original raw records retained.",
+    "scope": "V61 generated normalized evidence membership and hydration tooling; nine fresh text-based historical source issue checks; no new statistical records.",
     "v56_candidate_decisions": 100,
     "v56_new_candidates": 23,
     "source_issue_disposition_counts": {
@@ -308,6 +308,20 @@
       "distinct_pairs": 22,
       "active_unique_observation_rows_after_confirmed_internal_suppression": 881,
       "scope": "Source check overlay; no raw row deletion or catalogue changes. 23 V59 pairs adjudicated. V55 duplicate links plus V60 link; normalized view not yet regenerated."
+    },
+    "v61": {
+      "normalized_groups": 882,
+      "demographic_groups": 881,
+      "distinct_legacy_groups": 1,
+      "raw_demographic_rows": 884,
+      "legacy_rows": 27,
+      "legacy_link_only_rows": 26,
+      "confirmed_internal_duplicate_links": 3,
+      "rejection_tests_passed": 8,
+      "new_source_issue_text_rechecks": 9,
+      "new_source_issue_image_rechecks": 0,
+      "executable_rules": 0,
+      "scope": "All raw rows and qualifications retained via reproducible hydrated evidence groups; no claims of unique biological facts."
     }
   }
 }
