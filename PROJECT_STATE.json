@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V59",
+  "baseline": "V60",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -38,7 +38,7 @@
   "open_priorities": [
     "Broader prose-only audit; active V59 ontology available, no executable source rules.",
     "Audit source-issue policy constraints and quantitative gaps against original source",
-    "Extend semantic duplicate search beyond matching names/pages/measures/values",
+    "Integrate confirmed duplicate links into reproducible normalized view; extend screen to related names and measure ranges.",
     "Develop formal typed population identities and lifecycle transitions; validate computational ontology",
     "Normalize habitats and calibrate encounters before estimating densities"
   ],
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V59 recomputed registered SHA-256; original page images inspected pp. 131,146,158. No new statistical profiles.",
+    "scope": "V60 recomputed matching SHA-256; visually inspected printed pp.194,205,209,211; additional extracted prose checks. No new stat profiles.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -100,6 +100,12 @@
       131,
       146,
       158
+    ],
+    "v60_original_page_images_inspected": [
+      194,
+      205,
+      209,
+      211
     ]
   },
   "confirmed_missing_profiles": [],
@@ -200,7 +206,7 @@
     "source_text_rechecks": 28,
     "profile_relationship_edges": 83,
     "observation_ids": 884,
-    "confirmed_internal_duplicate_pairs": 2,
+    "confirmed_internal_duplicate_pairs": 3,
     "legacy_links": 27,
     "legacy_link_counts": {
       "equivalent": 20,
@@ -208,7 +214,7 @@
       "context": 2,
       "distinct_table_claim": 1
     },
-    "scope": "V59 active ontology regeneration and initial source issue audit; all raw rows retained. Semantic screen is candidate-only.",
+    "scope": "V60 adjudicated V59 duplicate screen and rechecked 13 historical issues; original raw records retained.",
     "v56_candidate_decisions": 100,
     "v56_new_candidates": 23,
     "source_issue_disposition_counts": {
@@ -292,6 +298,16 @@
       "rejection_tests_passed": 7,
       "executable_source_rules": 0,
       "scope": "V58 overlay projected; three source issues visually rechecked; duplicate screen candidates only"
+    },
+    "v60": {
+      "source_issue_checks": 13,
+      "image_checked_issues": 8,
+      "text_checked_issues": 5,
+      "duplicate_pairs_adjudicated": 23,
+      "new_confirmed_duplicates": 1,
+      "distinct_pairs": 22,
+      "active_unique_observation_rows_after_confirmed_internal_suppression": 881,
+      "scope": "Source check overlay; no raw row deletion or catalogue changes. 23 V59 pairs adjudicated. V55 duplicate links plus V60 link; normalized view not yet regenerated."
     }
   }
 }
