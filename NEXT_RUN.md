@@ -1,13 +1,12 @@
 # Next run
 
-## Primary task: V50 — systematic table completeness audit
-V49 added all nine confirmed missing full profiles (V49A001–V49A009) after direct image checks on pp. 301, 309, 364 and 370 of the checksum-matched source. There are now 693 profiles (567 full, 126 compact), all prose-reviewed; 884 demographic observations unchanged. Twelve existing evidence links are recorded, including one qualified link for the thunderherder variety. See research/catalogue_reconciliation/v49_additions.csv and v49_evidence_links.csv. No confirmed missing profiles currently remain queued, but completeness is not established.
+## Primary task: V51 — continue systematic table completeness audit
+V50 audited printed pp. 5–44 (PDF pp. 8–47), with original image inspection of full-page layout and enlarged table headings. All 74 full columns and 18 compact independent rows matched existing IDs; one explicit Crow-to-Raven cross-reference excluded from independent profile count. No unmatched printed profiles or catalogue records. See research/catalogue_reconciliation/v50_pages.csv and v50_matches.csv. The source checksum matched.
 
-- Start systematic page-by-page table completeness audit at printed p. 5 (PDF p. 8). For a manageable contiguous block, compare each original page's full stat columns and compact rows to active catalogue IDs. Record page, expected source labels, matched IDs, unmatched or ambiguous rows, and image verification. Mark continuation pages explicitly; do not treat pages without tables as missing entries.
-- Check each candidate omission against both active tables and historical records before adding. Assign new stable IDs only to confirmed missing statistical records; transcribe the six ecology fields from original images, review relevant prose and update canonical datasets. Keep source labels and potential aliases explicit.
-- Preserve separate counts for full/compact statistical profiles, prose-only variants, and biological population identities. Do not assume one record per species or automatically create rows for prose-only forms.
-- Update audit checkpoint and state, run validation, commit and verify.
-- After complete table audit, reconcile prose-only forms and evidence duplicates (including the 27 legacy observations); normalize relationships and habitats before model construction.
+- Resume printed p. 45 (PDF p. 48). Aim for a manageable contiguous block of roughly 40 printed pages, inspecting both full-page layouts and readable headings/columns. Record page and row identities, continuation pages, compact cross-references and ambiguous labels. Do not treat supplemental reference/combat tables as independent main statistical records.
+- Match every full/compact table entry to an existing ID or record unresolved candidate; check historical records before adding. Use direct image verification for new field transcription and review new profiles' prose.
+- Update audit counters and checkpoint; validate page coverage, unique matched IDs, correct page references, catalogue integrity and cumulative counts. Commit and verify.
+- Keep prose-only variants, roles, aggregates and biological identities separate for subsequent reconciliation. After complete table audit, address those flags and evidence duplicates, including 27 legacy observations, then formal ontology.
 
 ## If source PDF unavailable
 Do not advance the sequential coverage checkpoint. Reconcile legacy evidence and historical flags/verification logs from the owner's archived audit packages, document duplicates and unresolved source issues, or improve validation/export tooling. Do not assume access to a private source from an automation environment.

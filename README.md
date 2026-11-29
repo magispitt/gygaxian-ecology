@@ -8,7 +8,7 @@ A private, independent research and software project. The primary source is AD&D
 
 Read [AGENTS.md](AGENTS.md), [PROJECT_STATE.json](PROJECT_STATE.json), and [NEXT_RUN.md](NEXT_RUN.md). Follow [methodology](docs/METHODOLOGY.md) and the [source registry](research/source_registry.csv).
 
-V49 active baseline: 693 existing statistical profiles (567 full, 126 compact), all 693 systematically prose reviewed, 884 demographic observations. Nine confirmed missing full profiles added with image-verified ecology fields; 12 existing evidence links documented. Sequential prose review covers printed pp. 5–374. Systematic table completeness audit remains pending; biological taxonomy and deduplication are unfinished. V38 remains the migration baseline.
+V50 active baseline: 693 statistical profiles (567 full, 126 compact), all prose reviewed; 884 demographic observations. Systematic main-table completeness audit: printed pp. 5–44 visually inspected, 92 independent statistical profiles matched, no omissions found in this block. Nine prior omissions resolved in V49. Remaining source audit, taxonomy and deduplication unfinished; V38 remains migration baseline.
 
 ## Layout
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V49",
+  "baseline": "V50",
   "phase": "catalogue completeness reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -77,7 +77,13 @@
       355,
       374
     ],
-    "scope": "V49 recomputed SHA-256 and directly inspected pp. 301,309,364,370; added nine full profiles with six ecology fields each and reviewed their prose. Prior verification history retained; no claim of complete source audit."
+    "scope": "V50 recomputed SHA-256 and inspected original page images for pp. 5–44; matched full/compact statistical entries to catalogue IDs. Not a new field-by-field or prose fidelity review.",
+    "completeness_image_audit_ranges": [
+      [
+        5,
+        44
+      ]
+    ]
   },
   "confirmed_missing_profiles": [],
   "resolved_missing_profiles": [
@@ -137,11 +143,24 @@
     }
   ],
   "completeness_audit": {
-    "status": "pending",
-    "scope": "Printed pp. 5–374; table columns and compact rows, then prose-only forms",
+    "status": "in progress",
+    "scope": "Main-table profile identity and page coverage only; not field-by-field verification or biological taxonomy. Prose-only variants and supplemental combat/reference tables excluded from primary count.",
     "first_printed_page": 5,
-    "next_printed_page": 5,
+    "next_printed_page": 45,
     "verified_added_profiles": 9,
-    "evidence_crosswalk_rows": 12
+    "evidence_crosswalk_rows": 12,
+    "audited_printed_page_range": [
+      5,
+      44
+    ],
+    "pages_audited": 40,
+    "table_pages": 31,
+    "continuation_pages": 9,
+    "matched_full_profiles": 74,
+    "matched_compact_profiles": 18,
+    "matched_statistical_profiles": 92,
+    "explicit_cross_references": 1,
+    "unmatched_printed_statistical_profiles": 0,
+    "unmatched_catalogue_records": 0
   }
 }
