@@ -1,0 +1,153 @@
+{
+  "scope": "Source-checked design specifications; blocked",
+  "specs": [
+    {
+      "id": "DRAFT-ABOLETH",
+      "subject": "Aboleth",
+      "evidence": [
+        "OBS-00083",
+        "OBS-00084",
+        "OBS-00085"
+      ],
+      "proposal": "Distinguish laying, hatching and maturation clocks; retain mature parents during reproduction.",
+      "unresolved": [
+        "age-specific mortality",
+        "initial age distribution",
+        "laying schedule phase",
+        "hatching success"
+      ],
+      "authority": "unapproved_draft",
+      "execution": "blocked",
+      "basis": "existing V61 normalized evidence and prior source review; no new primary verification",
+      "printed_page": 6,
+      "verification": "fresh extracted primary prose; SHA-256 matched",
+      "facts": [
+        "Mature individual lays one egg every five years.",
+        "Parent guards the egg through approximately five years of development.",
+        "Newborn reaches maturity in approximately ten years.",
+        "Both male and female sexual organs are present."
+      ],
+      "design": "Three separate clocks: mature laying eligibility, guarded egg development and post-birth maturation. Model parent availability explicitly; do not assume guarding prevents all other activity.",
+      "unknowns": [
+        "Guarding interruption effect",
+        "Survival and hatch success",
+        "Initial reproductive phase",
+        "Lifespan or death hazard"
+      ],
+      "source_id": "MM2E_1994",
+      "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+      "pdf_page_1_indexed": 9
+    },
+    {
+      "id": "DRAFT-ANKHEG",
+      "subject": "Ankheg",
+      "evidence": [
+        "OBS-00086",
+        "OBS-00087",
+        "OBS-00088",
+        "OBS-00092"
+      ],
+      "proposal": "Mating-associated male death plus egg production; subsequent hatching and independence transitions are separate.",
+      "unresolved": [
+        "mating availability",
+        "interpretation of approximate hatch proportion",
+        "post-hatch survival",
+        "age at first reproduction"
+      ],
+      "authority": "unapproved_draft",
+      "execution": "blocked",
+      "basis": "existing V61 normalized evidence and prior source review; no new primary verification",
+      "printed_page": 7,
+      "verification": "fresh extracted primary prose; SHA-256 matched",
+      "facts": [
+        "Mating in autumn; female kills the male and deposits 2d6 fertilized eggs in his body.",
+        "Approximately 75% hatch within a few weeks.",
+        "At one year young function independently and have 2 HD; subsequent annual growth increases HD up to 8."
+      ],
+      "design": "Represent male death and clutch creation as linked event, corpse as substrate (not another live ankheg), hatching and independence separately. Do not equate independent feeding or HD with sexual maturity.",
+      "unknowns": [
+        "Mating frequency per female",
+        "Age at reproductive maturity",
+        "Hatch-time distribution and dependence",
+        "Post-hatch survival",
+        "Corpse removal effects"
+      ],
+      "source_id": "MM2E_1994",
+      "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+      "pdf_page_1_indexed": 10
+    },
+    {
+      "id": "DRAFT-GAUTH",
+      "subject": "Gauth",
+      "evidence": [
+        "OBS-00110",
+        "OBS-00111"
+      ],
+      "proposal": "Natural death triggers delayed emergence of two young; distinguish death due to other causes.",
+      "unresolved": [
+        "natural-death identification",
+        "offspring survival",
+        "time distribution within week",
+        "lifespan uncertainty"
+      ],
+      "authority": "unapproved_draft",
+      "execution": "blocked",
+      "basis": "existing V61 normalized evidence and prior source review; no new primary verification",
+      "printed_page": 23,
+      "verification": "fresh extracted primary prose; SHA-256 matched; imperfect OCR",
+      "facts": [
+        "Approximately century-long lifespan is an in-world estimate.",
+        "Two young emerge within a week of natural death.",
+        "Young already have adult magical powers but are smaller."
+      ],
+      "design": "Natural death creates pending emergence claim tied to corpse, not live adult stock; delayed emergence creates offspring. No uniform death-age or delay distribution assumed.",
+      "unknowns": [
+        "Premature death reproductive outcome",
+        "Corpse disturbance",
+        "Age-specific mortality",
+        "Emergence delay distribution",
+        "Young survival"
+      ],
+      "source_id": "MM2E_1994",
+      "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+      "pdf_page_1_indexed": 26
+    },
+    {
+      "id": "DRAFT-EARSEEKER",
+      "subject": "Ear seeker",
+      "evidence": [
+        "OBS-00445",
+        "OBS-00446",
+        "OBS-00501"
+      ],
+      "proposal": "Host-linked clutch and incubation; separate conditional host mortality from insect survival.",
+      "unresolved": [
+        "multi-egg occupancy",
+        "host eligibility",
+        "mortality timing versus incubation",
+        "post-hatch survival"
+      ],
+      "authority": "unapproved_draft",
+      "execution": "blocked",
+      "basis": "existing V61 normalized evidence and prior source review; no new primary verification",
+      "printed_page": 205,
+      "verification": "fresh original page image inspected and text reviewed; SHA-256 matched",
+      "facts": [
+        "8+1d8 eggs hatch in 4d6 hours in warm sites such as ears.",
+        "Larvae feed on host tissue; 90% host mortality chance within 1d4 days.",
+        "Adults emerge after this period; cure disease removes infestation but does not restore hearing."
+      ],
+      "design": "Distinct host condition and occupant life-stage stocks. One clutch per infestation is not established as a universal capacity; resolve timing anchor and cure interruption before simulation. Host mortality is conditional on infestation, not independent per egg.",
+      "unknowns": [
+        "Clutch/host multiplicity",
+        "Exact anchor of 1d4-day duration",
+        "Egg and larval survival",
+        "Whether death changes emergence",
+        "Host eligibility and repeat infestation"
+      ],
+      "source_id": "MM2E_1994",
+      "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+      "pdf_page_1_indexed": 208
+    }
+  ]
+}

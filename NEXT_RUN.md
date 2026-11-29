@@ -1,14 +1,13 @@
 # Next run
 
-## Primary task: V63 — source-issue reconciliation and lifecycle rule specifications
-- V62 synthetic stock ledger implemented; run scripts/population_ledger_v62.mjs and existing validators if environment permits. See docs/V62_POPULATION_LEDGER.md. No actual catalogue rules authorized.
-- Review four blocked drafts in research/reconciliation/lifecycle_rule_drafts_v62.json against exact source, explicitly separate evidence, unknowns and modelling choices. Develop time scheduling, cohort/age/sex partitions, multi-host/multi-egg occupancy, aggregate prerequisite reservations and durable event journal; do not invent rates.
-- Resume historical source issue audit from V40-008 onward and remaining earlier gaps (V40-001 historical retry metadata); review V59–V61 checks. V62 made no new source checks.
-- Extend related-name/page-range duplicate screening; preserve raw evidence and V61 normalized view. Continue broader prose-only completeness.
-- Validate, update state, commit and verify.
+## Primary task: V64 — consolidate event engine and continue source-issue audit
+- V63 implemented synthetic scheduled events, cross-time exclusive reservations, occupancy bins and replay. See docs/V63_TIMED_LEDGER.md; integrate with V62 general identity-preserving leg accounting and distinguish gross transfer from births/deaths. Add explicit cancellation/expiry or partial cohort-loss policies and durable storage only with tests. Keep all catalogue rules blocked until explicit source authority and modelling assumptions.
+- Read research/reconciliation/lifecycle_rule_specs_v63.json. Four draft source rules rechecked; unknown survival, fertility, timing anchors and occupancy must not be invented. Develop conditional rules and parameters with provenance, no rates/densities invented.
+- Resume historical issue audit from V41 onward and earlier unresolved gaps; V63 rechecked ISS-V40-008 only. Extend related-name/page-range duplicate screening and prose-only completeness.
+- Run Python catalogue and Node ontology/evidence/ledger/scheduler validators when available; record actual executions. Update state and commit/verify.
 
 ## If source unavailable
-Use existing evidence for reproducible validation and modelling; no new primary-source claims or sequential coverage advancement.
+Use existing evidence for reproducible validation and modelling; no new primary claims or sequential coverage advancement.
 
 ## Later
 Normalize habitats, calibrate encounters, develop carrying capacity, food webs, spatial generation and dynamic populations.
