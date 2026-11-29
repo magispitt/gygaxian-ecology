@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "id": "S0344",
+      "table_page": 274,
+      "prose_page": 275,
+      "note": "Original 1–4 (5–30) confirmed. Prose describes association with orcs and sterile directional hybrid; no interpretation of parenthetical size or branch probability."
+    },
+    {
+      "id": "C0010",
+      "table_page": 27,
+      "prose_page": 28,
+      "note": "Original 1 (2) confirmed. Owl prose gives prey and day/night behaviour, no explanation or mass for singleton/pair alternative."
+    }
+  ],
+  "result": {
+    "rows": [
+      {
+        "id": "S0344",
+        "table_page": 274,
+        "prose_page": 275,
+        "note": "Original 1–4 (5–30) confirmed. Prose describes association with orcs and sterile directional hybrid; no interpretation of parenthetical size or branch probability.",
+        "raw": "1-4 (5-30)",
+        "table_pdf_page": 277,
+        "prose_pdf_page": 278,
+        "verification": "original table image inspected and adjacent extracted prose reviewed; checksum matched",
+        "distribution": "unresolved",
+        "execution": "blocked"
+      },
+      {
+        "id": "C0010",
+        "table_page": 27,
+        "prose_page": 28,
+        "note": "Original 1 (2) confirmed. Owl prose gives prey and day/night behaviour, no explanation or mass for singleton/pair alternative.",
+        "raw": "1 (2)",
+        "table_pdf_page": 30,
+        "prose_pdf_page": 31,
+        "verification": "original table image inspected and adjacent extracted prose reviewed; checksum matched",
+        "distribution": "unresolved",
+        "execution": "blocked"
+      }
+    ],
+    "total_relevant_profiles": 78,
+    "remaining": []
+  }
+}

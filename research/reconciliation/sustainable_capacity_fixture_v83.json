@@ -1,0 +1,755 @@
+{
+  "input": {
+    "scope": "synthetic",
+    "period": "day",
+    "population_policy": "constant_no_recruitment",
+    "max_population": 8,
+    "state_limit": 1000,
+    "resources": [
+      {
+        "id": "fruit",
+        "unit": "kg",
+        "opening": 18,
+        "capacity": 20,
+        "reserve": 2
+      },
+      {
+        "id": "grain",
+        "unit": "kg",
+        "opening": 6,
+        "capacity": 10,
+        "reserve": 1
+      }
+    ],
+    "phases": [
+      {
+        "renewal": [
+          {
+            "resource": "fruit",
+            "unit": "kg",
+            "amount": 6
+          },
+          {
+            "resource": "grain",
+            "unit": "kg",
+            "amount": 0
+          }
+        ],
+        "background": [],
+        "options": [
+          {
+            "id": "fruit",
+            "gates": [],
+            "per_individual": [
+              {
+                "resource": "fruit",
+                "unit": "kg",
+                "amount": 2
+              }
+            ]
+          },
+          {
+            "id": "grain",
+            "gates": [],
+            "per_individual": [
+              {
+                "resource": "grain",
+                "unit": "kg",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "renewal": [
+          {
+            "resource": "fruit",
+            "unit": "kg",
+            "amount": 0
+          },
+          {
+            "resource": "grain",
+            "unit": "kg",
+            "amount": 4
+          }
+        ],
+        "background": [],
+        "options": [
+          {
+            "id": "fruit",
+            "gates": [],
+            "per_individual": [
+              {
+                "resource": "fruit",
+                "unit": "kg",
+                "amount": 2
+              }
+            ]
+          },
+          {
+            "id": "grain",
+            "gates": [],
+            "per_individual": [
+              {
+                "resource": "grain",
+                "unit": "kg",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "scope": "synthetic_only",
+    "population_policy": "constant_no_recruitment",
+    "rows": [
+      {
+        "population": 0,
+        "status": "sustainable",
+        "explored": 4,
+        "unknown_transitions": false,
+        "state_limit_reached": false,
+        "witness": {
+          "prefix": [
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  18,
+                  6
+                ]
+              },
+              "option": "zero_population",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  20,
+                  6
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  20,
+                  6
+                ]
+              },
+              "option": "zero_population",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  20,
+                  10
+                ]
+              }
+            }
+          ],
+          "cycle": [
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  20,
+                  10
+                ]
+              },
+              "option": "zero_population",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  20,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  20,
+                  10
+                ]
+              },
+              "option": "zero_population",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  20,
+                  10
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "population": 1,
+        "status": "sustainable",
+        "explored": 14,
+        "unknown_transitions": false,
+        "state_limit_reached": false,
+        "witness": {
+          "prefix": [
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  18,
+                  6
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  18,
+                  6
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  18,
+                  6
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  16,
+                  10
+                ]
+              }
+            }
+          ],
+          "cycle": [
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  16,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  18,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  18,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  16,
+                  10
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "population": 2,
+        "status": "sustainable",
+        "explored": 41,
+        "unknown_transitions": false,
+        "state_limit_reached": false,
+        "witness": {
+          "prefix": [
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  18,
+                  6
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  16,
+                  6
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  16,
+                  6
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  12,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  12,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  14,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  14,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  10,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  10,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  12,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  12,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  8,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  8,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  10,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  10,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  6,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  6,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  8,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  8,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  4,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  4,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  6,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  6,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  2,
+                  10
+                ]
+              }
+            }
+          ],
+          "cycle": [
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  2,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  4,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  4,
+                  10
+                ]
+              },
+              "option": "grain",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  4,
+                  8
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  4,
+                  8
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  6,
+                  8
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  6,
+                  8
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  2,
+                  10
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "population": 3,
+        "status": "sustainable",
+        "explored": 52,
+        "unknown_transitions": false,
+        "state_limit_reached": false,
+        "witness": {
+          "prefix": [
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  18,
+                  6
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  14,
+                  6
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  14,
+                  6
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  8,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  8,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  8,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  8,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  2,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  2,
+                  10
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  2,
+                  10
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  2,
+                  10
+                ]
+              },
+              "option": "grain",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  2,
+                  7
+                ]
+              }
+            }
+          ],
+          "cycle": [
+            {
+              "from": {
+                "phase": 0,
+                "stocks": [
+                  2,
+                  7
+                ]
+              },
+              "option": "fruit",
+              "to": {
+                "phase": 1,
+                "stocks": [
+                  2,
+                  7
+                ]
+              }
+            },
+            {
+              "from": {
+                "phase": 1,
+                "stocks": [
+                  2,
+                  7
+                ]
+              },
+              "option": "grain",
+              "to": {
+                "phase": 0,
+                "stocks": [
+                  2,
+                  7
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "population": 4,
+        "status": "not_sustainable",
+        "explored": 36,
+        "unknown_transitions": false,
+        "state_limit_reached": false,
+        "witness": null
+      },
+      {
+        "population": 5,
+        "status": "not_sustainable",
+        "explored": 8,
+        "unknown_transitions": false,
+        "state_limit_reached": false,
+        "witness": null
+      },
+      {
+        "population": 6,
+        "status": "not_sustainable",
+        "explored": 5,
+        "unknown_transitions": false,
+        "state_limit_reached": false,
+        "witness": null
+      },
+      {
+        "population": 7,
+        "status": "not_sustainable",
+        "explored": 3,
+        "unknown_transitions": false,
+        "state_limit_reached": false,
+        "witness": null
+      },
+      {
+        "population": 8,
+        "status": "not_sustainable",
+        "explored": 3,
+        "unknown_transitions": false,
+        "state_limit_reached": false,
+        "witness": null
+      }
+    ],
+    "largest_proven_within_tested_range": 3,
+    "largest_not_ruled_out_within_tested_range": 3,
+    "tested_range": [
+      0,
+      8
+    ],
+    "global_maximum_authorized": false,
+    "placement": "not_authorized"
+  }
+}

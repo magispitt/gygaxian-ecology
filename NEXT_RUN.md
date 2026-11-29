@@ -1,6 +1,6 @@
 # Next run
 
-## V83 — sustainable capacity prototype and remaining context
-- Complete the remaining two qualified encounter contexts (S0344, C0010), preserve unresolved statistical alternatives. Continue source-backed dependency extraction for special/Nil diets and explicit prey; no assumed food-web links.
-- Use V82 finite bundle solver to test multi-period renewable supply, reserve recovery and sustainable integer population bounds under explicit synthetic assumptions; avoid treating opening stocks as perpetual production. Specify timing, optional vs mandatory recruitment, identity/host conservation and unknown rates. No automatic actual-creature carrying capacity.
-- Run persisted tests and standalone catalogue validator where possible; record actual execution, update state, verify commit. No PDF in Git.
+## V84 — population-linked resource flows and evidence quality
+- V83 periodic capacity prototype proves reachable cycles with fixed populations and externally supplied renewal; extend synthetic model with explicit prey biomass or counted stock, recruitment and mortality conservation, independent age/sex/identity categories, and optional recruitment transactions. No default source rates, avoid treating prey individuals as interchangeable biomass without explicit mass. Check V64 population engine integration contracts.
+- Expand graph source coverage selectively and register missing explicit food quantities, source-specific production constraints and ambiguities. All 78 exceptional encounter profiles have relevant review, but unresolved contexts remain; no default encounter probability or DMG authority.
+- Run persisted tests and catalogue validation where available, update state and verify commit. No PDF in Git.
