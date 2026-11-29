@@ -1,0 +1,2505 @@
+{
+  "schema_version": 1,
+  "scope": "Provisional table match only; not habitat eligibility",
+  "coverage": {
+    "values": 136,
+    "profiles": 530,
+    "clauses": 116,
+    "expression_profiles": 294
+  },
+  "clauses": [
+    {
+      "habitat_id": "HAB-0001",
+      "raw": "",
+      "status": "missing",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Compact table does not supply field.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0003",
+      "raw": "Any",
+      "status": "broad_unresolved",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Any leaves geographical and planar domain unstated; not universal occupancy.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0073",
+      "raw": "Any/any",
+      "status": "broad_unresolved",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Any leaves geographical and planar domain unstated; not universal occupancy.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0006",
+      "raw": "Any (see below)",
+      "status": "context_unresolved",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Explicit context or reference; consult individual prose.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0091",
+      "raw": "Context-dependent",
+      "status": "context_unresolved",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Explicit context or reference; consult individual prose.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0139",
+      "raw": "See below",
+      "status": "context_unresolved",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Explicit context or reference; consult individual prose.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0144",
+      "raw": "Special",
+      "status": "context_unresolved",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Explicit context or reference; consult individual prose.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0145",
+      "raw": "Special (see below)",
+      "status": "context_unresolved",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Explicit context or reference; consult individual prose.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0267",
+      "raw": "Varies by species (aggregate heading)",
+      "status": "context_unresolved",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Explicit context or reference; consult individual prose.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0268",
+      "raw": "Various",
+      "status": "context_unresolved",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Explicit context or reference; consult individual prose.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0002",
+      "raw": "Air",
+      "status": "ambiguous",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Elemental term may denote plane, physical medium or feature; distinguish individual entry.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0102",
+      "raw": "Earth",
+      "status": "ambiguous",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Elemental term may denote plane, physical medium or feature; distinguish individual entry.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0106",
+      "raw": "Fire",
+      "status": "ambiguous",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Elemental term may denote plane, physical medium or feature; distinguish individual entry.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0107",
+      "raw": "Fires",
+      "status": "ambiguous",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Elemental term may denote plane, physical medium or feature; distinguish individual entry.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0004",
+      "raw": "Any (prefer hot)/Any open region",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "open_region"
+      },
+      "preference": {
+        "op": "atom",
+        "axis": "climate",
+        "value": "hot"
+      },
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Hot is preference, open region table condition.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0005",
+      "raw": "Any (prefers jungles)",
+      "status": "broad_unresolved",
+      "expression": null,
+      "preference": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "jungle"
+      },
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Broad Any with jungle preference; baseline unspecified.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0007",
+      "raw": "Any air",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "air"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0142",
+      "raw": "Sky",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "air"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0008",
+      "raw": "Any aquatic",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "aquatic"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0063",
+      "raw": "Any water",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "aquatic"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0281",
+      "raw": "Water",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "aquatic"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0009",
+      "raw": "Any arctic",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "climate",
+        "value": "arctic"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0075",
+      "raw": "Arctic",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "climate",
+        "value": "arctic"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0012",
+      "raw": "Any cold",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "climate",
+        "value": "cold"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0013",
+      "raw": "Any damp",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "condition",
+        "value": "damp"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0010",
+      "raw": "Any arid/Desert",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "condition",
+            "value": "arid"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "desert"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0082",
+      "raw": "Arid desert",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "condition",
+            "value": "arid"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "desert"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0084",
+      "raw": "Arid deserts",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "condition",
+            "value": "arid"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "desert"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0011",
+      "raw": "Any coast",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "coast"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0047",
+      "raw": "Any seashore",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "coast"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0014",
+      "raw": "Any deep waters",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "aquatic"
+          },
+          {
+            "op": "atom",
+            "axis": "condition",
+            "value": "deep"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0015",
+      "raw": "Any desert",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "desert"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0095",
+      "raw": "Desert",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "desert"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0098",
+      "raw": "Deserts",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "desert"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0016",
+      "raw": "Any desert or subterranean",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "desert"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "underground"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0017",
+      "raw": "Any dry land",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "land"
+          },
+          {
+            "op": "atom",
+            "axis": "condition",
+            "value": "dry"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0018",
+      "raw": "Any except arctic/any land",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "land"
+          },
+          {
+            "op": "not",
+            "arg": {
+              "op": "atom",
+              "axis": "climate",
+              "value": "arctic"
+            }
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Explicit negative applies to climate; unknown climate remains unknown.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0036",
+      "raw": "Any non-arctic land",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "land"
+          },
+          {
+            "op": "not",
+            "arg": {
+              "op": "atom",
+              "axis": "climate",
+              "value": "arctic"
+            }
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Explicit negative applies to climate; unknown climate remains unknown.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0019",
+      "raw": "Any forest",
+      "status": "partial_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "forest"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Dense forest in HAB-0116 loses specificity in broad match; preserve raw and defer precise modifier.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0108",
+      "raw": "Forest",
+      "status": "partial_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "forest"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Dense forest in HAB-0116 loses specificity in broad match; preserve raw and defer precise modifier.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0110",
+      "raw": "Forests",
+      "status": "partial_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "forest"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Dense forest in HAB-0116 loses specificity in broad match; preserve raw and defer precise modifier.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0116",
+      "raw": "Heavily wooded forest",
+      "status": "partial_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "forest"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Dense forest in HAB-0116 loses specificity in broad match; preserve raw and defer precise modifier.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0020",
+      "raw": "Any forest with oaks",
+      "status": "partial_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "forest"
+          },
+          {
+            "op": "atom",
+            "axis": "condition",
+            "value": "oak_present"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Seclusion in grove wording not evaluated.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0138",
+      "raw": "Secluded oak groves",
+      "status": "partial_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "forest"
+          },
+          {
+            "op": "atom",
+            "axis": "condition",
+            "value": "oak_present"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Seclusion in grove wording not evaluated.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0021",
+      "raw": "Any fresh water",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "freshwater"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0113",
+      "raw": "Fresh water",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "freshwater"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0114",
+      "raw": "Freshwater",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "freshwater"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0115",
+      "raw": "Freshwater aquatic",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "freshwater"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0022",
+      "raw": "Any hills and mountains",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "hill"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "mountain"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Read terrain enumeration as alternatives, not simultaneous terrain.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0121",
+      "raw": "Hills, mountains",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "hill"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "mountain"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Read terrain enumeration as alternatives, not simultaneous terrain.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0023",
+      "raw": "Any inhabited",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "condition",
+        "value": "inhabited"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0024",
+      "raw": "Any jungle",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "jungle"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0025",
+      "raw": "Any land",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "land"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0067",
+      "raw": "Any/Land",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "land"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0026",
+      "raw": "Any land (books)",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "land"
+          },
+          {
+            "op": "atom",
+            "axis": "condition",
+            "value": "books_present"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0027",
+      "raw": "Any land (refuse)",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "land"
+          },
+          {
+            "op": "atom",
+            "axis": "condition",
+            "value": "refuse_present"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0028",
+      "raw": "Any land or river",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "land"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "river"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0029",
+      "raw": "Any land, subterranean, ocean",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "land"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "underground"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "marine"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0030",
+      "raw": "Any marsh",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "marsh"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0031",
+      "raw": "Any marsh, swamp or subterranean",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "marsh"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "swamp"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "underground"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0032",
+      "raw": "Any mountain",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "mountain"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0068",
+      "raw": "Any/Mountainous",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "mountain"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0069",
+      "raw": "Any/Mountains",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "mountain"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0128",
+      "raw": "Mountains",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "mountain"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0033",
+      "raw": "Any mountain and subterranean",
+      "status": "partial_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "mountain"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "underground"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Enumeration read as alternative; not exclusive.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0034",
+      "raw": "Any mountains or magical cloud islands",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "mountain"
+          },
+          {
+            "op": "all",
+            "args": [
+              {
+                "op": "atom",
+                "axis": "terrain",
+                "value": "cloud_island"
+              },
+              {
+                "op": "atom",
+                "axis": "condition",
+                "value": "magical"
+              }
+            ]
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0035",
+      "raw": "Any non-arctic",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "axis": "climate",
+          "value": "arctic"
+        }
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0037",
+      "raw": "Any non-mountainous",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "axis": "terrain",
+          "value": "mountain"
+        }
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Negative match requires explicit knowledge of mountain status.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0038",
+      "raw": "Any ocean",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "marine"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0044",
+      "raw": "Any salt water",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "marine"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0045",
+      "raw": "Any saltwater",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "marine"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0046",
+      "raw": "Any sea",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "marine"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0133",
+      "raw": "Oceans",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "marine"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0136",
+      "raw": "Saltwater",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "marine"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0039",
+      "raw": "Any oriental land",
+      "status": "ambiguous",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Setting-specific geographical term requires source-level interpretation.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0040",
+      "raw": "Any outside",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "condition",
+        "value": "outside"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0041",
+      "raw": "Any pool",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "pool"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0042",
+      "raw": "Any remote",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "condition",
+        "value": "remote"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0043",
+      "raw": "Any ruins or subterranean chambers",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "ruin"
+          },
+          {
+            "op": "all",
+            "args": [
+              {
+                "op": "atom",
+                "axis": "terrain",
+                "value": "underground"
+              },
+              {
+                "op": "atom",
+                "axis": "terrain",
+                "value": "chamber"
+              }
+            ]
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0048",
+      "raw": "Any subterranean",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "underground"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0059",
+      "raw": "Any underground",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "underground"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0066",
+      "raw": "Any/ Below ground",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "underground"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0070",
+      "raw": "Any/Subterranean",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "underground"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0155",
+      "raw": "Subterranean",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "underground"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0049",
+      "raw": "Any subterranean or dark areas",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "underground"
+          },
+          {
+            "op": "atom",
+            "axis": "condition",
+            "value": "dark"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0050",
+      "raw": "Any swamp",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "swamp"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0051",
+      "raw": "Any swamp or subterranean",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "swamp"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "underground"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0052",
+      "raw": "Any swamp, jungle, and subterranean",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "swamp"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "jungle"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "underground"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0053",
+      "raw": "Any temperate",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "climate",
+        "value": "temperate"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0057",
+      "raw": "Any tropical",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "climate",
+        "value": "tropical"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0060",
+      "raw": "Any warm",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "climate",
+        "value": "warm"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0061",
+      "raw": "Any warm land",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "warm"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "land"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0062",
+      "raw": "Any warm or temperate",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "warm"
+          },
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "temperate"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0064",
+      "raw": "Any wilderness",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "wilderness"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0072",
+      "raw": "Any/Wilderness",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "terrain",
+        "value": "wilderness"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0065",
+      "raw": "Any, Demi-plane of Shadow",
+      "status": "ambiguous",
+      "expression": null,
+      "preference": {
+        "op": "atom",
+        "axis": "plane",
+        "value": "shadow"
+      },
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Any and demiplane reference not enough to delimit domain.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0071",
+      "raw": "Any/Tomb or grave area",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "tomb"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "grave_area"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0074",
+      "raw": "Aquatic subterranean",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "aquatic"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "underground"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0086",
+      "raw": "Astral or prime",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "plane",
+            "value": "astral"
+          },
+          {
+            "op": "atom",
+            "axis": "plane",
+            "value": "prime"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0103",
+      "raw": "Elysium",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "plane",
+        "value": "elysium"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0104",
+      "raw": "Elysium and Prime",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "plane",
+            "value": "elysium"
+          },
+          {
+            "op": "atom",
+            "axis": "plane",
+            "value": "prime"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0105",
+      "raw": "Ethereal Plane",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "plane",
+        "value": "ethereal"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0125",
+      "raw": "Limbo",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "plane",
+        "value": "limbo"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0126",
+      "raw": "Lower planes",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "plane",
+        "value": "lower_planes"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0134",
+      "raw": "Olympus",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "plane",
+        "value": "olympus"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0129",
+      "raw": "Non-arctic or subterranean",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "not",
+            "arg": {
+              "op": "atom",
+              "axis": "climate",
+              "value": "arctic"
+            }
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "underground"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Literal alternatives; underground branch does not inherit exclusion.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0130",
+      "raw": "Non-arctic/Ruins, subterranean, and plane of Shadow",
+      "status": "ambiguous",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Climate qualifier scope across terrain and planar alternatives unclear.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0131",
+      "raw": "Non-arctic/Swamps and subterranean",
+      "status": "ambiguous",
+      "expression": null,
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Climate qualifier scope across terrain and planar alternatives unclear.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0132",
+      "raw": "Non-tropical",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "axis": "climate",
+          "value": "tropical"
+        }
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0137",
+      "raw": "Sea bed, coast",
+      "status": "partial_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "sea_bed"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "coast"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Both labels retained; coastal seabed intersection not assumed.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0168",
+      "raw": "Temperate Woodlands",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "temperate"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "forest"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0178",
+      "raw": "Temperate forest",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "temperate"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "forest"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0179",
+      "raw": "Temperate forest and sylvan settings",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "temperate"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "forest"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0181",
+      "raw": "Temperate forests",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "temperate"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "forest"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0201",
+      "raw": "Temperate sylvan woodlands",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "temperate"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "forest"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0208",
+      "raw": "Temperate woodlands",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "temperate"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "forest"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0180",
+      "raw": "Temperate forest or subterranean",
+      "status": "partial_clause",
+      "expression": {
+        "op": "any",
+        "args": [
+          {
+            "op": "all",
+            "args": [
+              {
+                "op": "atom",
+                "axis": "climate",
+                "value": "temperate"
+              },
+              {
+                "op": "atom",
+                "axis": "terrain",
+                "value": "forest"
+              }
+            ]
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "underground"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Scope of temperate qualifier on underground branch unresolved.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0177",
+      "raw": "Temperate cities (rarely temperate hills, plains, and forests.)",
+      "status": "partial_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "temperate"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "city"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Rare hill/plain/forest occurrence separately described; ordinary clause not exhaustive.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0214",
+      "raw": "Temperate/Hills and mountains",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "temperate"
+          },
+          {
+            "op": "any",
+            "args": [
+              {
+                "op": "atom",
+                "axis": "terrain",
+                "value": "hill"
+              },
+              {
+                "op": "atom",
+                "axis": "terrain",
+                "value": "mountain"
+              }
+            ]
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0222",
+      "raw": "The Abyss",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "plane",
+        "value": "abyss"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0223",
+      "raw": "The Abyss (preferred)",
+      "status": "broad_unresolved",
+      "expression": null,
+      "preference": {
+        "op": "atom",
+        "axis": "plane",
+        "value": "abyss"
+      },
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Preferred plane is not exclusive.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0224",
+      "raw": "The Nine Hells",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "plane",
+        "value": "nine_hells"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0232",
+      "raw": "Tropical and temperate mountains",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "any",
+            "args": [
+              {
+                "op": "atom",
+                "axis": "climate",
+                "value": "tropical"
+              },
+              {
+                "op": "atom",
+                "axis": "climate",
+                "value": "temperate"
+              }
+            ]
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "mountain"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0234",
+      "raw": "Tropical and temperate/Subterranean",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "any",
+            "args": [
+              {
+                "op": "atom",
+                "axis": "climate",
+                "value": "tropical"
+              },
+              {
+                "op": "atom",
+                "axis": "climate",
+                "value": "temperate"
+              }
+            ]
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "underground"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0236",
+      "raw": "Tropical forest",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "tropical"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "forest"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0260",
+      "raw": "Tropical/Forests",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "tropical"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "forest"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0239",
+      "raw": "Tropical jungle",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "tropical"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "jungle"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0241",
+      "raw": "Tropical jungles",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "tropical"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "jungle"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0262",
+      "raw": "Tropical/Jungles",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "tropical"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "jungle"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0264",
+      "raw": "Tropical/jungle",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "tropical"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "jungle"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0253",
+      "raw": "Tropical, subtropical and temperate swamp",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "any",
+            "args": [
+              {
+                "op": "atom",
+                "axis": "climate",
+                "value": "tropical"
+              },
+              {
+                "op": "atom",
+                "axis": "climate",
+                "value": "subtropical"
+              },
+              {
+                "op": "atom",
+                "axis": "climate",
+                "value": "temperate"
+              }
+            ]
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "swamp"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0259",
+      "raw": "Tropical, subtropical, and temperate/Swamp",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "any",
+            "args": [
+              {
+                "op": "atom",
+                "axis": "climate",
+                "value": "tropical"
+              },
+              {
+                "op": "atom",
+                "axis": "climate",
+                "value": "subtropical"
+              },
+              {
+                "op": "atom",
+                "axis": "climate",
+                "value": "temperate"
+              }
+            ]
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "swamp"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0273",
+      "raw": "Warm lands",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "warm"
+          },
+          {
+            "op": "atom",
+            "axis": "terrain",
+            "value": "land"
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0277",
+      "raw": "Warm wilderness and subterranean areas",
+      "status": "partial_clause",
+      "expression": {
+        "op": "all",
+        "args": [
+          {
+            "op": "atom",
+            "axis": "climate",
+            "value": "warm"
+          },
+          {
+            "op": "any",
+            "args": [
+              {
+                "op": "atom",
+                "axis": "terrain",
+                "value": "wilderness"
+              },
+              {
+                "op": "atom",
+                "axis": "terrain",
+                "value": "underground"
+              }
+            ]
+          }
+        ]
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Climate scope in underground requires prose review.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0280",
+      "raw": "Warm, with visits to other climes",
+      "status": "partial_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "climate",
+        "value": "warm"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Visits to other climes not residency; match only ordinary wording.",
+      "eligibility": "not_authorized"
+    },
+    {
+      "habitat_id": "HAB-0282",
+      "raw": "Wildspace",
+      "status": "interpreted_table_clause",
+      "expression": {
+        "op": "atom",
+        "axis": "plane",
+        "value": "wildspace"
+      },
+      "preference": null,
+      "scope": "V70 catalogue wording; provisional interpretation, not habitat exclusivity",
+      "note": "Setting location label, not a material biome.",
+      "eligibility": "not_authorized"
+    }
+  ]
+}
