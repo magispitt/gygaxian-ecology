@@ -1,11 +1,11 @@
 # Next run
 
-## Primary task: V44
-V43 reviewed printed pp. 252–271 (Minotaur through Giant Octopus), adding 23 profile reviews and 49 demographic observations. Original page images pp. 251, 258 and 265 inspected; illithid city size resolved at 200–2,000. Source checksum matched. See research/source_issues/v43.csv.
+## Primary task: V45
+V44 reviewed printed pp. 272–290 (Ogre through Piercer), adding 25 profile reviews and 49 demographic observations. Original page images pp. 282 and 289 inspected; source checksum matched. See research/source_issues/v44.csv.
 
-- Resume printed p. 272 (PDF p. 275), Ogre. Aim for a coherent block of roughly 20 pages, completing multi-page entries.
+- Resume printed p. 291 (PDF p. 294), Plant, Dangerous; complete multi-page plant entries before advancing. Aim for a coherent block of roughly 20 pages.
 - Use the registered external PDF; distinguish text review from original-image checks. Inspect ambiguous readings as necessary and preserve flags.
-- Preserve separate mechanisms of budding, fission, terminal reproduction, host conversion, undead formation and temporary manifestations. Retain population identity and role distinctions; do not infer shared breeding pools.
+- Preserve distinctions between individual plants, patches, propagules, host conversion, hybrids and temporary manifestations; do not count every encounter form as a separate breeding population.
 - Update classifications, reviews, demographic evidence, source issues and project state; run validation and commit/verify.
 
 ## If source PDF unavailable
