@@ -1,0 +1,18 @@
+{
+  "links": [
+    {
+      "duplicate_id": "OBS-00004",
+      "preferred_id": "OBS-00635",
+      "relationship": "same_source_observation",
+      "basis": "MM2E_1994 printed p268; Same two-month feeding period preceding emergence in p268 paragraph; later record includes transformation context.",
+      "action": "retain both original observations; suppress earlier only as independent measurement"
+    },
+    {
+      "duplicate_id": "OBS-00005",
+      "preferred_id": "OBS-00636",
+      "relationship": "same_source_observation",
+      "basis": "MM2E_1994 printed p268; Same 20–40 emerging brood in p268 paragraph; later includes first-week survival qualification. OBS-00006 retained as separate survival measure.",
+      "action": "retain both original observations; suppress earlier only as independent measurement"
+    }
+  ]
+}

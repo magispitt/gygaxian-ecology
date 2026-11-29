@@ -1,0 +1,23 @@
+{
+  "links": [
+    {
+      "observation_id": "V66-E001",
+      "source_file": "research/reconciliation/supplementary_evidence_v66.json",
+      "source_issue": "ISS-V43-004",
+      "related_observations": [
+        "OBS-00603",
+        "OBS-00604"
+      ],
+      "relationship": "context_not_duplicate"
+    },
+    {
+      "observation_id": "V66-E002",
+      "source_file": "research/reconciliation/supplementary_evidence_v66.json",
+      "source_issue": "ISS-V43-004",
+      "related_observations": [
+        "V66-E001"
+      ],
+      "relationship": "context_not_duplicate"
+    }
+  ]
+}

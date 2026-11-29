@@ -1,0 +1,212 @@
+{
+  "decisions": [
+    {
+      "a": "OBS-00004",
+      "b": "OBS-00635",
+      "creatures": [
+        "Neogi, Great Old Master",
+        "Great Old Master"
+      ],
+      "pages": [
+        "268",
+        "268"
+      ],
+      "measures": [
+        "Feeding before emergence",
+        "Feeding duration"
+      ],
+      "values": [
+        "2 months",
+        "Two months"
+      ],
+      "name_match": "explicit_alias",
+      "reason": "number_only",
+      "disposition": "confirmed_same_source_observation",
+      "preferred_observation_id": "OBS-00635",
+      "note": "Same two-month feeding period preceding emergence in p268 paragraph; later record includes transformation context.",
+      "verification": "Fresh extracted primary prose and existing ledger comparison; no fresh visual check"
+    },
+    {
+      "a": "OBS-00005",
+      "b": "OBS-00636",
+      "creatures": [
+        "Neogi, Great Old Master",
+        "Great Old Master"
+      ],
+      "pages": [
+        "268",
+        "268"
+      ],
+      "measures": [
+        "Emerging offspring",
+        "Emerging brood"
+      ],
+      "values": [
+        "20–40",
+        "20–40"
+      ],
+      "name_match": "explicit_alias",
+      "reason": "family_and_number",
+      "disposition": "confirmed_same_source_observation",
+      "preferred_observation_id": "OBS-00636",
+      "note": "Same 20–40 emerging brood in p268 paragraph; later includes first-week survival qualification. OBS-00006 retained as separate survival measure.",
+      "verification": "Fresh extracted primary prose and existing ledger comparison; no fresh visual check"
+    },
+    {
+      "a": "OBS-00026",
+      "b": "LEGACY:S008",
+      "creatures": [
+        "Kobold",
+        "Kobold"
+      ],
+      "pages": [
+        "214",
+        "214"
+      ],
+      "measures": [
+        "Lair young ratio",
+        "Controlled area"
+      ],
+      "values": [
+        "10% of males",
+        "10 mile radius"
+      ],
+      "name_match": "normalized_name",
+      "reason": "number_only",
+      "disposition": "retain_distinct",
+      "preferred_observation_id": null,
+      "note": "Different denominator and unit: young/males versus radius.",
+      "verification": "Fresh extracted primary prose and existing ledger comparison; no fresh visual check"
+    },
+    {
+      "a": "OBS-00028",
+      "b": "LEGACY:S008",
+      "creatures": [
+        "Kobold",
+        "Kobold"
+      ],
+      "pages": [
+        "214",
+        "214"
+      ],
+      "measures": [
+        "Families per clan",
+        "Controlled area"
+      ],
+      "values": [
+        "Up to 10",
+        "10 mile radius"
+      ],
+      "name_match": "normalized_name",
+      "reason": "number_only",
+      "disposition": "retain_distinct",
+      "preferred_observation_id": null,
+      "note": "Family count versus radius.",
+      "verification": "Fresh extracted primary prose and existing ledger comparison; no fresh visual check"
+    },
+    {
+      "a": "OBS-00037",
+      "b": "OBS-00039",
+      "creatures": [
+        "Hippocampus",
+        "Hippocampus"
+      ],
+      "pages": [
+        "189",
+        "189"
+      ],
+      "measures": [
+        "Eggs per laying",
+        "Twin probability"
+      ],
+      "values": [
+        "One large egg",
+        "1%"
+      ],
+      "name_match": "normalized_name",
+      "reason": "number_only",
+      "disposition": "retain_distinct",
+      "preferred_observation_id": null,
+      "note": "Clutch count versus conditional twinning probability.",
+      "verification": "Fresh extracted primary prose and existing ledger comparison; no fresh visual check"
+    },
+    {
+      "a": "OBS-00548",
+      "b": "OBS-00549",
+      "creatures": [
+        "Werewolf",
+        "Werewolf"
+      ],
+      "pages": [
+        "240",
+        "240"
+      ],
+      "measures": [
+        "Maturation",
+        "Mixed-parent conversion"
+      ],
+      "values": [
+        "Transforms from sixth year; mature at ten years",
+        "Human offspring 10% chance per year from adolescence of spontaneous true werewolf transformation"
+      ],
+      "name_match": "normalized_name",
+      "reason": "number_only",
+      "disposition": "retain_distinct",
+      "preferred_observation_id": null,
+      "note": "Age in years versus annual probability of transformation in mixed-parent offspring.",
+      "verification": "Fresh extracted primary prose and existing ledger comparison; no fresh visual check"
+    },
+    {
+      "a": "OBS-00672",
+      "b": "OBS-00673",
+      "creatures": [
+        "Otyugh and neo-otyugh",
+        "Otyugh and neo-otyugh"
+      ],
+      "pages": [
+        "283",
+        "283"
+      ],
+      "measures": [
+        "Mating cycle",
+        "Offspring"
+      ],
+      "values": [
+        "One month annually",
+        "One per annual mating cycle"
+      ],
+      "name_match": "normalized_name",
+      "reason": "number_only",
+      "disposition": "retain_distinct",
+      "preferred_observation_id": null,
+      "note": "Duration of annual mating season versus offspring count per season.",
+      "verification": "Fresh extracted primary prose and existing ledger comparison; no fresh visual check"
+    },
+    {
+      "a": "OBS-00822",
+      "b": "OBS-00823",
+      "creatures": [
+        "Freshwater troll",
+        "Freshwater troll"
+      ],
+      "pages": [
+        "350",
+        "350"
+      ],
+      "measures": [
+        "Air endurance",
+        "Typical toll"
+      ],
+      "values": [
+        "One hour",
+        "Equivalent of one cow weekly per troll"
+      ],
+      "name_match": "normalized_name",
+      "reason": "number_only",
+      "disposition": "retain_distinct",
+      "preferred_observation_id": null,
+      "note": "Air endurance versus weekly toll equivalent; not feeding rate.",
+      "verification": "Fresh extracted primary prose and existing ledger comparison; no fresh visual check"
+    }
+  ]
+}
