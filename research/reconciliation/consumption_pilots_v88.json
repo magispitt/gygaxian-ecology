@@ -1,0 +1,111 @@
+{
+  "input": {
+    "scope": "conditional_arithmetic_not_placement",
+    "cases": [
+      {
+        "id": "winged_low_mass",
+        "kind": "winged",
+        "population": 10,
+        "assumed_body_mass_kg": 0.5,
+        "supply": 100,
+        "other_demand": 10,
+        "protected_supply": 10,
+        "unit": "kg_fruit/day"
+      },
+      {
+        "id": "winged_high_mass",
+        "kind": "winged",
+        "population": 10,
+        "assumed_body_mass_kg": 2,
+        "supply": 100,
+        "other_demand": 10,
+        "protected_supply": 10,
+        "unit": "kg_fruit/day"
+      },
+      {
+        "id": "wyvern",
+        "kind": "wyvern",
+        "population": 5,
+        "assumed_body_mass_kg": null,
+        "supply": 9,
+        "other_demand": 2,
+        "protected_supply": 1,
+        "unit": "prey_equivalent/day"
+      },
+      {
+        "id": "crimson",
+        "kind": "crimson",
+        "population": 5,
+        "assumed_body_mass_kg": null,
+        "supply": 6,
+        "other_demand": 1,
+        "protected_supply": 1,
+        "unit": "victim/week"
+      }
+    ]
+  },
+  "expected": {
+    "scope": "conditional_arithmetic_not_placement",
+    "rows": [
+      {
+        "id": "winged_low_mass",
+        "source_edge": "RES-015",
+        "unit": "kg_fruit/day",
+        "per_individual_reference": 5,
+        "demand": 50,
+        "available": 80,
+        "net": 30,
+        "typical_reference_budget_met": true,
+        "conditional_resource_only_integer_ceiling": 16,
+        "approximate": true,
+        "interpretation": "Arithmetic ceiling under stipulated fixed typical consumption and accessible renewable supply, not biological carrying capacity or survival threshold."
+      },
+      {
+        "id": "winged_high_mass",
+        "source_edge": "RES-015",
+        "unit": "kg_fruit/day",
+        "per_individual_reference": 20,
+        "demand": 200,
+        "available": 80,
+        "net": -120,
+        "typical_reference_budget_met": false,
+        "conditional_resource_only_integer_ceiling": 4,
+        "approximate": true,
+        "interpretation": "Arithmetic ceiling under stipulated fixed typical consumption and accessible renewable supply, not biological carrying capacity or survival threshold."
+      },
+      {
+        "id": "wyvern",
+        "source_edge": "RES-078",
+        "unit": "prey_equivalent/day",
+        "per_individual_reference": 1,
+        "demand": 5,
+        "available": 6,
+        "net": 1,
+        "typical_reference_budget_met": true,
+        "conditional_resource_only_integer_ceiling": 6,
+        "approximate": true,
+        "interpretation": "Arithmetic ceiling under stipulated fixed typical consumption and accessible renewable supply, not biological carrying capacity or survival threshold."
+      },
+      {
+        "id": "crimson",
+        "source_edge": "RES-075",
+        "unit": "victim/week",
+        "per_individual_reference": 1,
+        "demand": 5,
+        "available": 4,
+        "net": -1,
+        "typical_reference_budget_met": false,
+        "conditional_resource_only_integer_ceiling": 4,
+        "approximate": true,
+        "interpretation": "Arithmetic ceiling under stipulated fixed typical consumption and accessible renewable supply, not biological carrying capacity or survival threshold."
+      }
+    ],
+    "assumptions": [
+      "Supply is assumed accessible every stated period, after other demand and protected supply; no opening stock subsidy.",
+      "All individuals are scoped to the published typical rate (adult wyverns); body mass for winged serpents is assumed, not observed.",
+      "Victim counts and prey-equivalent units never converted to biomass or each other. No feeding distribution, recruitment, territory, or detection model."
+    ],
+    "placement": "not_authorized",
+    "regional_density": null
+  }
+}

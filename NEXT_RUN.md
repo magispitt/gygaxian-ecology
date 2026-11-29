@@ -1,6 +1,6 @@
 # Next run
 
-## V88 — perturbation viability and scoped calibration
-- Use V87 general policy with actual integrated ledger; test robustness across seasonal renewal, mortality and reproductive constraints, explicit lifespan or age transitions, and alternative policy objectives. Distinguish repeating stock states, demographic criteria and resilience; no maximum capacity inference without search proof. Address occupancy-aware candidate validation and pending cancellation policies without bypassing V64.
-- Extend source-linked calibration pilots (winged serpent approximate mass ratio with explicit assumed body mass; wyvern prey-equivalent units; crimson death counted victims) and quantitative evidence. Separate source facts from assumptions, no default actual creature placement or density. Reconcile remaining dependency coverage.
-- Run standalone validators where available; record actual execution and verify commit. No PDF in Git.
+## V89 — scoped regional calibration and robust policy constraints
+- V88 tested five perturbation scenarios and finite age cohorts. Integrate explicit occupancy-aware candidate validation and pending cancellation policies; compare policy objectives and report uncertainty, no default biological mortality. Preserve exact transaction replay.
+- Begin a small conditional regional calibration case: explicitly specify habitat area, accessible renewable resource production and units, demographic assumptions and encounter exposure. Use source-linked consumption reference ceilings (V88) as only one constraint; don't claim source-derived density or actual world placement. Include sensitivity and identify missing data needed for authorization.
+- Expand quantitative source evidence where helpful, run persisted validators where available, update state and verify commit. No PDF in Git.

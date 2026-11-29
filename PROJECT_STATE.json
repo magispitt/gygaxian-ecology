@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V87",
+  "baseline": "V88",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -40,7 +40,7 @@
     "Audit source-issue policy constraints and quantitative gaps against original source",
     "V67 active view rebuilt, V66 candidates adjudicated; extend semantic review for embedded quantities and scope.",
     "V69 blocked rule slots and conditional hierarchy defined; extend authority to explicit user-approved scenarios only, no execution before scope and missing parameter resolution.",
-    "V87 generalized policy search and thought-eater conditional pilot; extend bounded viability under perturbations and finite lifespan, add source dependency closure and explicit calibration scenarios without authorizing default rates."
+    "V88 conditional consumption arithmetic and perturbation tests; advance toward scoped regional calibration with explicit supply, habitat and reproduction assumptions; occupancy and cancellation policy still pending."
   ],
   "latest_source_verification": {
     "source_id": "MM2E_1994",
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V87 independently recomputed matching SHA-256, 391 pages; extracted prose p341, corroboration pp9,253,286,322,366; no fresh original image checks.",
+    "scope": "V88 independently recomputed matching SHA-256, 391 pages; extracted prose pp253,322,366; no fresh original image checks.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -778,6 +778,63 @@
       "calibration_pilot": "thought eater individual conditional reserve arithmetic only",
       "authorized_resource_rates": 0,
       "scope": "Synthetic integrated policy and source-linked conditional arithmetic; no placement."
+    },
+    "v88": {
+      "resource_edges": 88,
+      "resource_profiles": 56,
+      "quantified_edges": 22,
+      "new_source_edges": 5,
+      "assertions_passed": 19,
+      "perturbation_scenarios": [
+        {
+          "id": "baseline",
+          "status": "policy_cycle",
+          "cycle": {
+            "start": 0,
+            "length": 1,
+            "criteria_met": true
+          },
+          "recovered": null,
+          "criteria_met": true,
+          "committed": 1
+        },
+        {
+          "id": "one_day_shortage",
+          "status": "no_feasible_declared_action",
+          "cycle": null,
+          "recovered": null,
+          "criteria_met": false,
+          "committed": 4
+        },
+        {
+          "id": "seasonal_shortage",
+          "status": "no_feasible_declared_action",
+          "cycle": null,
+          "recovered": null,
+          "criteria_met": false,
+          "committed": 4
+        },
+        {
+          "id": "no_renewal",
+          "status": "no_feasible_declared_action",
+          "cycle": null,
+          "recovered": null,
+          "criteria_met": true,
+          "committed": 0
+        },
+        {
+          "id": "recruitment_restricted",
+          "status": "no_feasible_declared_action",
+          "cycle": null,
+          "recovered": null,
+          "criteria_met": false,
+          "committed": 4
+        }
+      ],
+      "calibration_cases": 4,
+      "calibration_creatures": 3,
+      "finite_lifespan_fixture": true,
+      "authorized_resource_rates": 0
     }
   }
 }

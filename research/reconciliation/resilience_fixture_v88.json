@@ -1,0 +1,6346 @@
+{
+  "scenarios": [
+    {
+      "id": "baseline",
+      "pulse": [],
+      "periodic": [
+        [
+          {
+            "resource": "plants",
+            "unit": "kg_plant",
+            "amount": 8
+          }
+        ]
+      ],
+      "horizon": 12
+    },
+    {
+      "id": "one_day_shortage",
+      "pulse": [
+        [
+          {
+            "resource": "plants",
+            "unit": "kg_plant",
+            "amount": 6
+          }
+        ]
+      ],
+      "periodic": [
+        [
+          {
+            "resource": "plants",
+            "unit": "kg_plant",
+            "amount": 8
+          }
+        ]
+      ],
+      "horizon": 12
+    },
+    {
+      "id": "seasonal_shortage",
+      "pulse": [],
+      "periodic": [
+        [
+          {
+            "resource": "plants",
+            "unit": "kg_plant",
+            "amount": 6
+          }
+        ],
+        [
+          {
+            "resource": "plants",
+            "unit": "kg_plant",
+            "amount": 10
+          }
+        ]
+      ],
+      "horizon": 12
+    },
+    {
+      "id": "no_renewal",
+      "pulse": [],
+      "periodic": [
+        [
+          {
+            "resource": "plants",
+            "unit": "kg_plant",
+            "amount": 0
+          }
+        ]
+      ],
+      "horizon": 12
+    },
+    {
+      "id": "recruitment_restricted",
+      "pulse": [],
+      "periodic": [
+        [
+          {
+            "resource": "plants",
+            "unit": "kg_plant",
+            "amount": 8
+          }
+        ]
+      ],
+      "horizon": 12,
+      "spec": {
+        "scope": "synthetic",
+        "max_attempts": 10000,
+        "axes": [
+          {
+            "rule": "naturalF",
+            "phase": "boundary",
+            "min": 1,
+            "max": 1,
+            "order": "asc"
+          },
+          {
+            "rule": "naturalM",
+            "phase": "boundary",
+            "min": 1,
+            "max": 1,
+            "order": "asc"
+          },
+          {
+            "rule": "starveHerb",
+            "phase": "boundary",
+            "min": 0,
+            "max": 1,
+            "order": "asc"
+          },
+          {
+            "rule": "birthHerb",
+            "phase": "immediate",
+            "min": 0,
+            "max": 1,
+            "order": "desc"
+          },
+          {
+            "rule": "birthHunter",
+            "phase": "immediate",
+            "min": 0,
+            "max": 0,
+            "order": "desc"
+          },
+          {
+            "rule": "huntF",
+            "phase": "immediate",
+            "min": 0,
+            "max": 1,
+            "order": "desc"
+          },
+          {
+            "rule": "huntM",
+            "phase": "immediate",
+            "min": 0,
+            "max": 1,
+            "order": "desc"
+          },
+          {
+            "rule": "growHF",
+            "phase": "immediate",
+            "min": 0,
+            "max": 1,
+            "order": "desc"
+          },
+          {
+            "rule": "growHM",
+            "phase": "immediate",
+            "min": 0,
+            "max": 1,
+            "order": "desc"
+          },
+          {
+            "rule": "growPF",
+            "phase": "immediate",
+            "min": 0,
+            "max": 1,
+            "order": "desc"
+          },
+          {
+            "rule": "growPM",
+            "phase": "immediate",
+            "min": 0,
+            "max": 1,
+            "order": "desc"
+          }
+        ]
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "baseline",
+      "status": "policy_cycle",
+      "cycle": {
+        "start": 0,
+        "length": 1,
+        "criteria_met": true
+      },
+      "recovered_baseline_tick": null,
+      "criteria_met_at_all_committed_states": true,
+      "rows": [
+        {
+          "tick": 0,
+          "counts": {
+            "af": 2,
+            "am": 2,
+            "yf": 1,
+            "ym": 1,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "resources": {
+            "plants": 2,
+            "meat": 0
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tick": 1,
+          "counts": {
+            "af": 2,
+            "am": 2,
+            "yf": 1,
+            "ym": 1,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "resources": {
+            "plants": 2,
+            "meat": 0
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            }
+          ],
+          "command": {
+            "kind": "period",
+            "expected_revision": 0,
+            "boundary": [
+              {
+                "rule": "naturalF",
+                "count": 1,
+                "id": "auto0:naturalF",
+                "authority": "SYNTHETIC:naturalF"
+              },
+              {
+                "rule": "naturalM",
+                "count": 1,
+                "id": "auto0:naturalM",
+                "authority": "SYNTHETIC:naturalM"
+              }
+            ],
+            "events": [
+              {
+                "rule": "birthHerb",
+                "count": 1,
+                "id": "auto0:birthHerb",
+                "authority": "SYNTHETIC:birthHerb"
+              },
+              {
+                "rule": "birthHunter",
+                "count": 1,
+                "id": "auto0:birthHunter",
+                "authority": "SYNTHETIC:birthHunter"
+              },
+              {
+                "rule": "huntF",
+                "count": 1,
+                "id": "auto0:huntF",
+                "authority": "SYNTHETIC:huntF"
+              },
+              {
+                "rule": "huntM",
+                "count": 1,
+                "id": "auto0:huntM",
+                "authority": "SYNTHETIC:huntM"
+              },
+              {
+                "rule": "growHF",
+                "count": 1,
+                "id": "auto0:growHF",
+                "authority": "SYNTHETIC:growHF"
+              },
+              {
+                "rule": "growHM",
+                "count": 1,
+                "id": "auto0:growHM",
+                "authority": "SYNTHETIC:growHM"
+              },
+              {
+                "rule": "growPF",
+                "count": 1,
+                "id": "auto0:growPF",
+                "authority": "SYNTHETIC:growPF"
+              },
+              {
+                "rule": "growPM",
+                "count": 1,
+                "id": "auto0:growPM",
+                "authority": "SYNTHETIC:growPM"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "visited": 12
+        }
+      ],
+      "final": {
+        "scope": "synthetic_only",
+        "revision": 1,
+        "population": {
+          "tick": 1,
+          "revision": 3,
+          "counts": {
+            "af": 2,
+            "am": 2,
+            "yf": 1,
+            "ym": 1,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "used": [
+            "auto0:naturalF",
+            "auto0:naturalM",
+            "auto0:birthHerb",
+            "auto0:birthHunter",
+            "auto0:huntF",
+            "auto0:huntM",
+            "auto0:growHF",
+            "auto0:growHM",
+            "auto0:growPF",
+            "auto0:growPM"
+          ],
+          "pending": [],
+          "journal": [
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "naturalF",
+                    "count": 1,
+                    "id": "auto0:naturalF",
+                    "authority": "SYNTHETIC:naturalF"
+                  },
+                  {
+                    "rule": "naturalM",
+                    "count": 1,
+                    "id": "auto0:naturalM",
+                    "authority": "SYNTHETIC:naturalM"
+                  }
+                ],
+                "cancel_ids": [],
+                "expected_revision": 0
+              },
+              "results": [
+                {
+                  "tick": 0,
+                  "ids": [
+                    "auto0:naturalF",
+                    "auto0:naturalM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 6,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 8,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": -2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "birthHerb",
+                    "count": 1,
+                    "id": "auto0:birthHerb",
+                    "authority": "SYNTHETIC:birthHerb"
+                  },
+                  {
+                    "rule": "birthHunter",
+                    "count": 1,
+                    "id": "auto0:birthHunter",
+                    "authority": "SYNTHETIC:birthHunter"
+                  },
+                  {
+                    "rule": "huntF",
+                    "count": 1,
+                    "id": "auto0:huntF",
+                    "authority": "SYNTHETIC:huntF"
+                  },
+                  {
+                    "rule": "huntM",
+                    "count": 1,
+                    "id": "auto0:huntM",
+                    "authority": "SYNTHETIC:huntM"
+                  },
+                  {
+                    "rule": "growHF",
+                    "count": 1,
+                    "id": "auto0:growHF",
+                    "authority": "SYNTHETIC:growHF"
+                  },
+                  {
+                    "rule": "growHM",
+                    "count": 1,
+                    "id": "auto0:growHM",
+                    "authority": "SYNTHETIC:growHM"
+                  },
+                  {
+                    "rule": "growPF",
+                    "count": 1,
+                    "id": "auto0:growPF",
+                    "authority": "SYNTHETIC:growPF"
+                  },
+                  {
+                    "rule": "growPM",
+                    "count": 1,
+                    "id": "auto0:growPM",
+                    "authority": "SYNTHETIC:growPM"
+                  }
+                ],
+                "expected_revision": 1
+              },
+              "results": [
+                {
+                  "tick": 0,
+                  "ids": [
+                    "auto0:birthHerb",
+                    "auto0:birthHunter",
+                    "auto0:huntF",
+                    "auto0:huntM",
+                    "auto0:growHF",
+                    "auto0:growHM",
+                    "auto0:growPF",
+                    "auto0:growPM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 6,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 6,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 6,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 8,
+                      "net": 2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "advance",
+                "to": 1,
+                "expected_revision": 2
+              },
+              "results": []
+            }
+          ]
+        },
+        "resources": {
+          "plants": 2,
+          "meat": 0
+        },
+        "journal": [
+          {
+            "command": {
+              "kind": "period",
+              "expected_revision": 0,
+              "boundary": [
+                {
+                  "rule": "naturalF",
+                  "count": 1,
+                  "id": "auto0:naturalF",
+                  "authority": "SYNTHETIC:naturalF"
+                },
+                {
+                  "rule": "naturalM",
+                  "count": 1,
+                  "id": "auto0:naturalM",
+                  "authority": "SYNTHETIC:naturalM"
+                }
+              ],
+              "events": [
+                {
+                  "rule": "birthHerb",
+                  "count": 1,
+                  "id": "auto0:birthHerb",
+                  "authority": "SYNTHETIC:birthHerb"
+                },
+                {
+                  "rule": "birthHunter",
+                  "count": 1,
+                  "id": "auto0:birthHunter",
+                  "authority": "SYNTHETIC:birthHunter"
+                },
+                {
+                  "rule": "huntF",
+                  "count": 1,
+                  "id": "auto0:huntF",
+                  "authority": "SYNTHETIC:huntF"
+                },
+                {
+                  "rule": "huntM",
+                  "count": 1,
+                  "id": "auto0:huntM",
+                  "authority": "SYNTHETIC:huntM"
+                },
+                {
+                  "rule": "growHF",
+                  "count": 1,
+                  "id": "auto0:growHF",
+                  "authority": "SYNTHETIC:growHF"
+                },
+                {
+                  "rule": "growHM",
+                  "count": 1,
+                  "id": "auto0:growHM",
+                  "authority": "SYNTHETIC:growHM"
+                },
+                {
+                  "rule": "growPF",
+                  "count": 1,
+                  "id": "auto0:growPF",
+                  "authority": "SYNTHETIC:growPF"
+                },
+                {
+                  "rule": "growPM",
+                  "count": 1,
+                  "id": "auto0:growPM",
+                  "authority": "SYNTHETIC:growPM"
+                }
+              ],
+              "renewal": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "amount": 8
+                }
+              ]
+            },
+            "held_before": {
+              "plants": 0,
+              "meat": 0
+            },
+            "held_after": {
+              "plants": 0,
+              "meat": 0
+            },
+            "accounting": {
+              "after_boundary": {
+                "af": 2,
+                "am": 2,
+                "yf": 1,
+                "ym": 1,
+                "bf": 2,
+                "bm": 2,
+                "zf": 1,
+                "zm": 1
+              },
+              "due_ids": [],
+              "resources": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "opening": 2,
+                  "renewal": 8,
+                  "harvest": 0,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 2
+                },
+                {
+                  "resource": "meat",
+                  "unit": "kg_edible",
+                  "opening": 0,
+                  "renewal": 0,
+                  "harvest": 8,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 0
+                }
+              ]
+            },
+            "population_revision": 3
+          }
+        ]
+      },
+      "capacity_proof": false
+    },
+    {
+      "id": "one_day_shortage",
+      "status": "no_feasible_declared_action",
+      "cycle": null,
+      "recovered_baseline_tick": null,
+      "criteria_met_at_all_committed_states": false,
+      "rows": [
+        {
+          "tick": 0,
+          "counts": {
+            "af": 2,
+            "am": 2,
+            "yf": 1,
+            "ym": 1,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "resources": {
+            "plants": 2,
+            "meat": 0
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tick": 1,
+          "counts": {
+            "af": 2,
+            "am": 2,
+            "yf": 0,
+            "ym": 0,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "resources": {
+            "plants": 2,
+            "meat": 0
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": false,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 0
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            }
+          ],
+          "command": {
+            "kind": "period",
+            "expected_revision": 0,
+            "boundary": [
+              {
+                "rule": "naturalF",
+                "count": 1,
+                "id": "auto0:naturalF",
+                "authority": "SYNTHETIC:naturalF"
+              },
+              {
+                "rule": "naturalM",
+                "count": 1,
+                "id": "auto0:naturalM",
+                "authority": "SYNTHETIC:naturalM"
+              }
+            ],
+            "events": [
+              {
+                "rule": "birthHunter",
+                "count": 1,
+                "id": "auto0:birthHunter",
+                "authority": "SYNTHETIC:birthHunter"
+              },
+              {
+                "rule": "huntF",
+                "count": 1,
+                "id": "auto0:huntF",
+                "authority": "SYNTHETIC:huntF"
+              },
+              {
+                "rule": "huntM",
+                "count": 1,
+                "id": "auto0:huntM",
+                "authority": "SYNTHETIC:huntM"
+              },
+              {
+                "rule": "growHF",
+                "count": 1,
+                "id": "auto0:growHF",
+                "authority": "SYNTHETIC:growHF"
+              },
+              {
+                "rule": "growHM",
+                "count": 1,
+                "id": "auto0:growHM",
+                "authority": "SYNTHETIC:growHM"
+              },
+              {
+                "rule": "growPF",
+                "count": 1,
+                "id": "auto0:growPF",
+                "authority": "SYNTHETIC:growPF"
+              },
+              {
+                "rule": "growPM",
+                "count": 1,
+                "id": "auto0:growPM",
+                "authority": "SYNTHETIC:growPM"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 6
+              }
+            ]
+          },
+          "visited": 267
+        },
+        {
+          "tick": 2,
+          "counts": {
+            "af": 1,
+            "am": 1,
+            "yf": 1,
+            "ym": 1,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "resources": {
+            "plants": 4,
+            "meat": 0
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            }
+          ],
+          "command": {
+            "kind": "period",
+            "expected_revision": 1,
+            "boundary": [
+              {
+                "rule": "naturalF",
+                "count": 1,
+                "id": "auto1:naturalF",
+                "authority": "SYNTHETIC:naturalF"
+              },
+              {
+                "rule": "naturalM",
+                "count": 1,
+                "id": "auto1:naturalM",
+                "authority": "SYNTHETIC:naturalM"
+              }
+            ],
+            "events": [
+              {
+                "rule": "birthHerb",
+                "count": 1,
+                "id": "auto1:birthHerb",
+                "authority": "SYNTHETIC:birthHerb"
+              },
+              {
+                "rule": "birthHunter",
+                "count": 1,
+                "id": "auto1:birthHunter",
+                "authority": "SYNTHETIC:birthHunter"
+              },
+              {
+                "rule": "huntF",
+                "count": 1,
+                "id": "auto1:huntF",
+                "authority": "SYNTHETIC:huntF"
+              },
+              {
+                "rule": "huntM",
+                "count": 1,
+                "id": "auto1:huntM",
+                "authority": "SYNTHETIC:huntM"
+              },
+              {
+                "rule": "growPF",
+                "count": 1,
+                "id": "auto1:growPF",
+                "authority": "SYNTHETIC:growPF"
+              },
+              {
+                "rule": "growPM",
+                "count": 1,
+                "id": "auto1:growPM",
+                "authority": "SYNTHETIC:growPM"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "visited": 12
+        },
+        {
+          "tick": 3,
+          "counts": {
+            "af": 1,
+            "am": 1,
+            "yf": 0,
+            "ym": 0,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "resources": {
+            "plants": 6,
+            "meat": 0
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": false,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 0
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            }
+          ],
+          "command": {
+            "kind": "period",
+            "expected_revision": 2,
+            "boundary": [
+              {
+                "rule": "naturalF",
+                "count": 1,
+                "id": "auto2:naturalF",
+                "authority": "SYNTHETIC:naturalF"
+              },
+              {
+                "rule": "naturalM",
+                "count": 1,
+                "id": "auto2:naturalM",
+                "authority": "SYNTHETIC:naturalM"
+              }
+            ],
+            "events": [
+              {
+                "rule": "birthHunter",
+                "count": 1,
+                "id": "auto2:birthHunter",
+                "authority": "SYNTHETIC:birthHunter"
+              },
+              {
+                "rule": "huntF",
+                "count": 1,
+                "id": "auto2:huntF",
+                "authority": "SYNTHETIC:huntF"
+              },
+              {
+                "rule": "huntM",
+                "count": 1,
+                "id": "auto2:huntM",
+                "authority": "SYNTHETIC:huntM"
+              },
+              {
+                "rule": "growHF",
+                "count": 1,
+                "id": "auto2:growHF",
+                "authority": "SYNTHETIC:growHF"
+              },
+              {
+                "rule": "growHM",
+                "count": 1,
+                "id": "auto2:growHM",
+                "authority": "SYNTHETIC:growHM"
+              },
+              {
+                "rule": "growPF",
+                "count": 1,
+                "id": "auto2:growPF",
+                "authority": "SYNTHETIC:growPF"
+              },
+              {
+                "rule": "growPM",
+                "count": 1,
+                "id": "auto2:growPM",
+                "authority": "SYNTHETIC:growPM"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "visited": 79
+        },
+        {
+          "tick": 4,
+          "counts": {
+            "af": 0,
+            "am": 0,
+            "yf": 0,
+            "ym": 0,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "resources": {
+            "plants": 8,
+            "meat": 0
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": false,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 0
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            }
+          ],
+          "command": {
+            "kind": "period",
+            "expected_revision": 3,
+            "boundary": [
+              {
+                "rule": "naturalF",
+                "count": 1,
+                "id": "auto3:naturalF",
+                "authority": "SYNTHETIC:naturalF"
+              },
+              {
+                "rule": "naturalM",
+                "count": 1,
+                "id": "auto3:naturalM",
+                "authority": "SYNTHETIC:naturalM"
+              }
+            ],
+            "events": [
+              {
+                "rule": "birthHunter",
+                "count": 1,
+                "id": "auto3:birthHunter",
+                "authority": "SYNTHETIC:birthHunter"
+              },
+              {
+                "rule": "huntF",
+                "count": 1,
+                "id": "auto3:huntF",
+                "authority": "SYNTHETIC:huntF"
+              },
+              {
+                "rule": "huntM",
+                "count": 1,
+                "id": "auto3:huntM",
+                "authority": "SYNTHETIC:huntM"
+              },
+              {
+                "rule": "growPF",
+                "count": 1,
+                "id": "auto3:growPF",
+                "authority": "SYNTHETIC:growPF"
+              },
+              {
+                "rule": "growPM",
+                "count": 1,
+                "id": "auto3:growPM",
+                "authority": "SYNTHETIC:growPM"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "visited": 35
+        }
+      ],
+      "final": {
+        "scope": "synthetic_only",
+        "revision": 4,
+        "population": {
+          "tick": 4,
+          "revision": 12,
+          "counts": {
+            "af": 0,
+            "am": 0,
+            "yf": 0,
+            "ym": 0,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "used": [
+            "auto0:naturalF",
+            "auto0:naturalM",
+            "auto0:birthHunter",
+            "auto0:huntF",
+            "auto0:huntM",
+            "auto0:growHF",
+            "auto0:growHM",
+            "auto0:growPF",
+            "auto0:growPM",
+            "auto1:naturalF",
+            "auto1:naturalM",
+            "auto1:birthHerb",
+            "auto1:birthHunter",
+            "auto1:huntF",
+            "auto1:huntM",
+            "auto1:growPF",
+            "auto1:growPM",
+            "auto2:naturalF",
+            "auto2:naturalM",
+            "auto2:birthHunter",
+            "auto2:huntF",
+            "auto2:huntM",
+            "auto2:growHF",
+            "auto2:growHM",
+            "auto2:growPF",
+            "auto2:growPM",
+            "auto3:naturalF",
+            "auto3:naturalM",
+            "auto3:birthHunter",
+            "auto3:huntF",
+            "auto3:huntM",
+            "auto3:growPF",
+            "auto3:growPM"
+          ],
+          "pending": [],
+          "journal": [
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "naturalF",
+                    "count": 1,
+                    "id": "auto0:naturalF",
+                    "authority": "SYNTHETIC:naturalF"
+                  },
+                  {
+                    "rule": "naturalM",
+                    "count": 1,
+                    "id": "auto0:naturalM",
+                    "authority": "SYNTHETIC:naturalM"
+                  }
+                ],
+                "cancel_ids": [],
+                "expected_revision": 0
+              },
+              "results": [
+                {
+                  "tick": 0,
+                  "ids": [
+                    "auto0:naturalF",
+                    "auto0:naturalM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 6,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 8,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": -2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "birthHunter",
+                    "count": 1,
+                    "id": "auto0:birthHunter",
+                    "authority": "SYNTHETIC:birthHunter"
+                  },
+                  {
+                    "rule": "huntF",
+                    "count": 1,
+                    "id": "auto0:huntF",
+                    "authority": "SYNTHETIC:huntF"
+                  },
+                  {
+                    "rule": "huntM",
+                    "count": 1,
+                    "id": "auto0:huntM",
+                    "authority": "SYNTHETIC:huntM"
+                  },
+                  {
+                    "rule": "growHF",
+                    "count": 1,
+                    "id": "auto0:growHF",
+                    "authority": "SYNTHETIC:growHF"
+                  },
+                  {
+                    "rule": "growHM",
+                    "count": 1,
+                    "id": "auto0:growHM",
+                    "authority": "SYNTHETIC:growHM"
+                  },
+                  {
+                    "rule": "growPF",
+                    "count": 1,
+                    "id": "auto0:growPF",
+                    "authority": "SYNTHETIC:growPF"
+                  },
+                  {
+                    "rule": "growPM",
+                    "count": 1,
+                    "id": "auto0:growPM",
+                    "authority": "SYNTHETIC:growPM"
+                  }
+                ],
+                "expected_revision": 1
+              },
+              "results": [
+                {
+                  "tick": 0,
+                  "ids": [
+                    "auto0:birthHunter",
+                    "auto0:huntF",
+                    "auto0:huntM",
+                    "auto0:growHF",
+                    "auto0:growHM",
+                    "auto0:growPF",
+                    "auto0:growPM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 6,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 4,
+                      "net": -2
+                    },
+                    "hunter": {
+                      "opening": 6,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 8,
+                      "net": 2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "advance",
+                "to": 1,
+                "expected_revision": 2
+              },
+              "results": []
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "naturalF",
+                    "count": 1,
+                    "id": "auto1:naturalF",
+                    "authority": "SYNTHETIC:naturalF"
+                  },
+                  {
+                    "rule": "naturalM",
+                    "count": 1,
+                    "id": "auto1:naturalM",
+                    "authority": "SYNTHETIC:naturalM"
+                  }
+                ],
+                "cancel_ids": [],
+                "expected_revision": 3
+              },
+              "results": [
+                {
+                  "tick": 1,
+                  "ids": [
+                    "auto1:naturalF",
+                    "auto1:naturalM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 4,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 4,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 8,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": -2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "birthHerb",
+                    "count": 1,
+                    "id": "auto1:birthHerb",
+                    "authority": "SYNTHETIC:birthHerb"
+                  },
+                  {
+                    "rule": "birthHunter",
+                    "count": 1,
+                    "id": "auto1:birthHunter",
+                    "authority": "SYNTHETIC:birthHunter"
+                  },
+                  {
+                    "rule": "huntF",
+                    "count": 1,
+                    "id": "auto1:huntF",
+                    "authority": "SYNTHETIC:huntF"
+                  },
+                  {
+                    "rule": "huntM",
+                    "count": 1,
+                    "id": "auto1:huntM",
+                    "authority": "SYNTHETIC:huntM"
+                  },
+                  {
+                    "rule": "growPF",
+                    "count": 1,
+                    "id": "auto1:growPF",
+                    "authority": "SYNTHETIC:growPF"
+                  },
+                  {
+                    "rule": "growPM",
+                    "count": 1,
+                    "id": "auto1:growPM",
+                    "authority": "SYNTHETIC:growPM"
+                  }
+                ],
+                "expected_revision": 4
+              },
+              "results": [
+                {
+                  "tick": 1,
+                  "ids": [
+                    "auto1:birthHerb",
+                    "auto1:birthHunter",
+                    "auto1:huntF",
+                    "auto1:huntM",
+                    "auto1:growPF",
+                    "auto1:growPM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 4,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 4,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 6,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 8,
+                      "net": 2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "advance",
+                "to": 2,
+                "expected_revision": 5
+              },
+              "results": []
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "naturalF",
+                    "count": 1,
+                    "id": "auto2:naturalF",
+                    "authority": "SYNTHETIC:naturalF"
+                  },
+                  {
+                    "rule": "naturalM",
+                    "count": 1,
+                    "id": "auto2:naturalM",
+                    "authority": "SYNTHETIC:naturalM"
+                  }
+                ],
+                "cancel_ids": [],
+                "expected_revision": 6
+              },
+              "results": [
+                {
+                  "tick": 2,
+                  "ids": [
+                    "auto2:naturalF",
+                    "auto2:naturalM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 4,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 4,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 8,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": -2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "birthHunter",
+                    "count": 1,
+                    "id": "auto2:birthHunter",
+                    "authority": "SYNTHETIC:birthHunter"
+                  },
+                  {
+                    "rule": "huntF",
+                    "count": 1,
+                    "id": "auto2:huntF",
+                    "authority": "SYNTHETIC:huntF"
+                  },
+                  {
+                    "rule": "huntM",
+                    "count": 1,
+                    "id": "auto2:huntM",
+                    "authority": "SYNTHETIC:huntM"
+                  },
+                  {
+                    "rule": "growHF",
+                    "count": 1,
+                    "id": "auto2:growHF",
+                    "authority": "SYNTHETIC:growHF"
+                  },
+                  {
+                    "rule": "growHM",
+                    "count": 1,
+                    "id": "auto2:growHM",
+                    "authority": "SYNTHETIC:growHM"
+                  },
+                  {
+                    "rule": "growPF",
+                    "count": 1,
+                    "id": "auto2:growPF",
+                    "authority": "SYNTHETIC:growPF"
+                  },
+                  {
+                    "rule": "growPM",
+                    "count": 1,
+                    "id": "auto2:growPM",
+                    "authority": "SYNTHETIC:growPM"
+                  }
+                ],
+                "expected_revision": 7
+              },
+              "results": [
+                {
+                  "tick": 2,
+                  "ids": [
+                    "auto2:birthHunter",
+                    "auto2:huntF",
+                    "auto2:huntM",
+                    "auto2:growHF",
+                    "auto2:growHM",
+                    "auto2:growPF",
+                    "auto2:growPM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 4,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 2,
+                      "net": -2
+                    },
+                    "hunter": {
+                      "opening": 6,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 8,
+                      "net": 2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "advance",
+                "to": 3,
+                "expected_revision": 8
+              },
+              "results": []
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "naturalF",
+                    "count": 1,
+                    "id": "auto3:naturalF",
+                    "authority": "SYNTHETIC:naturalF"
+                  },
+                  {
+                    "rule": "naturalM",
+                    "count": 1,
+                    "id": "auto3:naturalM",
+                    "authority": "SYNTHETIC:naturalM"
+                  }
+                ],
+                "cancel_ids": [],
+                "expected_revision": 9
+              },
+              "results": [
+                {
+                  "tick": 3,
+                  "ids": [
+                    "auto3:naturalF",
+                    "auto3:naturalM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 2,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 2,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 8,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": -2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "birthHunter",
+                    "count": 1,
+                    "id": "auto3:birthHunter",
+                    "authority": "SYNTHETIC:birthHunter"
+                  },
+                  {
+                    "rule": "huntF",
+                    "count": 1,
+                    "id": "auto3:huntF",
+                    "authority": "SYNTHETIC:huntF"
+                  },
+                  {
+                    "rule": "huntM",
+                    "count": 1,
+                    "id": "auto3:huntM",
+                    "authority": "SYNTHETIC:huntM"
+                  },
+                  {
+                    "rule": "growPF",
+                    "count": 1,
+                    "id": "auto3:growPF",
+                    "authority": "SYNTHETIC:growPF"
+                  },
+                  {
+                    "rule": "growPM",
+                    "count": 1,
+                    "id": "auto3:growPM",
+                    "authority": "SYNTHETIC:growPM"
+                  }
+                ],
+                "expected_revision": 10
+              },
+              "results": [
+                {
+                  "tick": 3,
+                  "ids": [
+                    "auto3:birthHunter",
+                    "auto3:huntF",
+                    "auto3:huntM",
+                    "auto3:growPF",
+                    "auto3:growPM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 2,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 0,
+                      "net": -2
+                    },
+                    "hunter": {
+                      "opening": 6,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 8,
+                      "net": 2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "advance",
+                "to": 4,
+                "expected_revision": 11
+              },
+              "results": []
+            }
+          ]
+        },
+        "resources": {
+          "plants": 8,
+          "meat": 0
+        },
+        "journal": [
+          {
+            "command": {
+              "kind": "period",
+              "expected_revision": 0,
+              "boundary": [
+                {
+                  "rule": "naturalF",
+                  "count": 1,
+                  "id": "auto0:naturalF",
+                  "authority": "SYNTHETIC:naturalF"
+                },
+                {
+                  "rule": "naturalM",
+                  "count": 1,
+                  "id": "auto0:naturalM",
+                  "authority": "SYNTHETIC:naturalM"
+                }
+              ],
+              "events": [
+                {
+                  "rule": "birthHunter",
+                  "count": 1,
+                  "id": "auto0:birthHunter",
+                  "authority": "SYNTHETIC:birthHunter"
+                },
+                {
+                  "rule": "huntF",
+                  "count": 1,
+                  "id": "auto0:huntF",
+                  "authority": "SYNTHETIC:huntF"
+                },
+                {
+                  "rule": "huntM",
+                  "count": 1,
+                  "id": "auto0:huntM",
+                  "authority": "SYNTHETIC:huntM"
+                },
+                {
+                  "rule": "growHF",
+                  "count": 1,
+                  "id": "auto0:growHF",
+                  "authority": "SYNTHETIC:growHF"
+                },
+                {
+                  "rule": "growHM",
+                  "count": 1,
+                  "id": "auto0:growHM",
+                  "authority": "SYNTHETIC:growHM"
+                },
+                {
+                  "rule": "growPF",
+                  "count": 1,
+                  "id": "auto0:growPF",
+                  "authority": "SYNTHETIC:growPF"
+                },
+                {
+                  "rule": "growPM",
+                  "count": 1,
+                  "id": "auto0:growPM",
+                  "authority": "SYNTHETIC:growPM"
+                }
+              ],
+              "renewal": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "amount": 6
+                }
+              ]
+            },
+            "held_before": {
+              "plants": 0,
+              "meat": 0
+            },
+            "held_after": {
+              "plants": 0,
+              "meat": 0
+            },
+            "accounting": {
+              "after_boundary": {
+                "af": 2,
+                "am": 2,
+                "yf": 1,
+                "ym": 1,
+                "bf": 2,
+                "bm": 2,
+                "zf": 1,
+                "zm": 1
+              },
+              "due_ids": [],
+              "resources": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "opening": 2,
+                  "renewal": 6,
+                  "harvest": 0,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 0,
+                  "due_cost": 0,
+                  "closing": 2
+                },
+                {
+                  "resource": "meat",
+                  "unit": "kg_edible",
+                  "opening": 0,
+                  "renewal": 0,
+                  "harvest": 8,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 0
+                }
+              ]
+            },
+            "population_revision": 3
+          },
+          {
+            "command": {
+              "kind": "period",
+              "expected_revision": 1,
+              "boundary": [
+                {
+                  "rule": "naturalF",
+                  "count": 1,
+                  "id": "auto1:naturalF",
+                  "authority": "SYNTHETIC:naturalF"
+                },
+                {
+                  "rule": "naturalM",
+                  "count": 1,
+                  "id": "auto1:naturalM",
+                  "authority": "SYNTHETIC:naturalM"
+                }
+              ],
+              "events": [
+                {
+                  "rule": "birthHerb",
+                  "count": 1,
+                  "id": "auto1:birthHerb",
+                  "authority": "SYNTHETIC:birthHerb"
+                },
+                {
+                  "rule": "birthHunter",
+                  "count": 1,
+                  "id": "auto1:birthHunter",
+                  "authority": "SYNTHETIC:birthHunter"
+                },
+                {
+                  "rule": "huntF",
+                  "count": 1,
+                  "id": "auto1:huntF",
+                  "authority": "SYNTHETIC:huntF"
+                },
+                {
+                  "rule": "huntM",
+                  "count": 1,
+                  "id": "auto1:huntM",
+                  "authority": "SYNTHETIC:huntM"
+                },
+                {
+                  "rule": "growPF",
+                  "count": 1,
+                  "id": "auto1:growPF",
+                  "authority": "SYNTHETIC:growPF"
+                },
+                {
+                  "rule": "growPM",
+                  "count": 1,
+                  "id": "auto1:growPM",
+                  "authority": "SYNTHETIC:growPM"
+                }
+              ],
+              "renewal": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "amount": 8
+                }
+              ]
+            },
+            "held_before": {
+              "plants": 0,
+              "meat": 0
+            },
+            "held_after": {
+              "plants": 0,
+              "meat": 0
+            },
+            "accounting": {
+              "after_boundary": {
+                "af": 2,
+                "am": 2,
+                "yf": 0,
+                "ym": 0,
+                "bf": 2,
+                "bm": 2,
+                "zf": 1,
+                "zm": 1
+              },
+              "due_ids": [],
+              "resources": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "opening": 2,
+                  "renewal": 8,
+                  "harvest": 0,
+                  "spill": 0,
+                  "maintenance": 4,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 4
+                },
+                {
+                  "resource": "meat",
+                  "unit": "kg_edible",
+                  "opening": 0,
+                  "renewal": 0,
+                  "harvest": 8,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 0
+                }
+              ]
+            },
+            "population_revision": 6
+          },
+          {
+            "command": {
+              "kind": "period",
+              "expected_revision": 2,
+              "boundary": [
+                {
+                  "rule": "naturalF",
+                  "count": 1,
+                  "id": "auto2:naturalF",
+                  "authority": "SYNTHETIC:naturalF"
+                },
+                {
+                  "rule": "naturalM",
+                  "count": 1,
+                  "id": "auto2:naturalM",
+                  "authority": "SYNTHETIC:naturalM"
+                }
+              ],
+              "events": [
+                {
+                  "rule": "birthHunter",
+                  "count": 1,
+                  "id": "auto2:birthHunter",
+                  "authority": "SYNTHETIC:birthHunter"
+                },
+                {
+                  "rule": "huntF",
+                  "count": 1,
+                  "id": "auto2:huntF",
+                  "authority": "SYNTHETIC:huntF"
+                },
+                {
+                  "rule": "huntM",
+                  "count": 1,
+                  "id": "auto2:huntM",
+                  "authority": "SYNTHETIC:huntM"
+                },
+                {
+                  "rule": "growHF",
+                  "count": 1,
+                  "id": "auto2:growHF",
+                  "authority": "SYNTHETIC:growHF"
+                },
+                {
+                  "rule": "growHM",
+                  "count": 1,
+                  "id": "auto2:growHM",
+                  "authority": "SYNTHETIC:growHM"
+                },
+                {
+                  "rule": "growPF",
+                  "count": 1,
+                  "id": "auto2:growPF",
+                  "authority": "SYNTHETIC:growPF"
+                },
+                {
+                  "rule": "growPM",
+                  "count": 1,
+                  "id": "auto2:growPM",
+                  "authority": "SYNTHETIC:growPM"
+                }
+              ],
+              "renewal": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "amount": 8
+                }
+              ]
+            },
+            "held_before": {
+              "plants": 0,
+              "meat": 0
+            },
+            "held_after": {
+              "plants": 0,
+              "meat": 0
+            },
+            "accounting": {
+              "after_boundary": {
+                "af": 1,
+                "am": 1,
+                "yf": 1,
+                "ym": 1,
+                "bf": 2,
+                "bm": 2,
+                "zf": 1,
+                "zm": 1
+              },
+              "due_ids": [],
+              "resources": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "opening": 4,
+                  "renewal": 8,
+                  "harvest": 0,
+                  "spill": 2,
+                  "maintenance": 4,
+                  "immediate_cost": 0,
+                  "due_cost": 0,
+                  "closing": 6
+                },
+                {
+                  "resource": "meat",
+                  "unit": "kg_edible",
+                  "opening": 0,
+                  "renewal": 0,
+                  "harvest": 8,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 0
+                }
+              ]
+            },
+            "population_revision": 9
+          },
+          {
+            "command": {
+              "kind": "period",
+              "expected_revision": 3,
+              "boundary": [
+                {
+                  "rule": "naturalF",
+                  "count": 1,
+                  "id": "auto3:naturalF",
+                  "authority": "SYNTHETIC:naturalF"
+                },
+                {
+                  "rule": "naturalM",
+                  "count": 1,
+                  "id": "auto3:naturalM",
+                  "authority": "SYNTHETIC:naturalM"
+                }
+              ],
+              "events": [
+                {
+                  "rule": "birthHunter",
+                  "count": 1,
+                  "id": "auto3:birthHunter",
+                  "authority": "SYNTHETIC:birthHunter"
+                },
+                {
+                  "rule": "huntF",
+                  "count": 1,
+                  "id": "auto3:huntF",
+                  "authority": "SYNTHETIC:huntF"
+                },
+                {
+                  "rule": "huntM",
+                  "count": 1,
+                  "id": "auto3:huntM",
+                  "authority": "SYNTHETIC:huntM"
+                },
+                {
+                  "rule": "growPF",
+                  "count": 1,
+                  "id": "auto3:growPF",
+                  "authority": "SYNTHETIC:growPF"
+                },
+                {
+                  "rule": "growPM",
+                  "count": 1,
+                  "id": "auto3:growPM",
+                  "authority": "SYNTHETIC:growPM"
+                }
+              ],
+              "renewal": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "amount": 8
+                }
+              ]
+            },
+            "held_before": {
+              "plants": 0,
+              "meat": 0
+            },
+            "held_after": {
+              "plants": 0,
+              "meat": 0
+            },
+            "accounting": {
+              "after_boundary": {
+                "af": 1,
+                "am": 1,
+                "yf": 0,
+                "ym": 0,
+                "bf": 2,
+                "bm": 2,
+                "zf": 1,
+                "zm": 1
+              },
+              "due_ids": [],
+              "resources": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "opening": 6,
+                  "renewal": 8,
+                  "harvest": 0,
+                  "spill": 4,
+                  "maintenance": 2,
+                  "immediate_cost": 0,
+                  "due_cost": 0,
+                  "closing": 8
+                },
+                {
+                  "resource": "meat",
+                  "unit": "kg_edible",
+                  "opening": 0,
+                  "renewal": 0,
+                  "harvest": 8,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 0
+                }
+              ]
+            },
+            "population_revision": 12
+          }
+        ]
+      },
+      "capacity_proof": false
+    },
+    {
+      "id": "seasonal_shortage",
+      "status": "no_feasible_declared_action",
+      "cycle": null,
+      "recovered_baseline_tick": null,
+      "criteria_met_at_all_committed_states": false,
+      "rows": [
+        {
+          "tick": 0,
+          "counts": {
+            "af": 2,
+            "am": 2,
+            "yf": 1,
+            "ym": 1,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "resources": {
+            "plants": 2,
+            "meat": 0
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tick": 1,
+          "counts": {
+            "af": 2,
+            "am": 2,
+            "yf": 0,
+            "ym": 0,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "resources": {
+            "plants": 2,
+            "meat": 0
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": false,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 0
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            }
+          ],
+          "command": {
+            "kind": "period",
+            "expected_revision": 0,
+            "boundary": [
+              {
+                "rule": "naturalF",
+                "count": 1,
+                "id": "auto0:naturalF",
+                "authority": "SYNTHETIC:naturalF"
+              },
+              {
+                "rule": "naturalM",
+                "count": 1,
+                "id": "auto0:naturalM",
+                "authority": "SYNTHETIC:naturalM"
+              }
+            ],
+            "events": [
+              {
+                "rule": "birthHunter",
+                "count": 1,
+                "id": "auto0:birthHunter",
+                "authority": "SYNTHETIC:birthHunter"
+              },
+              {
+                "rule": "huntF",
+                "count": 1,
+                "id": "auto0:huntF",
+                "authority": "SYNTHETIC:huntF"
+              },
+              {
+                "rule": "huntM",
+                "count": 1,
+                "id": "auto0:huntM",
+                "authority": "SYNTHETIC:huntM"
+              },
+              {
+                "rule": "growHF",
+                "count": 1,
+                "id": "auto0:growHF",
+                "authority": "SYNTHETIC:growHF"
+              },
+              {
+                "rule": "growHM",
+                "count": 1,
+                "id": "auto0:growHM",
+                "authority": "SYNTHETIC:growHM"
+              },
+              {
+                "rule": "growPF",
+                "count": 1,
+                "id": "auto0:growPF",
+                "authority": "SYNTHETIC:growPF"
+              },
+              {
+                "rule": "growPM",
+                "count": 1,
+                "id": "auto0:growPM",
+                "authority": "SYNTHETIC:growPM"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 6
+              }
+            ]
+          },
+          "visited": 267
+        },
+        {
+          "tick": 2,
+          "counts": {
+            "af": 1,
+            "am": 1,
+            "yf": 1,
+            "ym": 1,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "resources": {
+            "plants": 4,
+            "meat": 0
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            }
+          ],
+          "command": {
+            "kind": "period",
+            "expected_revision": 1,
+            "boundary": [
+              {
+                "rule": "naturalF",
+                "count": 1,
+                "id": "auto1:naturalF",
+                "authority": "SYNTHETIC:naturalF"
+              },
+              {
+                "rule": "naturalM",
+                "count": 1,
+                "id": "auto1:naturalM",
+                "authority": "SYNTHETIC:naturalM"
+              }
+            ],
+            "events": [
+              {
+                "rule": "birthHerb",
+                "count": 1,
+                "id": "auto1:birthHerb",
+                "authority": "SYNTHETIC:birthHerb"
+              },
+              {
+                "rule": "birthHunter",
+                "count": 1,
+                "id": "auto1:birthHunter",
+                "authority": "SYNTHETIC:birthHunter"
+              },
+              {
+                "rule": "huntF",
+                "count": 1,
+                "id": "auto1:huntF",
+                "authority": "SYNTHETIC:huntF"
+              },
+              {
+                "rule": "huntM",
+                "count": 1,
+                "id": "auto1:huntM",
+                "authority": "SYNTHETIC:huntM"
+              },
+              {
+                "rule": "growPF",
+                "count": 1,
+                "id": "auto1:growPF",
+                "authority": "SYNTHETIC:growPF"
+              },
+              {
+                "rule": "growPM",
+                "count": 1,
+                "id": "auto1:growPM",
+                "authority": "SYNTHETIC:growPM"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 10
+              }
+            ]
+          },
+          "visited": 12
+        },
+        {
+          "tick": 3,
+          "counts": {
+            "af": 1,
+            "am": 1,
+            "yf": 0,
+            "ym": 0,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "resources": {
+            "plants": 6,
+            "meat": 0
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": false,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 0
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            }
+          ],
+          "command": {
+            "kind": "period",
+            "expected_revision": 2,
+            "boundary": [
+              {
+                "rule": "naturalF",
+                "count": 1,
+                "id": "auto2:naturalF",
+                "authority": "SYNTHETIC:naturalF"
+              },
+              {
+                "rule": "naturalM",
+                "count": 1,
+                "id": "auto2:naturalM",
+                "authority": "SYNTHETIC:naturalM"
+              }
+            ],
+            "events": [
+              {
+                "rule": "birthHunter",
+                "count": 1,
+                "id": "auto2:birthHunter",
+                "authority": "SYNTHETIC:birthHunter"
+              },
+              {
+                "rule": "huntF",
+                "count": 1,
+                "id": "auto2:huntF",
+                "authority": "SYNTHETIC:huntF"
+              },
+              {
+                "rule": "huntM",
+                "count": 1,
+                "id": "auto2:huntM",
+                "authority": "SYNTHETIC:huntM"
+              },
+              {
+                "rule": "growHF",
+                "count": 1,
+                "id": "auto2:growHF",
+                "authority": "SYNTHETIC:growHF"
+              },
+              {
+                "rule": "growHM",
+                "count": 1,
+                "id": "auto2:growHM",
+                "authority": "SYNTHETIC:growHM"
+              },
+              {
+                "rule": "growPF",
+                "count": 1,
+                "id": "auto2:growPF",
+                "authority": "SYNTHETIC:growPF"
+              },
+              {
+                "rule": "growPM",
+                "count": 1,
+                "id": "auto2:growPM",
+                "authority": "SYNTHETIC:growPM"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 6
+              }
+            ]
+          },
+          "visited": 79
+        },
+        {
+          "tick": 4,
+          "counts": {
+            "af": 0,
+            "am": 0,
+            "yf": 0,
+            "ym": 0,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "resources": {
+            "plants": 8,
+            "meat": 0
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": false,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 0
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            }
+          ],
+          "command": {
+            "kind": "period",
+            "expected_revision": 3,
+            "boundary": [
+              {
+                "rule": "naturalF",
+                "count": 1,
+                "id": "auto3:naturalF",
+                "authority": "SYNTHETIC:naturalF"
+              },
+              {
+                "rule": "naturalM",
+                "count": 1,
+                "id": "auto3:naturalM",
+                "authority": "SYNTHETIC:naturalM"
+              }
+            ],
+            "events": [
+              {
+                "rule": "birthHunter",
+                "count": 1,
+                "id": "auto3:birthHunter",
+                "authority": "SYNTHETIC:birthHunter"
+              },
+              {
+                "rule": "huntF",
+                "count": 1,
+                "id": "auto3:huntF",
+                "authority": "SYNTHETIC:huntF"
+              },
+              {
+                "rule": "huntM",
+                "count": 1,
+                "id": "auto3:huntM",
+                "authority": "SYNTHETIC:huntM"
+              },
+              {
+                "rule": "growPF",
+                "count": 1,
+                "id": "auto3:growPF",
+                "authority": "SYNTHETIC:growPF"
+              },
+              {
+                "rule": "growPM",
+                "count": 1,
+                "id": "auto3:growPM",
+                "authority": "SYNTHETIC:growPM"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 10
+              }
+            ]
+          },
+          "visited": 35
+        }
+      ],
+      "final": {
+        "scope": "synthetic_only",
+        "revision": 4,
+        "population": {
+          "tick": 4,
+          "revision": 12,
+          "counts": {
+            "af": 0,
+            "am": 0,
+            "yf": 0,
+            "ym": 0,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "used": [
+            "auto0:naturalF",
+            "auto0:naturalM",
+            "auto0:birthHunter",
+            "auto0:huntF",
+            "auto0:huntM",
+            "auto0:growHF",
+            "auto0:growHM",
+            "auto0:growPF",
+            "auto0:growPM",
+            "auto1:naturalF",
+            "auto1:naturalM",
+            "auto1:birthHerb",
+            "auto1:birthHunter",
+            "auto1:huntF",
+            "auto1:huntM",
+            "auto1:growPF",
+            "auto1:growPM",
+            "auto2:naturalF",
+            "auto2:naturalM",
+            "auto2:birthHunter",
+            "auto2:huntF",
+            "auto2:huntM",
+            "auto2:growHF",
+            "auto2:growHM",
+            "auto2:growPF",
+            "auto2:growPM",
+            "auto3:naturalF",
+            "auto3:naturalM",
+            "auto3:birthHunter",
+            "auto3:huntF",
+            "auto3:huntM",
+            "auto3:growPF",
+            "auto3:growPM"
+          ],
+          "pending": [],
+          "journal": [
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "naturalF",
+                    "count": 1,
+                    "id": "auto0:naturalF",
+                    "authority": "SYNTHETIC:naturalF"
+                  },
+                  {
+                    "rule": "naturalM",
+                    "count": 1,
+                    "id": "auto0:naturalM",
+                    "authority": "SYNTHETIC:naturalM"
+                  }
+                ],
+                "cancel_ids": [],
+                "expected_revision": 0
+              },
+              "results": [
+                {
+                  "tick": 0,
+                  "ids": [
+                    "auto0:naturalF",
+                    "auto0:naturalM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 6,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 8,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": -2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "birthHunter",
+                    "count": 1,
+                    "id": "auto0:birthHunter",
+                    "authority": "SYNTHETIC:birthHunter"
+                  },
+                  {
+                    "rule": "huntF",
+                    "count": 1,
+                    "id": "auto0:huntF",
+                    "authority": "SYNTHETIC:huntF"
+                  },
+                  {
+                    "rule": "huntM",
+                    "count": 1,
+                    "id": "auto0:huntM",
+                    "authority": "SYNTHETIC:huntM"
+                  },
+                  {
+                    "rule": "growHF",
+                    "count": 1,
+                    "id": "auto0:growHF",
+                    "authority": "SYNTHETIC:growHF"
+                  },
+                  {
+                    "rule": "growHM",
+                    "count": 1,
+                    "id": "auto0:growHM",
+                    "authority": "SYNTHETIC:growHM"
+                  },
+                  {
+                    "rule": "growPF",
+                    "count": 1,
+                    "id": "auto0:growPF",
+                    "authority": "SYNTHETIC:growPF"
+                  },
+                  {
+                    "rule": "growPM",
+                    "count": 1,
+                    "id": "auto0:growPM",
+                    "authority": "SYNTHETIC:growPM"
+                  }
+                ],
+                "expected_revision": 1
+              },
+              "results": [
+                {
+                  "tick": 0,
+                  "ids": [
+                    "auto0:birthHunter",
+                    "auto0:huntF",
+                    "auto0:huntM",
+                    "auto0:growHF",
+                    "auto0:growHM",
+                    "auto0:growPF",
+                    "auto0:growPM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 6,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 4,
+                      "net": -2
+                    },
+                    "hunter": {
+                      "opening": 6,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 8,
+                      "net": 2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "advance",
+                "to": 1,
+                "expected_revision": 2
+              },
+              "results": []
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "naturalF",
+                    "count": 1,
+                    "id": "auto1:naturalF",
+                    "authority": "SYNTHETIC:naturalF"
+                  },
+                  {
+                    "rule": "naturalM",
+                    "count": 1,
+                    "id": "auto1:naturalM",
+                    "authority": "SYNTHETIC:naturalM"
+                  }
+                ],
+                "cancel_ids": [],
+                "expected_revision": 3
+              },
+              "results": [
+                {
+                  "tick": 1,
+                  "ids": [
+                    "auto1:naturalF",
+                    "auto1:naturalM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 4,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 4,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 8,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": -2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "birthHerb",
+                    "count": 1,
+                    "id": "auto1:birthHerb",
+                    "authority": "SYNTHETIC:birthHerb"
+                  },
+                  {
+                    "rule": "birthHunter",
+                    "count": 1,
+                    "id": "auto1:birthHunter",
+                    "authority": "SYNTHETIC:birthHunter"
+                  },
+                  {
+                    "rule": "huntF",
+                    "count": 1,
+                    "id": "auto1:huntF",
+                    "authority": "SYNTHETIC:huntF"
+                  },
+                  {
+                    "rule": "huntM",
+                    "count": 1,
+                    "id": "auto1:huntM",
+                    "authority": "SYNTHETIC:huntM"
+                  },
+                  {
+                    "rule": "growPF",
+                    "count": 1,
+                    "id": "auto1:growPF",
+                    "authority": "SYNTHETIC:growPF"
+                  },
+                  {
+                    "rule": "growPM",
+                    "count": 1,
+                    "id": "auto1:growPM",
+                    "authority": "SYNTHETIC:growPM"
+                  }
+                ],
+                "expected_revision": 4
+              },
+              "results": [
+                {
+                  "tick": 1,
+                  "ids": [
+                    "auto1:birthHerb",
+                    "auto1:birthHunter",
+                    "auto1:huntF",
+                    "auto1:huntM",
+                    "auto1:growPF",
+                    "auto1:growPM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 4,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 4,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 6,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 8,
+                      "net": 2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "advance",
+                "to": 2,
+                "expected_revision": 5
+              },
+              "results": []
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "naturalF",
+                    "count": 1,
+                    "id": "auto2:naturalF",
+                    "authority": "SYNTHETIC:naturalF"
+                  },
+                  {
+                    "rule": "naturalM",
+                    "count": 1,
+                    "id": "auto2:naturalM",
+                    "authority": "SYNTHETIC:naturalM"
+                  }
+                ],
+                "cancel_ids": [],
+                "expected_revision": 6
+              },
+              "results": [
+                {
+                  "tick": 2,
+                  "ids": [
+                    "auto2:naturalF",
+                    "auto2:naturalM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 4,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 4,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 8,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": -2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "birthHunter",
+                    "count": 1,
+                    "id": "auto2:birthHunter",
+                    "authority": "SYNTHETIC:birthHunter"
+                  },
+                  {
+                    "rule": "huntF",
+                    "count": 1,
+                    "id": "auto2:huntF",
+                    "authority": "SYNTHETIC:huntF"
+                  },
+                  {
+                    "rule": "huntM",
+                    "count": 1,
+                    "id": "auto2:huntM",
+                    "authority": "SYNTHETIC:huntM"
+                  },
+                  {
+                    "rule": "growHF",
+                    "count": 1,
+                    "id": "auto2:growHF",
+                    "authority": "SYNTHETIC:growHF"
+                  },
+                  {
+                    "rule": "growHM",
+                    "count": 1,
+                    "id": "auto2:growHM",
+                    "authority": "SYNTHETIC:growHM"
+                  },
+                  {
+                    "rule": "growPF",
+                    "count": 1,
+                    "id": "auto2:growPF",
+                    "authority": "SYNTHETIC:growPF"
+                  },
+                  {
+                    "rule": "growPM",
+                    "count": 1,
+                    "id": "auto2:growPM",
+                    "authority": "SYNTHETIC:growPM"
+                  }
+                ],
+                "expected_revision": 7
+              },
+              "results": [
+                {
+                  "tick": 2,
+                  "ids": [
+                    "auto2:birthHunter",
+                    "auto2:huntF",
+                    "auto2:huntM",
+                    "auto2:growHF",
+                    "auto2:growHM",
+                    "auto2:growPF",
+                    "auto2:growPM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 4,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 2,
+                      "net": -2
+                    },
+                    "hunter": {
+                      "opening": 6,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 8,
+                      "net": 2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "advance",
+                "to": 3,
+                "expected_revision": 8
+              },
+              "results": []
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "naturalF",
+                    "count": 1,
+                    "id": "auto3:naturalF",
+                    "authority": "SYNTHETIC:naturalF"
+                  },
+                  {
+                    "rule": "naturalM",
+                    "count": 1,
+                    "id": "auto3:naturalM",
+                    "authority": "SYNTHETIC:naturalM"
+                  }
+                ],
+                "cancel_ids": [],
+                "expected_revision": 9
+              },
+              "results": [
+                {
+                  "tick": 3,
+                  "ids": [
+                    "auto3:naturalF",
+                    "auto3:naturalM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 2,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 2,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 8,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": -2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "birthHunter",
+                    "count": 1,
+                    "id": "auto3:birthHunter",
+                    "authority": "SYNTHETIC:birthHunter"
+                  },
+                  {
+                    "rule": "huntF",
+                    "count": 1,
+                    "id": "auto3:huntF",
+                    "authority": "SYNTHETIC:huntF"
+                  },
+                  {
+                    "rule": "huntM",
+                    "count": 1,
+                    "id": "auto3:huntM",
+                    "authority": "SYNTHETIC:huntM"
+                  },
+                  {
+                    "rule": "growPF",
+                    "count": 1,
+                    "id": "auto3:growPF",
+                    "authority": "SYNTHETIC:growPF"
+                  },
+                  {
+                    "rule": "growPM",
+                    "count": 1,
+                    "id": "auto3:growPM",
+                    "authority": "SYNTHETIC:growPM"
+                  }
+                ],
+                "expected_revision": 10
+              },
+              "results": [
+                {
+                  "tick": 3,
+                  "ids": [
+                    "auto3:birthHunter",
+                    "auto3:huntF",
+                    "auto3:huntM",
+                    "auto3:growPF",
+                    "auto3:growPM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 2,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 0,
+                      "net": -2
+                    },
+                    "hunter": {
+                      "opening": 6,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 8,
+                      "net": 2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "advance",
+                "to": 4,
+                "expected_revision": 11
+              },
+              "results": []
+            }
+          ]
+        },
+        "resources": {
+          "plants": 8,
+          "meat": 0
+        },
+        "journal": [
+          {
+            "command": {
+              "kind": "period",
+              "expected_revision": 0,
+              "boundary": [
+                {
+                  "rule": "naturalF",
+                  "count": 1,
+                  "id": "auto0:naturalF",
+                  "authority": "SYNTHETIC:naturalF"
+                },
+                {
+                  "rule": "naturalM",
+                  "count": 1,
+                  "id": "auto0:naturalM",
+                  "authority": "SYNTHETIC:naturalM"
+                }
+              ],
+              "events": [
+                {
+                  "rule": "birthHunter",
+                  "count": 1,
+                  "id": "auto0:birthHunter",
+                  "authority": "SYNTHETIC:birthHunter"
+                },
+                {
+                  "rule": "huntF",
+                  "count": 1,
+                  "id": "auto0:huntF",
+                  "authority": "SYNTHETIC:huntF"
+                },
+                {
+                  "rule": "huntM",
+                  "count": 1,
+                  "id": "auto0:huntM",
+                  "authority": "SYNTHETIC:huntM"
+                },
+                {
+                  "rule": "growHF",
+                  "count": 1,
+                  "id": "auto0:growHF",
+                  "authority": "SYNTHETIC:growHF"
+                },
+                {
+                  "rule": "growHM",
+                  "count": 1,
+                  "id": "auto0:growHM",
+                  "authority": "SYNTHETIC:growHM"
+                },
+                {
+                  "rule": "growPF",
+                  "count": 1,
+                  "id": "auto0:growPF",
+                  "authority": "SYNTHETIC:growPF"
+                },
+                {
+                  "rule": "growPM",
+                  "count": 1,
+                  "id": "auto0:growPM",
+                  "authority": "SYNTHETIC:growPM"
+                }
+              ],
+              "renewal": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "amount": 6
+                }
+              ]
+            },
+            "held_before": {
+              "plants": 0,
+              "meat": 0
+            },
+            "held_after": {
+              "plants": 0,
+              "meat": 0
+            },
+            "accounting": {
+              "after_boundary": {
+                "af": 2,
+                "am": 2,
+                "yf": 1,
+                "ym": 1,
+                "bf": 2,
+                "bm": 2,
+                "zf": 1,
+                "zm": 1
+              },
+              "due_ids": [],
+              "resources": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "opening": 2,
+                  "renewal": 6,
+                  "harvest": 0,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 0,
+                  "due_cost": 0,
+                  "closing": 2
+                },
+                {
+                  "resource": "meat",
+                  "unit": "kg_edible",
+                  "opening": 0,
+                  "renewal": 0,
+                  "harvest": 8,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 0
+                }
+              ]
+            },
+            "population_revision": 3
+          },
+          {
+            "command": {
+              "kind": "period",
+              "expected_revision": 1,
+              "boundary": [
+                {
+                  "rule": "naturalF",
+                  "count": 1,
+                  "id": "auto1:naturalF",
+                  "authority": "SYNTHETIC:naturalF"
+                },
+                {
+                  "rule": "naturalM",
+                  "count": 1,
+                  "id": "auto1:naturalM",
+                  "authority": "SYNTHETIC:naturalM"
+                }
+              ],
+              "events": [
+                {
+                  "rule": "birthHerb",
+                  "count": 1,
+                  "id": "auto1:birthHerb",
+                  "authority": "SYNTHETIC:birthHerb"
+                },
+                {
+                  "rule": "birthHunter",
+                  "count": 1,
+                  "id": "auto1:birthHunter",
+                  "authority": "SYNTHETIC:birthHunter"
+                },
+                {
+                  "rule": "huntF",
+                  "count": 1,
+                  "id": "auto1:huntF",
+                  "authority": "SYNTHETIC:huntF"
+                },
+                {
+                  "rule": "huntM",
+                  "count": 1,
+                  "id": "auto1:huntM",
+                  "authority": "SYNTHETIC:huntM"
+                },
+                {
+                  "rule": "growPF",
+                  "count": 1,
+                  "id": "auto1:growPF",
+                  "authority": "SYNTHETIC:growPF"
+                },
+                {
+                  "rule": "growPM",
+                  "count": 1,
+                  "id": "auto1:growPM",
+                  "authority": "SYNTHETIC:growPM"
+                }
+              ],
+              "renewal": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "amount": 10
+                }
+              ]
+            },
+            "held_before": {
+              "plants": 0,
+              "meat": 0
+            },
+            "held_after": {
+              "plants": 0,
+              "meat": 0
+            },
+            "accounting": {
+              "after_boundary": {
+                "af": 2,
+                "am": 2,
+                "yf": 0,
+                "ym": 0,
+                "bf": 2,
+                "bm": 2,
+                "zf": 1,
+                "zm": 1
+              },
+              "due_ids": [],
+              "resources": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "opening": 2,
+                  "renewal": 10,
+                  "harvest": 0,
+                  "spill": 2,
+                  "maintenance": 4,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 4
+                },
+                {
+                  "resource": "meat",
+                  "unit": "kg_edible",
+                  "opening": 0,
+                  "renewal": 0,
+                  "harvest": 8,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 0
+                }
+              ]
+            },
+            "population_revision": 6
+          },
+          {
+            "command": {
+              "kind": "period",
+              "expected_revision": 2,
+              "boundary": [
+                {
+                  "rule": "naturalF",
+                  "count": 1,
+                  "id": "auto2:naturalF",
+                  "authority": "SYNTHETIC:naturalF"
+                },
+                {
+                  "rule": "naturalM",
+                  "count": 1,
+                  "id": "auto2:naturalM",
+                  "authority": "SYNTHETIC:naturalM"
+                }
+              ],
+              "events": [
+                {
+                  "rule": "birthHunter",
+                  "count": 1,
+                  "id": "auto2:birthHunter",
+                  "authority": "SYNTHETIC:birthHunter"
+                },
+                {
+                  "rule": "huntF",
+                  "count": 1,
+                  "id": "auto2:huntF",
+                  "authority": "SYNTHETIC:huntF"
+                },
+                {
+                  "rule": "huntM",
+                  "count": 1,
+                  "id": "auto2:huntM",
+                  "authority": "SYNTHETIC:huntM"
+                },
+                {
+                  "rule": "growHF",
+                  "count": 1,
+                  "id": "auto2:growHF",
+                  "authority": "SYNTHETIC:growHF"
+                },
+                {
+                  "rule": "growHM",
+                  "count": 1,
+                  "id": "auto2:growHM",
+                  "authority": "SYNTHETIC:growHM"
+                },
+                {
+                  "rule": "growPF",
+                  "count": 1,
+                  "id": "auto2:growPF",
+                  "authority": "SYNTHETIC:growPF"
+                },
+                {
+                  "rule": "growPM",
+                  "count": 1,
+                  "id": "auto2:growPM",
+                  "authority": "SYNTHETIC:growPM"
+                }
+              ],
+              "renewal": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "amount": 6
+                }
+              ]
+            },
+            "held_before": {
+              "plants": 0,
+              "meat": 0
+            },
+            "held_after": {
+              "plants": 0,
+              "meat": 0
+            },
+            "accounting": {
+              "after_boundary": {
+                "af": 1,
+                "am": 1,
+                "yf": 1,
+                "ym": 1,
+                "bf": 2,
+                "bm": 2,
+                "zf": 1,
+                "zm": 1
+              },
+              "due_ids": [],
+              "resources": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "opening": 4,
+                  "renewal": 6,
+                  "harvest": 0,
+                  "spill": 0,
+                  "maintenance": 4,
+                  "immediate_cost": 0,
+                  "due_cost": 0,
+                  "closing": 6
+                },
+                {
+                  "resource": "meat",
+                  "unit": "kg_edible",
+                  "opening": 0,
+                  "renewal": 0,
+                  "harvest": 8,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 0
+                }
+              ]
+            },
+            "population_revision": 9
+          },
+          {
+            "command": {
+              "kind": "period",
+              "expected_revision": 3,
+              "boundary": [
+                {
+                  "rule": "naturalF",
+                  "count": 1,
+                  "id": "auto3:naturalF",
+                  "authority": "SYNTHETIC:naturalF"
+                },
+                {
+                  "rule": "naturalM",
+                  "count": 1,
+                  "id": "auto3:naturalM",
+                  "authority": "SYNTHETIC:naturalM"
+                }
+              ],
+              "events": [
+                {
+                  "rule": "birthHunter",
+                  "count": 1,
+                  "id": "auto3:birthHunter",
+                  "authority": "SYNTHETIC:birthHunter"
+                },
+                {
+                  "rule": "huntF",
+                  "count": 1,
+                  "id": "auto3:huntF",
+                  "authority": "SYNTHETIC:huntF"
+                },
+                {
+                  "rule": "huntM",
+                  "count": 1,
+                  "id": "auto3:huntM",
+                  "authority": "SYNTHETIC:huntM"
+                },
+                {
+                  "rule": "growPF",
+                  "count": 1,
+                  "id": "auto3:growPF",
+                  "authority": "SYNTHETIC:growPF"
+                },
+                {
+                  "rule": "growPM",
+                  "count": 1,
+                  "id": "auto3:growPM",
+                  "authority": "SYNTHETIC:growPM"
+                }
+              ],
+              "renewal": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "amount": 10
+                }
+              ]
+            },
+            "held_before": {
+              "plants": 0,
+              "meat": 0
+            },
+            "held_after": {
+              "plants": 0,
+              "meat": 0
+            },
+            "accounting": {
+              "after_boundary": {
+                "af": 1,
+                "am": 1,
+                "yf": 0,
+                "ym": 0,
+                "bf": 2,
+                "bm": 2,
+                "zf": 1,
+                "zm": 1
+              },
+              "due_ids": [],
+              "resources": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "opening": 6,
+                  "renewal": 10,
+                  "harvest": 0,
+                  "spill": 6,
+                  "maintenance": 2,
+                  "immediate_cost": 0,
+                  "due_cost": 0,
+                  "closing": 8
+                },
+                {
+                  "resource": "meat",
+                  "unit": "kg_edible",
+                  "opening": 0,
+                  "renewal": 0,
+                  "harvest": 8,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 0
+                }
+              ]
+            },
+            "population_revision": 12
+          }
+        ]
+      },
+      "capacity_proof": false
+    },
+    {
+      "id": "no_renewal",
+      "status": "no_feasible_declared_action",
+      "cycle": null,
+      "recovered_baseline_tick": null,
+      "criteria_met_at_all_committed_states": true,
+      "rows": [
+        {
+          "tick": 0,
+          "counts": {
+            "af": 2,
+            "am": 2,
+            "yf": 1,
+            "ym": 1,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "resources": {
+            "plants": 2,
+            "meat": 0
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final": {
+        "scope": "synthetic_only",
+        "revision": 0,
+        "population": {
+          "tick": 0,
+          "revision": 0,
+          "counts": {
+            "af": 2,
+            "am": 2,
+            "yf": 1,
+            "ym": 1,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "used": [],
+          "pending": [],
+          "journal": []
+        },
+        "resources": {
+          "plants": 2,
+          "meat": 0
+        },
+        "journal": []
+      },
+      "capacity_proof": false
+    },
+    {
+      "id": "recruitment_restricted",
+      "status": "no_feasible_declared_action",
+      "cycle": null,
+      "recovered_baseline_tick": null,
+      "criteria_met_at_all_committed_states": false,
+      "rows": [
+        {
+          "tick": 0,
+          "counts": {
+            "af": 2,
+            "am": 2,
+            "yf": 1,
+            "ym": 1,
+            "bf": 3,
+            "bm": 3,
+            "zf": 1,
+            "zm": 1
+          },
+          "resources": {
+            "plants": 2,
+            "meat": 0
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tick": 1,
+          "counts": {
+            "af": 2,
+            "am": 2,
+            "yf": 1,
+            "ym": 1,
+            "bf": 3,
+            "bm": 3,
+            "zf": 0,
+            "zm": 0
+          },
+          "resources": {
+            "plants": 2,
+            "meat": 2
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": false,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 0
+                }
+              ]
+            }
+          ],
+          "command": {
+            "kind": "period",
+            "expected_revision": 0,
+            "boundary": [
+              {
+                "rule": "naturalF",
+                "count": 1,
+                "id": "auto0:naturalF",
+                "authority": "SYNTHETIC:naturalF"
+              },
+              {
+                "rule": "naturalM",
+                "count": 1,
+                "id": "auto0:naturalM",
+                "authority": "SYNTHETIC:naturalM"
+              }
+            ],
+            "events": [
+              {
+                "rule": "birthHerb",
+                "count": 1,
+                "id": "auto0:birthHerb",
+                "authority": "SYNTHETIC:birthHerb"
+              },
+              {
+                "rule": "huntF",
+                "count": 1,
+                "id": "auto0:huntF",
+                "authority": "SYNTHETIC:huntF"
+              },
+              {
+                "rule": "huntM",
+                "count": 1,
+                "id": "auto0:huntM",
+                "authority": "SYNTHETIC:huntM"
+              },
+              {
+                "rule": "growHF",
+                "count": 1,
+                "id": "auto0:growHF",
+                "authority": "SYNTHETIC:growHF"
+              },
+              {
+                "rule": "growHM",
+                "count": 1,
+                "id": "auto0:growHM",
+                "authority": "SYNTHETIC:growHM"
+              },
+              {
+                "rule": "growPF",
+                "count": 1,
+                "id": "auto0:growPF",
+                "authority": "SYNTHETIC:growPF"
+              },
+              {
+                "rule": "growPM",
+                "count": 1,
+                "id": "auto0:growPM",
+                "authority": "SYNTHETIC:growPM"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "visited": 12
+        },
+        {
+          "tick": 2,
+          "counts": {
+            "af": 2,
+            "am": 2,
+            "yf": 1,
+            "ym": 1,
+            "bf": 2,
+            "bm": 2,
+            "zf": 0,
+            "zm": 0
+          },
+          "resources": {
+            "plants": 2,
+            "meat": 4
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": false,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 0
+                }
+              ]
+            }
+          ],
+          "command": {
+            "kind": "period",
+            "expected_revision": 1,
+            "boundary": [
+              {
+                "rule": "naturalF",
+                "count": 1,
+                "id": "auto1:naturalF",
+                "authority": "SYNTHETIC:naturalF"
+              },
+              {
+                "rule": "naturalM",
+                "count": 1,
+                "id": "auto1:naturalM",
+                "authority": "SYNTHETIC:naturalM"
+              }
+            ],
+            "events": [
+              {
+                "rule": "birthHerb",
+                "count": 1,
+                "id": "auto1:birthHerb",
+                "authority": "SYNTHETIC:birthHerb"
+              },
+              {
+                "rule": "huntF",
+                "count": 1,
+                "id": "auto1:huntF",
+                "authority": "SYNTHETIC:huntF"
+              },
+              {
+                "rule": "huntM",
+                "count": 1,
+                "id": "auto1:huntM",
+                "authority": "SYNTHETIC:huntM"
+              },
+              {
+                "rule": "growHF",
+                "count": 1,
+                "id": "auto1:growHF",
+                "authority": "SYNTHETIC:growHF"
+              },
+              {
+                "rule": "growHM",
+                "count": 1,
+                "id": "auto1:growHM",
+                "authority": "SYNTHETIC:growHM"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "visited": 12
+        },
+        {
+          "tick": 3,
+          "counts": {
+            "af": 2,
+            "am": 2,
+            "yf": 1,
+            "ym": 1,
+            "bf": 1,
+            "bm": 1,
+            "zf": 0,
+            "zm": 0
+          },
+          "resources": {
+            "plants": 2,
+            "meat": 6
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 2
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": false,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 0
+                }
+              ]
+            }
+          ],
+          "command": {
+            "kind": "period",
+            "expected_revision": 2,
+            "boundary": [
+              {
+                "rule": "naturalF",
+                "count": 1,
+                "id": "auto2:naturalF",
+                "authority": "SYNTHETIC:naturalF"
+              },
+              {
+                "rule": "naturalM",
+                "count": 1,
+                "id": "auto2:naturalM",
+                "authority": "SYNTHETIC:naturalM"
+              }
+            ],
+            "events": [
+              {
+                "rule": "birthHerb",
+                "count": 1,
+                "id": "auto2:birthHerb",
+                "authority": "SYNTHETIC:birthHerb"
+              },
+              {
+                "rule": "huntF",
+                "count": 1,
+                "id": "auto2:huntF",
+                "authority": "SYNTHETIC:huntF"
+              },
+              {
+                "rule": "huntM",
+                "count": 1,
+                "id": "auto2:huntM",
+                "authority": "SYNTHETIC:huntM"
+              },
+              {
+                "rule": "growHF",
+                "count": 1,
+                "id": "auto2:growHF",
+                "authority": "SYNTHETIC:growHF"
+              },
+              {
+                "rule": "growHM",
+                "count": 1,
+                "id": "auto2:growHM",
+                "authority": "SYNTHETIC:growHM"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "visited": 12
+        },
+        {
+          "tick": 4,
+          "counts": {
+            "af": 3,
+            "am": 3,
+            "yf": 1,
+            "ym": 1,
+            "bf": 0,
+            "bm": 0,
+            "zf": 0,
+            "zm": 0
+          },
+          "resources": {
+            "plants": 2,
+            "meat": 6
+          },
+          "viability": [
+            {
+              "identity": "herb",
+              "met": true,
+              "minimums": [
+                {
+                  "stock": "af",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "am",
+                  "count": 1,
+                  "actual": 3
+                },
+                {
+                  "stock": "yf",
+                  "count": 1,
+                  "actual": 1
+                },
+                {
+                  "stock": "ym",
+                  "count": 1,
+                  "actual": 1
+                }
+              ]
+            },
+            {
+              "identity": "hunter",
+              "met": false,
+              "minimums": [
+                {
+                  "stock": "bf",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "bm",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "zf",
+                  "count": 1,
+                  "actual": 0
+                },
+                {
+                  "stock": "zm",
+                  "count": 1,
+                  "actual": 0
+                }
+              ]
+            }
+          ],
+          "command": {
+            "kind": "period",
+            "expected_revision": 3,
+            "boundary": [
+              {
+                "rule": "naturalF",
+                "count": 1,
+                "id": "auto3:naturalF",
+                "authority": "SYNTHETIC:naturalF"
+              },
+              {
+                "rule": "naturalM",
+                "count": 1,
+                "id": "auto3:naturalM",
+                "authority": "SYNTHETIC:naturalM"
+              }
+            ],
+            "events": [
+              {
+                "rule": "birthHerb",
+                "count": 1,
+                "id": "auto3:birthHerb",
+                "authority": "SYNTHETIC:birthHerb"
+              },
+              {
+                "rule": "growHF",
+                "count": 1,
+                "id": "auto3:growHF",
+                "authority": "SYNTHETIC:growHF"
+              },
+              {
+                "rule": "growHM",
+                "count": 1,
+                "id": "auto3:growHM",
+                "authority": "SYNTHETIC:growHM"
+              }
+            ],
+            "renewal": [
+              {
+                "resource": "plants",
+                "unit": "kg_plant",
+                "amount": 8
+              }
+            ]
+          },
+          "visited": 12
+        }
+      ],
+      "final": {
+        "scope": "synthetic_only",
+        "revision": 4,
+        "population": {
+          "tick": 4,
+          "revision": 12,
+          "counts": {
+            "af": 3,
+            "am": 3,
+            "yf": 1,
+            "ym": 1,
+            "bf": 0,
+            "bm": 0,
+            "zf": 0,
+            "zm": 0
+          },
+          "used": [
+            "auto0:naturalF",
+            "auto0:naturalM",
+            "auto0:birthHerb",
+            "auto0:huntF",
+            "auto0:huntM",
+            "auto0:growHF",
+            "auto0:growHM",
+            "auto0:growPF",
+            "auto0:growPM",
+            "auto1:naturalF",
+            "auto1:naturalM",
+            "auto1:birthHerb",
+            "auto1:huntF",
+            "auto1:huntM",
+            "auto1:growHF",
+            "auto1:growHM",
+            "auto2:naturalF",
+            "auto2:naturalM",
+            "auto2:birthHerb",
+            "auto2:huntF",
+            "auto2:huntM",
+            "auto2:growHF",
+            "auto2:growHM",
+            "auto3:naturalF",
+            "auto3:naturalM",
+            "auto3:birthHerb",
+            "auto3:growHF",
+            "auto3:growHM"
+          ],
+          "pending": [],
+          "journal": [
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "naturalF",
+                    "count": 1,
+                    "id": "auto0:naturalF",
+                    "authority": "SYNTHETIC:naturalF"
+                  },
+                  {
+                    "rule": "naturalM",
+                    "count": 1,
+                    "id": "auto0:naturalM",
+                    "authority": "SYNTHETIC:naturalM"
+                  }
+                ],
+                "cancel_ids": [],
+                "expected_revision": 0
+              },
+              "results": [
+                {
+                  "tick": 0,
+                  "ids": [
+                    "auto0:naturalF",
+                    "auto0:naturalM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 6,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 8,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": -2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "birthHerb",
+                    "count": 1,
+                    "id": "auto0:birthHerb",
+                    "authority": "SYNTHETIC:birthHerb"
+                  },
+                  {
+                    "rule": "huntF",
+                    "count": 1,
+                    "id": "auto0:huntF",
+                    "authority": "SYNTHETIC:huntF"
+                  },
+                  {
+                    "rule": "huntM",
+                    "count": 1,
+                    "id": "auto0:huntM",
+                    "authority": "SYNTHETIC:huntM"
+                  },
+                  {
+                    "rule": "growHF",
+                    "count": 1,
+                    "id": "auto0:growHF",
+                    "authority": "SYNTHETIC:growHF"
+                  },
+                  {
+                    "rule": "growHM",
+                    "count": 1,
+                    "id": "auto0:growHM",
+                    "authority": "SYNTHETIC:growHM"
+                  },
+                  {
+                    "rule": "growPF",
+                    "count": 1,
+                    "id": "auto0:growPF",
+                    "authority": "SYNTHETIC:growPF"
+                  },
+                  {
+                    "rule": "growPM",
+                    "count": 1,
+                    "id": "auto0:growPM",
+                    "authority": "SYNTHETIC:growPM"
+                  }
+                ],
+                "expected_revision": 1
+              },
+              "results": [
+                {
+                  "tick": 0,
+                  "ids": [
+                    "auto0:birthHerb",
+                    "auto0:huntF",
+                    "auto0:huntM",
+                    "auto0:growHF",
+                    "auto0:growHM",
+                    "auto0:growPF",
+                    "auto0:growPM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 6,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 6,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 6,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 6,
+                      "net": 0
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "advance",
+                "to": 1,
+                "expected_revision": 2
+              },
+              "results": []
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "naturalF",
+                    "count": 1,
+                    "id": "auto1:naturalF",
+                    "authority": "SYNTHETIC:naturalF"
+                  },
+                  {
+                    "rule": "naturalM",
+                    "count": 1,
+                    "id": "auto1:naturalM",
+                    "authority": "SYNTHETIC:naturalM"
+                  }
+                ],
+                "cancel_ids": [],
+                "expected_revision": 3
+              },
+              "results": [
+                {
+                  "tick": 1,
+                  "ids": [
+                    "auto1:naturalF",
+                    "auto1:naturalM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 6,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 6,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 4,
+                      "net": -2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "birthHerb",
+                    "count": 1,
+                    "id": "auto1:birthHerb",
+                    "authority": "SYNTHETIC:birthHerb"
+                  },
+                  {
+                    "rule": "huntF",
+                    "count": 1,
+                    "id": "auto1:huntF",
+                    "authority": "SYNTHETIC:huntF"
+                  },
+                  {
+                    "rule": "huntM",
+                    "count": 1,
+                    "id": "auto1:huntM",
+                    "authority": "SYNTHETIC:huntM"
+                  },
+                  {
+                    "rule": "growHF",
+                    "count": 1,
+                    "id": "auto1:growHF",
+                    "authority": "SYNTHETIC:growHF"
+                  },
+                  {
+                    "rule": "growHM",
+                    "count": 1,
+                    "id": "auto1:growHM",
+                    "authority": "SYNTHETIC:growHM"
+                  }
+                ],
+                "expected_revision": 4
+              },
+              "results": [
+                {
+                  "tick": 1,
+                  "ids": [
+                    "auto1:birthHerb",
+                    "auto1:huntF",
+                    "auto1:huntM",
+                    "auto1:growHF",
+                    "auto1:growHM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 6,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 6,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 4,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 4,
+                      "net": 0
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "advance",
+                "to": 2,
+                "expected_revision": 5
+              },
+              "results": []
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "naturalF",
+                    "count": 1,
+                    "id": "auto2:naturalF",
+                    "authority": "SYNTHETIC:naturalF"
+                  },
+                  {
+                    "rule": "naturalM",
+                    "count": 1,
+                    "id": "auto2:naturalM",
+                    "authority": "SYNTHETIC:naturalM"
+                  }
+                ],
+                "cancel_ids": [],
+                "expected_revision": 6
+              },
+              "results": [
+                {
+                  "tick": 2,
+                  "ids": [
+                    "auto2:naturalF",
+                    "auto2:naturalM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 6,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 4,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 2,
+                      "net": -2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "birthHerb",
+                    "count": 1,
+                    "id": "auto2:birthHerb",
+                    "authority": "SYNTHETIC:birthHerb"
+                  },
+                  {
+                    "rule": "huntF",
+                    "count": 1,
+                    "id": "auto2:huntF",
+                    "authority": "SYNTHETIC:huntF"
+                  },
+                  {
+                    "rule": "huntM",
+                    "count": 1,
+                    "id": "auto2:huntM",
+                    "authority": "SYNTHETIC:huntM"
+                  },
+                  {
+                    "rule": "growHF",
+                    "count": 1,
+                    "id": "auto2:growHF",
+                    "authority": "SYNTHETIC:growHF"
+                  },
+                  {
+                    "rule": "growHM",
+                    "count": 1,
+                    "id": "auto2:growHM",
+                    "authority": "SYNTHETIC:growHM"
+                  }
+                ],
+                "expected_revision": 7
+              },
+              "results": [
+                {
+                  "tick": 2,
+                  "ids": [
+                    "auto2:birthHerb",
+                    "auto2:huntF",
+                    "auto2:huntM",
+                    "auto2:growHF",
+                    "auto2:growHM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 6,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 6,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 2,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 2,
+                      "net": 0
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "advance",
+                "to": 3,
+                "expected_revision": 8
+              },
+              "results": []
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "naturalF",
+                    "count": 1,
+                    "id": "auto3:naturalF",
+                    "authority": "SYNTHETIC:naturalF"
+                  },
+                  {
+                    "rule": "naturalM",
+                    "count": 1,
+                    "id": "auto3:naturalM",
+                    "authority": "SYNTHETIC:naturalM"
+                  }
+                ],
+                "cancel_ids": [],
+                "expected_revision": 9
+              },
+              "results": [
+                {
+                  "tick": 3,
+                  "ids": [
+                    "auto3:naturalF",
+                    "auto3:naturalM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 6,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 6,
+                      "net": 0
+                    },
+                    "hunter": {
+                      "opening": 2,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 2,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 0,
+                      "net": -2
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "immediate",
+                "events": [
+                  {
+                    "rule": "birthHerb",
+                    "count": 1,
+                    "id": "auto3:birthHerb",
+                    "authority": "SYNTHETIC:birthHerb"
+                  },
+                  {
+                    "rule": "growHF",
+                    "count": 1,
+                    "id": "auto3:growHF",
+                    "authority": "SYNTHETIC:growHF"
+                  },
+                  {
+                    "rule": "growHM",
+                    "count": 1,
+                    "id": "auto3:growHM",
+                    "authority": "SYNTHETIC:growHM"
+                  }
+                ],
+                "expected_revision": 10
+              },
+              "results": [
+                {
+                  "tick": 3,
+                  "ids": [
+                    "auto3:birthHerb",
+                    "auto3:growHF",
+                    "auto3:growHM"
+                  ],
+                  "accounting": {
+                    "herb": {
+                      "opening": 6,
+                      "birth": 2,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 2,
+                      "closing": 8,
+                      "net": 2
+                    },
+                    "hunter": {
+                      "opening": 0,
+                      "birth": 0,
+                      "manufacture": 0,
+                      "immigration": 0,
+                      "death": 0,
+                      "emigration": 0,
+                      "transferred": 0,
+                      "closing": 0,
+                      "net": 0
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "command": {
+                "kind": "advance",
+                "to": 4,
+                "expected_revision": 11
+              },
+              "results": []
+            }
+          ]
+        },
+        "resources": {
+          "plants": 2,
+          "meat": 6
+        },
+        "journal": [
+          {
+            "command": {
+              "kind": "period",
+              "expected_revision": 0,
+              "boundary": [
+                {
+                  "rule": "naturalF",
+                  "count": 1,
+                  "id": "auto0:naturalF",
+                  "authority": "SYNTHETIC:naturalF"
+                },
+                {
+                  "rule": "naturalM",
+                  "count": 1,
+                  "id": "auto0:naturalM",
+                  "authority": "SYNTHETIC:naturalM"
+                }
+              ],
+              "events": [
+                {
+                  "rule": "birthHerb",
+                  "count": 1,
+                  "id": "auto0:birthHerb",
+                  "authority": "SYNTHETIC:birthHerb"
+                },
+                {
+                  "rule": "huntF",
+                  "count": 1,
+                  "id": "auto0:huntF",
+                  "authority": "SYNTHETIC:huntF"
+                },
+                {
+                  "rule": "huntM",
+                  "count": 1,
+                  "id": "auto0:huntM",
+                  "authority": "SYNTHETIC:huntM"
+                },
+                {
+                  "rule": "growHF",
+                  "count": 1,
+                  "id": "auto0:growHF",
+                  "authority": "SYNTHETIC:growHF"
+                },
+                {
+                  "rule": "growHM",
+                  "count": 1,
+                  "id": "auto0:growHM",
+                  "authority": "SYNTHETIC:growHM"
+                },
+                {
+                  "rule": "growPF",
+                  "count": 1,
+                  "id": "auto0:growPF",
+                  "authority": "SYNTHETIC:growPF"
+                },
+                {
+                  "rule": "growPM",
+                  "count": 1,
+                  "id": "auto0:growPM",
+                  "authority": "SYNTHETIC:growPM"
+                }
+              ],
+              "renewal": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "amount": 8
+                }
+              ]
+            },
+            "held_before": {
+              "plants": 0,
+              "meat": 0
+            },
+            "held_after": {
+              "plants": 0,
+              "meat": 0
+            },
+            "accounting": {
+              "after_boundary": {
+                "af": 2,
+                "am": 2,
+                "yf": 1,
+                "ym": 1,
+                "bf": 2,
+                "bm": 2,
+                "zf": 1,
+                "zm": 1
+              },
+              "due_ids": [],
+              "resources": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "opening": 2,
+                  "renewal": 8,
+                  "harvest": 0,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 2
+                },
+                {
+                  "resource": "meat",
+                  "unit": "kg_edible",
+                  "opening": 0,
+                  "renewal": 0,
+                  "harvest": 8,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 0,
+                  "due_cost": 0,
+                  "closing": 2
+                }
+              ]
+            },
+            "population_revision": 3
+          },
+          {
+            "command": {
+              "kind": "period",
+              "expected_revision": 1,
+              "boundary": [
+                {
+                  "rule": "naturalF",
+                  "count": 1,
+                  "id": "auto1:naturalF",
+                  "authority": "SYNTHETIC:naturalF"
+                },
+                {
+                  "rule": "naturalM",
+                  "count": 1,
+                  "id": "auto1:naturalM",
+                  "authority": "SYNTHETIC:naturalM"
+                }
+              ],
+              "events": [
+                {
+                  "rule": "birthHerb",
+                  "count": 1,
+                  "id": "auto1:birthHerb",
+                  "authority": "SYNTHETIC:birthHerb"
+                },
+                {
+                  "rule": "huntF",
+                  "count": 1,
+                  "id": "auto1:huntF",
+                  "authority": "SYNTHETIC:huntF"
+                },
+                {
+                  "rule": "huntM",
+                  "count": 1,
+                  "id": "auto1:huntM",
+                  "authority": "SYNTHETIC:huntM"
+                },
+                {
+                  "rule": "growHF",
+                  "count": 1,
+                  "id": "auto1:growHF",
+                  "authority": "SYNTHETIC:growHF"
+                },
+                {
+                  "rule": "growHM",
+                  "count": 1,
+                  "id": "auto1:growHM",
+                  "authority": "SYNTHETIC:growHM"
+                }
+              ],
+              "renewal": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "amount": 8
+                }
+              ]
+            },
+            "held_before": {
+              "plants": 0,
+              "meat": 0
+            },
+            "held_after": {
+              "plants": 0,
+              "meat": 0
+            },
+            "accounting": {
+              "after_boundary": {
+                "af": 2,
+                "am": 2,
+                "yf": 1,
+                "ym": 1,
+                "bf": 2,
+                "bm": 2,
+                "zf": 0,
+                "zm": 0
+              },
+              "due_ids": [],
+              "resources": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "opening": 2,
+                  "renewal": 8,
+                  "harvest": 0,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 2
+                },
+                {
+                  "resource": "meat",
+                  "unit": "kg_edible",
+                  "opening": 2,
+                  "renewal": 0,
+                  "harvest": 8,
+                  "spill": 2,
+                  "maintenance": 4,
+                  "immediate_cost": 0,
+                  "due_cost": 0,
+                  "closing": 4
+                }
+              ]
+            },
+            "population_revision": 6
+          },
+          {
+            "command": {
+              "kind": "period",
+              "expected_revision": 2,
+              "boundary": [
+                {
+                  "rule": "naturalF",
+                  "count": 1,
+                  "id": "auto2:naturalF",
+                  "authority": "SYNTHETIC:naturalF"
+                },
+                {
+                  "rule": "naturalM",
+                  "count": 1,
+                  "id": "auto2:naturalM",
+                  "authority": "SYNTHETIC:naturalM"
+                }
+              ],
+              "events": [
+                {
+                  "rule": "birthHerb",
+                  "count": 1,
+                  "id": "auto2:birthHerb",
+                  "authority": "SYNTHETIC:birthHerb"
+                },
+                {
+                  "rule": "huntF",
+                  "count": 1,
+                  "id": "auto2:huntF",
+                  "authority": "SYNTHETIC:huntF"
+                },
+                {
+                  "rule": "huntM",
+                  "count": 1,
+                  "id": "auto2:huntM",
+                  "authority": "SYNTHETIC:huntM"
+                },
+                {
+                  "rule": "growHF",
+                  "count": 1,
+                  "id": "auto2:growHF",
+                  "authority": "SYNTHETIC:growHF"
+                },
+                {
+                  "rule": "growHM",
+                  "count": 1,
+                  "id": "auto2:growHM",
+                  "authority": "SYNTHETIC:growHM"
+                }
+              ],
+              "renewal": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "amount": 8
+                }
+              ]
+            },
+            "held_before": {
+              "plants": 0,
+              "meat": 0
+            },
+            "held_after": {
+              "plants": 0,
+              "meat": 0
+            },
+            "accounting": {
+              "after_boundary": {
+                "af": 2,
+                "am": 2,
+                "yf": 1,
+                "ym": 1,
+                "bf": 1,
+                "bm": 1,
+                "zf": 0,
+                "zm": 0
+              },
+              "due_ids": [],
+              "resources": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "opening": 2,
+                  "renewal": 8,
+                  "harvest": 0,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 2
+                },
+                {
+                  "resource": "meat",
+                  "unit": "kg_edible",
+                  "opening": 4,
+                  "renewal": 0,
+                  "harvest": 8,
+                  "spill": 4,
+                  "maintenance": 2,
+                  "immediate_cost": 0,
+                  "due_cost": 0,
+                  "closing": 6
+                }
+              ]
+            },
+            "population_revision": 9
+          },
+          {
+            "command": {
+              "kind": "period",
+              "expected_revision": 3,
+              "boundary": [
+                {
+                  "rule": "naturalF",
+                  "count": 1,
+                  "id": "auto3:naturalF",
+                  "authority": "SYNTHETIC:naturalF"
+                },
+                {
+                  "rule": "naturalM",
+                  "count": 1,
+                  "id": "auto3:naturalM",
+                  "authority": "SYNTHETIC:naturalM"
+                }
+              ],
+              "events": [
+                {
+                  "rule": "birthHerb",
+                  "count": 1,
+                  "id": "auto3:birthHerb",
+                  "authority": "SYNTHETIC:birthHerb"
+                },
+                {
+                  "rule": "growHF",
+                  "count": 1,
+                  "id": "auto3:growHF",
+                  "authority": "SYNTHETIC:growHF"
+                },
+                {
+                  "rule": "growHM",
+                  "count": 1,
+                  "id": "auto3:growHM",
+                  "authority": "SYNTHETIC:growHM"
+                }
+              ],
+              "renewal": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "amount": 8
+                }
+              ]
+            },
+            "held_before": {
+              "plants": 0,
+              "meat": 0
+            },
+            "held_after": {
+              "plants": 0,
+              "meat": 0
+            },
+            "accounting": {
+              "after_boundary": {
+                "af": 2,
+                "am": 2,
+                "yf": 1,
+                "ym": 1,
+                "bf": 0,
+                "bm": 0,
+                "zf": 0,
+                "zm": 0
+              },
+              "due_ids": [],
+              "resources": [
+                {
+                  "resource": "plants",
+                  "unit": "kg_plant",
+                  "opening": 2,
+                  "renewal": 8,
+                  "harvest": 0,
+                  "spill": 0,
+                  "maintenance": 6,
+                  "immediate_cost": 2,
+                  "due_cost": 0,
+                  "closing": 2
+                },
+                {
+                  "resource": "meat",
+                  "unit": "kg_edible",
+                  "opening": 6,
+                  "renewal": 0,
+                  "harvest": 0,
+                  "spill": 0,
+                  "maintenance": 0,
+                  "immediate_cost": 0,
+                  "due_cost": 0,
+                  "closing": 6
+                }
+              ]
+            },
+            "population_revision": 12
+          }
+        ]
+      },
+      "capacity_proof": false
+    }
+  ],
+  "age": {
+    "rows": [
+      {
+        "tick": 0,
+        "counts": {
+          "age0": 2,
+          "age1": 1,
+          "age2": 1
+        }
+      },
+      {
+        "tick": 1,
+        "counts": {
+          "age0": 0,
+          "age1": 2,
+          "age2": 1
+        },
+        "food": 17
+      },
+      {
+        "tick": 2,
+        "counts": {
+          "age0": 0,
+          "age1": 0,
+          "age2": 2
+        },
+        "food": 15
+      },
+      {
+        "tick": 3,
+        "counts": {
+          "age0": 0,
+          "age1": 0,
+          "age2": 0
+        },
+        "food": 15
+      }
+    ],
+    "final": {
+      "scope": "synthetic_only",
+      "revision": 3,
+      "population": {
+        "tick": 3,
+        "revision": 8,
+        "counts": {
+          "age0": 0,
+          "age1": 0,
+          "age2": 0
+        },
+        "used": [
+          "age0:expire",
+          "age0:age01",
+          "age0:age12",
+          "age1:expire",
+          "age1:age12",
+          "age2:expire"
+        ],
+        "pending": [],
+        "journal": [
+          {
+            "command": {
+              "kind": "immediate",
+              "events": [
+                {
+                  "rule": "expire",
+                  "count": 1,
+                  "id": "age0:expire",
+                  "authority": "SYNTHETIC:expire"
+                }
+              ],
+              "cancel_ids": [],
+              "expected_revision": 0
+            },
+            "results": [
+              {
+                "tick": 0,
+                "ids": [
+                  "age0:expire"
+                ],
+                "accounting": {
+                  "synthetic": {
+                    "opening": 4,
+                    "birth": 0,
+                    "manufacture": 0,
+                    "immigration": 0,
+                    "death": 1,
+                    "emigration": 0,
+                    "transferred": 0,
+                    "closing": 3,
+                    "net": -1
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "command": {
+              "kind": "immediate",
+              "events": [
+                {
+                  "rule": "age01",
+                  "count": 2,
+                  "id": "age0:age01",
+                  "authority": "SYNTHETIC:age01"
+                },
+                {
+                  "rule": "age12",
+                  "count": 1,
+                  "id": "age0:age12",
+                  "authority": "SYNTHETIC:age12"
+                }
+              ],
+              "expected_revision": 1
+            },
+            "results": [
+              {
+                "tick": 0,
+                "ids": [
+                  "age0:age01",
+                  "age0:age12"
+                ],
+                "accounting": {
+                  "synthetic": {
+                    "opening": 3,
+                    "birth": 0,
+                    "manufacture": 0,
+                    "immigration": 0,
+                    "death": 0,
+                    "emigration": 0,
+                    "transferred": 3,
+                    "closing": 3,
+                    "net": 0
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 1,
+              "expected_revision": 2
+            },
+            "results": []
+          },
+          {
+            "command": {
+              "kind": "immediate",
+              "events": [
+                {
+                  "rule": "expire",
+                  "count": 1,
+                  "id": "age1:expire",
+                  "authority": "SYNTHETIC:expire"
+                }
+              ],
+              "cancel_ids": [],
+              "expected_revision": 3
+            },
+            "results": [
+              {
+                "tick": 1,
+                "ids": [
+                  "age1:expire"
+                ],
+                "accounting": {
+                  "synthetic": {
+                    "opening": 3,
+                    "birth": 0,
+                    "manufacture": 0,
+                    "immigration": 0,
+                    "death": 1,
+                    "emigration": 0,
+                    "transferred": 0,
+                    "closing": 2,
+                    "net": -1
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "command": {
+              "kind": "immediate",
+              "events": [
+                {
+                  "rule": "age12",
+                  "count": 2,
+                  "id": "age1:age12",
+                  "authority": "SYNTHETIC:age12"
+                }
+              ],
+              "expected_revision": 4
+            },
+            "results": [
+              {
+                "tick": 1,
+                "ids": [
+                  "age1:age12"
+                ],
+                "accounting": {
+                  "synthetic": {
+                    "opening": 2,
+                    "birth": 0,
+                    "manufacture": 0,
+                    "immigration": 0,
+                    "death": 0,
+                    "emigration": 0,
+                    "transferred": 2,
+                    "closing": 2,
+                    "net": 0
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 2,
+              "expected_revision": 5
+            },
+            "results": []
+          },
+          {
+            "command": {
+              "kind": "immediate",
+              "events": [
+                {
+                  "rule": "expire",
+                  "count": 2,
+                  "id": "age2:expire",
+                  "authority": "SYNTHETIC:expire"
+                }
+              ],
+              "cancel_ids": [],
+              "expected_revision": 6
+            },
+            "results": [
+              {
+                "tick": 2,
+                "ids": [
+                  "age2:expire"
+                ],
+                "accounting": {
+                  "synthetic": {
+                    "opening": 2,
+                    "birth": 0,
+                    "manufacture": 0,
+                    "immigration": 0,
+                    "death": 2,
+                    "emigration": 0,
+                    "transferred": 0,
+                    "closing": 0,
+                    "net": -2
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "command": {
+              "kind": "advance",
+              "to": 3,
+              "expected_revision": 7
+            },
+            "results": []
+          }
+        ]
+      },
+      "resources": {
+        "food": 15
+      },
+      "journal": [
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 0,
+            "boundary": [
+              {
+                "rule": "expire",
+                "count": 1,
+                "id": "age0:expire",
+                "authority": "SYNTHETIC:expire"
+              }
+            ],
+            "events": [
+              {
+                "rule": "age01",
+                "count": 2,
+                "id": "age0:age01",
+                "authority": "SYNTHETIC:age01"
+              },
+              {
+                "rule": "age12",
+                "count": 1,
+                "id": "age0:age12",
+                "authority": "SYNTHETIC:age12"
+              }
+            ],
+            "renewal": []
+          },
+          "held_before": {
+            "food": 0
+          },
+          "held_after": {
+            "food": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "age0": 2,
+              "age1": 1,
+              "age2": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "food",
+                "unit": "kg",
+                "opening": 20,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 3,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 17
+              }
+            ]
+          },
+          "population_revision": 3
+        },
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 1,
+            "boundary": [
+              {
+                "rule": "expire",
+                "count": 1,
+                "id": "age1:expire",
+                "authority": "SYNTHETIC:expire"
+              }
+            ],
+            "events": [
+              {
+                "rule": "age12",
+                "count": 2,
+                "id": "age1:age12",
+                "authority": "SYNTHETIC:age12"
+              }
+            ],
+            "renewal": []
+          },
+          "held_before": {
+            "food": 0
+          },
+          "held_after": {
+            "food": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "age0": 0,
+              "age1": 2,
+              "age2": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "food",
+                "unit": "kg",
+                "opening": 17,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 2,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 15
+              }
+            ]
+          },
+          "population_revision": 6
+        },
+        {
+          "command": {
+            "kind": "period",
+            "expected_revision": 2,
+            "boundary": [
+              {
+                "rule": "expire",
+                "count": 2,
+                "id": "age2:expire",
+                "authority": "SYNTHETIC:expire"
+              }
+            ],
+            "events": [],
+            "renewal": []
+          },
+          "held_before": {
+            "food": 0
+          },
+          "held_after": {
+            "food": 0
+          },
+          "accounting": {
+            "after_boundary": {
+              "age0": 0,
+              "age1": 0,
+              "age2": 0
+            },
+            "due_ids": [],
+            "resources": [
+              {
+                "resource": "food",
+                "unit": "kg",
+                "opening": 15,
+                "renewal": 0,
+                "harvest": 0,
+                "spill": 0,
+                "maintenance": 0,
+                "immediate_cost": 0,
+                "due_cost": 0,
+                "closing": 15
+              }
+            ]
+          },
+          "population_revision": 8
+        }
+      ]
+    },
+    "replay_verified": true,
+    "scope": "synthetic fixed age bins; no recruitment"
+  }
+}
