@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V38",
+  "baseline": "V39",
   "phase": "systematic ecological prose review",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -8,9 +8,9 @@
     "compact_profiles": 126,
     "total_profiles": 684,
     "population_classifications": 684,
-    "reviewed_profiles": 348,
-    "remaining_reviews": 336,
-    "demographic_evidence_rows": 436,
+    "reviewed_profiles": 381,
+    "remaining_reviews": 303,
+    "demographic_evidence_rows": 457,
     "legacy_population_rows": 12,
     "legacy_territory_rows": 15,
     "construct_production_rows": 13,
@@ -42,5 +42,17 @@
     "Review source conflicts and population identity",
     "Normalize habitat without erasing printed wording",
     "Develop and test models only with explicit assumptions"
-  ]
+  ],
+  "partial_sequential_review": {
+    "printed_pages": [
+      204,
+      209
+    ],
+    "reviewed_records": 33,
+    "unreviewed_record_ids": [
+      "C0068"
+    ],
+    "checkpoint_held_reason": "Printed p. 205 prose extraction incomplete; original page image unavailable. Ear seeker, termite and ixitxachitl quantitative gaps also flagged.",
+    "source_access": "Matching Library filename; 391-page extracted text accessible; original checksum and images not independently verified."
+  }
 }

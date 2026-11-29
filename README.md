@@ -8,7 +8,7 @@ A private, independent research and software project. The primary source is AD&D
 
 Read [AGENTS.md](AGENTS.md), [PROJECT_STATE.json](PROJECT_STATE.json), and [NEXT_RUN.md](NEXT_RUN.md). Follow [methodology](docs/METHODOLOGY.md) and the [source registry](research/source_registry.csv).
 
-V38 migration baseline: 684 statistical profiles (558 full, 126 compact), 348 systematic prose reviews, 436 demographic observations, printed pages 5–203 reviewed. The old inherited verification queue is closed, but completeness, biological taxonomy and deduplication remain unfinished.
+V39 active baseline: 684 statistical profiles (558 full, 126 compact), 381 systematic prose reviews, 457 demographic observations. Printed pages 5–203 cleared; pp. 204–209 partially reviewed, with the p. 205 extraction gap holding the continuous checkpoint. V38 remains the migration baseline. The old inherited verification queue is closed, but completeness, biological taxonomy and deduplication remain unfinished.
 
 ## Layout
 
