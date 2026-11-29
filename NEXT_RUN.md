@@ -1,6 +1,6 @@
 # Next run
 
-## V82 — resource alternatives and quantitative evidence
-- Use resource_graph_v81.json and V81 budget. Add explicit AND/OR dependency clauses and scoped conversions, reserve requirements and renewable flow accounting in synthetic fixtures. Do not treat feeding deadlines, movement, attack damage or processing rates as maintenance amounts. Expand source-backed resource edges, especially magical diets, host/construct creation, and prey. Resolve correction overlay integration without rewriting frozen data.
-- Continue 20 remaining encounter context profiles and broader embedded evidence completeness. No default encounter allocation or density; DMG not inspected.
-- Persist reproducible tests, run standalone validators where available, update state and verify commit. No PDF in Git.
+## V83 — sustainable capacity prototype and remaining context
+- Complete the remaining two qualified encounter contexts (S0344, C0010), preserve unresolved statistical alternatives. Continue source-backed dependency extraction for special/Nil diets and explicit prey; no assumed food-web links.
+- Use V82 finite bundle solver to test multi-period renewable supply, reserve recovery and sustainable integer population bounds under explicit synthetic assumptions; avoid treating opening stocks as perpetual production. Specify timing, optional vs mandatory recruitment, identity/host conservation and unknown rates. No automatic actual-creature carrying capacity.
+- Run persisted tests and standalone catalogue validator where possible; record actual execution, update state, verify commit. No PDF in Git.

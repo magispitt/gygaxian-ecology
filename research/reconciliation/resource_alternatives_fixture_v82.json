@@ -1,0 +1,171 @@
+{
+  "input": {
+    "scope": "synthetic",
+    "period": "day",
+    "resources": [
+      {
+        "id": "fruit",
+        "unit": "kg",
+        "opening": 8,
+        "renewal": 4,
+        "capacity": 10,
+        "reserve": 2
+      },
+      {
+        "id": "metal",
+        "unit": "kg",
+        "opening": 4,
+        "renewal": 0,
+        "capacity": 8,
+        "reserve": 1
+      },
+      {
+        "id": "charge",
+        "unit": "charges",
+        "opening": 0,
+        "renewal": 0,
+        "capacity": 10,
+        "reserve": 0
+      }
+    ],
+    "conversions": [
+      {
+        "id": "convert",
+        "batches": 1,
+        "max_batches": 1,
+        "assumption": "synthetic bounded conversion; not source rule",
+        "inputs": [
+          {
+            "resource": "metal",
+            "unit": "kg",
+            "amount": 1
+          }
+        ],
+        "outputs": [
+          {
+            "resource": "charge",
+            "unit": "charges",
+            "amount": 3
+          }
+        ]
+      }
+    ],
+    "requirements": [
+      {
+        "id": "A",
+        "phase": "maintenance",
+        "options": [
+          {
+            "id": "fruit",
+            "gates": [],
+            "demands": [
+              {
+                "resource": "fruit",
+                "unit": "kg",
+                "amount": 7
+              }
+            ]
+          },
+          {
+            "id": "charge",
+            "gates": [],
+            "demands": [
+              {
+                "resource": "charge",
+                "unit": "charges",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "phase": "growth",
+        "options": [
+          {
+            "id": "both",
+            "gates": [
+              true
+            ],
+            "demands": [
+              {
+                "resource": "fruit",
+                "unit": "kg",
+                "amount": 4
+              },
+              {
+                "resource": "metal",
+                "unit": "kg",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "scope": "synthetic_only",
+    "status": "feasible",
+    "combinations": 2,
+    "unknown_combinations": 0,
+    "rejected_combinations": 1,
+    "witness": {
+      "selection": [
+        {
+          "requirement": "A",
+          "option": "charge"
+        },
+        {
+          "requirement": "B",
+          "option": "both"
+        }
+      ],
+      "closing": [
+        {
+          "id": "fruit",
+          "unit": "kg",
+          "opening": 8,
+          "renewal": 4,
+          "renewal_spill": 2,
+          "conversion_debit": 0,
+          "conversion_credit": 0,
+          "conversion_spill": 0,
+          "demand": 4,
+          "closing": 6,
+          "reserve": 2
+        },
+        {
+          "id": "metal",
+          "unit": "kg",
+          "opening": 4,
+          "renewal": 0,
+          "renewal_spill": 0,
+          "conversion_debit": 1,
+          "conversion_credit": 0,
+          "conversion_spill": 0,
+          "demand": 2,
+          "closing": 1,
+          "reserve": 1
+        },
+        {
+          "id": "charge",
+          "unit": "charges",
+          "opening": 0,
+          "renewal": 0,
+          "renewal_spill": 0,
+          "conversion_debit": 0,
+          "conversion_credit": 3,
+          "conversion_spill": 0,
+          "demand": 3,
+          "closing": 0,
+          "reserve": 0
+        }
+      ]
+    },
+    "placement": "not_authorized",
+    "population_change": null,
+    "carrying_capacity": null
+  }
+}

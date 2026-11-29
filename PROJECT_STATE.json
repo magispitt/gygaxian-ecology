@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V81",
+  "baseline": "V82",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -40,7 +40,7 @@
     "Audit source-issue policy constraints and quantitative gaps against original source",
     "V67 active view rebuilt, V66 candidates adjudicated; extend semantic review for embedded quantities and scope.",
     "V69 blocked rule slots and conditional hierarchy defined; extend authority to explicit user-approved scenarios only, no execution before scope and missing parameter resolution.",
-    "V81 resource graph and synthetic budget; refine resource alternatives, explicit units and flow/recruitment integration, expand source evidence and complete encounter context review."
+    "V82 synthetic resource alternatives and renewable inflows; extend evidence graph, complete encounter context, develop explicitly synthetic sustainable population bounds and multi-period budgets."
   ],
   "latest_source_verification": {
     "source_id": "MM2E_1994",
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V81 independently recomputed matching SHA-256, 391 pages; original image printed p260 inspected; extracted prose resource checks pp23,29,101,116,207,305,341,364 and 15 encounter context profiles; no other table image checks.",
+    "scope": "V82 independently recomputed matching SHA-256, 391 pages; extracted primary prose at cited pages; no fresh original image inspection. Historical V81 mudman image correction carried forward; DMG not inspected.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -699,6 +699,19 @@
       "assertions_passed": 20,
       "authorized_resource_rates": 0,
       "scope": "Typed evidence graph, synthetic integer resource-budget feasibility; no actual carrying capacity."
+    },
+    "v82": {
+      "resource_edges": 53,
+      "resource_profiles": 36,
+      "quantified_edges": 10,
+      "new_source_edges": 21,
+      "qualitative_clauses": 3,
+      "new_encounter_context_checks": 18,
+      "encounter_profiles_with_relevant_review": 76,
+      "remaining_encounter_profiles": 2,
+      "assertions_passed": 21,
+      "authorized_resource_rates": 0,
+      "scope": "Source-backed qualitative dependencies, active diet correction view and synthetic finite alternative/renewal/conversion feasibility."
     }
   }
 }

@@ -1,0 +1,283 @@
+{
+  "specs": [
+    [
+      "S0053",
+      38,
+      "Domestic cat breeds differ in appearance; prose describes kittens and hunting. Parenthesis not assigned to particular household or family count."
+    ],
+    [
+      "S0054",
+      38,
+      "Wild cats include feral domestic animals; separate distribution of solitary vs group not given."
+    ],
+    [
+      "S0087",
+      57,
+      "War dog is trained or kept animal; variable encounter number depends on role and owner, no fixed distribution."
+    ],
+    [
+      "S0090",
+      58,
+      "Moon dogs travel to oppose evil and do not maintain long associations; group branch probability unspecified."
+    ],
+    [
+      "S0124",
+      97,
+      "Duergar outside-lair bands have leaders and additional children conditional on fighters; large table alternative not assigned universal census."
+    ],
+    [
+      "S0144",
+      113,
+      "Driders usually alone, 10% with 2d6 huge spiders rather than other driders; spiders are associated separate stock."
+    ],
+    [
+      "S0183",
+      142,
+      "Jungle giant villages and hunts with human tribes; 50% village chance of 1–6 giant dragonflies. Not giant encounter branch."
+    ],
+    [
+      "S0267",
+      206,
+      "Velvet ant swarm size 1d100×1000; roughly 100 per square foot; not resident regional density."
+    ],
+    [
+      "S0268",
+      206,
+      "Grasshopper swarm 1d100×10000; locust twice that. Approximate 20 per square foot or cubic foot for flying swarm; distinct units."
+    ],
+    [
+      "S0356",
+      283,
+      "Usually alone; 10% of time during mating season two gulguthra in lair. Not unconditional encounter frequency."
+    ],
+    [
+      "S0381",
+      297,
+      "General pudding prose confirms solitary organization and fission; no probability for 1–4 alternative, fragmentation not automatic net recruitment."
+    ],
+    [
+      "S0382",
+      297,
+      "General pudding prose confirms solitary organization and fission; no probability for 1–4 alternative, fragmentation not automatic net recruitment."
+    ],
+    [
+      "S0383",
+      297,
+      "General pudding prose confirms solitary organization and fission; no probability for 1–4 alternative, fragmentation not automatic net recruitment."
+    ],
+    [
+      "S0384",
+      297,
+      "General pudding prose confirms solitary organization and fission; no probability for 1–4 alternative, fragmentation not automatic net recruitment."
+    ],
+    [
+      "V7A011",
+      300,
+      "Giant rat pack behaviour and fear of fire; table parenthesis scope not resolved from prose; ordinary rat breeding not inherited."
+    ],
+    [
+      "V7A007",
+      311,
+      "Selkies have communities in underwater caverns, sex-associated roles, no probability linking singleton and 12–30."
+    ],
+    [
+      "S0439",
+      334,
+      "Swanmays are independent wildlife protectors united by sorority; membership does not imply co-resident group or numerical encounter probability."
+    ],
+    [
+      "V49A007",
+      364,
+      "Bookworms inhabit libraries and consume dead book material; no prose explanation for parenthetical count."
+    ]
+  ],
+  "result": {
+    "rows": [
+      {
+        "id": "S0053",
+        "raw": "1 (1-12)",
+        "printed_page": 38,
+        "pdf_page_1_indexed": 41,
+        "note": "Domestic cat breeds differ in appearance; prose describes kittens and hunting. Parenthesis not assigned to particular household or family count.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0054",
+        "raw": "1 (2-5)",
+        "printed_page": 38,
+        "pdf_page_1_indexed": 41,
+        "note": "Wild cats include feral domestic animals; separate distribution of solitary vs group not given.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0087",
+        "raw": "Variable",
+        "printed_page": 57,
+        "pdf_page_1_indexed": 60,
+        "note": "War dog is trained or kept animal; variable encounter number depends on role and owner, no fixed distribution.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0090",
+        "raw": "1 or 2-8 (see below)",
+        "printed_page": 58,
+        "pdf_page_1_indexed": 61,
+        "note": "Moon dogs travel to oppose evil and do not maintain long associations; group branch probability unspecified.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0124",
+        "raw": "2-9 or 201-300",
+        "printed_page": 97,
+        "pdf_page_1_indexed": 100,
+        "note": "Duergar outside-lair bands have leaders and additional children conditional on fighters; large table alternative not assigned universal census.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0144",
+        "raw": "1 or 1-4",
+        "printed_page": 113,
+        "pdf_page_1_indexed": 116,
+        "note": "Driders usually alone, 10% with 2d6 huge spiders rather than other driders; spiders are associated separate stock.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0183",
+        "raw": "1 or 1-6",
+        "printed_page": 142,
+        "pdf_page_1_indexed": 145,
+        "note": "Jungle giant villages and hunts with human tribes; 50% village chance of 1–6 giant dragonflies. Not giant encounter branch.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0267",
+        "raw": "See below",
+        "printed_page": 206,
+        "pdf_page_1_indexed": 209,
+        "note": "Velvet ant swarm size 1d100×1000; roughly 100 per square foot; not resident regional density.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0268",
+        "raw": "See below",
+        "printed_page": 206,
+        "pdf_page_1_indexed": 209,
+        "note": "Grasshopper swarm 1d100×10000; locust twice that. Approximate 20 per square foot or cubic foot for flying swarm; distinct units.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0356",
+        "raw": "1 (2)",
+        "printed_page": 283,
+        "pdf_page_1_indexed": 286,
+        "note": "Usually alone; 10% of time during mating season two gulguthra in lair. Not unconditional encounter frequency.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0381",
+        "raw": "1 (1-4)",
+        "printed_page": 297,
+        "pdf_page_1_indexed": 300,
+        "note": "General pudding prose confirms solitary organization and fission; no probability for 1–4 alternative, fragmentation not automatic net recruitment.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0382",
+        "raw": "1 (1-4)",
+        "printed_page": 297,
+        "pdf_page_1_indexed": 300,
+        "note": "General pudding prose confirms solitary organization and fission; no probability for 1–4 alternative, fragmentation not automatic net recruitment.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0383",
+        "raw": "1 (1-4)",
+        "printed_page": 297,
+        "pdf_page_1_indexed": 300,
+        "note": "General pudding prose confirms solitary organization and fission; no probability for 1–4 alternative, fragmentation not automatic net recruitment.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0384",
+        "raw": "1 (1-4)",
+        "printed_page": 297,
+        "pdf_page_1_indexed": 300,
+        "note": "General pudding prose confirms solitary organization and fission; no probability for 1–4 alternative, fragmentation not automatic net recruitment.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "V7A011",
+        "raw": "1-100 (5-50)",
+        "printed_page": 300,
+        "pdf_page_1_indexed": 303,
+        "note": "Giant rat pack behaviour and fear of fire; table parenthesis scope not resolved from prose; ordinary rat breeding not inherited.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "V7A007",
+        "raw": "1 or 12-30",
+        "printed_page": 311,
+        "pdf_page_1_indexed": 314,
+        "note": "Selkies have communities in underwater caverns, sex-associated roles, no probability linking singleton and 12–30.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "S0439",
+        "raw": "1 or 2-5",
+        "printed_page": 334,
+        "pdf_page_1_indexed": 337,
+        "note": "Swanmays are independent wildlife protectors united by sorority; membership does not imply co-resident group or numerical encounter probability.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      },
+      {
+        "id": "V49A007",
+        "raw": "1-2 (10-40)",
+        "printed_page": 364,
+        "pdf_page_1_indexed": 367,
+        "note": "Bookworms inhabit libraries and consume dead book material; no prose explanation for parenthetical count.",
+        "verification": "fresh extracted primary prose; no table image check",
+        "status": "context_review_not_distribution_resolution",
+        "execution": "blocked"
+      }
+    ],
+    "total_relevant_profiles": 76,
+    "remaining": [
+      "S0344",
+      "C0010"
+    ]
+  }
+}
