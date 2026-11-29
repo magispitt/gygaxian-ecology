@@ -1,0 +1,524 @@
+{
+  "scope": "Blocked specifications; not executable",
+  "rules": [
+    {
+      "id": "RULE-001",
+      "subject": "Aboleth",
+      "trigger": "eligible mature parent lays egg",
+      "output": "egg production, delayed hatch and maturation",
+      "scope": "MM2E_1994; stated conditions only",
+      "authority": "unapproved_specification",
+      "execution": "blocked",
+      "assumption_policy": "owner_approval_required_no_defaults",
+      "slots": [
+        {
+          "name": "lay interval",
+          "status": "evidence_bound",
+          "parameter": "PAR-0001",
+          "unit": "years",
+          "denominator": "mature individual"
+        },
+        {
+          "name": "clutch",
+          "status": "evidence_bound",
+          "parameter": "PAR-0002",
+          "unit": "eggs",
+          "denominator": "laying event"
+        },
+        {
+          "name": "embryonic duration",
+          "status": "evidence_bound",
+          "parameter": "PAR-0003",
+          "unit": "years",
+          "denominator": "egg"
+        },
+        {
+          "name": "maturation",
+          "status": "evidence_bound",
+          "parameter": "PAR-0004",
+          "unit": "years",
+          "denominator": "newborn"
+        },
+        {
+          "name": "hatch survival",
+          "status": "missing",
+          "parameter": null,
+          "unit": "probability",
+          "denominator": "egg",
+          "reason": "not stated"
+        },
+        {
+          "name": "guard interruption",
+          "status": "missing",
+          "parameter": null,
+          "unit": "policy",
+          "denominator": "guarded egg",
+          "reason": "not stated"
+        },
+        {
+          "name": "reproductive phase",
+          "status": "missing",
+          "parameter": null,
+          "unit": "years",
+          "denominator": "parent",
+          "reason": "initial schedule unknown"
+        }
+      ]
+    },
+    {
+      "id": "RULE-002",
+      "subject": "Ankheg",
+      "trigger": "autumn mating",
+      "output": "male death, clutch, hatching, independence",
+      "scope": "MM2E_1994; stated conditions only",
+      "authority": "unapproved_specification",
+      "execution": "blocked",
+      "assumption_policy": "owner_approval_required_no_defaults",
+      "slots": [
+        {
+          "name": "clutch",
+          "status": "evidence_bound",
+          "parameter": "PAR-0005",
+          "unit": "eggs",
+          "denominator": "fertilized clutch"
+        },
+        {
+          "name": "hatch fraction",
+          "status": "evidence_bound",
+          "parameter": "PAR-0006",
+          "unit": "probability",
+          "denominator": "eggs in clutch"
+        },
+        {
+          "name": "independence",
+          "status": "evidence_bound",
+          "parameter": "PAR-0007",
+          "unit": "years",
+          "denominator": "young"
+        },
+        {
+          "name": "sexual maturity",
+          "status": "missing",
+          "parameter": null,
+          "unit": "years",
+          "denominator": "individual",
+          "reason": "independence not sexual maturity"
+        },
+        {
+          "name": "mating eligibility",
+          "status": "missing",
+          "parameter": null,
+          "unit": "policy",
+          "denominator": "female and male",
+          "reason": "frequency not supplied"
+        },
+        {
+          "name": "juvenile survival",
+          "status": "missing",
+          "parameter": null,
+          "unit": "probability",
+          "denominator": "hatchling",
+          "reason": "not supplied"
+        }
+      ]
+    },
+    {
+      "id": "RULE-003",
+      "subject": "Gauth",
+      "trigger": "natural death",
+      "output": "delayed emergence of two offspring",
+      "scope": "MM2E_1994; stated conditions only",
+      "authority": "unapproved_specification",
+      "execution": "blocked",
+      "assumption_policy": "owner_approval_required_no_defaults",
+      "slots": [
+        {
+          "name": "output",
+          "status": "evidence_bound",
+          "parameter": "PAR-0009",
+          "unit": "offspring",
+          "denominator": "natural death event"
+        },
+        {
+          "name": "delay bounds",
+          "status": "evidence_bound",
+          "parameter": "PAR-0010",
+          "unit": "days",
+          "denominator": "natural death event"
+        },
+        {
+          "name": "delay distribution",
+          "status": "missing",
+          "parameter": null,
+          "unit": "days",
+          "denominator": "natural death event",
+          "reason": "within a week not a uniform draw"
+        },
+        {
+          "name": "premature death outcome",
+          "status": "missing",
+          "parameter": null,
+          "unit": "policy",
+          "denominator": "premature death event",
+          "reason": "not stated"
+        },
+        {
+          "name": "offspring survival",
+          "status": "missing",
+          "parameter": null,
+          "unit": "probability",
+          "denominator": "emerged young",
+          "reason": "not stated"
+        }
+      ]
+    },
+    {
+      "id": "RULE-004",
+      "subject": "Ear seeker",
+      "trigger": "eligible host infestation",
+      "output": "eggs hatch; host outcome and adult emergence",
+      "scope": "MM2E_1994; stated conditions only",
+      "authority": "unapproved_specification",
+      "execution": "blocked",
+      "assumption_policy": "owner_approval_required_no_defaults",
+      "slots": [
+        {
+          "name": "incubation",
+          "status": "evidence_bound",
+          "parameter": "PAR-0012",
+          "unit": "hours",
+          "denominator": "egg clutch"
+        },
+        {
+          "name": "host mortality",
+          "status": "evidence_bound",
+          "parameter": "PAR-0013",
+          "unit": "probability",
+          "denominator": "infested host"
+        },
+        {
+          "name": "fatal delay",
+          "status": "evidence_bound",
+          "parameter": "PAR-0014",
+          "unit": "days",
+          "denominator": "fatal infestation"
+        },
+        {
+          "name": "clutch",
+          "status": "evidence_bound",
+          "parameter": "PAR-0015",
+          "unit": "eggs",
+          "denominator": "laying event"
+        },
+        {
+          "name": "host occupancy",
+          "status": "missing",
+          "parameter": null,
+          "unit": "eggs per host",
+          "denominator": "host",
+          "reason": "capacity unknown"
+        },
+        {
+          "name": "fatal delay origin",
+          "status": "missing",
+          "parameter": null,
+          "unit": "policy",
+          "denominator": "infestation",
+          "reason": "timing anchor unresolved"
+        },
+        {
+          "name": "adult emergence survival",
+          "status": "missing",
+          "parameter": null,
+          "unit": "probability",
+          "denominator": "larva",
+          "reason": "not stated"
+        }
+      ]
+    },
+    {
+      "id": "RULE-005",
+      "subject": "Great Old Master",
+      "trigger": "terminal transformation",
+      "output": "finite brood emerges; early releases deduct inventory",
+      "scope": "MM2E_1994; stated conditions only",
+      "authority": "unapproved_specification",
+      "execution": "blocked",
+      "assumption_policy": "owner_approval_required_no_defaults",
+      "slots": [
+        {
+          "name": "feeding",
+          "status": "evidence_bound",
+          "parameter": "PAR-0031",
+          "unit": "months",
+          "denominator": "terminal stage"
+        },
+        {
+          "name": "brood bounds",
+          "status": "evidence_bound",
+          "parameter": "PAR-0032",
+          "unit": "offspring",
+          "denominator": "terminal brood"
+        },
+        {
+          "name": "survivor bounds",
+          "status": "evidence_bound",
+          "parameter": "PAR-0033",
+          "unit": "offspring",
+          "denominator": "emerging brood"
+        },
+        {
+          "name": "early release",
+          "status": "evidence_bound",
+          "parameter": "PAR-0034",
+          "unit": "offspring",
+          "denominator": "defensive release event"
+        },
+        {
+          "name": "brood distribution",
+          "status": "missing",
+          "parameter": null,
+          "unit": "offspring",
+          "denominator": "terminal brood",
+          "reason": "range not a distribution"
+        },
+        {
+          "name": "joint survivor count",
+          "status": "missing",
+          "parameter": null,
+          "unit": "offspring",
+          "denominator": "remaining brood",
+          "reason": "conditional after early release unknown"
+        },
+        {
+          "name": "transformation eligibility",
+          "status": "missing",
+          "parameter": null,
+          "unit": "policy",
+          "denominator": "old neogi",
+          "reason": "age threshold unspecified"
+        }
+      ]
+    },
+    {
+      "id": "RULE-006",
+      "subject": "Yellow musk creeper",
+      "trigger": "eligible host conversion",
+      "output": "limited concurrent host capacity",
+      "scope": "MM2E_1994; stated conditions only",
+      "authority": "unapproved_specification",
+      "execution": "blocked",
+      "assumption_policy": "owner_approval_required_no_defaults",
+      "slots": [
+        {
+          "name": "flowers",
+          "status": "evidence_bound",
+          "parameter": "PAR-0040",
+          "unit": "flowers",
+          "denominator": "plant"
+        },
+        {
+          "name": "capacity ratio",
+          "status": "evidence_bound",
+          "parameter": "PAR-0041",
+          "unit": "hosts per flower",
+          "denominator": "flower"
+        },
+        {
+          "name": "infection probability",
+          "status": "missing",
+          "parameter": null,
+          "unit": "probability",
+          "denominator": "eligible exposure",
+          "reason": "depends on target and saves"
+        },
+        {
+          "name": "conversion interruption",
+          "status": "missing",
+          "parameter": null,
+          "unit": "policy",
+          "denominator": "host",
+          "reason": "requires separate conditions"
+        }
+      ]
+    },
+    {
+      "id": "RULE-007",
+      "subject": "Kelpie",
+      "trigger": "eligible grown individual",
+      "output": "fission into two or four",
+      "scope": "MM2E_1994; stated conditions only",
+      "authority": "unapproved_specification",
+      "execution": "blocked",
+      "assumption_policy": "owner_approval_required_no_defaults",
+      "slots": [
+        {
+          "name": "size threshold",
+          "status": "evidence_bound",
+          "parameter": "PAR-0043",
+          "unit": "feet",
+          "denominator": "individual"
+        },
+        {
+          "name": "potential interval",
+          "status": "evidence_bound",
+          "parameter": "PAR-0044",
+          "unit": "months",
+          "denominator": "eligible individual"
+        },
+        {
+          "name": "division branch probability",
+          "status": "missing",
+          "parameter": null,
+          "unit": "probability",
+          "denominator": "division event",
+          "reason": "two or four, probability unstated"
+        },
+        {
+          "name": "food eligibility",
+          "status": "missing",
+          "parameter": null,
+          "unit": "policy",
+          "denominator": "individual",
+          "reason": "victim abundance unspecified"
+        },
+        {
+          "name": "predation eligibility",
+          "status": "missing",
+          "parameter": null,
+          "unit": "policy",
+          "denominator": "individual",
+          "reason": "fish pressure unspecified"
+        }
+      ]
+    },
+    {
+      "id": "RULE-008",
+      "subject": "Phoenix",
+      "trigger": "adult self-immolation",
+      "output": "one offspring replaces parent",
+      "scope": "MM2E_1994; stated conditions only",
+      "authority": "unapproved_specification",
+      "execution": "blocked",
+      "assumption_policy": "owner_approval_required_no_defaults",
+      "slots": [
+        {
+          "name": "replacement",
+          "status": "evidence_bound",
+          "parameter": "PAR-0052",
+          "unit": "offspring",
+          "denominator": "adult self-immolation"
+        },
+        {
+          "name": "trigger timing",
+          "status": "missing",
+          "parameter": null,
+          "unit": "years",
+          "denominator": "adult",
+          "reason": "legendary lifespan not a schedule"
+        },
+        {
+          "name": "premature death outcome",
+          "status": "missing",
+          "parameter": null,
+          "unit": "policy",
+          "denominator": "adult",
+          "reason": "not stated"
+        }
+      ]
+    }
+  ],
+  "hierarchy": [
+    {
+      "parameter": "PAR-0020",
+      "parent": "all rakshasas",
+      "child": "ruhks",
+      "numerator": 15,
+      "denominator": 100
+    },
+    {
+      "parameter": "PAR-0021",
+      "parent": "ruhks",
+      "child": "rajahs",
+      "numerator": 15,
+      "denominator": 100
+    },
+    {
+      "parameter": "PAR-0022",
+      "parent": "rajahs",
+      "child": "maharajahs",
+      "numerator": 5,
+      "denominator": 100
+    }
+  ],
+  "readiness": [
+    {
+      "id": "RULE-001",
+      "bound": 4,
+      "missing": 3,
+      "execution": "blocked"
+    },
+    {
+      "id": "RULE-002",
+      "bound": 3,
+      "missing": 3,
+      "execution": "blocked"
+    },
+    {
+      "id": "RULE-003",
+      "bound": 2,
+      "missing": 3,
+      "execution": "blocked"
+    },
+    {
+      "id": "RULE-004",
+      "bound": 4,
+      "missing": 3,
+      "execution": "blocked"
+    },
+    {
+      "id": "RULE-005",
+      "bound": 4,
+      "missing": 3,
+      "execution": "blocked"
+    },
+    {
+      "id": "RULE-006",
+      "bound": 2,
+      "missing": 2,
+      "execution": "blocked"
+    },
+    {
+      "id": "RULE-007",
+      "bound": 2,
+      "missing": 3,
+      "execution": "blocked"
+    },
+    {
+      "id": "RULE-008",
+      "bound": 1,
+      "missing": 2,
+      "execution": "blocked"
+    }
+  ],
+  "products": [
+    {
+      "category": "ruhks",
+      "numerator": "3",
+      "denominator": "20",
+      "approximate": true
+    },
+    {
+      "category": "rajahs",
+      "numerator": "9",
+      "denominator": "400",
+      "approximate": true
+    },
+    {
+      "category": "maharajahs",
+      "numerator": "9",
+      "denominator": "8000",
+      "approximate": true
+    }
+  ]
+}

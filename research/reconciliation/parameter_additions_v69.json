@@ -1,0 +1,550 @@
+{
+  "scope": "Append to frozen V68 registry; evidence only",
+  "parameters": [
+    {
+      "id": "PAR-0031",
+      "subject": "Great Old Master",
+      "quantity": "feeding duration",
+      "type": "exact",
+      "value": 2,
+      "unit": "months",
+      "denominator": "terminal stage",
+      "conditions": [
+        "after transformation; before emergence"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00635",
+          "raw_value": "Two months",
+          "printed_page": "268"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0032",
+      "subject": "Great Old Master",
+      "quantity": "emerging brood",
+      "type": "range",
+      "value": [
+        20,
+        40
+      ],
+      "unit": "offspring",
+      "denominator": "terminal brood",
+      "conditions": [
+        "before competition; deduct premature release"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00636",
+          "raw_value": "20–40",
+          "printed_page": "268"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0033",
+      "subject": "Great Old Master",
+      "quantity": "surviving brood",
+      "type": "range",
+      "value": [
+        3,
+        6
+      ],
+      "unit": "offspring",
+      "denominator": "emerging brood",
+      "conditions": [
+        "roughly one week of competition; not independent survival draws"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00006",
+          "raw_value": "3–6",
+          "printed_page": "268"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0034",
+      "subject": "Great Old Master",
+      "quantity": "premature defensive release",
+      "type": "dice",
+      "value": "2d4",
+      "unit": "offspring",
+      "denominator": "defensive release event",
+      "conditions": [
+        "deduct from same future brood; not replaced"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00637",
+          "raw_value": "2d4",
+          "printed_page": "268"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0035",
+      "subject": "Orc",
+      "quantity": "average lifespan",
+      "type": "exact",
+      "value": 40,
+      "unit": "years",
+      "denominator": "individual",
+      "conditions": [
+        "population mean not deterministic lifespan"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00667",
+          "raw_value": "40 years",
+          "printed_page": "282"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0036",
+      "subject": "Orc",
+      "quantity": "gestation",
+      "type": "exact",
+      "value": 10,
+      "unit": "months",
+      "denominator": "pregnancy",
+      "conditions": [
+        "calendar conversion unspecified"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00668",
+          "raw_value": "10 months",
+          "printed_page": "282"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0037",
+      "subject": "Orc",
+      "quantity": "litter",
+      "type": "range",
+      "value": [
+        2,
+        3
+      ],
+      "unit": "offspring",
+      "denominator": "birth",
+      "conditions": [
+        "infant mortality high but unquantified"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00669",
+          "raw_value": "2–3 offspring",
+          "printed_page": "282"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0038",
+      "subject": "Orog",
+      "quantity": "tribe occurrence",
+      "type": "conditional_probability",
+      "value": 0.1,
+      "unit": "probability",
+      "denominator": "orc tribes",
+      "conditions": [
+        "contingent presence"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00671",
+          "raw_value": "10% of orc tribes have orogs; number 10% of male orc population",
+          "printed_page": "282"
+        }
+      ],
+      "precision": "exact"
+    },
+    {
+      "id": "PAR-0039",
+      "subject": "Orog",
+      "quantity": "contingent ratio",
+      "type": "exact",
+      "value": 0.1,
+      "unit": "orogs per male orc",
+      "denominator": "male orcs in qualifying tribe",
+      "conditions": [
+        "additional orogs; ratio not Bernoulli individual probability"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00671",
+          "raw_value": "10% of orc tribes have orogs; number 10% of male orc population",
+          "printed_page": "282"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0040",
+      "subject": "Yellow musk creeper",
+      "quantity": "flower inventory",
+      "type": "dice",
+      "value": "2d6",
+      "unit": "flowers",
+      "denominator": "plant",
+      "conditions": [
+        "organs not individuals"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00694",
+          "raw_value": "2d6 flowers per plant",
+          "printed_page": "292"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0041",
+      "subject": "Yellow musk creeper",
+      "quantity": "host capacity per flower",
+      "type": "exact",
+      "value": 0.5,
+      "unit": "hosts per flower",
+      "denominator": "flower",
+      "conditions": [
+        "one host per two flowers; round down for integer capacity"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00695",
+          "raw_value": "One zombie per two flowers",
+          "printed_page": "292"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0042",
+      "subject": "Yellow musk zombie",
+      "quantity": "service duration",
+      "type": "approximate",
+      "value": 2,
+      "unit": "months",
+      "denominator": "converted host",
+      "conditions": [
+        "before departure and death; living host not undead"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00696",
+          "raw_value": "About two months",
+          "printed_page": "292"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0043",
+      "subject": "Kelpie",
+      "quantity": "division threshold",
+      "type": "exact",
+      "value": 7,
+      "unit": "feet",
+      "denominator": "individual",
+      "conditions": [
+        "size before fission"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00700",
+          "raw_value": "At seven feet divides into two or four",
+          "printed_page": "294"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0044",
+      "subject": "Kelpie",
+      "quantity": "potential division interval",
+      "type": "exact",
+      "value": 1,
+      "unit": "months",
+      "denominator": "eligible individual",
+      "conditions": [
+        "victims plentiful and fish predation not excessive; not unconditional rate"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00701",
+          "raw_value": "Once a month",
+          "printed_page": "294"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0045",
+      "subject": "Brown rat",
+      "quantity": "litter",
+      "type": "dice",
+      "value": "2d4+6",
+      "unit": "offspring",
+      "denominator": "litter",
+      "conditions": [
+        "ordinary brown rat only"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00716",
+          "raw_value": "2d4+6 young",
+          "printed_page": "300"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0046",
+      "subject": "Black rat",
+      "quantity": "litter",
+      "type": "range",
+      "value": [
+        5,
+        6
+      ],
+      "unit": "offspring",
+      "denominator": "litter",
+      "conditions": [
+        "ordinary black rat only"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00717",
+          "raw_value": "5–6 young",
+          "printed_page": "300"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0047",
+      "subject": "Ordinary rats",
+      "quantity": "breeding frequency",
+      "type": "range",
+      "value": [
+        3,
+        5
+      ],
+      "unit": "breeding events per year",
+      "denominator": "breeding individual",
+      "conditions": [
+        "ordinary rat passage; sex/age eligibility unspecified; no uniform sampling"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00718",
+          "raw_value": "Three to five times annually",
+          "printed_page": "300"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0048",
+      "subject": "Sahuagin",
+      "quantity": "prince stronghold occurrence",
+      "type": "conditional_probability",
+      "value": 0.05,
+      "unit": "probability",
+      "denominator": "encountered lairs",
+      "conditions": [
+        "not fraction of global population"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00737",
+          "raw_value": "5% of lairs; double males, females, hatchlings and eggs",
+          "printed_page": "307"
+        }
+      ],
+      "precision": "exact"
+    },
+    {
+      "id": "PAR-0049",
+      "subject": "Sahuagin",
+      "quantity": "stronghold group multiplier",
+      "type": "exact",
+      "value": 2,
+      "unit": "multiplier",
+      "denominator": "ordinary lair males females hatchlings and eggs",
+      "conditions": [
+        "conditional on prince stronghold; not leaders or sharks"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00737",
+          "raw_value": "5% of lairs; double males, females, hatchlings and eggs",
+          "printed_page": "307"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0050",
+      "subject": "Sahuagin",
+      "quantity": "coastal offset",
+      "type": "dice",
+      "value": "2d10+20",
+      "unit": "miles",
+      "denominator": "most lairs",
+      "conditions": [
+        "distance offshore; not territory radius"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00739",
+          "raw_value": "Up to 50 miles from lair; most lairs 2d10+20 miles offshore",
+          "printed_page": "307"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0051",
+      "subject": "Satyr",
+      "quantity": "young-to-adult ratio",
+      "type": "approximate",
+      "value": 0.5,
+      "unit": "young per adult",
+      "denominator": "adult count in typical colony",
+      "conditions": [
+        "ratio not probability of being young"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00741",
+          "raw_value": "50% of adults",
+          "printed_page": "308"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0052",
+      "subject": "Phoenix",
+      "quantity": "replacement output",
+      "type": "exact",
+      "value": 1,
+      "unit": "offspring",
+      "denominator": "adult self-immolation",
+      "conditions": [
+        "new mind; premature death unresolved"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00684",
+          "raw_value": "One young after adult self-immolation",
+          "printed_page": "289"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0053",
+      "subject": "Otyugh and neo-otyugh",
+      "quantity": "mating season duration",
+      "type": "exact",
+      "value": 1,
+      "unit": "months",
+      "denominator": "annual mating season",
+      "conditions": [
+        "shared description, interbreeding unknown"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00672",
+          "raw_value": "One month annually",
+          "printed_page": "283"
+        }
+      ]
+    },
+    {
+      "id": "PAR-0054",
+      "subject": "Otyugh and neo-otyugh",
+      "quantity": "offspring per cycle",
+      "type": "exact",
+      "value": 1,
+      "unit": "offspring",
+      "denominator": "mating cycle",
+      "conditions": [
+        "successful mating; survival unknown"
+      ],
+      "scope": "MM2E_1994; subject and conditions only",
+      "authority": "catalogue_evidence_only",
+      "execution": "blocked",
+      "evidence": [
+        {
+          "observation_id": "OBS-00673",
+          "raw_value": "One per annual mating cycle",
+          "printed_page": "283"
+        }
+      ]
+    }
+  ]
+}
