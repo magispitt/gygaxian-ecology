@@ -1,6 +1,6 @@
 # Next run
 
-## V77 — finish spatial candidate triage and encounter observation model
-- V76 adds 57 count measures, 26 structured distances and a synthetic disjoint patch/overlap aggregation fixture. Review remaining 116 candidate labels; distinguish census composition, associations, encounter counts, time and non-spatial false positives. Keep raw evidence and no assumed uniform ranges.
-- Develop encounter detection/effort model with synthetic tests, separate group encounter rates, population density, detection and encounter size. Preserve printed rarity semantics; do not assume rarity directly proportional to population. Explore explicit scenario assumptions, not real source rules.
-- Extend source pair checks and broader prose-only completeness as needed. Run standalone validators where available, record actual execution, update state and verify commit. No PDF in Git.
+## V78 — encounter frequency and group-size evidence
+- V77 triaged all 239 original spatial candidate labels and added synthetic Poisson group-event model. Review printed frequency definitions in exact primary source; distinguish class-level encounter allocation, per-creature weights and conditional encounter tables. Do not assume direct rarity-density conversion.
+- Inventory catalogue frequency and number-appearing fields, parse defensible dice/point/range formats, preserve ambiguous/malformed and context-specific values; distinguish encounter size from resident group size. Validate against original images for any source corrections. No default biological rates.
+- Extend encounter calibration with synthetic uncertainty/identifiability tests and explicit survey effort assumptions. Review remaining compound spatial counts and omitted embedded measures as useful. Run standalone validators where possible; update state and verify commit. No PDF in Git.

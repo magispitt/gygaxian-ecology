@@ -1,0 +1,94 @@
+{
+  "forward": {
+    "input": {
+      "scope": "synthetic",
+      "assumption": "homogeneous_poisson_group_events",
+      "snapshot": "t0",
+      "effort_sqmi": 10,
+      "types": [
+        {
+          "id": "A",
+          "group_density": 0.2,
+          "availability": 0.5,
+          "detection_given_available": 0.5,
+          "resident_mean_group_size": 4,
+          "detected_mean_group_size": 3
+        },
+        {
+          "id": "B",
+          "group_density": 0.05,
+          "availability": 1,
+          "detection_given_available": 1,
+          "resident_mean_group_size": 8,
+          "detected_mean_group_size": 8
+        }
+      ]
+    },
+    "expected": {
+      "scope": "synthetic_only",
+      "snapshot": "t0",
+      "expected_group_events": 1,
+      "probability_any_group_event": 0.6321205588285577,
+      "types": [
+        {
+          "id": "A",
+          "effective_effort_sqmi": 2.5,
+          "expected_group_events": 0.5,
+          "probability_any_group_event": 0.3934693402873666,
+          "resident_individual_density": 0.8,
+          "expected_detected_individual_events": 1.5,
+          "share_of_expected_group_events": 0.5
+        },
+        {
+          "id": "B",
+          "effective_effort_sqmi": 10,
+          "expected_group_events": 0.5,
+          "probability_any_group_event": 0.3934693402873666,
+          "resident_individual_density": 0.4,
+          "expected_detected_individual_events": 4,
+          "share_of_expected_group_events": 0.5
+        }
+      ],
+      "rarity_mapping": null,
+      "placement": "not_authorized"
+    }
+  },
+  "inverse": {
+    "input": {
+      "scope": "synthetic",
+      "assumption": "independent_poisson_same_group_density",
+      "identity": "A",
+      "snapshot": "t0",
+      "surveys": [
+        {
+          "id": "s1",
+          "identity": "A",
+          "snapshot": "t0",
+          "effort_sqmi": 40,
+          "availability": 0.5,
+          "detection_given_available": 0.5,
+          "group_events": 2
+        },
+        {
+          "id": "s2",
+          "identity": "A",
+          "snapshot": "t0",
+          "effort_sqmi": 20,
+          "availability": 0.5,
+          "detection_given_available": 0.5,
+          "group_events": 1
+        }
+      ]
+    },
+    "expected": {
+      "scope": "synthetic_only",
+      "group_events": 3,
+      "effective_effort_sqmi": 15,
+      "group_density_mle": 0.2,
+      "individual_density": null,
+      "zero_events_prove_absence": false,
+      "uncertainty_interval": null,
+      "placement": "not_authorized"
+    }
+  }
+}

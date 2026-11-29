@@ -1,0 +1,2065 @@
+{
+  "scope": "Label triage only; not exhaustive spatial evidence",
+  "categories": [
+    [
+      "composition",
+      "Social-unit composition or subgroup ratio; not a complete independent census.",
+      [
+        21,
+        25,
+        26,
+        44,
+        50,
+        54,
+        57,
+        74,
+        77,
+        119,
+        127,
+        272,
+        289,
+        300,
+        308,
+        315,
+        348,
+        403,
+        429,
+        476,
+        477,
+        484,
+        525,
+        539,
+        545,
+        605,
+        642,
+        644,
+        645,
+        735,
+        736,
+        741,
+        777,
+        783,
+        788,
+        797,
+        798,
+        816,
+        817,
+        870
+      ]
+    ],
+    [
+      "nested_social_units",
+      "Nested social counts or role counts; cannot multiply into totals without checking scope.",
+      [
+        52,
+        78,
+        334,
+        375,
+        778,
+        845
+      ]
+    ],
+    [
+      "nest_and_offspring",
+      "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+      [
+        9,
+        10,
+        34,
+        36,
+        124,
+        130,
+        154,
+        214,
+        491,
+        506,
+        569,
+        676,
+        681,
+        728,
+        744
+      ]
+    ],
+    [
+      "association",
+      "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+      [
+        75,
+        113,
+        155,
+        158,
+        345,
+        346,
+        366,
+        368,
+        478,
+        527,
+        540,
+        590,
+        671,
+        814
+      ]
+    ],
+    [
+      "habitat_or_resource",
+      "Lair location, structure or resource dependence; not area or occupancy fraction.",
+      [
+        58,
+        96,
+        165,
+        303,
+        510,
+        666,
+        799,
+        812
+      ]
+    ],
+    [
+      "encounter",
+      "Conditional encounter or hunting group observation; not census or detection probability.",
+      [
+        116,
+        428,
+        444,
+        559,
+        789
+      ]
+    ],
+    [
+      "activity_or_movement",
+      "Temporal activity, migration, foraging or aggregation; no exposure or density inferred.",
+      [
+        139,
+        146,
+        180,
+        219,
+        395,
+        452,
+        505,
+        639,
+        729,
+        731,
+        860
+      ]
+    ],
+    [
+      "identity_or_development",
+      "Identity, origin, life-stage or reproductive relation rather than spatial measurement.",
+      [
+        437,
+        438,
+        459,
+        509,
+        511,
+        518,
+        554,
+        560,
+        661,
+        715,
+        835
+      ]
+    ],
+    [
+      "feature_or_capacity",
+      "Physical size or host capacity, not spatial range or population census.",
+      [
+        224,
+        695,
+        802
+      ]
+    ],
+    [
+      "illustrative_census",
+      "Illustrative group examples or soft bounds; not universal range.",
+      [
+        557,
+        "V64-E001"
+      ]
+    ],
+    [
+      "encounter_ratio",
+      "Encounter-conditioned age or subgroup ratio; no inference of population-wide prevalence.",
+      [
+        490
+      ]
+    ]
+  ],
+  "result": {
+    "rows": [
+      {
+        "observation_id": "OBS-00009",
+        "group_id": "OBS-00009",
+        "subject": "Pegasus",
+        "printed_page": "285",
+        "measure": "Nest per pair",
+        "value": "1",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00010",
+        "group_id": "OBS-00010",
+        "subject": "Pegasus",
+        "printed_page": "285",
+        "measure": "Nest with eggs or young",
+        "value": "20%",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00021",
+        "group_id": "OBS-00021",
+        "subject": "Thri-Kreen",
+        "printed_page": "342",
+        "measure": "Age composition of groups >8",
+        "value": "2/3 mature adults; 1/3 other age categories approximately equally divided",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00025",
+        "group_id": "OBS-00025",
+        "subject": "Kobold",
+        "printed_page": "214",
+        "measure": "Lair female ratio",
+        "value": "50% of males",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00026",
+        "group_id": "OBS-00026",
+        "subject": "Kobold",
+        "printed_page": "214",
+        "measure": "Lair young ratio",
+        "value": "10% of males",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00034",
+        "group_id": "OBS-00034",
+        "subject": "Griffon",
+        "printed_page": "178",
+        "measure": "Nest occupancy",
+        "value": "75% likely to contain 1–2 fledglings or eggs",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00036",
+        "group_id": "OBS-00036",
+        "subject": "Griffon",
+        "printed_page": "178",
+        "measure": "Nest arrangement",
+        "value": "One nest per mated pair",
+        "tags": [
+          "geometry_or_distance",
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00044",
+        "group_id": "OBS-00044",
+        "subject": "Broken One",
+        "printed_page": "30",
+        "measure": "Community composition",
+        "value": "10-60 typical broken ones; one greater broken one per 10 individuals",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00050",
+        "group_id": "OBS-00050",
+        "subject": "Bugbear",
+        "printed_page": "32",
+        "measure": "Lair composition",
+        "value": "Half of lair members are females and young",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00052",
+        "group_id": "OBS-00052",
+        "subject": "Centaur",
+        "printed_page": "41",
+        "measure": "Community size",
+        "value": "3-4 families to upwards of 20 families",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nested_social_units",
+        "note": "Nested social counts or role counts; cannot multiply into totals without checking scope.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00054",
+        "group_id": "OBS-00054",
+        "subject": "Centaur",
+        "printed_page": "41",
+        "measure": "Lair composition",
+        "value": "1-6 additional males, twice as many females as males, 5-30 young",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00057",
+        "group_id": "OBS-00057",
+        "subject": "Hobgoblin",
+        "printed_page": "191",
+        "measure": "Lair demographics",
+        "value": "Females 1.5 times warriors; children three times adult males",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00058",
+        "group_id": "OBS-00058",
+        "subject": "Hobgoblin",
+        "printed_page": "191",
+        "measure": "Lair placement",
+        "value": "80% subterranean; 20% fortified surface villages",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "habitat_or_resource",
+        "note": "Lair location, structure or resource dependence; not area or occupancy fraction.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00074",
+        "group_id": "OBS-00074",
+        "subject": "Tabaxi",
+        "printed_page": "335",
+        "measure": "Clan composition",
+        "value": "1d6+1 hunts of 2d4 tabaxi; equal male and female numbers; 3d4 young in lair",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00075",
+        "group_id": "OBS-00075",
+        "subject": "Tabaxi",
+        "printed_page": "335",
+        "measure": "Clan allegiance",
+        "value": "10% of clans owe allegiance to a tabaxi lord",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "association",
+        "note": "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00077",
+        "group_id": "OBS-00077",
+        "subject": "Tako",
+        "printed_page": "336",
+        "measure": "Tribe composition",
+        "value": "3–12 (3d4) males, half as many young, 1–2 females",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00078",
+        "group_id": "OBS-00078",
+        "subject": "Shedu",
+        "printed_page": "313",
+        "measure": "Herd leadership",
+        "value": "Greater shedu typically lead herds of six or more lesser shedu",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nested_social_units",
+        "note": "Nested social counts or role counts; cannot multiply into totals without checking scope.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00096",
+        "group_id": "OBS-00096",
+        "subject": "Aurumvorax",
+        "printed_page": "10",
+        "measure": "Lair resource",
+        "value": "Gold ore or readily accessible gold",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "habitat_or_resource",
+        "note": "Lair location, structure or resource dependence; not area or occupancy fraction.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00113",
+        "group_id": "OBS-00113",
+        "subject": "Hive Mother",
+        "printed_page": "25",
+        "measure": "Controlled community",
+        "value": "5–10 ordinary beholders OR 5–20 abomination kin",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "association",
+        "note": "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00116",
+        "group_id": "OBS-00116",
+        "subject": "Wild Eagle",
+        "printed_page": "27",
+        "measure": "Rich feeding area encounter",
+        "value": "1d8+4 occasionally",
+        "tags": [
+          "geometry_or_distance"
+        ],
+        "category": "encounter",
+        "note": "Conditional encounter or hunting group observation; not census or detection probability.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00119",
+        "group_id": "OBS-00119",
+        "subject": "Brain Mole",
+        "printed_page": "29",
+        "measure": "Family size",
+        "value": "1 male + 1 female + 1d6 young",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00124",
+        "group_id": "OBS-00124",
+        "subject": "Jaguar",
+        "printed_page": "37",
+        "measure": "Lair cubs",
+        "value": "75% chance of 1–3",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00127",
+        "group_id": "OBS-00127",
+        "subject": "Common Lion",
+        "printed_page": "37",
+        "measure": "Lair cubs",
+        "value": "1–10; 30–60% grown",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00130",
+        "group_id": "OBS-00130",
+        "subject": "Tiger",
+        "printed_page": "37",
+        "measure": "Lair cubs",
+        "value": "25% chance; 1–3 cubs per female",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00139",
+        "group_id": "OBS-00139",
+        "subject": "Chimera",
+        "printed_page": "43",
+        "measure": "Hunting interval",
+        "value": "Every 3–4 days",
+        "tags": [
+          "movement_or_aggregation"
+        ],
+        "category": "activity_or_movement",
+        "note": "Temporal activity, migration, foraging or aggregation; no exposure or density inferred.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00146",
+        "group_id": "OBS-00146",
+        "subject": "Couatl",
+        "printed_page": "46",
+        "measure": "Hunting interval",
+        "value": "About 1 fortnight",
+        "tags": [
+          "movement_or_aggregation"
+        ],
+        "category": "activity_or_movement",
+        "note": "Temporal activity, migration, foraging or aggregation; no exposure or density inferred.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00154",
+        "group_id": "OBS-00154",
+        "subject": "Blink dog",
+        "printed_page": "57",
+        "measure": "Lair pups",
+        "value": "50% chance of 3d4",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00155",
+        "group_id": "OBS-00155",
+        "subject": "Dolphin",
+        "printed_page": "59",
+        "measure": "Community membership",
+        "value": "About 10% of dolphins",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "association",
+        "note": "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00158",
+        "group_id": "OBS-00158",
+        "subject": "Dolphin",
+        "printed_page": "59",
+        "measure": "Community guards",
+        "value": "1d4+1 swordfish OR 1–3 narwhales",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "association",
+        "note": "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00165",
+        "group_id": "OBS-00165",
+        "subject": "Dragon, General",
+        "printed_page": "63",
+        "measure": "Permanent lair",
+        "value": "Usually by mature adult",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "habitat_or_resource",
+        "note": "Lair location, structure or resource dependence; not area or occupancy fraction.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00180",
+        "group_id": "OBS-00180",
+        "subject": "Steel Dragon",
+        "printed_page": "86",
+        "measure": "Wilderness hunting trips",
+        "value": "1–2 per month",
+        "tags": [
+          "movement_or_aggregation"
+        ],
+        "category": "activity_or_movement",
+        "note": "Temporal activity, migration, foraging or aggregation; no exposure or density inferred.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00214",
+        "group_id": "OBS-00214",
+        "subject": "Sylph",
+        "printed_page": "101",
+        "measure": "Nest occupancy",
+        "value": "1% egg or child",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00219",
+        "group_id": "OBS-00219",
+        "subject": "Sylph",
+        "printed_page": "101",
+        "measure": "Gathering interval",
+        "value": "28 years",
+        "tags": [
+          "movement_or_aggregation"
+        ],
+        "category": "activity_or_movement",
+        "note": "Temporal activity, migration, foraging or aggregation; no exposure or density inferred.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00224",
+        "group_id": "OBS-00224",
+        "subject": "Sandling",
+        "printed_page": "102",
+        "measure": "Adult diameter",
+        "value": "10 ft",
+        "tags": [
+          "geometry_or_distance"
+        ],
+        "category": "feature_or_capacity",
+        "note": "Physical size or host capacity, not spatial range or population census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00272",
+        "group_id": "OBS-00272",
+        "subject": "Cloud Giant",
+        "printed_page": "132",
+        "measure": "Lair immature fraction",
+        "value": "Half",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00289",
+        "group_id": "OBS-00289",
+        "subject": "Hill Giant",
+        "printed_page": "141",
+        "measure": "Lair demographic composition",
+        "value": "50% male, 25% female, 25% immature",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00300",
+        "group_id": "OBS-00300",
+        "subject": "Stone Giant",
+        "printed_page": "145",
+        "measure": "Lair composition",
+        "value": "25% male, 25% female, 50% offspring",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00303",
+        "group_id": "OBS-00303",
+        "subject": "Storm Giant",
+        "printed_page": "146",
+        "measure": "Lair location probabilities",
+        "value": "60% cloud islands; 20% mountain peaks; 10% underwater",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "habitat_or_resource",
+        "note": "Lair location, structure or resource dependence; not area or occupancy fraction.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00308",
+        "group_id": "OBS-00308",
+        "subject": "Verbeeg",
+        "printed_page": "147",
+        "measure": "Lair female count",
+        "value": "Equal to males",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00315",
+        "group_id": "OBS-00315",
+        "subject": "Githyanki",
+        "printed_page": "154",
+        "measure": "Astral stronghold population",
+        "value": "20–80 knights; up to 1,000 lesser githyanki",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00334",
+        "group_id": "OBS-00334",
+        "subject": "Tinker Gnome",
+        "printed_page": "161",
+        "measure": "Ordinary colony size",
+        "value": "Seldom exceed 200–400",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nested_social_units",
+        "note": "Nested social counts or role counts; cannot multiply into totals without checking scope.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00345",
+        "group_id": "OBS-00345",
+        "subject": "Goblin",
+        "printed_page": "163",
+        "measure": "Lair guards, worgs",
+        "value": "60% chance of 5d6",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "association",
+        "note": "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00346",
+        "group_id": "OBS-00346",
+        "subject": "Goblin",
+        "printed_page": "163",
+        "measure": "Lair guards, bugbears",
+        "value": "20% chance of 2d6",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "association",
+        "note": "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00348",
+        "group_id": "OBS-00348",
+        "subject": "Gorgon",
+        "printed_page": "172",
+        "measure": "Typical group",
+        "value": "1 male and 2–3 females",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00366",
+        "group_id": "OBS-00366",
+        "subject": "Jermlaine",
+        "printed_page": "177",
+        "measure": "Rat lair sharing",
+        "value": "50%",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "association",
+        "note": "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00368",
+        "group_id": "OBS-00368",
+        "subject": "Grimlock",
+        "printed_page": "179",
+        "measure": "Medusa lair association",
+        "value": "10%",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "association",
+        "note": "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00375",
+        "group_id": "OBS-00375",
+        "subject": "Grippli",
+        "printed_page": "180",
+        "measure": "Tribe mother mates",
+        "value": "1d3",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nested_social_units",
+        "note": "Nested social counts or role counts; cannot multiply into totals without checking scope.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00395",
+        "group_id": "OBS-00395",
+        "subject": "Hatori",
+        "printed_page": "185",
+        "measure": "Mating migration",
+        "value": "Every 10 years",
+        "tags": [
+          "movement_or_aggregation"
+        ],
+        "category": "activity_or_movement",
+        "note": "Temporal activity, migration, foraging or aggregation; no exposure or density inferred.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00403",
+        "group_id": "OBS-00403",
+        "subject": "Hippocampus",
+        "printed_page": "189",
+        "measure": "Herd composition",
+        "value": "1 stallion, 1d4 mares, remainder young",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00428",
+        "group_id": "OBS-00428",
+        "subject": "Human, Aborigine/Caveman",
+        "printed_page": "196",
+        "measure": "Lair encounter probability",
+        "value": "40%",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "encounter",
+        "note": "Conditional encounter or hunting group observation; not census or detection probability.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00429",
+        "group_id": "OBS-00429",
+        "subject": "Human, Aborigine/Caveman",
+        "printed_page": "196",
+        "measure": "Lair dependants",
+        "value": "Equal number of females and children",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00437",
+        "group_id": "OBS-00437",
+        "subject": "Giant ant",
+        "printed_page": "204",
+        "measure": "Colony roles",
+        "value": "Worker, warrior, queen",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "identity_or_development",
+        "note": "Identity, origin, life-stage or reproductive relation rather than spatial measurement.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00438",
+        "group_id": "OBS-00438",
+        "subject": "Aspis",
+        "printed_page": "204",
+        "measure": "Population roles",
+        "value": "Cow, drone, larva",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "identity_or_development",
+        "note": "Identity, origin, life-stage or reproductive relation rather than spatial measurement.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00444",
+        "group_id": "OBS-00444",
+        "subject": "Bumblebee",
+        "printed_page": "205",
+        "measure": "Nest encounter size",
+        "value": "1d6+6 bumblebees and queen",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "encounter",
+        "note": "Conditional encounter or hunting group observation; not census or detection probability.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00452",
+        "group_id": "OBS-00452",
+        "subject": "Insect swarms",
+        "printed_page": "206",
+        "measure": "Migration and social organization",
+        "value": "Migratory; rest at night; no specialized workers or leaders",
+        "tags": [
+          "movement_or_aggregation"
+        ],
+        "category": "activity_or_movement",
+        "note": "Temporal activity, migration, foraging or aggregation; no exposure or density inferred.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00459",
+        "group_id": "OBS-00459",
+        "subject": "Jackalwere",
+        "printed_page": "210",
+        "measure": "Cross-population offspring",
+        "value": "Jackalwere × true jackal produces aggressive jackals; jackalwere × jackalwere produces jackalweres",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "identity_or_development",
+        "note": "Identity, origin, life-stage or reproductive relation rather than spatial measurement.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00476",
+        "group_id": "OBS-00476",
+        "subject": "Kuo-Toa",
+        "printed_page": "216",
+        "measure": "Lair female ratio",
+        "value": "20% of male population",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00477",
+        "group_id": "OBS-00477",
+        "subject": "Kuo-Toa",
+        "printed_page": "216",
+        "measure": "Lair noncombatant young ratio",
+        "value": "20% of total kuo-toa",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00478",
+        "group_id": "OBS-00478",
+        "subject": "Kuo-Toa",
+        "printed_page": "216",
+        "measure": "Lair slaves",
+        "value": "50% of total male population",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "association",
+        "note": "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00484",
+        "group_id": "OBS-00484",
+        "subject": "Lammasu",
+        "printed_page": "218",
+        "measure": "Lair young ratio",
+        "value": "25% of adult population",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00490",
+        "group_id": "OBS-00490",
+        "subject": "Leprechaun",
+        "printed_page": "220",
+        "measure": "Lair child ratio",
+        "value": "One child per ten adults encountered",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "encounter_ratio",
+        "note": "Encounter-conditioned age or subgroup ratio; no inference of population-wide prevalence.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00491",
+        "group_id": "OBS-00491",
+        "subject": "Leucrotta",
+        "printed_page": "221",
+        "measure": "Immature lair association",
+        "value": "10% chance of one extra immature individual per four in lair",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00505",
+        "group_id": "OBS-00505",
+        "subject": "Fire lizard",
+        "printed_page": "226",
+        "measure": "Hunting interval",
+        "value": "Every fortnight",
+        "tags": [
+          "movement_or_aggregation"
+        ],
+        "category": "activity_or_movement",
+        "note": "Temporal activity, migration, foraging or aggregation; no exposure or density inferred.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00506",
+        "group_id": "OBS-00506",
+        "subject": "Fire lizard",
+        "printed_page": "226",
+        "measure": "Lair egg inventory",
+        "value": "10% chance of 1–4 eggs",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00509",
+        "group_id": "OBS-00509",
+        "subject": "Giant lizard",
+        "printed_page": "226",
+        "measure": "Lair ages",
+        "value": "Eggs to century-old adults",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "identity_or_development",
+        "note": "Identity, origin, life-stage or reproductive relation rather than spatial measurement.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00510",
+        "group_id": "OBS-00510",
+        "subject": "Lizard Man",
+        "printed_page": "227",
+        "measure": "Underwater lair frequency",
+        "value": "35%",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "habitat_or_resource",
+        "note": "Lair location, structure or resource dependence; not area or occupancy fraction.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00511",
+        "group_id": "OBS-00511",
+        "subject": "Lizard Man",
+        "printed_page": "227",
+        "measure": "Advanced tribe frequency",
+        "value": "About one in ten tribes",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "identity_or_development",
+        "note": "Identity, origin, life-stage or reproductive relation rather than spatial measurement.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00518",
+        "group_id": "OBS-00518",
+        "subject": "Lycanthropes (general)",
+        "printed_page": "230–231",
+        "measure": "Population origins",
+        "value": "Inherited true, acquired infection, magical item-induced, spell-cursed",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "identity_or_development",
+        "note": "Identity, origin, life-stage or reproductive relation rather than spatial measurement.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00525",
+        "group_id": "OBS-00525",
+        "subject": "Werebat",
+        "printed_page": "233",
+        "measure": "Family composition",
+        "value": "Two parents and 1–4 young",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00527",
+        "group_id": "OBS-00527",
+        "subject": "Werebat",
+        "printed_page": "233",
+        "measure": "Lair associates",
+        "value": "20–200 ordinary bats (20d10); 1–10 giant bats",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "association",
+        "note": "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00539",
+        "group_id": "OBS-00539",
+        "subject": "Wereraven",
+        "printed_page": "238",
+        "measure": "Family composition",
+        "value": "2–8 adults; 1–4 young per two adults",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00540",
+        "group_id": "OBS-00540",
+        "subject": "Wereraven",
+        "printed_page": "238",
+        "measure": "Lair associates",
+        "value": "10–100 (10d10) ordinary ravens",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "association",
+        "note": "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00545",
+        "group_id": "OBS-00545",
+        "subject": "Werewolf",
+        "printed_page": "240",
+        "measure": "Family pack",
+        "value": "5–8 individuals: two adults and 3–6 cubs aged 6–9",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00554",
+        "group_id": "OBS-00554",
+        "subject": "Wild stag",
+        "printed_page": "242",
+        "measure": "Population role",
+        "value": "Male deer defending herd",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "identity_or_development",
+        "note": "Identity, origin, life-stage or reproductive relation rather than spatial measurement.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00557",
+        "group_id": "OBS-00557",
+        "subject": "Herd mammals",
+        "printed_page": "243",
+        "measure": "Herd size examples",
+        "value": "Four buffalo in family; 1,000 sheep in commercial flock",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "illustrative_census",
+        "note": "Illustrative group examples or soft bounds; not universal range.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00559",
+        "group_id": "OBS-00559",
+        "subject": "Gopher",
+        "printed_page": "244",
+        "measure": "Hidden colony members",
+        "value": "1d10 additional per encountered gopher",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "encounter",
+        "note": "Conditional encounter or hunting group observation; not census or detection probability.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00560",
+        "group_id": "OBS-00560",
+        "subject": "Pig",
+        "printed_page": "244",
+        "measure": "Wild population origin",
+        "value": "Escaped domestic pigs",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "identity_or_development",
+        "note": "Identity, origin, life-stage or reproductive relation rather than spatial measurement.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00569",
+        "group_id": "OBS-00569",
+        "subject": "Manticore",
+        "printed_page": "246",
+        "measure": "Lair juvenile probability",
+        "value": "20% chance of cubs under one year",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00590",
+        "group_id": "OBS-00590",
+        "subject": "Illithid",
+        "printed_page": "251",
+        "measure": "Captive population ratio",
+        "value": "At least two slaves per illithid",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "association",
+        "note": "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00605",
+        "group_id": "OBS-00605",
+        "subject": "Mold Man",
+        "printed_page": "256",
+        "measure": "Group HD distribution",
+        "value": "50% 1 HD; 25% 2 HD; remainder equally 3 or 4 HD",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00639",
+        "group_id": "OBS-00639",
+        "subject": "Nymph",
+        "printed_page": "270",
+        "measure": "Gathering duration",
+        "value": "Seldom more than a few months",
+        "tags": [
+          "movement_or_aggregation"
+        ],
+        "category": "activity_or_movement",
+        "note": "Temporal activity, migration, foraging or aggregation; no exposure or density inferred.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00642",
+        "group_id": "OBS-00642",
+        "subject": "Ogre",
+        "printed_page": "272",
+        "measure": "Tribe composition",
+        "value": "16–20 males; 2–12 females; 2–8 young",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00644",
+        "group_id": "OBS-00644",
+        "subject": "Ogre mage",
+        "printed_page": "273",
+        "measure": "Tribe composition",
+        "value": "2–5 females; 1–3 children",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00645",
+        "group_id": "OBS-00645",
+        "subject": "Merrow",
+        "printed_page": "273",
+        "measure": "Tribe composition",
+        "value": "1 chief; 2 patrol leaders; 2–24 standard; 2–24 females; 1–12 young; 1 shaman",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00661",
+        "group_id": "OBS-00661",
+        "subject": "Crystal ooze",
+        "printed_page": "279",
+        "measure": "Pod development",
+        "value": "7–10 days",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "identity_or_development",
+        "note": "Identity, origin, life-stage or reproductive relation rather than spatial measurement.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00666",
+        "group_id": "OBS-00666",
+        "subject": "Orc",
+        "printed_page": "282",
+        "measure": "Lair location",
+        "value": "75% underground; 25% wilderness village",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "habitat_or_resource",
+        "note": "Lair location, structure or resource dependence; not area or occupancy fraction.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00671",
+        "group_id": "OBS-00671",
+        "subject": "Orog",
+        "printed_page": "282",
+        "measure": "Tribe association",
+        "value": "10% of orc tribes have orogs; number 10% of male orc population",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "association",
+        "note": "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00676",
+        "group_id": "OBS-00676",
+        "subject": "Owlbear",
+        "printed_page": "284",
+        "measure": "Lair offspring",
+        "value": "25% chance of 1–6 eggs (20%) or young (80%)",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00681",
+        "group_id": "OBS-00681",
+        "subject": "Peryton",
+        "printed_page": "286",
+        "measure": "Nest egg inventory",
+        "value": "May contain 1d4 unhatched eggs",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00695",
+        "group_id": "OBS-00695",
+        "subject": "Yellow musk creeper",
+        "printed_page": "292",
+        "measure": "Host capacity",
+        "value": "One zombie per two flowers",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "feature_or_capacity",
+        "note": "Physical size or host capacity, not spatial range or population census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00715",
+        "group_id": "OBS-00715",
+        "subject": "Rakshasa",
+        "printed_page": "299",
+        "measure": "Nested caste fractions",
+        "value": "Ruhks 15% of all; rajahs 15% of ruhks; maharajahs 5% of rajahs",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "identity_or_development",
+        "note": "Identity, origin, life-stage or reproductive relation rather than spatial measurement.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00728",
+        "group_id": "OBS-00728",
+        "subject": "Roc",
+        "printed_page": "303",
+        "measure": "Nest eggs",
+        "value": "15% chance of 1d4+1 eggs",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00729",
+        "group_id": "OBS-00729",
+        "subject": "Roc",
+        "printed_page": "303",
+        "measure": "Foraging frequency",
+        "value": "Three trips daily; fourth feeding with young in nest",
+        "tags": [
+          "movement_or_aggregation"
+        ],
+        "category": "activity_or_movement",
+        "note": "Temporal activity, migration, foraging or aggregation; no exposure or density inferred.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00731",
+        "group_id": "OBS-00731",
+        "subject": "Roper",
+        "printed_page": "304",
+        "measure": "Migration trigger",
+        "value": "Local prey depletion",
+        "tags": [
+          "movement_or_aggregation"
+        ],
+        "category": "activity_or_movement",
+        "note": "Temporal activity, migration, foraging or aggregation; no exposure or density inferred.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00735",
+        "group_id": "OBS-00735",
+        "subject": "Sahuagin",
+        "printed_page": "307",
+        "measure": "Reported capital population",
+        "value": "5,000 plus retinue said to number 1,000 or more",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00736",
+        "group_id": "OBS-00736",
+        "subject": "Sahuagin",
+        "printed_page": "307",
+        "measure": "Additional lair population",
+        "value": "1 baron; 9 guards; 3d4×10 females; 1d4×10 hatchlings; 2d4×10 eggs",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00741",
+        "group_id": "OBS-00741",
+        "subject": "Satyr",
+        "printed_page": "308",
+        "measure": "Colony young ratio",
+        "value": "50% of adults",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00744",
+        "group_id": "OBS-00744",
+        "subject": "Giant scorpion",
+        "printed_page": "309",
+        "measure": "Lair egg inventory",
+        "value": "20% chance of 5d4 eggs",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nest_and_offspring",
+        "note": "Conditional nest or offspring inventory; eggs/young and occupancy distinct from total breeding stock.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00777",
+        "group_id": "OBS-00777",
+        "subject": "Nixie",
+        "printed_page": "329",
+        "measure": "Tribe population",
+        "value": "20–80; about one-third young",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00778",
+        "group_id": "OBS-00778",
+        "subject": "Nixie",
+        "printed_page": "329",
+        "measure": "Family size and tribe structure",
+        "value": "4–8 members; typically 10–15 families per tribe",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nested_social_units",
+        "note": "Nested social counts or role counts; cannot multiply into totals without checking scope.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00783",
+        "group_id": "OBS-00783",
+        "subject": "Atomie",
+        "printed_page": "330",
+        "measure": "Village population",
+        "value": "3d4×10 adults and 4d6 children",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00788",
+        "group_id": "OBS-00788",
+        "subject": "Su-monster",
+        "printed_page": "333",
+        "measure": "Family composition",
+        "value": "Two parents and two young",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00789",
+        "group_id": "OBS-00789",
+        "subject": "Su-monster",
+        "printed_page": "333",
+        "measure": "Family hunt participation",
+        "value": "50% chance entire family hunts; hunting packs 1d12",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "encounter",
+        "note": "Conditional encounter or hunting group observation; not census or detection probability.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00797",
+        "group_id": "OBS-00797",
+        "subject": "Tasloi",
+        "printed_page": "340",
+        "measure": "Lair female ratio",
+        "value": "70% of males",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00798",
+        "group_id": "OBS-00798",
+        "subject": "Tasloi",
+        "printed_page": "340",
+        "measure": "Lair young ratio",
+        "value": "50% of males",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00799",
+        "group_id": "OBS-00799",
+        "subject": "Tasloi",
+        "printed_page": "340",
+        "measure": "Lair trees and platforms",
+        "value": "1d6 large trees; 4d6 platforms",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "habitat_or_resource",
+        "note": "Lair location, structure or resource dependence; not area or occupancy fraction.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00802",
+        "group_id": "OBS-00802",
+        "subject": "Thought eater",
+        "printed_page": "341",
+        "measure": "Energy capacity",
+        "value": "1d100+100 PSP",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "feature_or_capacity",
+        "note": "Physical size or host capacity, not spatial range or population census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00812",
+        "group_id": "OBS-00812",
+        "subject": "Triton",
+        "printed_page": "347",
+        "measure": "Lair type",
+        "value": "80% undersea castle; 20% carved cavern",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "habitat_or_resource",
+        "note": "Lair location, structure or resource dependence; not area or occupancy fraction.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00814",
+        "group_id": "OBS-00814",
+        "subject": "Triton",
+        "printed_page": "347",
+        "measure": "Lair guard association",
+        "value": "75% chance 2d6 sea lions",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "association",
+        "note": "Social association, external dependants, guards, or captives; retain separate stocks or roles.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00816",
+        "group_id": "OBS-00816",
+        "subject": "Troglodyte",
+        "printed_page": "348",
+        "measure": "Lair female ratio",
+        "value": "100% of males",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00817",
+        "group_id": "OBS-00817",
+        "subject": "Troglodyte",
+        "printed_page": "348",
+        "measure": "Lair hatchling ratio",
+        "value": "About 50% of males",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00835",
+        "group_id": "OBS-00835",
+        "subject": "Umber hulk",
+        "printed_page": "352",
+        "measure": "Juvenile hunting transition",
+        "value": "Two years after birth",
+        "tags": [
+          "movement_or_aggregation"
+        ],
+        "category": "identity_or_development",
+        "note": "Identity, origin, life-stage or reproductive relation rather than spatial measurement.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00845",
+        "group_id": "OBS-00845",
+        "subject": "Wemic",
+        "printed_page": "357",
+        "measure": "Nested social grouping",
+        "value": "Up to 3d10 prides in tribe; 2d4 tribes in clan or nation",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "nested_social_units",
+        "note": "Nested social counts or role counts; cannot multiply into totals without checking scope.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00860",
+        "group_id": "OBS-00860",
+        "subject": "Wolf",
+        "printed_page": "362",
+        "measure": "Winter hunting",
+        "value": "One large quarry per week per pack usually",
+        "tags": [
+          "movement_or_aggregation"
+        ],
+        "category": "activity_or_movement",
+        "note": "Temporal activity, migration, foraging or aggregation; no exposure or density inferred.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "OBS-00870",
+        "group_id": "OBS-00870",
+        "subject": "Yeti",
+        "printed_page": "368",
+        "measure": "Family composition",
+        "value": "One male, one to three females; 50% chance of 1–6 young if females present",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "composition",
+        "note": "Social-unit composition or subgroup ratio; not a complete independent census.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      },
+      {
+        "observation_id": "V64-E001",
+        "group_id": "V64-E001",
+        "subject": "Lizard Man",
+        "printed_page": "227",
+        "measure": "Soft tribe population threshold",
+        "value": "Rarely more than 150 individuals",
+        "tags": [
+          "social_or_census"
+        ],
+        "category": "illustrative_census",
+        "note": "Illustrative group examples or soft bounds; not universal range.",
+        "status": "reviewed_label_scope_only",
+        "authority": "evidence_only_not_executable",
+        "density": null
+      }
+    ],
+    "counts": {
+      "composition": 40,
+      "nested_social_units": 6,
+      "nest_and_offspring": 15,
+      "association": 14,
+      "habitat_or_resource": 8,
+      "encounter": 5,
+      "activity_or_movement": 11,
+      "identity_or_development": 11,
+      "feature_or_capacity": 3,
+      "illustrative_census": 2,
+      "encounter_ratio": 1
+    },
+    "reviewed_candidates": 239,
+    "previously_typed": 123,
+    "newly_triaged": 116,
+    "awaiting_label_triage": 0
+  }
+}
