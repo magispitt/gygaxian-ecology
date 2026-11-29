@@ -1,0 +1,143 @@
+{
+  "input": {
+    "scope": "synthetic",
+    "snapshot": "t0",
+    "identity": "synthetic-animal",
+    "count_unit": "individuals",
+    "region": [
+      0,
+      0,
+      10,
+      10
+    ],
+    "patch_coverage": "complete",
+    "patches": [
+      {
+        "id": "west",
+        "rect": [
+          0,
+          0,
+          5,
+          10
+        ],
+        "suitable": true
+      },
+      {
+        "id": "east-north",
+        "rect": [
+          5,
+          5,
+          10,
+          10
+        ],
+        "suitable": null
+      },
+      {
+        "id": "east-south",
+        "rect": [
+          5,
+          0,
+          10,
+          5
+        ],
+        "suitable": false
+      }
+    ],
+    "groups": [
+      {
+        "id": "a",
+        "identity": "synthetic-animal",
+        "snapshot": "t0",
+        "count_unit": "individuals",
+        "count": 4,
+        "home": [
+          2,
+          2
+        ],
+        "territory": [
+          0,
+          0,
+          6,
+          6
+        ]
+      },
+      {
+        "id": "b",
+        "identity": "synthetic-animal",
+        "snapshot": "t0",
+        "count_unit": "individuals",
+        "count": 6,
+        "home": [
+          7,
+          7
+        ],
+        "territory": [
+          4,
+          4,
+          10,
+          10
+        ]
+      },
+      {
+        "id": "c",
+        "identity": "synthetic-animal",
+        "snapshot": "t0",
+        "count_unit": "individuals",
+        "count": 8,
+        "home": [
+          12,
+          4
+        ],
+        "territory": [
+          8,
+          2,
+          14,
+          8
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "scope": "synthetic_only",
+    "region_area": 100,
+    "habitat_area": {
+      "known_suitable": 50,
+      "known_unsuitable": 25,
+      "unknown": 25,
+      "unmapped": 0,
+      "possible_suitable": [
+        50,
+        75
+      ]
+    },
+    "territory": {
+      "summed_clipped_area": 84,
+      "known_union_area": 72,
+      "overlap_excess": 12,
+      "unknown_territory_groups": 0,
+      "possible_union_area": [
+        72,
+        72
+      ],
+      "known_union_by_habitat": {
+        "suitable": 34,
+        "unsuitable": 13,
+        "unknown": 25,
+        "unmapped": 0
+      }
+    },
+    "residency": {
+      "known_resident_groups": 2,
+      "external_groups": 1,
+      "unknown_home_groups": 0,
+      "known_resident_count": 10,
+      "missing_resident_counts": 0,
+      "listed_group_resident_count_bounds": [
+        10,
+        10
+      ]
+    },
+    "regional_density": null,
+    "placement": "not_authorized"
+  }
+}

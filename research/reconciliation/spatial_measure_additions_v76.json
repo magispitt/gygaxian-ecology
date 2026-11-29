@@ -1,0 +1,2743 @@
+{
+  "scope": "Evidence only",
+  "count_specs": [
+    [
+      17,
+      "count",
+      "individuals",
+      "tribe",
+      "open-ended",
+      20,
+      null
+    ],
+    [
+      22,
+      "count",
+      "individuals",
+      "lair",
+      "often",
+      1,
+      2
+    ],
+    [
+      24,
+      "dice_count",
+      "adult males",
+      "tribe",
+      "printed dice",
+      40,
+      400,
+      {
+        "n": 4,
+        "s": 10,
+        "multiplier": 10,
+        "offset": 0
+      }
+    ],
+    [
+      27,
+      "dice_count",
+      "eggs",
+      "lair",
+      "eggs not independent adults",
+      30,
+      300,
+      {
+        "n": 3,
+        "s": 10,
+        "multiplier": 10,
+        "offset": 0
+      }
+    ],
+    [
+      28,
+      "count",
+      "families",
+      "clan",
+      "upper bound",
+      null,
+      10
+    ],
+    [
+      32,
+      "count",
+      "individuals",
+      "hunting group",
+      "upper bound",
+      null,
+      12
+    ],
+    [
+      40,
+      "dice_count",
+      "individuals",
+      "wild herd",
+      "printed dice",
+      2,
+      8,
+      {
+        "n": 2,
+        "s": 4,
+        "multiplier": 1,
+        "offset": 0
+      }
+    ],
+    [
+      79,
+      "dice_count",
+      "members",
+      "tribe",
+      "printed dice",
+      11,
+      30,
+      {
+        "n": 1,
+        "s": 20,
+        "multiplier": 1,
+        "offset": 10
+      }
+    ],
+    [
+      102,
+      "count",
+      "individuals",
+      "lair",
+      "usually more than 30",
+      31,
+      null
+    ],
+    [
+      115,
+      "count",
+      "nests",
+      "aggregation",
+      "upper bound; one per pair",
+      null,
+      20
+    ],
+    [
+      117,
+      "dice_count",
+      "huts",
+      "community",
+      "structures not inhabitants",
+      2,
+      8,
+      {
+        "n": 2,
+        "s": 4,
+        "multiplier": 1,
+        "offset": 0
+      }
+    ],
+    [
+      134,
+      "count",
+      "additional males",
+      "lair",
+      "additional count, not total",
+      1,
+      6
+    ],
+    [
+      135,
+      "count",
+      "young",
+      "lair",
+      "not total",
+      5,
+      30
+    ],
+    [
+      198,
+      "count",
+      "individuals",
+      "encounter group",
+      "upper bound",
+      null,
+      6
+    ],
+    [
+      203,
+      "dice_count",
+      "ordinary derro",
+      "lair",
+      "subgroup only",
+      33,
+      42,
+      {
+        "n": 3,
+        "s": 4,
+        "multiplier": 1,
+        "offset": 30
+      }
+    ],
+    [
+      235,
+      "dice_count",
+      "normal inhabitants",
+      "community",
+      "normal inhabitants only",
+      103,
+      400,
+      {
+        "n": 3,
+        "s": 100,
+        "multiplier": 1,
+        "offset": 100
+      }
+    ],
+    [
+      262,
+      "dice_count",
+      "dao",
+      "mazework",
+      "printed dice",
+      4,
+      40,
+      {
+        "n": 4,
+        "s": 10,
+        "multiplier": 1,
+        "offset": 0
+      }
+    ],
+    [
+      265,
+      "dice_count",
+      "members",
+      "tribe",
+      "printed dice",
+      11,
+      30,
+      {
+        "n": 1,
+        "s": 20,
+        "multiplier": 1,
+        "offset": 10
+      }
+    ],
+    [
+      270,
+      "count",
+      "members",
+      "clan",
+      "upper bound",
+      null,
+      6
+    ],
+    [
+      271,
+      "count",
+      "clans",
+      "known neighboring clans",
+      "knowledge not complete census",
+      1,
+      8
+    ],
+    [
+      277,
+      "approximate_count",
+      "fighting individuals",
+      "largest known tribe",
+      "reported approximate maximum, not species cap",
+      80,
+      80
+    ],
+    [
+      280,
+      "dice_count",
+      "members",
+      "clan",
+      "printed dice",
+      4,
+      16,
+      {
+        "n": 4,
+        "s": 4,
+        "multiplier": 1,
+        "offset": 0
+      }
+    ],
+    [
+      281,
+      "dice_count",
+      "individuals",
+      "lair",
+      "printed dice",
+      13,
+      20,
+      {
+        "n": 1,
+        "s": 8,
+        "multiplier": 1,
+        "offset": 12
+      }
+    ],
+    [
+      284,
+      "dice_count",
+      "individuals",
+      "lair",
+      "printed dice",
+      9,
+      16,
+      {
+        "n": 1,
+        "s": 8,
+        "multiplier": 1,
+        "offset": 8
+      }
+    ],
+    [
+      288,
+      "dice_count",
+      "individuals",
+      "lair",
+      "printed dice",
+      9,
+      16,
+      {
+        "n": 1,
+        "s": 8,
+        "multiplier": 1,
+        "offset": 8
+      }
+    ],
+    [
+      298,
+      "count",
+      "members",
+      "clan",
+      "usually upper bound",
+      null,
+      10
+    ],
+    [
+      307,
+      "dice_count",
+      "males",
+      "lair",
+      "subgroup only",
+      5,
+      30,
+      {
+        "n": 5,
+        "s": 6,
+        "multiplier": 1,
+        "offset": 0
+      }
+    ],
+    [
+      309,
+      "dice_count",
+      "young",
+      "lair",
+      "subgroup only",
+      2,
+      12,
+      {
+        "n": 2,
+        "s": 6,
+        "multiplier": 1,
+        "offset": 0
+      }
+    ],
+    [
+      316,
+      "approximate_count",
+      "individuals",
+      "named city",
+      "not typical city",
+      2000000,
+      2000000
+    ],
+    [
+      320,
+      "count",
+      "adult males",
+      "lair",
+      "subgroup only",
+      20,
+      200
+    ],
+    [
+      327,
+      "dice_count",
+      "inhabitants",
+      "lair",
+      "printed dice",
+      40,
+      400,
+      {
+        "n": 4,
+        "s": 10,
+        "multiplier": 10,
+        "offset": 0
+      }
+    ],
+    [
+      331,
+      "count",
+      "inhabitants",
+      "reported city",
+      "reported upper bound",
+      null,
+      1000
+    ],
+    [
+      336,
+      "count",
+      "inhabitants",
+      "village",
+      "strictly fewer than 100",
+      null,
+      99
+    ],
+    [
+      358,
+      "dice_count",
+      "females",
+      "lair",
+      "subgroup only",
+      4,
+      24,
+      {
+        "n": 4,
+        "s": 6,
+        "multiplier": 1,
+        "offset": 0
+      }
+    ],
+    [
+      359,
+      "dice_count",
+      "children",
+      "lair",
+      "subgroup only",
+      4,
+      24,
+      {
+        "n": 4,
+        "s": 6,
+        "multiplier": 1,
+        "offset": 0
+      }
+    ],
+    [
+      363,
+      "dice_count",
+      "families",
+      "clan",
+      "families not individuals",
+      4,
+      16,
+      {
+        "n": 4,
+        "s": 4,
+        "multiplier": 1,
+        "offset": 0
+      }
+    ],
+    [
+      384,
+      "count",
+      "inhabitants",
+      "village",
+      "range",
+      30,
+      300
+    ],
+    [
+      388,
+      "approximate_count",
+      "individuals",
+      "lair",
+      "approximate",
+      6,
+      6
+    ],
+    [
+      397,
+      "dice_count",
+      "individuals",
+      "native-plane pack",
+      "plane-specific",
+      2,
+      40,
+      {
+        "n": 2,
+        "s": 20,
+        "multiplier": 1,
+        "offset": 0
+      }
+    ],
+    [
+      475,
+      "dice_count",
+      "second-level males",
+      "lair",
+      "subgroup only",
+      40,
+      400,
+      {
+        "n": 4,
+        "s": 10,
+        "multiplier": 10,
+        "offset": 0
+      }
+    ],
+    [
+      489,
+      "count",
+      "members",
+      "family clan",
+      "upper bound",
+      null,
+      20
+    ],
+    [
+      504,
+      "count",
+      "individuals",
+      "typical community",
+      "range",
+      10,
+      100
+    ],
+    [
+      562,
+      "count",
+      "individuals",
+      "city",
+      "range",
+      40,
+      400
+    ],
+    [
+      580,
+      "count",
+      "base males",
+      "community",
+      "subgroup only",
+      100,
+      600
+    ],
+    [
+      594,
+      "count",
+      "individuals",
+      "community",
+      "upper bound",
+      null,
+      8
+    ],
+    [
+      606,
+      "count",
+      "thorny packs",
+      "settlement",
+      "associated packs, not mold men",
+      1,
+      4
+    ],
+    [
+      615,
+      "dice_count",
+      "individuals",
+      "lair",
+      "not community census",
+      5,
+      20,
+      {
+        "n": 5,
+        "s": 4,
+        "multiplier": 1,
+        "offset": 0
+      }
+    ],
+    [
+      623,
+      "dice_count",
+      "circles",
+      "community",
+      "subunits not individuals",
+      1,
+      10,
+      {
+        "n": 1,
+        "s": 10,
+        "multiplier": 1,
+        "offset": 0
+      }
+    ],
+    [
+      632,
+      "count",
+      "members",
+      "family",
+      "range",
+      2,
+      3
+    ],
+    [
+      680,
+      "dice_count",
+      "creatures",
+      "nest",
+      "printed dice",
+      2,
+      8,
+      {
+        "n": 2,
+        "s": 4,
+        "multiplier": 1,
+        "offset": 0
+      }
+    ],
+    [
+      686,
+      "approximate_count",
+      "individuals",
+      "colony",
+      "approximate",
+      10,
+      10
+    ],
+    [
+      773,
+      "count",
+      "families",
+      "community",
+      "families not individuals",
+      4,
+      5
+    ],
+    [
+      810,
+      "count",
+      "additional males",
+      "lair with exceptional tritons",
+      "conditional additional count",
+      60,
+      60
+    ],
+    [
+      818,
+      "count",
+      "individuals",
+      "pack",
+      "range",
+      3,
+      12
+    ],
+    [
+      825,
+      "count",
+      "individuals",
+      "hunting pack",
+      "usual range only; larger packs possible",
+      4,
+      6
+    ],
+    [
+      829,
+      "count",
+      "individuals",
+      "group",
+      "range",
+      7,
+      12
+    ],
+    [
+      863,
+      "count",
+      "individuals",
+      "group",
+      "range",
+      10,
+      100
+    ]
+  ],
+  "distance_specs": [
+    [
+      8,
+      "miles",
+      "spacing",
+      "soft lower reference",
+      30,
+      30
+    ],
+    [
+      29,
+      "miles",
+      "radius",
+      "usual",
+      10,
+      10
+    ],
+    [
+      31,
+      "miles",
+      "distance from lair",
+      "upper bound",
+      null,
+      20
+    ],
+    [
+      67,
+      "feet",
+      "extent either side",
+      "approximate upper bound",
+      null,
+      300
+    ],
+    [
+      98,
+      "miles",
+      "influence radius",
+      "point",
+      5,
+      5
+    ],
+    [
+      187,
+      "miles",
+      "distance from lair",
+      "range",
+      1,
+      2
+    ],
+    [
+      275,
+      "miles",
+      "distance from caves",
+      "rarely beyond",
+      10,
+      10
+    ],
+    [
+      283,
+      "miles",
+      "hunting distance",
+      "upper bound",
+      null,
+      12
+    ],
+    [
+      480,
+      "miles",
+      "distance from lair",
+      "rarely beyond",
+      10,
+      10
+    ],
+    [
+      492,
+      "miles",
+      "ambiguous linear area",
+      "geometry unresolved",
+      20,
+      20
+    ],
+    [
+      591,
+      "miles",
+      "mental influence",
+      "range",
+      2,
+      5
+    ],
+    [
+      618,
+      "miles",
+      "hunting radius",
+      "approximate",
+      2,
+      2
+    ],
+    [
+      619,
+      "feet",
+      "pool diameter",
+      "range",
+      20,
+      200
+    ],
+    [
+      646,
+      "miles",
+      "territory radius",
+      "range",
+      10,
+      15
+    ],
+    [
+      655,
+      "miles",
+      "bond distance",
+      "point",
+      200,
+      200
+    ],
+    [
+      720,
+      "miles",
+      "hunting range",
+      "unspecified geometry",
+      60,
+      60
+    ],
+    [
+      727,
+      "miles",
+      "nest spacing",
+      "rarely closer",
+      20,
+      20
+    ],
+    [
+      742,
+      "miles",
+      "distance from home",
+      "rarely beyond",
+      10,
+      10
+    ],
+    [
+      743,
+      "miles",
+      "household spacing",
+      "upper bound",
+      null,
+      5
+    ],
+    [
+      754,
+      "feet",
+      "control radius",
+      "point",
+      240,
+      240
+    ],
+    [
+      779,
+      "miles",
+      "territory radius",
+      "range",
+      3,
+      5
+    ],
+    [
+      785,
+      "miles",
+      "territory diameter",
+      "point",
+      1,
+      1
+    ],
+    [
+      809,
+      "yards",
+      "animation radius",
+      "upper bound",
+      null,
+      60
+    ],
+    [
+      867,
+      "miles",
+      "territory width",
+      "approximate",
+      25,
+      25
+    ],
+    [
+      871,
+      "miles",
+      "foraging distance",
+      "usual",
+      15,
+      15
+    ],
+    [
+      875,
+      "yards",
+      "binding radius",
+      "point",
+      90,
+      90
+    ]
+  ],
+  "result": {
+    "counts": [
+      {
+        "observation_id": "OBS-00017",
+        "group_id": "OBS-00017",
+        "subject": "Locathah",
+        "printed_page": "228",
+        "measure": "Tribe size",
+        "value": "20 to several hundred",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "individuals",
+        "denominator": "tribe",
+        "qualifier": "open-ended",
+        "bounds": [
+          20,
+          null
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00022",
+        "group_id": "OBS-00022",
+        "subject": "Rust Monster",
+        "printed_page": "305",
+        "measure": "Lair occupancy",
+        "value": "Often 1–2",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "individuals",
+        "denominator": "lair",
+        "qualifier": "often",
+        "bounds": [
+          1,
+          2
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00024",
+        "group_id": "OBS-00024",
+        "subject": "Kobold",
+        "printed_page": "214",
+        "measure": "Average tribe adult males",
+        "value": "40–400 (4d10 × 10)",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "adult males",
+        "denominator": "tribe",
+        "qualifier": "printed dice",
+        "bounds": [
+          40,
+          400
+        ],
+        "dice": {
+          "n": 4,
+          "s": 10,
+          "multiplier": 10,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00027",
+        "group_id": "OBS-00027",
+        "subject": "Kobold",
+        "printed_page": "214",
+        "measure": "Lair eggs",
+        "value": "30–300 (3d10 × 10)",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "eggs",
+        "denominator": "lair",
+        "qualifier": "eggs not independent adults",
+        "bounds": [
+          30,
+          300
+        ],
+        "dice": {
+          "n": 3,
+          "s": 10,
+          "multiplier": 10,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00028",
+        "group_id": "OBS-00028",
+        "subject": "Kobold",
+        "printed_page": "214",
+        "measure": "Families per clan",
+        "value": "Up to 10",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "families",
+        "denominator": "clan",
+        "qualifier": "upper bound",
+        "bounds": [
+          null,
+          10
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00032",
+        "group_id": "OBS-00032",
+        "subject": "Griffon",
+        "printed_page": "178",
+        "measure": "Hunting group size",
+        "value": "12 or fewer",
+        "tags": [
+          "social_or_census",
+          "movement_or_aggregation"
+        ],
+        "kind": "count",
+        "unit": "individuals",
+        "denominator": "hunting group",
+        "qualifier": "upper bound",
+        "bounds": [
+          null,
+          12
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00040",
+        "group_id": "OBS-00040",
+        "subject": "Hippocampus",
+        "printed_page": "189",
+        "measure": "Wild herd size",
+        "value": "2d4",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "individuals",
+        "denominator": "wild herd",
+        "qualifier": "printed dice",
+        "bounds": [
+          2,
+          8
+        ],
+        "dice": {
+          "n": 2,
+          "s": 4,
+          "multiplier": 1,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00079",
+        "group_id": "OBS-00079",
+        "subject": "Aarakocra",
+        "printed_page": "5",
+        "measure": "Tribe members",
+        "value": "11–30 (1d20+10)",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "members",
+        "denominator": "tribe",
+        "qualifier": "printed dice",
+        "bounds": [
+          11,
+          30
+        ],
+        "dice": {
+          "n": 1,
+          "s": 20,
+          "multiplier": 1,
+          "offset": 10
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00102",
+        "group_id": "OBS-00102",
+        "subject": "Bat, Night Hunter",
+        "printed_page": "16",
+        "measure": "Lair population",
+        "value": "Usually over 30",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "individuals",
+        "denominator": "lair",
+        "qualifier": "usually more than 30",
+        "bounds": [
+          31,
+          null
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00115",
+        "group_id": "OBS-00115",
+        "subject": "Giant Eagle",
+        "printed_page": "27",
+        "measure": "Nest aggregation",
+        "value": "Up to 20 nests, one per mated pair",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "nests",
+        "denominator": "aggregation",
+        "qualifier": "upper bound; one per pair",
+        "bounds": [
+          null,
+          20
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00117",
+        "group_id": "OBS-00117",
+        "subject": "Eblis",
+        "printed_page": "27",
+        "measure": "Community structures",
+        "value": "2d4 huts",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "huts",
+        "denominator": "community",
+        "qualifier": "structures not inhabitants",
+        "bounds": [
+          2,
+          8
+        ],
+        "dice": {
+          "n": 2,
+          "s": 4,
+          "multiplier": 1,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00134",
+        "group_id": "OBS-00134",
+        "subject": "Centaur",
+        "printed_page": "41",
+        "measure": "Lair additional males",
+        "value": "1–6",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "additional males",
+        "denominator": "lair",
+        "qualifier": "additional count, not total",
+        "bounds": [
+          1,
+          6
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00135",
+        "group_id": "OBS-00135",
+        "subject": "Centaur",
+        "printed_page": "41",
+        "measure": "Lair young",
+        "value": "5–30",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "young",
+        "denominator": "lair",
+        "qualifier": "not total",
+        "bounds": [
+          5,
+          30
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00198",
+        "group_id": "OBS-00198",
+        "subject": "Dryad",
+        "printed_page": "93",
+        "measure": "Group encounter",
+        "value": "Up to 6",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "individuals",
+        "denominator": "encounter group",
+        "qualifier": "upper bound",
+        "bounds": [
+          null,
+          6
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00203",
+        "group_id": "OBS-00203",
+        "subject": "Dwarf, Derro",
+        "printed_page": "97",
+        "measure": "Ordinary derro per lair",
+        "value": "3d4+30",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "ordinary derro",
+        "denominator": "lair",
+        "qualifier": "subgroup only",
+        "bounds": [
+          33,
+          42
+        ],
+        "dice": {
+          "n": 3,
+          "s": 4,
+          "multiplier": 1,
+          "offset": 30
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00235",
+        "group_id": "OBS-00235",
+        "subject": "Aquatic Elf",
+        "printed_page": "111",
+        "measure": "Community normal inhabitants",
+        "value": "3d100+100",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "normal inhabitants",
+        "denominator": "community",
+        "qualifier": "normal inhabitants only",
+        "bounds": [
+          103,
+          400
+        ],
+        "dice": {
+          "n": 3,
+          "s": 100,
+          "multiplier": 1,
+          "offset": 100
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00262",
+        "group_id": "OBS-00262",
+        "subject": "Dao",
+        "printed_page": "127",
+        "measure": "Mazework population",
+        "value": "4d10 dao",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "dao",
+        "denominator": "mazework",
+        "qualifier": "printed dice",
+        "bounds": [
+          4,
+          40
+        ],
+        "dice": {
+          "n": 4,
+          "s": 10,
+          "multiplier": 1,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00265",
+        "group_id": "OBS-00265",
+        "subject": "Jann",
+        "printed_page": "129",
+        "measure": "Tribe size",
+        "value": "1d20+10",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "members",
+        "denominator": "tribe",
+        "qualifier": "printed dice",
+        "bounds": [
+          11,
+          30
+        ],
+        "dice": {
+          "n": 1,
+          "s": 20,
+          "multiplier": 1,
+          "offset": 10
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00270",
+        "group_id": "OBS-00270",
+        "subject": "Cloud Giant",
+        "printed_page": "132",
+        "measure": "Clan size",
+        "value": "No more than six",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "members",
+        "denominator": "clan",
+        "qualifier": "upper bound",
+        "bounds": [
+          null,
+          6
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00271",
+        "group_id": "OBS-00271",
+        "subject": "Cloud Giant",
+        "printed_page": "132",
+        "measure": "Known neighboring clans",
+        "value": "1–8",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "clans",
+        "denominator": "known neighboring clans",
+        "qualifier": "knowledge not complete census",
+        "bounds": [
+          1,
+          8
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00277",
+        "group_id": "OBS-00277",
+        "subject": "Cyclopskin",
+        "printed_page": "133",
+        "measure": "Largest known tribe",
+        "value": "Around 80 fighting individuals",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "approximate_count",
+        "unit": "fighting individuals",
+        "denominator": "largest known tribe",
+        "qualifier": "reported approximate maximum, not species cap",
+        "bounds": [
+          80,
+          80
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00280",
+        "group_id": "OBS-00280",
+        "subject": "Firbolg",
+        "printed_page": "136",
+        "measure": "Clan size",
+        "value": "4d4",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "members",
+        "denominator": "clan",
+        "qualifier": "printed dice",
+        "bounds": [
+          4,
+          16
+        ],
+        "dice": {
+          "n": 4,
+          "s": 4,
+          "multiplier": 1,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00281",
+        "group_id": "OBS-00281",
+        "subject": "Fire Giant",
+        "printed_page": "137",
+        "measure": "Lair population",
+        "value": "1d8+12",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "individuals",
+        "denominator": "lair",
+        "qualifier": "printed dice",
+        "bounds": [
+          13,
+          20
+        ],
+        "dice": {
+          "n": 1,
+          "s": 8,
+          "multiplier": 1,
+          "offset": 12
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00284",
+        "group_id": "OBS-00284",
+        "subject": "Frost Giant",
+        "printed_page": "140",
+        "measure": "Lair population",
+        "value": "1d8+8",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "individuals",
+        "denominator": "lair",
+        "qualifier": "printed dice",
+        "bounds": [
+          9,
+          16
+        ],
+        "dice": {
+          "n": 1,
+          "s": 8,
+          "multiplier": 1,
+          "offset": 8
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00288",
+        "group_id": "OBS-00288",
+        "subject": "Hill Giant",
+        "printed_page": "141",
+        "measure": "Lair population",
+        "value": "1d8+8",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "individuals",
+        "denominator": "lair",
+        "qualifier": "printed dice",
+        "bounds": [
+          9,
+          16
+        ],
+        "dice": {
+          "n": 1,
+          "s": 8,
+          "multiplier": 1,
+          "offset": 8
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00298",
+        "group_id": "OBS-00298",
+        "subject": "Stone Giant",
+        "printed_page": "145",
+        "measure": "Clan size",
+        "value": "Usually no more than 10",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "members",
+        "denominator": "clan",
+        "qualifier": "usually upper bound",
+        "bounds": [
+          null,
+          10
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00307",
+        "group_id": "OBS-00307",
+        "subject": "Verbeeg",
+        "printed_page": "147",
+        "measure": "Lair male count",
+        "value": "5d6",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "males",
+        "denominator": "lair",
+        "qualifier": "subgroup only",
+        "bounds": [
+          5,
+          30
+        ],
+        "dice": {
+          "n": 5,
+          "s": 6,
+          "multiplier": 1,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00309",
+        "group_id": "OBS-00309",
+        "subject": "Verbeeg",
+        "printed_page": "147",
+        "measure": "Lair young",
+        "value": "2d6",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "young",
+        "denominator": "lair",
+        "qualifier": "subgroup only",
+        "bounds": [
+          2,
+          12
+        ],
+        "dice": {
+          "n": 2,
+          "s": 6,
+          "multiplier": 1,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00316",
+        "group_id": "OBS-00316",
+        "subject": "Githzerai",
+        "printed_page": "156",
+        "measure": "Shra’kt’lor population",
+        "value": "Approximately 2,000,000",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "approximate_count",
+        "unit": "individuals",
+        "denominator": "named city",
+        "qualifier": "not typical city",
+        "bounds": [
+          2000000,
+          2000000
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00320",
+        "group_id": "OBS-00320",
+        "subject": "Gnoll",
+        "printed_page": "158",
+        "measure": "Lair adult males",
+        "value": "20–200",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "adult males",
+        "denominator": "lair",
+        "qualifier": "subgroup only",
+        "bounds": [
+          20,
+          200
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00327",
+        "group_id": "OBS-00327",
+        "subject": "Rock Gnome",
+        "printed_page": "159",
+        "measure": "Lair inhabitants",
+        "value": "4d10 × 10 (40–400)",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "inhabitants",
+        "denominator": "lair",
+        "qualifier": "printed dice",
+        "bounds": [
+          40,
+          400
+        ],
+        "dice": {
+          "n": 4,
+          "s": 10,
+          "multiplier": 10,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00331",
+        "group_id": "OBS-00331",
+        "subject": "Svirfneblin",
+        "printed_page": "160",
+        "measure": "Reported city size",
+        "value": "Up to 1,000",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "inhabitants",
+        "denominator": "reported city",
+        "qualifier": "reported upper bound",
+        "bounds": [
+          null,
+          1000
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00336",
+        "group_id": "OBS-00336",
+        "subject": "Forest Gnome",
+        "printed_page": "161",
+        "measure": "Village size",
+        "value": "Fewer than 100",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "inhabitants",
+        "denominator": "village",
+        "qualifier": "strictly fewer than 100",
+        "bounds": [
+          null,
+          99
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00358",
+        "group_id": "OBS-00358",
+        "subject": "Mite",
+        "printed_page": "175",
+        "measure": "Lair females",
+        "value": "4d6",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "females",
+        "denominator": "lair",
+        "qualifier": "subgroup only",
+        "bounds": [
+          4,
+          24
+        ],
+        "dice": {
+          "n": 4,
+          "s": 6,
+          "multiplier": 1,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00359",
+        "group_id": "OBS-00359",
+        "subject": "Mite",
+        "printed_page": "175",
+        "measure": "Lair children",
+        "value": "4d6",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "children",
+        "denominator": "lair",
+        "qualifier": "subgroup only",
+        "bounds": [
+          4,
+          24
+        ],
+        "dice": {
+          "n": 4,
+          "s": 6,
+          "multiplier": 1,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00363",
+        "group_id": "OBS-00363",
+        "subject": "Jermlaine",
+        "printed_page": "177",
+        "measure": "Clan size",
+        "value": "4d4 families",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "families",
+        "denominator": "clan",
+        "qualifier": "families not individuals",
+        "bounds": [
+          4,
+          16
+        ],
+        "dice": {
+          "n": 4,
+          "s": 4,
+          "multiplier": 1,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00384",
+        "group_id": "OBS-00384",
+        "subject": "Halfling",
+        "printed_page": "183",
+        "measure": "Village size",
+        "value": "30–300",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "inhabitants",
+        "denominator": "village",
+        "qualifier": "range",
+        "bounds": [
+          30,
+          300
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00388",
+        "group_id": "OBS-00388",
+        "subject": "Harpy",
+        "printed_page": "184",
+        "measure": "Typical lair",
+        "value": "About 6",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "approximate_count",
+        "unit": "individuals",
+        "denominator": "lair",
+        "qualifier": "approximate",
+        "bounds": [
+          6,
+          6
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00397",
+        "group_id": "OBS-00397",
+        "subject": "Hell Hound",
+        "printed_page": "187",
+        "measure": "Native-plane pack",
+        "value": "2d20",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "individuals",
+        "denominator": "native-plane pack",
+        "qualifier": "plane-specific",
+        "bounds": [
+          2,
+          40
+        ],
+        "dice": {
+          "n": 2,
+          "s": 20,
+          "multiplier": 1,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00475",
+        "group_id": "OBS-00475",
+        "subject": "Kuo-Toa",
+        "printed_page": "216",
+        "measure": "Lair base male count",
+        "value": "4d10 × 10 second-level males",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "second-level males",
+        "denominator": "lair",
+        "qualifier": "subgroup only",
+        "bounds": [
+          40,
+          400
+        ],
+        "dice": {
+          "n": 4,
+          "s": 10,
+          "multiplier": 10,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00489",
+        "group_id": "OBS-00489",
+        "subject": "Leprechaun",
+        "printed_page": "220",
+        "measure": "Family clan size",
+        "value": "Up to 20",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "members",
+        "denominator": "family clan",
+        "qualifier": "upper bound",
+        "bounds": [
+          null,
+          20
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00504",
+        "group_id": "OBS-00504",
+        "subject": "Ixitxachitl",
+        "printed_page": "209",
+        "measure": "Typical community size",
+        "value": "10–100 individuals",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "individuals",
+        "denominator": "typical community",
+        "qualifier": "range",
+        "bounds": [
+          10,
+          100
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00562",
+        "group_id": "OBS-00562",
+        "subject": "Manscorpion",
+        "printed_page": "245",
+        "measure": "City size",
+        "value": "40–400 individuals",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "individuals",
+        "denominator": "city",
+        "qualifier": "range",
+        "bounds": [
+          40,
+          400
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00580",
+        "group_id": "OBS-00580",
+        "subject": "Merman",
+        "printed_page": "249",
+        "measure": "Community base males",
+        "value": "100–600",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "base males",
+        "denominator": "community",
+        "qualifier": "subgroup only",
+        "bounds": [
+          100,
+          600
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00594",
+        "group_id": "OBS-00594",
+        "subject": "Minotaur",
+        "printed_page": "252",
+        "measure": "Community size",
+        "value": "Up to eight",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "individuals",
+        "denominator": "community",
+        "qualifier": "upper bound",
+        "bounds": [
+          null,
+          8
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00606",
+        "group_id": "OBS-00606",
+        "subject": "Mold Man",
+        "printed_page": "256",
+        "measure": "Settlement thorny packs",
+        "value": "1–4 packs",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "thorny packs",
+        "denominator": "settlement",
+        "qualifier": "associated packs, not mold men",
+        "bounds": [
+          1,
+          4
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00615",
+        "group_id": "OBS-00615",
+        "subject": "Muckdweller",
+        "printed_page": "259",
+        "measure": "Lair count",
+        "value": "5d4",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "individuals",
+        "denominator": "lair",
+        "qualifier": "not community census",
+        "bounds": [
+          5,
+          20
+        ],
+        "dice": {
+          "n": 5,
+          "s": 4,
+          "multiplier": 1,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00623",
+        "group_id": "OBS-00623",
+        "subject": "Myconid",
+        "printed_page": "265",
+        "measure": "Community circles",
+        "value": "1d10",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "circles",
+        "denominator": "community",
+        "qualifier": "subunits not individuals",
+        "bounds": [
+          1,
+          10
+        ],
+        "dice": {
+          "n": 1,
+          "s": 10,
+          "multiplier": 1,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00632",
+        "group_id": "OBS-00632",
+        "subject": "Dark naga",
+        "printed_page": "267",
+        "measure": "Family size",
+        "value": "Two or three",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "members",
+        "denominator": "family",
+        "qualifier": "range",
+        "bounds": [
+          2,
+          3
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00680",
+        "group_id": "OBS-00680",
+        "subject": "Peryton",
+        "printed_page": "286",
+        "measure": "Nest size",
+        "value": "2d4 creatures",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "dice_count",
+        "unit": "creatures",
+        "denominator": "nest",
+        "qualifier": "printed dice",
+        "bounds": [
+          2,
+          8
+        ],
+        "dice": {
+          "n": 2,
+          "s": 4,
+          "multiplier": 1,
+          "offset": 0
+        },
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00686",
+        "group_id": "OBS-00686",
+        "subject": "Piercer",
+        "printed_page": "290",
+        "measure": "Typical colony size",
+        "value": "About 10",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "approximate_count",
+        "unit": "individuals",
+        "denominator": "colony",
+        "qualifier": "approximate",
+        "bounds": [
+          10,
+          10
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00773",
+        "group_id": "OBS-00773",
+        "subject": "Sea sprite",
+        "printed_page": "329",
+        "measure": "Community size",
+        "value": "Four or five families",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "families",
+        "denominator": "community",
+        "qualifier": "families not individuals",
+        "bounds": [
+          4,
+          5
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00810",
+        "group_id": "OBS-00810",
+        "subject": "Triton",
+        "printed_page": "347",
+        "measure": "Lair additional male count",
+        "value": "60 males with exceptional tritons",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "additional males",
+        "denominator": "lair with exceptional tritons",
+        "qualifier": "conditional additional count",
+        "bounds": [
+          60,
+          60
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00818",
+        "group_id": "OBS-00818",
+        "subject": "Troll",
+        "printed_page": "349",
+        "measure": "Pack size",
+        "value": "3–12",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "individuals",
+        "denominator": "pack",
+        "qualifier": "range",
+        "bounds": [
+          3,
+          12
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00825",
+        "group_id": "OBS-00825",
+        "subject": "Saltwater troll",
+        "printed_page": "350",
+        "measure": "Hunting pack",
+        "value": "Usually four to six; sometimes several dozen",
+        "tags": [
+          "social_or_census",
+          "movement_or_aggregation"
+        ],
+        "kind": "count",
+        "unit": "individuals",
+        "denominator": "hunting pack",
+        "qualifier": "usual range only; larger packs possible",
+        "bounds": [
+          4,
+          6
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00829",
+        "group_id": "OBS-00829",
+        "subject": "Ice troll",
+        "printed_page": "351",
+        "measure": "Group size",
+        "value": "7–12",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "individuals",
+        "denominator": "group",
+        "qualifier": "range",
+        "bounds": [
+          7,
+          12
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00863",
+        "group_id": "OBS-00863",
+        "subject": "Thunderherder",
+        "printed_page": "364",
+        "measure": "Group size",
+        "value": "10–100",
+        "tags": [
+          "social_or_census"
+        ],
+        "kind": "count",
+        "unit": "individuals",
+        "denominator": "group",
+        "qualifier": "range",
+        "bounds": [
+          10,
+          100
+        ],
+        "dice": null,
+        "authority": "evidence_only_not_executable"
+      }
+    ],
+    "distances": [
+      {
+        "observation_id": "OBS-00008",
+        "group_id": "OBS-00008",
+        "subject": "Deepspawn",
+        "raw_value": "Seldom within 30 miles",
+        "unit": "miles",
+        "geometry": "spacing",
+        "qualifier": "soft lower reference",
+        "bounds": [
+          30,
+          30
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00029",
+        "group_id": "OBS-00029",
+        "subject": "Kobold",
+        "raw_value": "Usually 10 miles from lair",
+        "unit": "miles",
+        "geometry": "radius",
+        "qualifier": "usual",
+        "bounds": [
+          10,
+          10
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00031",
+        "group_id": "OBS-00031",
+        "subject": "Griffon",
+        "raw_value": "Within 20 miles of lair",
+        "unit": "miles",
+        "geometry": "distance from lair",
+        "qualifier": "upper bound",
+        "bounds": [
+          null,
+          20
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00067",
+        "group_id": "OBS-00067",
+        "subject": "Cave Fisher",
+        "raw_value": "No larger than about 300 feet to either side of lair",
+        "unit": "feet",
+        "geometry": "extent either side",
+        "qualifier": "approximate upper bound",
+        "bounds": [
+          null,
+          300
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00098",
+        "group_id": "OBS-00098",
+        "subject": "Banshee",
+        "raw_value": "5 miles",
+        "unit": "miles",
+        "geometry": "influence radius",
+        "qualifier": "point",
+        "bounds": [
+          5,
+          5
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00187",
+        "group_id": "OBS-00187",
+        "subject": "Firedrake",
+        "raw_value": "1–2 miles from lair",
+        "unit": "miles",
+        "geometry": "distance from lair",
+        "qualifier": "range",
+        "bounds": [
+          1,
+          2
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00275",
+        "group_id": "OBS-00275",
+        "subject": "Cyclopskin",
+        "raw_value": "Rarely beyond 10 miles from caves",
+        "unit": "miles",
+        "geometry": "distance from caves",
+        "qualifier": "rarely beyond",
+        "bounds": [
+          10,
+          10
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00283",
+        "group_id": "OBS-00283",
+        "subject": "Fog Giant",
+        "raw_value": "Up to 12 miles",
+        "unit": "miles",
+        "geometry": "hunting distance",
+        "qualifier": "upper bound",
+        "bounds": [
+          null,
+          12
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00480",
+        "group_id": "OBS-00480",
+        "subject": "Lamia",
+        "raw_value": "Hardly ever more than 10 miles",
+        "unit": "miles",
+        "geometry": "distance from lair",
+        "qualifier": "rarely beyond",
+        "bounds": [
+          10,
+          10
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00492",
+        "group_id": "OBS-00492",
+        "subject": "Leucrotta",
+        "raw_value": "20-mile area",
+        "unit": "miles",
+        "geometry": "ambiguous linear area",
+        "qualifier": "geometry unresolved",
+        "bounds": [
+          20,
+          20
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00591",
+        "group_id": "OBS-00591",
+        "subject": "Illithid",
+        "raw_value": "2–5 miles",
+        "unit": "miles",
+        "geometry": "mental influence",
+        "qualifier": "range",
+        "bounds": [
+          2,
+          5
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00618",
+        "group_id": "OBS-00618",
+        "subject": "Muckdweller",
+        "raw_value": "About two-mile radius",
+        "unit": "miles",
+        "geometry": "hunting radius",
+        "qualifier": "approximate",
+        "bounds": [
+          2,
+          2
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00619",
+        "group_id": "OBS-00619",
+        "subject": "Mudman",
+        "raw_value": "20–200 feet",
+        "unit": "feet",
+        "geometry": "pool diameter",
+        "qualifier": "range",
+        "bounds": [
+          20,
+          200
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00646",
+        "group_id": "OBS-00646",
+        "subject": "Merrow",
+        "raw_value": "10–15 miles",
+        "unit": "miles",
+        "geometry": "territory radius",
+        "qualifier": "range",
+        "bounds": [
+          10,
+          15
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00655",
+        "group_id": "OBS-00655",
+        "subject": "Olive slime creature",
+        "raw_value": "200 miles",
+        "unit": "miles",
+        "geometry": "bond distance",
+        "qualifier": "point",
+        "bounds": [
+          200,
+          200
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00720",
+        "group_id": "OBS-00720",
+        "subject": "Remorhaz",
+        "raw_value": "60 miles",
+        "unit": "miles",
+        "geometry": "hunting range",
+        "qualifier": "unspecified geometry",
+        "bounds": [
+          60,
+          60
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00727",
+        "group_id": "OBS-00727",
+        "subject": "Roc",
+        "raw_value": "Rarely within 20 miles of another nest",
+        "unit": "miles",
+        "geometry": "nest spacing",
+        "qualifier": "rarely closer",
+        "bounds": [
+          20,
+          20
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00742",
+        "group_id": "OBS-00742",
+        "subject": "Satyr",
+        "raw_value": "Rarely beyond ten miles from home",
+        "unit": "miles",
+        "geometry": "distance from home",
+        "qualifier": "rarely beyond",
+        "bounds": [
+          10,
+          10
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00743",
+        "group_id": "OBS-00743",
+        "subject": "Korred",
+        "raw_value": "Within five miles of one another",
+        "unit": "miles",
+        "geometry": "household spacing",
+        "qualifier": "upper bound",
+        "bounds": [
+          null,
+          5
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00754",
+        "group_id": "OBS-00754",
+        "subject": "Skeleton warrior",
+        "raw_value": "240 feet",
+        "unit": "feet",
+        "geometry": "control radius",
+        "qualifier": "point",
+        "bounds": [
+          240,
+          240
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00779",
+        "group_id": "OBS-00779",
+        "subject": "Nixie",
+        "raw_value": "3–5 miles",
+        "unit": "miles",
+        "geometry": "territory radius",
+        "qualifier": "range",
+        "bounds": [
+          3,
+          5
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00785",
+        "group_id": "OBS-00785",
+        "subject": "Stirge",
+        "raw_value": "One mile in diameter",
+        "unit": "miles",
+        "geometry": "territory diameter",
+        "qualifier": "point",
+        "bounds": [
+          1,
+          1
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00809",
+        "group_id": "OBS-00809",
+        "subject": "Treant",
+        "raw_value": "Up to two ordinary trees within 60 yards",
+        "unit": "yards",
+        "geometry": "animation radius",
+        "qualifier": "upper bound",
+        "bounds": [
+          null,
+          60
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00867",
+        "group_id": "OBS-00867",
+        "subject": "Wyvern",
+        "raw_value": "About 25 miles across",
+        "unit": "miles",
+        "geometry": "territory width",
+        "qualifier": "approximate",
+        "bounds": [
+          25,
+          25
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00871",
+        "group_id": "OBS-00871",
+        "subject": "Yeti",
+        "raw_value": "Usually 15 miles in all directions from lair",
+        "unit": "miles",
+        "geometry": "foraging distance",
+        "qualifier": "usual",
+        "bounds": [
+          15,
+          15
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      },
+      {
+        "observation_id": "OBS-00875",
+        "group_id": "OBS-00875",
+        "subject": "Guardian yugoloth",
+        "raw_value": "90 yards from protected object",
+        "unit": "yards",
+        "geometry": "binding radius",
+        "qualifier": "point",
+        "bounds": [
+          90,
+          90
+        ],
+        "derived_area": null,
+        "authority": "evidence_only_not_executable"
+      }
+    ],
+    "untyped_candidates": [
+      "OBS-00009",
+      "OBS-00010",
+      "OBS-00021",
+      "OBS-00025",
+      "OBS-00026",
+      "OBS-00034",
+      "OBS-00036",
+      "OBS-00044",
+      "OBS-00050",
+      "OBS-00052",
+      "OBS-00054",
+      "OBS-00057",
+      "OBS-00058",
+      "OBS-00074",
+      "OBS-00075",
+      "OBS-00077",
+      "OBS-00078",
+      "OBS-00096",
+      "OBS-00113",
+      "OBS-00116",
+      "OBS-00119",
+      "OBS-00124",
+      "OBS-00127",
+      "OBS-00130",
+      "OBS-00139",
+      "OBS-00146",
+      "OBS-00154",
+      "OBS-00155",
+      "OBS-00158",
+      "OBS-00165",
+      "OBS-00180",
+      "OBS-00214",
+      "OBS-00219",
+      "OBS-00224",
+      "OBS-00272",
+      "OBS-00289",
+      "OBS-00300",
+      "OBS-00303",
+      "OBS-00308",
+      "OBS-00315",
+      "OBS-00334",
+      "OBS-00345",
+      "OBS-00346",
+      "OBS-00348",
+      "OBS-00366",
+      "OBS-00368",
+      "OBS-00375",
+      "OBS-00395",
+      "OBS-00403",
+      "OBS-00428",
+      "OBS-00429",
+      "OBS-00437",
+      "OBS-00438",
+      "OBS-00444",
+      "OBS-00452",
+      "OBS-00459",
+      "OBS-00476",
+      "OBS-00477",
+      "OBS-00478",
+      "OBS-00484",
+      "OBS-00490",
+      "OBS-00491",
+      "OBS-00505",
+      "OBS-00506",
+      "OBS-00509",
+      "OBS-00510",
+      "OBS-00511",
+      "OBS-00518",
+      "OBS-00525",
+      "OBS-00527",
+      "OBS-00539",
+      "OBS-00540",
+      "OBS-00545",
+      "OBS-00554",
+      "OBS-00557",
+      "OBS-00559",
+      "OBS-00560",
+      "OBS-00569",
+      "OBS-00590",
+      "OBS-00605",
+      "OBS-00639",
+      "OBS-00642",
+      "OBS-00644",
+      "OBS-00645",
+      "OBS-00661",
+      "OBS-00666",
+      "OBS-00671",
+      "OBS-00676",
+      "OBS-00681",
+      "OBS-00695",
+      "OBS-00715",
+      "OBS-00728",
+      "OBS-00729",
+      "OBS-00731",
+      "OBS-00735",
+      "OBS-00736",
+      "OBS-00741",
+      "OBS-00744",
+      "OBS-00777",
+      "OBS-00778",
+      "OBS-00783",
+      "OBS-00788",
+      "OBS-00789",
+      "OBS-00797",
+      "OBS-00798",
+      "OBS-00799",
+      "OBS-00802",
+      "OBS-00812",
+      "OBS-00814",
+      "OBS-00816",
+      "OBS-00817",
+      "OBS-00835",
+      "OBS-00845",
+      "OBS-00860",
+      "OBS-00870",
+      "V64-E001"
+    ]
+  },
+  "pair_scope_checks": [
+    {
+      "pair_id": "PAIR-004",
+      "printed_page": 214,
+      "disposition": "blocked_retained",
+      "note": "Tribe adult-male census; clan controls radius, up to ten families per clan. Number of clans per tribe and clan census unspecified.",
+      "pdf_page_1_indexed": 217,
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary prose; checksum matched; no new image inspection"
+    },
+    {
+      "pair_id": "PAIR-006",
+      "printed_page": 259,
+      "disposition": "blocked_retained",
+      "note": "5d4 per lair; community hunting radius about two miles. No explicit one-lair-per-community relationship.",
+      "pdf_page_1_indexed": 262,
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary prose; checksum matched; no new image inspection"
+    },
+    {
+      "pair_id": "PAIR-007",
+      "printed_page": 273,
+      "disposition": "social_scope_corroborated_geometry_blocked",
+      "note": "Typical tribe roster and general controlled radius in same entry. Freshwater caves and land foraging; area shape, proportion of water and exclusivity unstated. Roster arithmetic not a measured regional census.",
+      "pdf_page_1_indexed": 276,
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary prose; checksum matched; no new image inspection"
+    },
+    {
+      "pair_id": "PAIR-008",
+      "printed_page": 329,
+      "disposition": "social_scope_corroborated_geometry_blocked",
+      "note": "Tribe census and controlled radius explicitly same social unit. Family-product conflict retained; water habitat and geometry unresolved.",
+      "pdf_page_1_indexed": 332,
+      "source_id": "MM2E_1994",
+      "verification": "fresh extracted primary prose; checksum matched; no new image inspection"
+    }
+  ]
+}

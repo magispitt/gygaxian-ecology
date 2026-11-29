@@ -1,6 +1,6 @@
 # Next run
 
-## V76 — spatial calibration foundations
-- Read V75 measures, pairs and source checks. Expand remaining candidate classification (including census units), add explicit distance and count measures, source-confirm ambiguous pair scopes. Do not turn local group/area ratios into regional densities without area occupancy, overlap, detection and habitat assumptions.
-- Implement scale/aggregation semantics with synthetic fixtures; explicit disjoint patches, overlap handling, unknown data and occupancy bounds. No campaign-specific inputs or default biological rates. Continue broader prose-only completeness and audit unresolved contradictions.
-- Run standalone validators where available, report actual execution, update state and verify commit. No PDF in Git.
+## V77 — finish spatial candidate triage and encounter observation model
+- V76 adds 57 count measures, 26 structured distances and a synthetic disjoint patch/overlap aggregation fixture. Review remaining 116 candidate labels; distinguish census composition, associations, encounter counts, time and non-spatial false positives. Keep raw evidence and no assumed uniform ranges.
+- Develop encounter detection/effort model with synthetic tests, separate group encounter rates, population density, detection and encounter size. Preserve printed rarity semantics; do not assume rarity directly proportional to population. Explore explicit scenario assumptions, not real source rules.
+- Extend source pair checks and broader prose-only completeness as needed. Run standalone validators where available, record actual execution, update state and verify commit. No PDF in Git.

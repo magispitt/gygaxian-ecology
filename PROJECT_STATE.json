@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "V75",
+  "baseline": "V76",
   "phase": "prose-only variants and population identity reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
@@ -40,7 +40,7 @@
     "Audit source-issue policy constraints and quantitative gaps against original source",
     "V67 active view rebuilt, V66 candidates adjudicated; extend semantic review for embedded quantities and scope.",
     "V69 blocked rule slots and conditional hierarchy defined; extend authority to explicit user-approved scenarios only, no execution before scope and missing parameter resolution.",
-    "V75 explicit areas and population–area candidate pairs; extend spatial classifications and develop scale/aggregation semantics and overlap-aware calibration. No regional density authorized."
+    "V76 synthetic overlap and patch aggregation prototype; finish spatial classification, improve measure semantics and design encounter/detection calibration without source execution."
   ],
   "latest_source_verification": {
     "source_id": "MM2E_1994",
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V75 independently recomputed SHA-256, 391 pages; extracted primary prose pp5,40,187,190,209,214,259,266,273,284,329,334,347,350,351,353,362,363,368; original image p363 inspected. Some additional excerpts consulted but not adjudicated.",
+    "scope": "V76 independently recomputed registered SHA-256, 391 pages; extracted prose pp214,259,273,329; no fresh visual inspection.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -567,6 +567,17 @@
       },
       "assertions_passed": 13,
       "regional_density_rules": 0
+    },
+    "v76": {
+      "typed_spatial_rows": 123,
+      "new_count_measures": 57,
+      "new_distance_measures": 26,
+      "untyped_original_candidates": 116,
+      "explicit_area_measures": 13,
+      "pair_scope_text_checks": 4,
+      "synthetic_assertions_passed": 22,
+      "regional_density_rules": 0,
+      "scope": "Explicit count/distance metadata and synthetic rectangle union, patch bounds and home-based group residency."
     }
   }
 }
