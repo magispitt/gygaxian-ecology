@@ -1,0 +1,246 @@
+{
+  "version": "V104",
+  "scope": "Chosen additional local signatures for previously unmatched table clauses; matching only, not physical placement, source proof of coexistence, or native-plane assignment.",
+  "source": {
+    "id": "MM2E_1994",
+    "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "fresh_extracted_pages": [
+      70,
+      72,
+      77,
+      110,
+      123,
+      190,
+      213,
+      221,
+      226,
+      261,
+      328,
+      331,
+      334,
+      366
+    ],
+    "note": "Targeted extracted text reviewed; other clauses inherited from V97/V100. No fresh statistical image transcription."
+  },
+  "templates": [
+    [
+      "mountain_lake",
+      "temperate",
+      "mountain lake freshwater lake_shore cave",
+      "remote deep",
+      [
+        "S0098"
+      ],
+      "Amethyst shore and underwater cave lairs; lake water and mountain are interface, not simultaneous homogeneous medium."
+    ],
+    [
+      "extinct_volcano",
+      "subtropical",
+      "volcano mountain cave",
+      "extinct rocky",
+      [
+        "S0100"
+      ],
+      "Extinct volcano is a distinct condition from active volcano."
+    ],
+    [
+      "dry_temperate_hills",
+      "temperate",
+      "hill mountain cave land",
+      "arid rocky",
+      [
+        "S0104"
+      ],
+      "Copper dragon narrow caves, dry hills/mountains; possible local red dragon conflict."
+    ],
+    [
+      "subarctic_plain",
+      "subarctic",
+      "plain land grassland",
+      "outside",
+      [
+        "S0138",
+        "S0139"
+      ],
+      "Historical table clauses; no asserted actual mammoth/mastodon forage productivity."
+    ],
+    [
+      "temperate_shallow_sea",
+      "temperate",
+      "marine aquatic reef",
+      "shallow",
+      [
+        "S0142"
+      ],
+      "Sea elf shallow marine site; seaweed cover source context."
+    ],
+    [
+      "remote_tropical_island",
+      "tropical",
+      "island land jungle mountain",
+      "remote",
+      [
+        "S0158",
+        "S0293",
+        "S0440"
+      ],
+      "Gargantua island preference; also tropical hill/mountain lizard and bird-maiden candidate. Actual cohabitation not assumed."
+    ],
+    [
+      "unpopulated_rolling_hill",
+      "temperate",
+      "hill land plain",
+      "unpopulated remote outside",
+      [
+        "S0243"
+      ],
+      "Hippogriff preferred 10–40 mi² group hunting/grazing area and protected nest; not fixed minimum."
+    ],
+    [
+      "dark_moist_underground",
+      "temperate",
+      "underground cave",
+      "dark moist damp",
+      [
+        "S0270"
+      ],
+      "Larval stage and fungal/host context retained from V100; medium does not alone fulfill dependency."
+    ],
+    [
+      "forested_ridge",
+      "temperate",
+      "forest ridge mountain cave",
+      "remote",
+      [
+        "S0276",
+        "S0483"
+      ],
+      "Kirre Athas setting-specific origin retained; forest ridge candidate not proof of Prime native status. Wyvern cliff caves overlook forest or jungle."
+    ],
+    [
+      "broken_temperate_land",
+      "temperate",
+      "wasteland broken_terrain ravine land cave",
+      "rocky",
+      [
+        "S0288"
+      ],
+      "Leucrotta ravines and rock spires, lairs may be caves/ruins."
+    ],
+    [
+      "desert_crypt",
+      "subtropical",
+      "desert underground tomb",
+      "dry dark",
+      [
+        "V6A004"
+      ],
+      "Mummy requires production/death conditions; desert underground placement does not independently establish population."
+    ],
+    [
+      "dim_aquatic",
+      "temperate",
+      "aquatic freshwater cave",
+      "dimly_lit",
+      [
+        "S0351"
+      ],
+      "Inherited crystal ooze aquatic dim-light clause; salinity unresolved, freshwater chosen solely for candidate."
+    ],
+    [
+      "wild_temperate_shore",
+      "temperate",
+      "marine freshwater wilderness coast aquatic",
+      "remote",
+      [
+        "S0399"
+      ],
+      "Sirine alternative aquatic contexts; tags denote composite interface, not mixed salinity of water."
+    ],
+    [
+      "tropical_reef",
+      "tropical",
+      "marine aquatic reef",
+      "shallow",
+      [
+        "S0414",
+        "S0430"
+      ],
+      "Sea snake and sea sprite table match; separate predatory/reef ecology and transient sea snake aggregation remain."
+    ],
+    [
+      "warm_hill",
+      "subtropical",
+      "hill land",
+      "outside",
+      [
+        "S0421"
+      ],
+      "Inherited warm hill clause; warm label convention."
+    ],
+    [
+      "deep_marine_cavern",
+      "temperate",
+      "marine aquatic sea_bed cave",
+      "very_deep dark",
+      [
+        "S0436"
+      ],
+      "Kraken lairs thousands of feet below surface, large cavern complexes with captive breeding humans. No exact depth or volume; V104 1500-ft canyon does not meet this separately."
+    ],
+    [
+      "arid_land",
+      "tropical",
+      "land desert plain",
+      "arid",
+      [
+        "V7A019"
+      ],
+      "Thri-kreen arid land clause; no assumed native plane or population density."
+    ],
+    [
+      "underground_pool",
+      "temperate",
+      "underground pool aquatic cave",
+      "dark",
+      [
+        "V49A006"
+      ],
+      "Giant bloodworm table context; no source salinity inferred."
+    ]
+  ],
+  "additional_constraints": [
+    {
+      "profile_id": "S0436",
+      "printed_page": 331,
+      "kind": "depth_and_resource",
+      "depth_ft": null,
+      "source_extent": "thousands of feet",
+      "site": "large undersea cavern complex",
+      "resource": "human captive breeding stock, serves and feeds kraken",
+      "note": "Do not assume quantitative cavern volume, stable captive rate, or 1500-ft sahuagin canyon compatibility."
+    },
+    {
+      "profile_id": "S0098",
+      "printed_page": 70,
+      "kind": "interface",
+      "note": "Amethyst mountain lake shore and subaqueous caves; conflict with red and white dragons is local, not global exclusion."
+    },
+    {
+      "profile_id": "S0243",
+      "printed_page": 190,
+      "kind": "group_range",
+      "area_range_sq_mi": [
+        10,
+        40
+      ],
+      "note": "Preferred grazing/hunting area; group nest distinct; no imposed minimum."
+    },
+    {
+      "profile_id": "S0276",
+      "printed_page": 213,
+      "kind": "setting_origin",
+      "note": "Athas forests and jungles explicit; preserve named setting provenance and literal/analogue choice."
+    }
+  ]
+}
