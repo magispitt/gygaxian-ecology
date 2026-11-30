@@ -1,0 +1,4913 @@
+{
+  "rows": [
+    {
+      "profile_id": "S0001",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0001"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0002",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0002"
+      ],
+      "resource_ids": [
+        "RES-065",
+        "RES-066"
+      ],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0003",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:plain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:plain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [
+        "RES-067",
+        "RES-068"
+      ],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0004",
+      "branch_nodes": [],
+      "gap_status": "mobile_context",
+      "gap_contexts": [
+        {
+          "label": "known_worlds",
+          "node": "route"
+        },
+        {
+          "label": "ship",
+          "node": "route"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0005",
+      "branch_nodes": [],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [],
+        "prime": "wildspace residence; not a planetary surface population",
+        "basis": "printed p9; Wildspace inhabitant; Prime spatial domain, not an independent plane.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 9
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [
+        "RES-073",
+        "RES-074"
+      ],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0006",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:hill"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0007",
+      "branch_nodes": [
+        {
+          "literals": [
+            "plane:nine_hells"
+          ],
+          "nodes": [
+            "planar"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Nine Hells"
+        ],
+        "prime": "Prime influence; visitation mechanism/individual count unresolved",
+        "basis": "printed p11; Baatezu native society, caste classification; not four independent breeding species.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 11
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0008",
+      "branch_nodes": [
+        {
+          "literals": [
+            "plane:nine_hells"
+          ],
+          "nodes": [
+            "planar"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Nine Hells"
+        ],
+        "prime": "Prime influence; visitation mechanism/individual count unresolved",
+        "basis": "printed p11; Baatezu native society, caste classification; not four independent breeding species.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 11
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0009",
+      "branch_nodes": [
+        {
+          "literals": [
+            "plane:nine_hells"
+          ],
+          "nodes": [
+            "planar"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Nine Hells"
+        ],
+        "prime": "Prime influence; visitation mechanism/individual count unresolved",
+        "basis": "printed p11; Baatezu native society, caste classification; not four independent breeding species.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 11
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0010",
+      "branch_nodes": [
+        {
+          "literals": [
+            "plane:nine_hells"
+          ],
+          "nodes": [
+            "planar"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Nine Hells"
+        ],
+        "prime": "Prime influence; visitation mechanism/individual count unresolved",
+        "basis": "printed p11; Baatezu native society, caste classification; not four independent breeding species.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 11
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0011",
+      "branch_nodes": [],
+      "gap_status": "medium_supported",
+      "gap_contexts": [
+        {
+          "label": "desolate_zone",
+          "node": "land"
+        },
+        {
+          "label": "ruin",
+          "node": "settlement"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0012",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0013",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0014",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0015",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0193"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0016",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0017",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:cave"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0018",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0019",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0082"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0020",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0021",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0022",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0023",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0024",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:cold"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0025",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0026",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0027",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0028",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:jungle"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0029",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0030",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:freshwater"
+          ],
+          "nodes": [
+            "freshwater"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0031",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "V5001",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:remote"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0002",
+        "VAR-0003",
+        "VAR-0004",
+        "VAR-0007",
+        "VAR-0008"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "V5002",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:remote"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "V5003",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:deep",
+            "terrain:marine"
+          ],
+          "nodes": [
+            "marine"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "V5004",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:remote"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [
+        "RES-017",
+        "RES-018",
+        "RES-019"
+      ],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "V5005",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:remote"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "V5006",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:remote"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0005",
+        "VAR-0006"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0032",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:remote"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0083",
+        "CEN-0084"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0033",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:remote"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0001"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0034",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:remote"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0035",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:remote"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0036",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:remote"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0037",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:remote"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0001",
+      "branch_nodes": [],
+      "gap_status": "resource_only",
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0002",
+      "branch_nodes": [],
+      "gap_status": "medium_supported",
+      "gap_contexts": [
+        {
+          "label": "wetland",
+          "node": "land"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0003",
+      "branch_nodes": [],
+      "gap_status": "activity_only",
+      "gap_contexts": [
+        {
+          "label": "air",
+          "node": "aerial"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0004",
+      "branch_nodes": [],
+      "gap_status": "site_dependency",
+      "gap_contexts": [
+        {
+          "label": "nest_site",
+          "node": "dependency"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0085",
+        "CEN-0086"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0005",
+      "branch_nodes": [],
+      "gap_status": "site_dependency",
+      "gap_contexts": [
+        {
+          "label": "nest_site",
+          "node": "dependency"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0196"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0006",
+      "branch_nodes": [],
+      "gap_status": "medium_supported",
+      "gap_contexts": [
+        {
+          "label": "wetland",
+          "node": "land"
+        },
+        {
+          "label": "settlement",
+          "node": "settlement"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0087"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0007",
+      "branch_nodes": [],
+      "gap_status": "activity_only",
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0008",
+      "branch_nodes": [],
+      "gap_status": "aggregate_unresolved",
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0135",
+        "VAR-0136",
+        "VAR-0137"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0009",
+      "branch_nodes": [],
+      "gap_status": "activity_only",
+      "gap_contexts": [
+        {
+          "label": "nest_site",
+          "node": "dependency"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0010",
+      "branch_nodes": [],
+      "gap_status": "activity_only",
+      "gap_contexts": [
+        {
+          "label": "nest_site",
+          "node": "dependency"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [
+        "RES-054"
+      ],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0011",
+      "branch_nodes": [],
+      "gap_status": "medium_supported",
+      "gap_contexts": [
+        {
+          "label": "remote_wilderness",
+          "node": "land"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0012",
+      "branch_nodes": [],
+      "gap_status": "activity_only",
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0013",
+      "branch_nodes": [],
+      "gap_status": "activity_only",
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0013"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0014",
+      "branch_nodes": [],
+      "gap_status": "activity_only",
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0015",
+      "branch_nodes": [],
+      "gap_status": "activity_only",
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0016",
+      "branch_nodes": [],
+      "gap_status": "medium_supported",
+      "gap_contexts": [
+        {
+          "label": "freshwater",
+          "node": "freshwater"
+        },
+        {
+          "label": "wetland",
+          "node": "land"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0017",
+      "branch_nodes": [],
+      "gap_status": "resource_only",
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "C0018",
+      "branch_nodes": [],
+      "gap_status": "resource_only",
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0038",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0088",
+        "CEN-0089"
+      ],
+      "resource_ids": [
+        "RES-020"
+      ],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0039",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0070"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S25A001",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0069"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "V6A032",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "condition:rural"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "V6A033",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:human_presence"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0040",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0041",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0042",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:swamp"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:swamp"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:swamp"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0014"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0043",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0044",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:plain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:grassland"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0045",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:jungle"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0090"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0046",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:jungle"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0047",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:plain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:grassland"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0091",
+        "CEN-0092"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0048",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:warm"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0049",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:plain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:desert"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0050",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:subarctic",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0051",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:subarctic_to_tropical",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0093"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0052",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:subarctic_to_tropical"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0053",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:inhabited"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0054"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0054",
+      "branch_nodes": [
+        {
+          "literals": [
+            "!climate:arctic"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0055",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0056",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:swamp"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0057",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0192"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0058",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0071",
+        "CEN-0072",
+        "CEN-0073"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0059",
+      "branch_nodes": [],
+      "gap_status": "context_candidate",
+      "gap_contexts": [
+        {
+          "label": "mobile_foraging",
+          "node": "land"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0060",
+      "branch_nodes": [],
+      "gap_status": "context_candidate",
+      "gap_contexts": [
+        {
+          "label": "mobile_foraging",
+          "node": "land"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0061",
+      "branch_nodes": [],
+      "gap_status": "context_candidate",
+      "gap_contexts": [
+        {
+          "label": "mobile_foraging",
+          "node": "land"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0062",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0063",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:temperate_to_tropical"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0064",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:temperate_to_tropical"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0065",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0066",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:temperate_to_tropical"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0067",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:temperate_to_tropical"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0068",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:jungle"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:jungle"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0069",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:temperate_to_tropical",
+            "terrain:coast"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0070",
+      "branch_nodes": [],
+      "gap_status": "production_dependency",
+      "gap_contexts": [
+        {
+          "label": "creator_site",
+          "node": "dependency"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0252"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0071",
+      "branch_nodes": [],
+      "gap_status": "medium_supported",
+      "gap_contexts": [
+        {
+          "label": "warm_freshwater",
+          "node": "freshwater"
+        },
+        {
+          "label": "wetland",
+          "node": "land"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0072",
+      "branch_nodes": [],
+      "gap_status": "medium_supported",
+      "gap_contexts": [
+        {
+          "label": "marine",
+          "node": "marine"
+        },
+        {
+          "label": "prehistoric_region",
+          "node": "land"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0073",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:coast"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0555",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:freshwater",
+            "terrain:river"
+          ],
+          "nodes": [
+            "freshwater"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0074",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:tomb"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:grave_area"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0223"
+      ],
+      "resource_ids": [
+        "RES-055",
+        "RES-056"
+      ],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0075",
+      "branch_nodes": [],
+      "gap_status": "transformation_dependency",
+      "gap_contexts": [
+        {
+          "label": "former_warrior",
+          "node": "dependency"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "V7A001",
+      "branch_nodes": [],
+      "gap_status": "medium_supported",
+      "gap_contexts": [
+        {
+          "label": "subsurface",
+          "node": "subsurface"
+        },
+        {
+          "label": "ruin",
+          "node": "settlement"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0076",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0015"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0077",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0016",
+        "VAR-0017"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0078",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:swamp"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0018"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0079",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:marine"
+          ],
+          "nodes": [
+            "marine"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0080",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0019",
+        "VAR-0022"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0081",
+      "branch_nodes": [],
+      "gap_status": "context_candidate",
+      "gap_contexts": [
+        {
+          "label": "prehistoric_region",
+          "node": "land"
+        },
+        {
+          "label": "air",
+          "node": "aerial"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0082",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0020",
+        "VAR-0021"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0083",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0109",
+        "VAR-0110",
+        "VAR-0111"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0084",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0085",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0086",
+      "branch_nodes": [],
+      "gap_status": "broad_residence",
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0087",
+      "branch_nodes": [],
+      "gap_status": "host_site_dependency",
+      "gap_contexts": [
+        {
+          "label": "managed_stock",
+          "node": "dependency"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0088",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:plain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0089",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:desert"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0090",
+      "branch_nodes": [
+        {
+          "literals": [
+            "plane:elysium"
+          ],
+          "nodes": [
+            "planar"
+          ]
+        },
+        {
+          "literals": [
+            "plane:prime"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Elysium"
+        ],
+        "prime": "regular Prime visits to combat evil",
+        "basis": "printed p58; Upper-plane travel and Astral/Ethereal capability; do not equate capability with permanent populations.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 58
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0091",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:marine"
+          ],
+          "nodes": [
+            "marine"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0094",
+        "CEN-0095",
+        "CEN-0194",
+        "CEN-0224"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0092",
+      "branch_nodes": [],
+      "gap_status": "medium_supported",
+      "gap_contexts": [
+        {
+          "label": "settlement",
+          "node": "settlement"
+        },
+        {
+          "label": "subsurface",
+          "node": "subsurface"
+        },
+        {
+          "label": "remote_wilderness",
+          "node": "land"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0093",
+      "branch_nodes": [],
+      "gap_status": "transformation_dependency",
+      "gap_contexts": [
+        {
+          "label": "dragon_lair",
+          "node": "dependency"
+        },
+        {
+          "label": "creator_site",
+          "node": "dependency"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0094",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:swamp"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:jungle"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0095",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:arid",
+            "terrain:desert"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0096",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0097",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:hill"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:hill"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:hill"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "V32A001",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:arctic",
+            "terrain:plain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:arctic",
+            "terrain:hill"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:arctic",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:arctic",
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0098",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:lake",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "freshwater",
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:cold",
+            "terrain:lake",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "freshwater",
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0099",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:cold",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0100",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:tropical",
+            "condition:extinct",
+            "terrain:volcano"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "condition:extinct",
+            "terrain:volcano"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "V32A002",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0101",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:coast"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:cold",
+            "terrain:coast"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0102",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:arid",
+            "terrain:desert"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "condition:arid",
+            "terrain:plain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0103",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:lake_shore"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:sea_shore"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:lake_shore"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:sea_shore"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:lake_shore"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:sea_shore"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0104",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "condition:arid",
+            "terrain:hill"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "condition:arid",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0105",
+      "branch_nodes": [],
+      "gap_status": "site_dependency",
+      "gap_contexts": [
+        {
+          "label": "cave",
+          "node": "subsurface"
+        },
+        {
+          "label": "fortified_site",
+          "node": "settlement"
+        }
+      ],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0106",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:cloud"
+          ],
+          "nodes": [
+            "aerial"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:cloud"
+          ],
+          "nodes": [
+            "aerial"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:cloud"
+          ],
+          "nodes": [
+            "aerial"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0107",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:arid",
+            "terrain:desert"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0108",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:cloud"
+          ],
+          "nodes": [
+            "aerial"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:cloud"
+          ],
+          "nodes": [
+            "aerial"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:cloud"
+          ],
+          "nodes": [
+            "aerial"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0109",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:cave",
+            "terrain:hill",
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface",
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:cave",
+            "terrain:mountain",
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface",
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0110",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0111",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:lake_shore"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:sea_shore"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:river_bank"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:lake_shore"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:sea_shore"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:river_bank"
+          ],
+          "nodes": [
+            "interface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0112",
+      "branch_nodes": [],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [],
+        "prime": "explicit Prime lairs and Shadow lairs; native origin unspecified",
+        "basis": "printed p85; Both residence contexts described; no separate census count assigned.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 85,
+        "resident_contexts": [
+          "Plane of Shadow",
+          "Prime Material"
+        ],
+        "native_origin_status": "not established by inspected passage"
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0113",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:city"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0114",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:desert"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0115",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:freshwater"
+          ],
+          "nodes": [
+            "freshwater"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:marine"
+          ],
+          "nodes": [
+            "marine"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:freshwater"
+          ],
+          "nodes": [
+            "freshwater"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:marine"
+          ],
+          "nodes": [
+            "marine"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0116",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0117",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:hill"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0118",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:cave"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:cave"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0119",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:warm_temperate_to_tropical",
+            "terrain:hill"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "condition:warm_temperate_to_tropical",
+            "terrain:desert"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0120",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:oak_present",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0121",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:rocky",
+            "condition:subarctic_to_subtropical",
+            "terrain:hill"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0122",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:subarctic_to_subtropical",
+            "terrain:mountain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0123",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0096",
+        "CEN-0097",
+        "CEN-0098"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0124",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0125",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:air"
+          ],
+          "nodes": [
+            "aerial"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Elemental Plane of Air"
+        ],
+        "prime": "summoned manifestation",
+        "basis": "p99 and general OBS-00209"
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0126",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Elemental Plane of Earth"
+        ],
+        "prime": "summoned manifestation",
+        "basis": "p99 and general OBS-00209"
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [
+        "RES-034"
+      ],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0127",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:dry",
+            "terrain:land"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Elemental Plane of Fire"
+        ],
+        "prime": "summoned manifestation",
+        "basis": "general elemental OBS-00209; native element in profile name"
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0128",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:large_water_area",
+            "terrain:aquatic"
+          ],
+          "nodes": [
+            "water_unspecified"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Elemental Plane of Water"
+        ],
+        "prime": "summoned manifestation",
+        "basis": "general elemental OBS-00209; native element in profile name"
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [
+        "RES-033"
+      ],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0129",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:high_altitude"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:treetop"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0130",
+      "branch_nodes": [],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Elemental Plane of Air",
+          "Astral Plane",
+          "Ethereal Plane"
+        ],
+        "prime": "clerically summoned, not necessarily resident",
+        "basis": "printed p101; Native-plane winds needed at least monthly; no unique forced native location.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 101
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [
+        "RES-021"
+      ],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0131",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Elemental Plane of Earth"
+        ],
+        "prime": "deep mining residence",
+        "basis": "p102 extracted prose from V94"
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0172"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0132",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "condition:sandy"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "condition:sandy"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:underground"
+          ],
+          "nodes": [
+            "subsurface"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Elemental Plane of Earth"
+        ],
+        "prime": "terrain occupancy unresolved",
+        "basis": "p102 extracted prose from V94"
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0173"
+      ],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "V6A034",
+      "branch_nodes": [],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Elemental Plane of Fire"
+        ],
+        "prime": "visits in extreme heat, short summons rumored",
+        "basis": "printed p103; Preferred 300 degrees or more; typical lairs at least 500 degrees; temperature scale not specified in passage.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 103
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "V6A035",
+      "branch_nodes": [],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [],
+        "prime": "permanent and temporary fires",
+        "basis": "printed p103; Larval salamander identity is a sages' report, not established; no forced native plane.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 103
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0133",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:aquatic"
+          ],
+          "nodes": [
+            "water_unspecified"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:aquatic"
+          ],
+          "nodes": [
+            "water_unspecified"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Elemental Plane of Water"
+        ],
+        "prime": "escaped/exiled individuals, aquatic residence",
+        "basis": "printed p104; Native Water distinct from Prime exile/escape context.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 104
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0134",
+      "branch_nodes": [
+        {
+          "literals": [
+            "terrain:aquatic"
+          ],
+          "nodes": [
+            "water_unspecified"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Elemental Plane of Water"
+        ],
+        "prime": "magically prevented from returning",
+        "basis": "printed p104; Captive or bound visitor, not presumed independent Prime breeding population.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 104
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0135",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:outside"
+          ],
+          "nodes": [
+            "unresolved"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [],
+        "prime": "outdoor territorial storm; accidental elemental summoning possible",
+        "basis": "printed p105; Origin debated; composition does not prove residence on each elemental plane.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 105
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0023",
+        "VAR-0024"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0136",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:desert"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": {
+        "native": [
+          "Prime Material"
+        ],
+        "prime": "current home after fusion with earth",
+        "basis": "printed p106; Originally summoned from Air; now Prime-native in operational sense and cannot be banished to elemental plane.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 106
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0025"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0137",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:subtropical_to_tropical",
+            "terrain:jungle"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "condition:subtropical_to_tropical",
+            "terrain:plain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0138",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:subarctic",
+            "terrain:plain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0139",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:subarctic",
+            "terrain:plain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0140",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:temperate_to_subarctic",
+            "terrain:plain"
+          ],
+          "nodes": [
+            "land"
+          ]
+        },
+        {
+          "literals": [
+            "condition:temperate_to_subarctic",
+            "terrain:tundra"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [],
+      "resource_ids": [],
+      "identity_refs": [],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0141",
+      "branch_nodes": [
+        {
+          "literals": [
+            "condition:temperate_to_subtropical",
+            "terrain:forest"
+          ],
+          "nodes": [
+            "land"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0174"
+      ],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0026",
+        "VAR-0027",
+        "VAR-0028",
+        "VAR-0029",
+        "VAR-0031"
+      ],
+      "placement": null,
+      "independent_census": null
+    },
+    {
+      "profile_id": "S0142",
+      "branch_nodes": [
+        {
+          "literals": [
+            "climate:temperate",
+            "condition:shallow",
+            "terrain:marine"
+          ],
+          "nodes": [
+            "marine"
+          ]
+        }
+      ],
+      "gap_status": null,
+      "gap_contexts": [],
+      "explicit_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "claim_ids": [
+        "CEN-0030",
+        "CEN-0225"
+      ],
+      "resource_ids": [],
+      "identity_refs": [
+        "VAR-0030",
+        "VAR-0031"
+      ],
+      "placement": null,
+      "independent_census": null
+    }
+  ]
+}
