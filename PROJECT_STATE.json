@@ -1902,6 +1902,24 @@
         "scripts/solve_context_assignment_v105.mjs",
         "scripts/compile_integrated_subsets_v105.mjs"
       ]
+    },
+    "v106": {
+      "certificates": 19,
+      "new_exact_or_lower_claims": 66,
+      "distinct_exact_or_lower_claims": 66,
+      "prior_reference_claims": 47,
+      "union_coverage": 113,
+      "legacy_union_mismatches": 9,
+      "legacy_phase_gap_records": 32,
+      "assertions": 540,
+      "scope": "New conditional partial stock certificates from inherited claims; numerical interval union and group count derived, explicit phase completeness for new initial stock; V105 retrospective audit identifies mismatched references and unaccounted phase slots without relabeling them as failures. No new source verification or canonical table changes. Connector compiler executed; standalone validators not executed.",
+      "global_census": null,
+      "prime_area": null,
+      "artifacts": [
+        "research/reconciliation/v106_certificate_policy.json",
+        "research/reconciliation/v106_population_certificates.json",
+        "scripts/compile_population_certificates_v106.mjs"
+      ]
     }
   },
   "objective": {

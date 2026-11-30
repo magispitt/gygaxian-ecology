@@ -1,0 +1,6304 @@
+{
+  "version": "V106",
+  "source": "Inherited V97 claim evidence and V105 intervals only; no fresh source transcription or source completeness assertion.",
+  "certificates": [
+    {
+      "id": "gnoll_surface_hyenas",
+      "site": "surface_hyenas gnoll lair",
+      "notes": "Base adults and young only; leadership unresolved. Captives are minimum; guard/pet conditions are alternatives.",
+      "pools": [
+        {
+          "id": "males",
+          "species": "gnoll",
+          "count": 200,
+          "unit": "living_individual",
+          "site": "surface_hyenas gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "species": "gnoll",
+          "count": 100,
+          "unit": "living_individual",
+          "site": "surface_hyenas gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "young",
+          "species": "gnoll",
+          "count": 600,
+          "unit": "living_individual",
+          "site": "surface_hyenas gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "captives",
+          "species": "eligible captives unspecified",
+          "count": 30,
+          "unit": "unresolved_captive_entity",
+          "site": "surface_hyenas gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "guards",
+          "species": "hyena",
+          "count": 16,
+          "unit": "living_individual",
+          "site": "surface_hyenas gnoll lair",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "males",
+          "pool": "males",
+          "start": 0,
+          "end": 200,
+          "site": "surface_hyenas gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "females",
+          "pool": "females",
+          "start": 0,
+          "end": 100,
+          "site": "surface_hyenas gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "young",
+          "pool": "young",
+          "start": 0,
+          "end": 600,
+          "site": "surface_hyenas gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "captives",
+          "pool": "captives",
+          "start": 0,
+          "end": 30,
+          "site": "surface_hyenas gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "guards",
+          "pool": "guards",
+          "start": 0,
+          "end": 16,
+          "site": "surface_hyenas gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0006",
+          "slot_ids": [
+            "males"
+          ],
+          "expected_claim_unit": "adult males",
+          "mode": "individual_union",
+          "value": 200,
+          "target": 200,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "lair adult males",
+          "source_pages": [
+            158
+          ]
+        },
+        {
+          "claim_id": "CEN-0007",
+          "slot_ids": [
+            "females"
+          ],
+          "expected_claim_unit": "adult females",
+          "mode": "individual_union",
+          "value": 100,
+          "target": 100,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "lair base females",
+          "source_pages": [
+            158
+          ]
+        },
+        {
+          "claim_id": "CEN-0008",
+          "slot_ids": [
+            "young"
+          ],
+          "expected_claim_unit": "young",
+          "mode": "individual_union",
+          "value": 600,
+          "target": 600,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "lair base young",
+          "source_pages": [
+            158
+          ]
+        },
+        {
+          "claim_id": "CEN-0009",
+          "slot_ids": [
+            "captives"
+          ],
+          "expected_claim_unit": "associated captives",
+          "mode": "individual_union",
+          "value": 30,
+          "target": 30,
+          "pool_unit": "unresolved_captive_entity",
+          "result": "exact_slot_measure",
+          "scope": "lair slaves",
+          "source_pages": [
+            158
+          ]
+        },
+        {
+          "claim_id": "CEN-0215",
+          "slot_ids": [
+            "guards"
+          ],
+          "expected_claim_unit": "associated hyenas",
+          "mode": "individual_union",
+          "value": 16,
+          "target": 16,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "surface pets alternative",
+          "source_pages": []
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "gnoll_surface_hyaenodons",
+      "site": "surface_hyaenodons gnoll lair",
+      "notes": "Base adults and young only; leadership unresolved. Captives are minimum; guard/pet conditions are alternatives.",
+      "pools": [
+        {
+          "id": "males",
+          "species": "gnoll",
+          "count": 200,
+          "unit": "living_individual",
+          "site": "surface_hyaenodons gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "species": "gnoll",
+          "count": 100,
+          "unit": "living_individual",
+          "site": "surface_hyaenodons gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "young",
+          "species": "gnoll",
+          "count": 600,
+          "unit": "living_individual",
+          "site": "surface_hyaenodons gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "captives",
+          "species": "eligible captives unspecified",
+          "count": 30,
+          "unit": "unresolved_captive_entity",
+          "site": "surface_hyaenodons gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "guards",
+          "species": "hyaenodon",
+          "count": 12,
+          "unit": "living_individual",
+          "site": "surface_hyaenodons gnoll lair",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "males",
+          "pool": "males",
+          "start": 0,
+          "end": 200,
+          "site": "surface_hyaenodons gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "females",
+          "pool": "females",
+          "start": 0,
+          "end": 100,
+          "site": "surface_hyaenodons gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "young",
+          "pool": "young",
+          "start": 0,
+          "end": 600,
+          "site": "surface_hyaenodons gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "captives",
+          "pool": "captives",
+          "start": 0,
+          "end": 30,
+          "site": "surface_hyaenodons gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "guards",
+          "pool": "guards",
+          "start": 0,
+          "end": 12,
+          "site": "surface_hyaenodons gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0006",
+          "slot_ids": [
+            "males"
+          ],
+          "expected_claim_unit": "adult males",
+          "mode": "individual_union",
+          "value": 200,
+          "target": 200,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "lair adult males",
+          "source_pages": [
+            158
+          ]
+        },
+        {
+          "claim_id": "CEN-0007",
+          "slot_ids": [
+            "females"
+          ],
+          "expected_claim_unit": "adult females",
+          "mode": "individual_union",
+          "value": 100,
+          "target": 100,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "lair base females",
+          "source_pages": [
+            158
+          ]
+        },
+        {
+          "claim_id": "CEN-0008",
+          "slot_ids": [
+            "young"
+          ],
+          "expected_claim_unit": "young",
+          "mode": "individual_union",
+          "value": 600,
+          "target": 600,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "lair base young",
+          "source_pages": [
+            158
+          ]
+        },
+        {
+          "claim_id": "CEN-0009",
+          "slot_ids": [
+            "captives"
+          ],
+          "expected_claim_unit": "associated captives",
+          "mode": "individual_union",
+          "value": 30,
+          "target": 30,
+          "pool_unit": "unresolved_captive_entity",
+          "result": "exact_slot_measure",
+          "scope": "lair slaves",
+          "source_pages": [
+            158
+          ]
+        },
+        {
+          "claim_id": "CEN-0216",
+          "slot_ids": [
+            "guards"
+          ],
+          "expected_claim_unit": "associated hyaenodons",
+          "mode": "individual_union",
+          "value": 12,
+          "target": 12,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "surface pets alternative",
+          "source_pages": []
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "gnoll_subterranean",
+      "site": "subterranean gnoll lair",
+      "notes": "Base adults and young only; leadership unresolved. Captives are minimum; guard/pet conditions are alternatives.",
+      "pools": [
+        {
+          "id": "males",
+          "species": "gnoll",
+          "count": 200,
+          "unit": "living_individual",
+          "site": "subterranean gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "species": "gnoll",
+          "count": 100,
+          "unit": "living_individual",
+          "site": "subterranean gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "young",
+          "species": "gnoll",
+          "count": 600,
+          "unit": "living_individual",
+          "site": "subterranean gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "captives",
+          "species": "eligible captives unspecified",
+          "count": 30,
+          "unit": "unresolved_captive_entity",
+          "site": "subterranean gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "guards",
+          "species": "troll",
+          "count": 3,
+          "unit": "living_individual",
+          "site": "subterranean gnoll lair",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "males",
+          "pool": "males",
+          "start": 0,
+          "end": 200,
+          "site": "subterranean gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "females",
+          "pool": "females",
+          "start": 0,
+          "end": 100,
+          "site": "subterranean gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "young",
+          "pool": "young",
+          "start": 0,
+          "end": 600,
+          "site": "subterranean gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "captives",
+          "pool": "captives",
+          "start": 0,
+          "end": 30,
+          "site": "subterranean gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "guards",
+          "pool": "guards",
+          "start": 0,
+          "end": 3,
+          "site": "subterranean gnoll lair",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0006",
+          "slot_ids": [
+            "males"
+          ],
+          "expected_claim_unit": "adult males",
+          "mode": "individual_union",
+          "value": 200,
+          "target": 200,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "lair adult males",
+          "source_pages": [
+            158
+          ]
+        },
+        {
+          "claim_id": "CEN-0007",
+          "slot_ids": [
+            "females"
+          ],
+          "expected_claim_unit": "adult females",
+          "mode": "individual_union",
+          "value": 100,
+          "target": 100,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "lair base females",
+          "source_pages": [
+            158
+          ]
+        },
+        {
+          "claim_id": "CEN-0008",
+          "slot_ids": [
+            "young"
+          ],
+          "expected_claim_unit": "young",
+          "mode": "individual_union",
+          "value": 600,
+          "target": 600,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "lair base young",
+          "source_pages": [
+            158
+          ]
+        },
+        {
+          "claim_id": "CEN-0009",
+          "slot_ids": [
+            "captives"
+          ],
+          "expected_claim_unit": "associated captives",
+          "mode": "individual_union",
+          "value": 30,
+          "target": 30,
+          "pool_unit": "unresolved_captive_entity",
+          "result": "exact_slot_measure",
+          "scope": "lair slaves",
+          "source_pages": [
+            158
+          ]
+        },
+        {
+          "claim_id": "CEN-0214",
+          "slot_ids": [
+            "guards"
+          ],
+          "expected_claim_unit": "associated trolls",
+          "mode": "individual_union",
+          "value": 3,
+          "target": 3,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "subterranean guards",
+          "source_pages": []
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "kobold_boar",
+      "site": "kobold lair",
+      "notes": "Conditional tribe/lair join; offices nested in 400 adult males, distinct designated role slots by assumption; shamans unknown, not counted. Guard alternatives separate.",
+      "pools": [
+        {
+          "id": "males",
+          "species": "kobold",
+          "count": 400,
+          "unit": "living_individual",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "species": "kobold",
+          "count": 200,
+          "unit": "living_individual",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "young",
+          "species": "kobold",
+          "count": 40,
+          "unit": "living_individual",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "eggs",
+          "species": "kobold",
+          "count": 300,
+          "unit": "egg",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "guards",
+          "species": "wild boar",
+          "count": 5,
+          "unit": "living_individual",
+          "site": "kobold lair",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "males",
+          "pool": "males",
+          "start": 0,
+          "end": 400,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "females",
+          "pool": "females",
+          "start": 0,
+          "end": 200,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "young",
+          "pool": "young",
+          "start": 0,
+          "end": 40,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "eggs",
+          "pool": "eggs",
+          "start": 0,
+          "end": 300,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "lair_guards",
+          "pool": "males",
+          "start": 0,
+          "end": 20,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "lair_guards"
+        },
+        {
+          "id": "chief_group",
+          "pool": "males",
+          "start": 20,
+          "end": 29,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "chief_group"
+        },
+        {
+          "id": "band_officers",
+          "pool": "males",
+          "start": 29,
+          "end": 59,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "band_officers"
+        },
+        {
+          "id": "guards",
+          "pool": "guards",
+          "start": 0,
+          "end": 5,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0010",
+          "slot_ids": [
+            "males"
+          ],
+          "expected_claim_unit": "adult males",
+          "mode": "individual_union",
+          "value": 400,
+          "target": 400,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "tribe base males",
+          "source_pages": [
+            214
+          ]
+        },
+        {
+          "claim_id": "CEN-0033",
+          "slot_ids": [
+            "females"
+          ],
+          "expected_claim_unit": "females",
+          "mode": "individual_union",
+          "value": 200,
+          "target": 200,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "conditional lair females",
+          "source_pages": [
+            214
+          ]
+        },
+        {
+          "claim_id": "CEN-0034",
+          "slot_ids": [
+            "young"
+          ],
+          "expected_claim_unit": "young",
+          "mode": "individual_union",
+          "value": 40,
+          "target": 40,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "conditional lair young",
+          "source_pages": [
+            214
+          ]
+        },
+        {
+          "claim_id": "CEN-0011",
+          "slot_ids": [
+            "eggs"
+          ],
+          "expected_claim_unit": "eggs",
+          "mode": "individual_union",
+          "value": 300,
+          "target": 300,
+          "pool_unit": "egg",
+          "result": "exact_slot_measure",
+          "scope": "lair eggs",
+          "source_pages": [
+            214
+          ]
+        },
+        {
+          "claim_id": "CEN-0065",
+          "slot_ids": [
+            "lair_guards"
+          ],
+          "expected_claim_unit": "kobold roles",
+          "mode": "individual_union",
+          "value": 20,
+          "target": 20,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "lair bodyguards",
+          "source_pages": [
+            214
+          ]
+        },
+        {
+          "claim_id": "CEN-0066",
+          "slot_ids": [
+            "chief_group"
+          ],
+          "expected_claim_unit": "kobold roles",
+          "mode": "individual_union",
+          "value": 9,
+          "target": 9,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "chief and chief guards",
+          "source_pages": [
+            214
+          ]
+        },
+        {
+          "claim_id": "CEN-0263",
+          "slot_ids": [
+            "band_officers"
+          ],
+          "expected_claim_unit": "roles",
+          "mode": "individual_union",
+          "value": 30,
+          "target": 30,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "band leaders and bodyguards at base 400",
+          "source_pages": [
+            214
+          ]
+        },
+        {
+          "claim_id": "CEN-0067",
+          "slot_ids": [
+            "guards"
+          ],
+          "expected_claim_unit": "associated wild boars",
+          "mode": "individual_union",
+          "value": 5,
+          "target": 5,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "conditional lair guard boars",
+          "source_pages": [
+            214
+          ]
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "kobold_weasel",
+      "site": "kobold lair",
+      "notes": "Conditional tribe/lair join; offices nested in 400 adult males, distinct designated role slots by assumption; shamans unknown, not counted. Guard alternatives separate.",
+      "pools": [
+        {
+          "id": "males",
+          "species": "kobold",
+          "count": 400,
+          "unit": "living_individual",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "species": "kobold",
+          "count": 200,
+          "unit": "living_individual",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "young",
+          "species": "kobold",
+          "count": 40,
+          "unit": "living_individual",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "eggs",
+          "species": "kobold",
+          "count": 300,
+          "unit": "egg",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "guards",
+          "species": "giant weasel",
+          "count": 4,
+          "unit": "living_individual",
+          "site": "kobold lair",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "males",
+          "pool": "males",
+          "start": 0,
+          "end": 400,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "females",
+          "pool": "females",
+          "start": 0,
+          "end": 200,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "young",
+          "pool": "young",
+          "start": 0,
+          "end": 40,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "eggs",
+          "pool": "eggs",
+          "start": 0,
+          "end": 300,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "lair_guards",
+          "pool": "males",
+          "start": 0,
+          "end": 20,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "lair_guards"
+        },
+        {
+          "id": "chief_group",
+          "pool": "males",
+          "start": 20,
+          "end": 29,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "chief_group"
+        },
+        {
+          "id": "band_officers",
+          "pool": "males",
+          "start": 29,
+          "end": 59,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "band_officers"
+        },
+        {
+          "id": "guards",
+          "pool": "guards",
+          "start": 0,
+          "end": 4,
+          "site": "kobold lair",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0010",
+          "slot_ids": [
+            "males"
+          ],
+          "expected_claim_unit": "adult males",
+          "mode": "individual_union",
+          "value": 400,
+          "target": 400,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "tribe base males",
+          "source_pages": [
+            214
+          ]
+        },
+        {
+          "claim_id": "CEN-0033",
+          "slot_ids": [
+            "females"
+          ],
+          "expected_claim_unit": "females",
+          "mode": "individual_union",
+          "value": 200,
+          "target": 200,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "conditional lair females",
+          "source_pages": [
+            214
+          ]
+        },
+        {
+          "claim_id": "CEN-0034",
+          "slot_ids": [
+            "young"
+          ],
+          "expected_claim_unit": "young",
+          "mode": "individual_union",
+          "value": 40,
+          "target": 40,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "conditional lair young",
+          "source_pages": [
+            214
+          ]
+        },
+        {
+          "claim_id": "CEN-0011",
+          "slot_ids": [
+            "eggs"
+          ],
+          "expected_claim_unit": "eggs",
+          "mode": "individual_union",
+          "value": 300,
+          "target": 300,
+          "pool_unit": "egg",
+          "result": "exact_slot_measure",
+          "scope": "lair eggs",
+          "source_pages": [
+            214
+          ]
+        },
+        {
+          "claim_id": "CEN-0065",
+          "slot_ids": [
+            "lair_guards"
+          ],
+          "expected_claim_unit": "kobold roles",
+          "mode": "individual_union",
+          "value": 20,
+          "target": 20,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "lair bodyguards",
+          "source_pages": [
+            214
+          ]
+        },
+        {
+          "claim_id": "CEN-0066",
+          "slot_ids": [
+            "chief_group"
+          ],
+          "expected_claim_unit": "kobold roles",
+          "mode": "individual_union",
+          "value": 9,
+          "target": 9,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "chief and chief guards",
+          "source_pages": [
+            214
+          ]
+        },
+        {
+          "claim_id": "CEN-0263",
+          "slot_ids": [
+            "band_officers"
+          ],
+          "expected_claim_unit": "roles",
+          "mode": "individual_union",
+          "value": 30,
+          "target": 30,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "band leaders and bodyguards at base 400",
+          "source_pages": [
+            214
+          ]
+        },
+        {
+          "claim_id": "CEN-0068",
+          "slot_ids": [
+            "guards"
+          ],
+          "expected_claim_unit": "associated giant weasels",
+          "mode": "individual_union",
+          "value": 4,
+          "target": 4,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "conditional lair guard giant weasels",
+          "source_pages": [
+            214
+          ]
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "goblin_nested_worg_guards",
+      "site": "goblin lair",
+      "notes": "Offices nested within base warriors as explicit hypothesis, mutually distinct; conditional mounted-force unmounted worgs and lair guards either nested or disjoint; mounted animals and separate captive obligations excluded from this partial certificate.",
+      "pools": [
+        {
+          "id": "males",
+          "species": "goblin",
+          "count": 400,
+          "unit": "living_individual",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "species": "goblin",
+          "count": 240,
+          "unit": "living_individual",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "children",
+          "species": "goblin",
+          "count": 640,
+          "unit": "living_individual",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "worgs",
+          "species": "worg",
+          "count": 40,
+          "unit": "living_individual",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "bugbears",
+          "species": "bugbear",
+          "count": 12,
+          "unit": "living_individual",
+          "site": "goblin lair",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "males",
+          "pool": "males",
+          "start": 0,
+          "end": 400,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "females",
+          "pool": "females",
+          "start": 0,
+          "end": 240,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "children",
+          "pool": "children",
+          "start": 0,
+          "end": 640,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "band_officers",
+          "pool": "males",
+          "start": 0,
+          "end": 50,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "band_officers"
+        },
+        {
+          "id": "subchief_groups",
+          "pool": "males",
+          "start": 50,
+          "end": 68,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "subchief_groups"
+        },
+        {
+          "id": "chief_group",
+          "pool": "males",
+          "start": 68,
+          "end": 77,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "chief_group"
+        },
+        {
+          "id": "worgs",
+          "pool": "worgs",
+          "start": 0,
+          "end": 40,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "unmounted",
+          "pool": "worgs",
+          "start": 0,
+          "end": 40,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "unmounted"
+        },
+        {
+          "id": "lair_guards",
+          "pool": "worgs",
+          "start": 0,
+          "end": 30,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "guard"
+        },
+        {
+          "id": "bugbears",
+          "pool": "bugbears",
+          "start": 0,
+          "end": 12,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0043",
+          "slot_ids": [
+            "males"
+          ],
+          "expected_claim_unit": "adult male warriors",
+          "mode": "individual_union",
+          "value": 400,
+          "target": 400,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "tribe base adult male warriors",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0044",
+          "slot_ids": [
+            "females"
+          ],
+          "expected_claim_unit": "adult females",
+          "mode": "individual_union",
+          "value": 240,
+          "target": 240,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "base adult females",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0045",
+          "slot_ids": [
+            "children"
+          ],
+          "expected_claim_unit": "children",
+          "mode": "individual_union",
+          "value": 640,
+          "target": 640,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "base children",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0259",
+          "slot_ids": [
+            "band_officers"
+          ],
+          "expected_claim_unit": "roles",
+          "mode": "individual_union",
+          "value": 50,
+          "target": 50,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "leader and assistant roles at 400 ordinary warriors",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0260",
+          "slot_ids": [
+            "subchief_groups"
+          ],
+          "expected_claim_unit": "roles",
+          "mode": "individual_union",
+          "value": 18,
+          "target": 18,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "subchief and guard roles at 400 ordinary warriors",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0261",
+          "slot_ids": [
+            "chief_group"
+          ],
+          "expected_claim_unit": "roles",
+          "mode": "individual_union",
+          "value": 9,
+          "target": 9,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "chief and personal guard roles",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0048",
+          "slot_ids": [
+            "unmounted"
+          ],
+          "expected_claim_unit": "associated worgs",
+          "mode": "individual_union",
+          "value": 40,
+          "target": 40,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "conditional mounted force unmounted worgs",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0049",
+          "slot_ids": [
+            "lair_guards"
+          ],
+          "expected_claim_unit": "associated worgs",
+          "mode": "individual_union",
+          "value": 30,
+          "target": 30,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "conditional lair worg guards",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0050",
+          "slot_ids": [
+            "bugbears"
+          ],
+          "expected_claim_unit": "associated bugbears",
+          "mode": "individual_union",
+          "value": 12,
+          "target": 12,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "conditional lair bugbear guards",
+          "source_pages": [
+            163
+          ]
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "goblin_disjoint_worg_guards",
+      "site": "goblin lair",
+      "notes": "Offices nested within base warriors as explicit hypothesis, mutually distinct; conditional mounted-force unmounted worgs and lair guards either nested or disjoint; mounted animals and separate captive obligations excluded from this partial certificate.",
+      "pools": [
+        {
+          "id": "males",
+          "species": "goblin",
+          "count": 400,
+          "unit": "living_individual",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "species": "goblin",
+          "count": 240,
+          "unit": "living_individual",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "children",
+          "species": "goblin",
+          "count": 640,
+          "unit": "living_individual",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "worgs",
+          "species": "worg",
+          "count": 70,
+          "unit": "living_individual",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "bugbears",
+          "species": "bugbear",
+          "count": 12,
+          "unit": "living_individual",
+          "site": "goblin lair",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "males",
+          "pool": "males",
+          "start": 0,
+          "end": 400,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "females",
+          "pool": "females",
+          "start": 0,
+          "end": 240,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "children",
+          "pool": "children",
+          "start": 0,
+          "end": 640,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "band_officers",
+          "pool": "males",
+          "start": 0,
+          "end": 50,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "band_officers"
+        },
+        {
+          "id": "subchief_groups",
+          "pool": "males",
+          "start": 50,
+          "end": 68,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "subchief_groups"
+        },
+        {
+          "id": "chief_group",
+          "pool": "males",
+          "start": 68,
+          "end": 77,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "chief_group"
+        },
+        {
+          "id": "worgs",
+          "pool": "worgs",
+          "start": 0,
+          "end": 70,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "unmounted",
+          "pool": "worgs",
+          "start": 0,
+          "end": 40,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "unmounted"
+        },
+        {
+          "id": "lair_guards",
+          "pool": "worgs",
+          "start": 40,
+          "end": 70,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "guard"
+        },
+        {
+          "id": "bugbears",
+          "pool": "bugbears",
+          "start": 0,
+          "end": 12,
+          "site": "goblin lair",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0043",
+          "slot_ids": [
+            "males"
+          ],
+          "expected_claim_unit": "adult male warriors",
+          "mode": "individual_union",
+          "value": 400,
+          "target": 400,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "tribe base adult male warriors",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0044",
+          "slot_ids": [
+            "females"
+          ],
+          "expected_claim_unit": "adult females",
+          "mode": "individual_union",
+          "value": 240,
+          "target": 240,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "base adult females",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0045",
+          "slot_ids": [
+            "children"
+          ],
+          "expected_claim_unit": "children",
+          "mode": "individual_union",
+          "value": 640,
+          "target": 640,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "base children",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0259",
+          "slot_ids": [
+            "band_officers"
+          ],
+          "expected_claim_unit": "roles",
+          "mode": "individual_union",
+          "value": 50,
+          "target": 50,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "leader and assistant roles at 400 ordinary warriors",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0260",
+          "slot_ids": [
+            "subchief_groups"
+          ],
+          "expected_claim_unit": "roles",
+          "mode": "individual_union",
+          "value": 18,
+          "target": 18,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "subchief and guard roles at 400 ordinary warriors",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0261",
+          "slot_ids": [
+            "chief_group"
+          ],
+          "expected_claim_unit": "roles",
+          "mode": "individual_union",
+          "value": 9,
+          "target": 9,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "chief and personal guard roles",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0048",
+          "slot_ids": [
+            "unmounted"
+          ],
+          "expected_claim_unit": "associated worgs",
+          "mode": "individual_union",
+          "value": 40,
+          "target": 40,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "conditional mounted force unmounted worgs",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0049",
+          "slot_ids": [
+            "lair_guards"
+          ],
+          "expected_claim_unit": "associated worgs",
+          "mode": "individual_union",
+          "value": 30,
+          "target": 30,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "conditional lair worg guards",
+          "source_pages": [
+            163
+          ]
+        },
+        {
+          "claim_id": "CEN-0050",
+          "slot_ids": [
+            "bugbears"
+          ],
+          "expected_claim_unit": "associated bugbears",
+          "mode": "individual_union",
+          "value": 12,
+          "target": 12,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "conditional lair bugbear guards",
+          "source_pages": [
+            163
+          ]
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "hobgoblin_base_and_offices",
+      "site": "subterranean hobgoblin lair",
+      "notes": "Officer stock explicitly additional to ordinary warriors; demographic ratios shown only for base 200; if all male officers included source denominator increases, so this is not a full demographic certificate.",
+      "pools": [
+        {
+          "id": "males",
+          "species": "hobgoblin",
+          "count": 200,
+          "unit": "living_individual",
+          "site": "subterranean hobgoblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "species": "hobgoblin",
+          "count": 300,
+          "unit": "living_individual",
+          "site": "subterranean hobgoblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "children",
+          "species": "hobgoblin",
+          "count": 600,
+          "unit": "living_individual",
+          "site": "subterranean hobgoblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "officers",
+          "species": "hobgoblin",
+          "count": 30,
+          "unit": "living_individual",
+          "site": "subterranean hobgoblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "chief_group",
+          "species": "hobgoblin",
+          "count": 21,
+          "unit": "living_individual",
+          "site": "subterranean hobgoblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "apes",
+          "species": "carnivorous ape",
+          "count": 12,
+          "unit": "living_individual",
+          "site": "subterranean hobgoblin lair",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "males",
+          "pool": "males",
+          "start": 0,
+          "end": 200,
+          "site": "subterranean hobgoblin lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "females",
+          "pool": "females",
+          "start": 0,
+          "end": 300,
+          "site": "subterranean hobgoblin lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "children",
+          "pool": "children",
+          "start": 0,
+          "end": 600,
+          "site": "subterranean hobgoblin lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "officers",
+          "pool": "officers",
+          "start": 0,
+          "end": 30,
+          "site": "subterranean hobgoblin lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "chief_group",
+          "pool": "chief_group",
+          "start": 0,
+          "end": 21,
+          "site": "subterranean hobgoblin lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "apes",
+          "pool": "apes",
+          "start": 0,
+          "end": 12,
+          "site": "subterranean hobgoblin lair",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0051",
+          "slot_ids": [
+            "males"
+          ],
+          "expected_claim_unit": "adult male warriors",
+          "mode": "individual_union",
+          "value": 200,
+          "target": 200,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "tribe base adult male warriors",
+          "source_pages": [
+            191
+          ]
+        },
+        {
+          "claim_id": "CEN-0052",
+          "slot_ids": [
+            "females"
+          ],
+          "expected_claim_unit": "adult females",
+          "mode": "individual_union",
+          "value": 300,
+          "target": 300,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "base females",
+          "source_pages": [
+            191
+          ]
+        },
+        {
+          "claim_id": "CEN-0053",
+          "slot_ids": [
+            "children"
+          ],
+          "expected_claim_unit": "children",
+          "mode": "individual_union",
+          "value": 600,
+          "target": 600,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "base children",
+          "source_pages": [
+            191
+          ]
+        },
+        {
+          "claim_id": "CEN-0054",
+          "slot_ids": [
+            "males",
+            "females",
+            "children"
+          ],
+          "expected_claim_unit": "hobgoblins",
+          "mode": "individual_union",
+          "value": 1100,
+          "target": 1100,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "base tribe subtotal",
+          "source_pages": [
+            191
+          ]
+        },
+        {
+          "claim_id": "CEN-0055",
+          "slot_ids": [
+            "officers"
+          ],
+          "expected_claim_unit": "officer roles",
+          "mode": "individual_union",
+          "value": 30,
+          "target": 30,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "additional sergeants and assistants at base 200",
+          "source_pages": [
+            191
+          ]
+        },
+        {
+          "claim_id": "CEN-0262",
+          "slot_ids": [
+            "chief_group"
+          ],
+          "expected_claim_unit": "roles",
+          "mode": "individual_union",
+          "value": 21,
+          "target": 21,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "chief and subchief bodyguard roles",
+          "source_pages": [
+            191
+          ]
+        },
+        {
+          "claim_id": "CEN-0056",
+          "slot_ids": [
+            "apes"
+          ],
+          "expected_claim_unit": "associated carnivorous apes",
+          "mode": "individual_union",
+          "value": 12,
+          "target": 12,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "conditional subterranean guard apes",
+          "source_pages": [
+            191
+          ]
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "merfolk_community",
+      "site": "merfolk community",
+      "notes": "Three disjoint demographic pools; barracudas conditional; patrol leaders and shamans not independently added.",
+      "pools": [
+        {
+          "id": "males",
+          "species": "merfolk",
+          "count": 600,
+          "unit": "living_individual",
+          "site": "merfolk community",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "species": "merfolk",
+          "count": 600,
+          "unit": "living_individual",
+          "site": "merfolk community",
+          "plane": "Prime"
+        },
+        {
+          "id": "subadults",
+          "species": "merfolk",
+          "count": 600,
+          "unit": "living_individual",
+          "site": "merfolk community",
+          "plane": "Prime"
+        },
+        {
+          "id": "guards",
+          "species": "barracuda",
+          "count": 18,
+          "unit": "living_individual",
+          "site": "merfolk community",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "males",
+          "pool": "males",
+          "start": 0,
+          "end": 600,
+          "site": "merfolk community",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "females",
+          "pool": "females",
+          "start": 0,
+          "end": 600,
+          "site": "merfolk community",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "subadults",
+          "pool": "subadults",
+          "start": 0,
+          "end": 600,
+          "site": "merfolk community",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "guards",
+          "pool": "guards",
+          "start": 0,
+          "end": 18,
+          "site": "merfolk community",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0038",
+          "slot_ids": [
+            "males"
+          ],
+          "expected_claim_unit": "adult males",
+          "mode": "individual_union",
+          "value": 600,
+          "target": 600,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "community adult males",
+          "source_pages": [
+            249
+          ]
+        },
+        {
+          "claim_id": "CEN-0039",
+          "slot_ids": [
+            "females"
+          ],
+          "expected_claim_unit": "adult females",
+          "mode": "individual_union",
+          "value": 600,
+          "target": 600,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "community females",
+          "source_pages": [
+            249
+          ]
+        },
+        {
+          "claim_id": "CEN-0040",
+          "slot_ids": [
+            "subadults"
+          ],
+          "expected_claim_unit": "subadults",
+          "mode": "individual_union",
+          "value": 600,
+          "target": 600,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "community subadults",
+          "source_pages": [
+            249
+          ]
+        },
+        {
+          "claim_id": "CEN-0041",
+          "slot_ids": [
+            "males",
+            "females",
+            "subadults"
+          ],
+          "expected_claim_unit": "merfolk",
+          "mode": "individual_union",
+          "value": 1800,
+          "target": 1800,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "community base total",
+          "source_pages": [
+            249
+          ]
+        },
+        {
+          "claim_id": "CEN-0042",
+          "slot_ids": [
+            "guards"
+          ],
+          "expected_claim_unit": "associated barracudas",
+          "mode": "individual_union",
+          "value": 18,
+          "target": 18,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "community trained barracudas",
+          "source_pages": [
+            249
+          ]
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "kuo_toa_base_subsets",
+      "site": "kuo-toa lair",
+      "notes": "Base ratios only; full male denominator and additional religious-area priests unresolved. This is partial, not replacement for V105 captive site or complete lair census.",
+      "pools": [
+        {
+          "id": "base",
+          "species": "kuo-toa",
+          "count": 400,
+          "unit": "living_individual",
+          "site": "kuo-toa lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "tierA",
+          "species": "kuo-toa",
+          "count": 100,
+          "unit": "living_individual",
+          "site": "kuo-toa lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "tierB",
+          "species": "kuo-toa",
+          "count": 50,
+          "unit": "living_individual",
+          "site": "kuo-toa lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "offices",
+          "species": "kuo-toa",
+          "count": 32,
+          "unit": "living_individual",
+          "site": "kuo-toa lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "female_base",
+          "species": "kuo-toa",
+          "count": 80,
+          "unit": "living_individual",
+          "site": "kuo-toa lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "captive_base",
+          "species": "eligible captives unspecified",
+          "count": 200,
+          "unit": "unresolved_captive_entity",
+          "site": "kuo-toa lair",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "base",
+          "pool": "base",
+          "start": 0,
+          "end": 400,
+          "site": "kuo-toa lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "tierA",
+          "pool": "tierA",
+          "start": 0,
+          "end": 100,
+          "site": "kuo-toa lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "tierB",
+          "pool": "tierB",
+          "start": 0,
+          "end": 50,
+          "site": "kuo-toa lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "offices",
+          "pool": "offices",
+          "start": 0,
+          "end": 32,
+          "site": "kuo-toa lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "female_base",
+          "pool": "female_base",
+          "start": 0,
+          "end": 80,
+          "site": "kuo-toa lair",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "captive_base",
+          "pool": "captive_base",
+          "start": 0,
+          "end": 200,
+          "site": "kuo-toa lair",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0129",
+          "slot_ids": [
+            "base"
+          ],
+          "expected_claim_unit": "2nd-level males",
+          "mode": "individual_union",
+          "value": 400,
+          "target": 400,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "lair ordinary male fighters",
+          "source_pages": [
+            216
+          ]
+        },
+        {
+          "claim_id": "CEN-0253",
+          "slot_ids": [
+            "tierA"
+          ],
+          "expected_claim_unit": "fighters of level 3 or 4",
+          "mode": "individual_union",
+          "value": 100,
+          "target": 100,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "higher-level lair fighter tier A",
+          "source_pages": [
+            216
+          ]
+        },
+        {
+          "claim_id": "CEN-0254",
+          "slot_ids": [
+            "tierB"
+          ],
+          "expected_claim_unit": "fighters of level 5 or 6",
+          "mode": "individual_union",
+          "value": 50,
+          "target": 50,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "higher-level lair fighter tier B",
+          "source_pages": [
+            216
+          ]
+        },
+        {
+          "claim_id": "CEN-0255",
+          "slot_ids": [
+            "base",
+            "tierA",
+            "tierB"
+          ],
+          "expected_claim_unit": "fighters",
+          "mode": "individual_union",
+          "value": 550,
+          "target": 550,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "base and higher-level fighter subtotal",
+          "source_pages": [
+            216
+          ]
+        },
+        {
+          "claim_id": "CEN-0256",
+          "slot_ids": [
+            "offices"
+          ],
+          "expected_claim_unit": "role holders",
+          "mode": "individual_union",
+          "value": 32,
+          "target": 32,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "additional specified lair leadership and monitors",
+          "source_pages": [
+            216
+          ]
+        },
+        {
+          "claim_id": "CEN-0257",
+          "slot_ids": [
+            "base",
+            "tierA",
+            "tierB",
+            "offices"
+          ],
+          "expected_claim_unit": "kuo-toa",
+          "mode": "individual_union",
+          "value": 582,
+          "target": 582,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "base fighters and listed lair offices subtotal",
+          "source_pages": [
+            216
+          ]
+        },
+        {
+          "claim_id": "CEN-0130",
+          "slot_ids": [
+            "female_base"
+          ],
+          "expected_claim_unit": "females",
+          "mode": "individual_union",
+          "value": 80,
+          "target": 80,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "base female scenario",
+          "source_pages": [
+            216
+          ]
+        },
+        {
+          "claim_id": "CEN-0132",
+          "slot_ids": [
+            "captive_base"
+          ],
+          "expected_claim_unit": "associated captives",
+          "mode": "individual_union",
+          "value": 200,
+          "target": 200,
+          "pool_unit": "unresolved_captive_entity",
+          "result": "exact_slot_measure",
+          "scope": "base captive scenario",
+          "source_pages": [
+            216
+          ]
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "myconid_king_nested",
+      "site": "myconid community",
+      "notes": "Ten circles each of twenty, four at each of five HD stages. King membership unresolved; additional king branch exceeds printed 200 and is not an exact printed count.",
+      "pools": [
+        {
+          "id": "ordinary",
+          "species": "myconid",
+          "count": 200,
+          "unit": "living_individual",
+          "site": "myconid community",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "ordinary",
+          "pool": "ordinary",
+          "start": 0,
+          "end": 200,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "circle0",
+          "pool": "ordinary",
+          "start": 0,
+          "end": 20,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle0_hd1",
+          "pool": "ordinary",
+          "start": 0,
+          "end": 4,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle0_hd2",
+          "pool": "ordinary",
+          "start": 4,
+          "end": 8,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle0_hd3",
+          "pool": "ordinary",
+          "start": 8,
+          "end": 12,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle0_hd4",
+          "pool": "ordinary",
+          "start": 12,
+          "end": 16,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle0_hd5",
+          "pool": "ordinary",
+          "start": 16,
+          "end": 20,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle1",
+          "pool": "ordinary",
+          "start": 20,
+          "end": 40,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle1_hd1",
+          "pool": "ordinary",
+          "start": 20,
+          "end": 24,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle1_hd2",
+          "pool": "ordinary",
+          "start": 24,
+          "end": 28,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle1_hd3",
+          "pool": "ordinary",
+          "start": 28,
+          "end": 32,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle1_hd4",
+          "pool": "ordinary",
+          "start": 32,
+          "end": 36,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle1_hd5",
+          "pool": "ordinary",
+          "start": 36,
+          "end": 40,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle2",
+          "pool": "ordinary",
+          "start": 40,
+          "end": 60,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle2_hd1",
+          "pool": "ordinary",
+          "start": 40,
+          "end": 44,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle2_hd2",
+          "pool": "ordinary",
+          "start": 44,
+          "end": 48,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle2_hd3",
+          "pool": "ordinary",
+          "start": 48,
+          "end": 52,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle2_hd4",
+          "pool": "ordinary",
+          "start": 52,
+          "end": 56,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle2_hd5",
+          "pool": "ordinary",
+          "start": 56,
+          "end": 60,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle3",
+          "pool": "ordinary",
+          "start": 60,
+          "end": 80,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle3_hd1",
+          "pool": "ordinary",
+          "start": 60,
+          "end": 64,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle3_hd2",
+          "pool": "ordinary",
+          "start": 64,
+          "end": 68,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle3_hd3",
+          "pool": "ordinary",
+          "start": 68,
+          "end": 72,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle3_hd4",
+          "pool": "ordinary",
+          "start": 72,
+          "end": 76,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle3_hd5",
+          "pool": "ordinary",
+          "start": 76,
+          "end": 80,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle4",
+          "pool": "ordinary",
+          "start": 80,
+          "end": 100,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle4_hd1",
+          "pool": "ordinary",
+          "start": 80,
+          "end": 84,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle4_hd2",
+          "pool": "ordinary",
+          "start": 84,
+          "end": 88,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle4_hd3",
+          "pool": "ordinary",
+          "start": 88,
+          "end": 92,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle4_hd4",
+          "pool": "ordinary",
+          "start": 92,
+          "end": 96,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle4_hd5",
+          "pool": "ordinary",
+          "start": 96,
+          "end": 100,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle5",
+          "pool": "ordinary",
+          "start": 100,
+          "end": 120,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle5_hd1",
+          "pool": "ordinary",
+          "start": 100,
+          "end": 104,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle5_hd2",
+          "pool": "ordinary",
+          "start": 104,
+          "end": 108,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle5_hd3",
+          "pool": "ordinary",
+          "start": 108,
+          "end": 112,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle5_hd4",
+          "pool": "ordinary",
+          "start": 112,
+          "end": 116,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle5_hd5",
+          "pool": "ordinary",
+          "start": 116,
+          "end": 120,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle6",
+          "pool": "ordinary",
+          "start": 120,
+          "end": 140,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle6_hd1",
+          "pool": "ordinary",
+          "start": 120,
+          "end": 124,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle6_hd2",
+          "pool": "ordinary",
+          "start": 124,
+          "end": 128,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle6_hd3",
+          "pool": "ordinary",
+          "start": 128,
+          "end": 132,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle6_hd4",
+          "pool": "ordinary",
+          "start": 132,
+          "end": 136,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle6_hd5",
+          "pool": "ordinary",
+          "start": 136,
+          "end": 140,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle7",
+          "pool": "ordinary",
+          "start": 140,
+          "end": 160,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle7_hd1",
+          "pool": "ordinary",
+          "start": 140,
+          "end": 144,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle7_hd2",
+          "pool": "ordinary",
+          "start": 144,
+          "end": 148,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle7_hd3",
+          "pool": "ordinary",
+          "start": 148,
+          "end": 152,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle7_hd4",
+          "pool": "ordinary",
+          "start": 152,
+          "end": 156,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle7_hd5",
+          "pool": "ordinary",
+          "start": 156,
+          "end": 160,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle8",
+          "pool": "ordinary",
+          "start": 160,
+          "end": 180,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle8_hd1",
+          "pool": "ordinary",
+          "start": 160,
+          "end": 164,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle8_hd2",
+          "pool": "ordinary",
+          "start": 164,
+          "end": 168,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle8_hd3",
+          "pool": "ordinary",
+          "start": 168,
+          "end": 172,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle8_hd4",
+          "pool": "ordinary",
+          "start": 172,
+          "end": 176,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle8_hd5",
+          "pool": "ordinary",
+          "start": 176,
+          "end": 180,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle9",
+          "pool": "ordinary",
+          "start": 180,
+          "end": 200,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle9_hd1",
+          "pool": "ordinary",
+          "start": 180,
+          "end": 184,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle9_hd2",
+          "pool": "ordinary",
+          "start": 184,
+          "end": 188,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle9_hd3",
+          "pool": "ordinary",
+          "start": 188,
+          "end": 192,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle9_hd4",
+          "pool": "ordinary",
+          "start": 192,
+          "end": 196,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle9_hd5",
+          "pool": "ordinary",
+          "start": 196,
+          "end": 200,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "king",
+          "pool": "ordinary",
+          "start": 0,
+          "end": 1,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "king nested"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0012",
+          "slot_ids": [
+            "ordinary"
+          ],
+          "expected_claim_unit": "individuals",
+          "mode": "individual_union",
+          "value": 200,
+          "target": 200,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "lair printed count",
+          "source_pages": [
+            264
+          ]
+        },
+        {
+          "claim_id": "CEN-0013",
+          "slot_ids": [
+            "circle0",
+            "circle1",
+            "circle2",
+            "circle3",
+            "circle4",
+            "circle5",
+            "circle6",
+            "circle7",
+            "circle8",
+            "circle9"
+          ],
+          "expected_claim_unit": "circles",
+          "mode": "disjoint_group_count",
+          "value": 10,
+          "target": 10,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "community circles",
+          "source_pages": [
+            265
+          ]
+        },
+        {
+          "claim_id": "CEN-0242",
+          "slot_ids": [
+            "circle0"
+          ],
+          "expected_claim_unit": "myconids",
+          "mode": "individual_union",
+          "value": 20,
+          "target": 20,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "circle composition",
+          "source_pages": []
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "myconid_king_additional",
+      "site": "myconid community",
+      "notes": "Ten circles each of twenty, four at each of five HD stages. King membership unresolved; additional king branch exceeds printed 200 and is not an exact printed count.",
+      "pools": [
+        {
+          "id": "ordinary",
+          "species": "myconid",
+          "count": 200,
+          "unit": "living_individual",
+          "site": "myconid community",
+          "plane": "Prime"
+        },
+        {
+          "id": "king",
+          "species": "myconid",
+          "count": 1,
+          "unit": "living_individual",
+          "site": "myconid community",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "ordinary",
+          "pool": "ordinary",
+          "start": 0,
+          "end": 200,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "circle0",
+          "pool": "ordinary",
+          "start": 0,
+          "end": 20,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle0_hd1",
+          "pool": "ordinary",
+          "start": 0,
+          "end": 4,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle0_hd2",
+          "pool": "ordinary",
+          "start": 4,
+          "end": 8,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle0_hd3",
+          "pool": "ordinary",
+          "start": 8,
+          "end": 12,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle0_hd4",
+          "pool": "ordinary",
+          "start": 12,
+          "end": 16,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle0_hd5",
+          "pool": "ordinary",
+          "start": 16,
+          "end": 20,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle1",
+          "pool": "ordinary",
+          "start": 20,
+          "end": 40,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle1_hd1",
+          "pool": "ordinary",
+          "start": 20,
+          "end": 24,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle1_hd2",
+          "pool": "ordinary",
+          "start": 24,
+          "end": 28,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle1_hd3",
+          "pool": "ordinary",
+          "start": 28,
+          "end": 32,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle1_hd4",
+          "pool": "ordinary",
+          "start": 32,
+          "end": 36,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle1_hd5",
+          "pool": "ordinary",
+          "start": 36,
+          "end": 40,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle2",
+          "pool": "ordinary",
+          "start": 40,
+          "end": 60,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle2_hd1",
+          "pool": "ordinary",
+          "start": 40,
+          "end": 44,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle2_hd2",
+          "pool": "ordinary",
+          "start": 44,
+          "end": 48,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle2_hd3",
+          "pool": "ordinary",
+          "start": 48,
+          "end": 52,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle2_hd4",
+          "pool": "ordinary",
+          "start": 52,
+          "end": 56,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle2_hd5",
+          "pool": "ordinary",
+          "start": 56,
+          "end": 60,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle3",
+          "pool": "ordinary",
+          "start": 60,
+          "end": 80,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle3_hd1",
+          "pool": "ordinary",
+          "start": 60,
+          "end": 64,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle3_hd2",
+          "pool": "ordinary",
+          "start": 64,
+          "end": 68,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle3_hd3",
+          "pool": "ordinary",
+          "start": 68,
+          "end": 72,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle3_hd4",
+          "pool": "ordinary",
+          "start": 72,
+          "end": 76,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle3_hd5",
+          "pool": "ordinary",
+          "start": 76,
+          "end": 80,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle4",
+          "pool": "ordinary",
+          "start": 80,
+          "end": 100,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle4_hd1",
+          "pool": "ordinary",
+          "start": 80,
+          "end": 84,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle4_hd2",
+          "pool": "ordinary",
+          "start": 84,
+          "end": 88,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle4_hd3",
+          "pool": "ordinary",
+          "start": 88,
+          "end": 92,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle4_hd4",
+          "pool": "ordinary",
+          "start": 92,
+          "end": 96,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle4_hd5",
+          "pool": "ordinary",
+          "start": 96,
+          "end": 100,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle5",
+          "pool": "ordinary",
+          "start": 100,
+          "end": 120,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle5_hd1",
+          "pool": "ordinary",
+          "start": 100,
+          "end": 104,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle5_hd2",
+          "pool": "ordinary",
+          "start": 104,
+          "end": 108,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle5_hd3",
+          "pool": "ordinary",
+          "start": 108,
+          "end": 112,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle5_hd4",
+          "pool": "ordinary",
+          "start": 112,
+          "end": 116,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle5_hd5",
+          "pool": "ordinary",
+          "start": 116,
+          "end": 120,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle6",
+          "pool": "ordinary",
+          "start": 120,
+          "end": 140,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle6_hd1",
+          "pool": "ordinary",
+          "start": 120,
+          "end": 124,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle6_hd2",
+          "pool": "ordinary",
+          "start": 124,
+          "end": 128,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle6_hd3",
+          "pool": "ordinary",
+          "start": 128,
+          "end": 132,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle6_hd4",
+          "pool": "ordinary",
+          "start": 132,
+          "end": 136,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle6_hd5",
+          "pool": "ordinary",
+          "start": 136,
+          "end": 140,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle7",
+          "pool": "ordinary",
+          "start": 140,
+          "end": 160,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle7_hd1",
+          "pool": "ordinary",
+          "start": 140,
+          "end": 144,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle7_hd2",
+          "pool": "ordinary",
+          "start": 144,
+          "end": 148,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle7_hd3",
+          "pool": "ordinary",
+          "start": 148,
+          "end": 152,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle7_hd4",
+          "pool": "ordinary",
+          "start": 152,
+          "end": 156,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle7_hd5",
+          "pool": "ordinary",
+          "start": 156,
+          "end": 160,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle8",
+          "pool": "ordinary",
+          "start": 160,
+          "end": 180,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle8_hd1",
+          "pool": "ordinary",
+          "start": 160,
+          "end": 164,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle8_hd2",
+          "pool": "ordinary",
+          "start": 164,
+          "end": 168,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle8_hd3",
+          "pool": "ordinary",
+          "start": 168,
+          "end": 172,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle8_hd4",
+          "pool": "ordinary",
+          "start": 172,
+          "end": 176,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle8_hd5",
+          "pool": "ordinary",
+          "start": 176,
+          "end": 180,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "circle9",
+          "pool": "ordinary",
+          "start": 180,
+          "end": 200,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "circle"
+        },
+        {
+          "id": "circle9_hd1",
+          "pool": "ordinary",
+          "start": 180,
+          "end": 184,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 1"
+        },
+        {
+          "id": "circle9_hd2",
+          "pool": "ordinary",
+          "start": 184,
+          "end": 188,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 2"
+        },
+        {
+          "id": "circle9_hd3",
+          "pool": "ordinary",
+          "start": 188,
+          "end": 192,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 3"
+        },
+        {
+          "id": "circle9_hd4",
+          "pool": "ordinary",
+          "start": 192,
+          "end": 196,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 4"
+        },
+        {
+          "id": "circle9_hd5",
+          "pool": "ordinary",
+          "start": 196,
+          "end": 200,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "HD 5"
+        },
+        {
+          "id": "king",
+          "pool": "king",
+          "start": 0,
+          "end": 1,
+          "site": "myconid community",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0012",
+          "slot_ids": [
+            "ordinary",
+            "king"
+          ],
+          "expected_claim_unit": "individuals",
+          "mode": "individual_union",
+          "value": 201,
+          "target": 200,
+          "pool_unit": "living_individual",
+          "result": "different_reference",
+          "scope": "lair printed count",
+          "source_pages": [
+            264
+          ]
+        },
+        {
+          "claim_id": "CEN-0013",
+          "slot_ids": [
+            "circle0",
+            "circle1",
+            "circle2",
+            "circle3",
+            "circle4",
+            "circle5",
+            "circle6",
+            "circle7",
+            "circle8",
+            "circle9"
+          ],
+          "expected_claim_unit": "circles",
+          "mode": "disjoint_group_count",
+          "value": 10,
+          "target": 10,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "community circles",
+          "source_pages": [
+            265
+          ]
+        },
+        {
+          "claim_id": "CEN-0242",
+          "slot_ids": [
+            "circle0"
+          ],
+          "expected_claim_unit": "myconids",
+          "mode": "individual_union",
+          "value": 20,
+          "target": 20,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "circle composition",
+          "source_pages": []
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "wemic_nested_hierarchy",
+      "site": "wemic nation",
+      "notes": "Joint upper endpoints conditional; leaders nested or unallocated, not extra. No additive sum of pride, tribe and nation.",
+      "pools": [
+        {
+          "id": "males",
+          "species": "wemic",
+          "count": 3840,
+          "unit": "living_individual",
+          "site": "wemic nation",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "species": "wemic",
+          "count": 5760,
+          "unit": "living_individual",
+          "site": "wemic nation",
+          "plane": "Prime"
+        },
+        {
+          "id": "cubs",
+          "species": "wemic",
+          "count": 2880,
+          "unit": "living_individual",
+          "site": "wemic nation",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "males",
+          "pool": "males",
+          "start": 0,
+          "end": 3840,
+          "site": "wemic nation",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "females",
+          "pool": "females",
+          "start": 0,
+          "end": 5760,
+          "site": "wemic nation",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "cubs",
+          "pool": "cubs",
+          "start": 0,
+          "end": 2880,
+          "site": "wemic nation",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "pride_males",
+          "pool": "males",
+          "start": 0,
+          "end": 16,
+          "site": "wemic nation",
+          "phase": "initial",
+          "role": "first pride"
+        },
+        {
+          "id": "tribe_males",
+          "pool": "males",
+          "start": 0,
+          "end": 480,
+          "site": "wemic nation",
+          "phase": "initial",
+          "role": "first tribe"
+        },
+        {
+          "id": "pride_females",
+          "pool": "females",
+          "start": 0,
+          "end": 24,
+          "site": "wemic nation",
+          "phase": "initial",
+          "role": "first pride"
+        },
+        {
+          "id": "tribe_females",
+          "pool": "females",
+          "start": 0,
+          "end": 720,
+          "site": "wemic nation",
+          "phase": "initial",
+          "role": "first tribe"
+        },
+        {
+          "id": "pride_cubs",
+          "pool": "cubs",
+          "start": 0,
+          "end": 12,
+          "site": "wemic nation",
+          "phase": "initial",
+          "role": "first pride"
+        },
+        {
+          "id": "tribe_cubs",
+          "pool": "cubs",
+          "start": 0,
+          "end": 360,
+          "site": "wemic nation",
+          "phase": "initial",
+          "role": "first tribe"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0025",
+          "slot_ids": [
+            "pride_males",
+            "pride_females",
+            "pride_cubs"
+          ],
+          "expected_claim_unit": "wemics",
+          "mode": "individual_union",
+          "value": 52,
+          "target": 52,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "pride base members",
+          "source_pages": [
+            357
+          ]
+        },
+        {
+          "claim_id": "CEN-0026",
+          "slot_ids": [
+            "tribe_males",
+            "tribe_females",
+            "tribe_cubs"
+          ],
+          "expected_claim_unit": "wemics",
+          "mode": "individual_union",
+          "value": 1560,
+          "target": 1560,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "tribe base members",
+          "source_pages": [
+            357
+          ]
+        },
+        {
+          "claim_id": "CEN-0027",
+          "slot_ids": [
+            "males",
+            "females",
+            "cubs"
+          ],
+          "expected_claim_unit": "wemics",
+          "mode": "individual_union",
+          "value": 12480,
+          "target": 12480,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "clan or nation base members",
+          "source_pages": [
+            357
+          ]
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "orc_city_only",
+      "site": "orc city",
+      "notes": "Alternative settlement policy; city-only does not certify distinct fort or mining community. No assumed scaled ogre quota across whole city.",
+      "pools": [
+        {
+          "id": "city",
+          "species": "orc",
+          "count": 20000,
+          "unit": "living_individual",
+          "site": "orc city",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "city",
+          "pool": "city",
+          "start": 0,
+          "end": 20000,
+          "site": "orc city",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0016",
+          "slot_ids": [
+            "city"
+          ],
+          "expected_claim_unit": "orcs",
+          "mode": "individual_union",
+          "value": 20000,
+          "target": 20000,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "city",
+          "source_pages": [
+            282
+          ]
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "orc_distinct_settlements",
+      "site": "orc city",
+      "notes": "Alternative settlement policy; city-only does not certify distinct fort or mining community. No assumed scaled ogre quota across whole city.",
+      "pools": [
+        {
+          "id": "city",
+          "species": "orc",
+          "count": 20000,
+          "unit": "living_individual",
+          "site": "orc city",
+          "plane": "Prime"
+        },
+        {
+          "id": "fort",
+          "species": "orc",
+          "count": 400,
+          "unit": "living_individual",
+          "site": "orc fort",
+          "plane": "Prime"
+        },
+        {
+          "id": "mine",
+          "species": "orc",
+          "count": 2000,
+          "unit": "living_individual",
+          "site": "orc mine",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "city",
+          "pool": "city",
+          "start": 0,
+          "end": 20000,
+          "site": "orc city",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "fort",
+          "pool": "fort",
+          "start": 0,
+          "end": 400,
+          "site": "orc fort",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "mine",
+          "pool": "mine",
+          "start": 0,
+          "end": 2000,
+          "site": "orc mine",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0016",
+          "slot_ids": [
+            "city"
+          ],
+          "expected_claim_unit": "orcs",
+          "mode": "individual_union",
+          "value": 20000,
+          "target": 20000,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "city",
+          "source_pages": [
+            282
+          ]
+        },
+        {
+          "claim_id": "CEN-0014",
+          "slot_ids": [
+            "fort"
+          ],
+          "expected_claim_unit": "orcs",
+          "mode": "individual_union",
+          "value": 400,
+          "target": 400,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "fort",
+          "source_pages": [
+            282
+          ]
+        },
+        {
+          "claim_id": "CEN-0015",
+          "slot_ids": [
+            "mine"
+          ],
+          "expected_claim_unit": "orcs",
+          "mode": "individual_union",
+          "value": 2000,
+          "target": 2000,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "mining community",
+          "source_pages": [
+            282
+          ]
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "tako_tribe",
+      "site": "tako tribe",
+      "notes": "Separate sexes and young; shared tribe, not separate profile populations.",
+      "pools": [
+        {
+          "id": "males",
+          "species": "tako",
+          "count": 12,
+          "unit": "living_individual",
+          "site": "tako tribe",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "species": "tako",
+          "count": 2,
+          "unit": "living_individual",
+          "site": "tako tribe",
+          "plane": "Prime"
+        },
+        {
+          "id": "young",
+          "species": "tako",
+          "count": 6,
+          "unit": "living_individual",
+          "site": "tako tribe",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "males",
+          "pool": "males",
+          "start": 0,
+          "end": 12,
+          "site": "tako tribe",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "females",
+          "pool": "females",
+          "start": 0,
+          "end": 2,
+          "site": "tako tribe",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "young",
+          "pool": "young",
+          "start": 0,
+          "end": 6,
+          "site": "tako tribe",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0077",
+          "slot_ids": [
+            "males"
+          ],
+          "expected_claim_unit": "males",
+          "mode": "individual_union",
+          "value": 12,
+          "target": 12,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "tribe adult males",
+          "source_pages": [
+            336
+          ]
+        },
+        {
+          "claim_id": "CEN-0078",
+          "slot_ids": [
+            "females"
+          ],
+          "expected_claim_unit": "females",
+          "mode": "individual_union",
+          "value": 2,
+          "target": 2,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "tribe adult females",
+          "source_pages": [
+            336
+          ]
+        },
+        {
+          "claim_id": "CEN-0079",
+          "slot_ids": [
+            "young"
+          ],
+          "expected_claim_unit": "young",
+          "mode": "individual_union",
+          "value": 6,
+          "target": 6,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "tribe young",
+          "source_pages": [
+            336
+          ]
+        },
+        {
+          "claim_id": "CEN-0080",
+          "slot_ids": [
+            "males",
+            "females",
+            "young"
+          ],
+          "expected_claim_unit": "tako",
+          "mode": "individual_union",
+          "value": 20,
+          "target": 20,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "shared tribe subtotal",
+          "source_pages": [
+            336
+          ]
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "tabaxi_clan",
+      "site": "tabaxi clan",
+      "notes": "Joint hunt maxima and young; unlisted leadership not assumed additional.",
+      "pools": [
+        {
+          "id": "hunters",
+          "species": "tabaxi",
+          "count": 56,
+          "unit": "living_individual",
+          "site": "tabaxi clan",
+          "plane": "Prime"
+        },
+        {
+          "id": "young",
+          "species": "tabaxi",
+          "count": 12,
+          "unit": "living_individual",
+          "site": "tabaxi clan",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "hunters",
+          "pool": "hunters",
+          "start": 0,
+          "end": 56,
+          "site": "tabaxi clan",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "young",
+          "pool": "young",
+          "start": 0,
+          "end": 12,
+          "site": "tabaxi clan",
+          "phase": "initial",
+          "role": "resident"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0074",
+          "slot_ids": [
+            "hunters"
+          ],
+          "expected_claim_unit": "tabaxi in hunts",
+          "mode": "individual_union",
+          "value": 56,
+          "target": 56,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "full clan hunts",
+          "source_pages": [
+            335
+          ]
+        },
+        {
+          "claim_id": "CEN-0075",
+          "slot_ids": [
+            "young"
+          ],
+          "expected_claim_unit": "young",
+          "mode": "individual_union",
+          "value": 12,
+          "target": 12,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "lair young",
+          "source_pages": [
+            335
+          ]
+        },
+        {
+          "claim_id": "CEN-0076",
+          "slot_ids": [
+            "hunters",
+            "young"
+          ],
+          "expected_claim_unit": "tabaxi",
+          "mode": "individual_union",
+          "value": 68,
+          "target": 68,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "base clan subtotal",
+          "source_pages": [
+            335
+          ]
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "cloud_giant_clans",
+      "site": "cloud giant clan network",
+      "notes": "Nine separate clans, six each; three immature per clan under conditional half-membership. No terrain area inferred.",
+      "pools": [
+        {
+          "id": "clan0",
+          "species": "cloud giant",
+          "count": 6,
+          "unit": "living_individual",
+          "site": "clan0",
+          "plane": "Prime"
+        },
+        {
+          "id": "clan1",
+          "species": "cloud giant",
+          "count": 6,
+          "unit": "living_individual",
+          "site": "clan1",
+          "plane": "Prime"
+        },
+        {
+          "id": "clan2",
+          "species": "cloud giant",
+          "count": 6,
+          "unit": "living_individual",
+          "site": "clan2",
+          "plane": "Prime"
+        },
+        {
+          "id": "clan3",
+          "species": "cloud giant",
+          "count": 6,
+          "unit": "living_individual",
+          "site": "clan3",
+          "plane": "Prime"
+        },
+        {
+          "id": "clan4",
+          "species": "cloud giant",
+          "count": 6,
+          "unit": "living_individual",
+          "site": "clan4",
+          "plane": "Prime"
+        },
+        {
+          "id": "clan5",
+          "species": "cloud giant",
+          "count": 6,
+          "unit": "living_individual",
+          "site": "clan5",
+          "plane": "Prime"
+        },
+        {
+          "id": "clan6",
+          "species": "cloud giant",
+          "count": 6,
+          "unit": "living_individual",
+          "site": "clan6",
+          "plane": "Prime"
+        },
+        {
+          "id": "clan7",
+          "species": "cloud giant",
+          "count": 6,
+          "unit": "living_individual",
+          "site": "clan7",
+          "plane": "Prime"
+        },
+        {
+          "id": "clan8",
+          "species": "cloud giant",
+          "count": 6,
+          "unit": "living_individual",
+          "site": "clan8",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "clan0",
+          "pool": "clan0",
+          "start": 0,
+          "end": 6,
+          "site": "clan0",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "clan0_young",
+          "pool": "clan0",
+          "start": 0,
+          "end": 3,
+          "site": "clan0",
+          "phase": "initial",
+          "role": "immature"
+        },
+        {
+          "id": "clan1",
+          "pool": "clan1",
+          "start": 0,
+          "end": 6,
+          "site": "clan1",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "clan1_young",
+          "pool": "clan1",
+          "start": 0,
+          "end": 3,
+          "site": "clan1",
+          "phase": "initial",
+          "role": "immature"
+        },
+        {
+          "id": "clan2",
+          "pool": "clan2",
+          "start": 0,
+          "end": 6,
+          "site": "clan2",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "clan2_young",
+          "pool": "clan2",
+          "start": 0,
+          "end": 3,
+          "site": "clan2",
+          "phase": "initial",
+          "role": "immature"
+        },
+        {
+          "id": "clan3",
+          "pool": "clan3",
+          "start": 0,
+          "end": 6,
+          "site": "clan3",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "clan3_young",
+          "pool": "clan3",
+          "start": 0,
+          "end": 3,
+          "site": "clan3",
+          "phase": "initial",
+          "role": "immature"
+        },
+        {
+          "id": "clan4",
+          "pool": "clan4",
+          "start": 0,
+          "end": 6,
+          "site": "clan4",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "clan4_young",
+          "pool": "clan4",
+          "start": 0,
+          "end": 3,
+          "site": "clan4",
+          "phase": "initial",
+          "role": "immature"
+        },
+        {
+          "id": "clan5",
+          "pool": "clan5",
+          "start": 0,
+          "end": 6,
+          "site": "clan5",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "clan5_young",
+          "pool": "clan5",
+          "start": 0,
+          "end": 3,
+          "site": "clan5",
+          "phase": "initial",
+          "role": "immature"
+        },
+        {
+          "id": "clan6",
+          "pool": "clan6",
+          "start": 0,
+          "end": 6,
+          "site": "clan6",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "clan6_young",
+          "pool": "clan6",
+          "start": 0,
+          "end": 3,
+          "site": "clan6",
+          "phase": "initial",
+          "role": "immature"
+        },
+        {
+          "id": "clan7",
+          "pool": "clan7",
+          "start": 0,
+          "end": 6,
+          "site": "clan7",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "clan7_young",
+          "pool": "clan7",
+          "start": 0,
+          "end": 3,
+          "site": "clan7",
+          "phase": "initial",
+          "role": "immature"
+        },
+        {
+          "id": "clan8",
+          "pool": "clan8",
+          "start": 0,
+          "end": 6,
+          "site": "clan8",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "clan8_young",
+          "pool": "clan8",
+          "start": 0,
+          "end": 3,
+          "site": "clan8",
+          "phase": "initial",
+          "role": "immature"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0105",
+          "slot_ids": [
+            "clan0"
+          ],
+          "expected_claim_unit": "cloud giants",
+          "mode": "individual_union",
+          "value": 6,
+          "target": 6,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "clan",
+          "source_pages": [
+            132
+          ]
+        },
+        {
+          "claim_id": "CEN-0106",
+          "slot_ids": [
+            "clan0",
+            "clan1",
+            "clan2",
+            "clan3",
+            "clan4",
+            "clan5",
+            "clan6",
+            "clan7",
+            "clan8"
+          ],
+          "expected_claim_unit": "clans",
+          "mode": "disjoint_group_count",
+          "value": 9,
+          "target": 9,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "known clan network",
+          "source_pages": [
+            132
+          ]
+        },
+        {
+          "claim_id": "CEN-0107",
+          "slot_ids": [
+            "clan0_young"
+          ],
+          "expected_claim_unit": "immature giants",
+          "mode": "individual_union",
+          "value": 3,
+          "target": 3,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "immature clan members",
+          "source_pages": [
+            132
+          ]
+        }
+      ],
+      "global_additive": false
+    },
+    {
+      "id": "giant_eagle_nests",
+      "site": "giant eagle nesting aggregation",
+      "notes": "Twenty mated pairs, no dependent offspring or area asserted.",
+      "pools": [
+        {
+          "id": "adults",
+          "species": "giant eagle",
+          "count": 40,
+          "unit": "living_individual",
+          "site": "giant eagle nesting aggregation",
+          "plane": "Prime"
+        }
+      ],
+      "slots": [
+        {
+          "id": "adults",
+          "pool": "adults",
+          "start": 0,
+          "end": 40,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "resident"
+        },
+        {
+          "id": "nest0",
+          "pool": "adults",
+          "start": 0,
+          "end": 2,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest1",
+          "pool": "adults",
+          "start": 2,
+          "end": 4,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest2",
+          "pool": "adults",
+          "start": 4,
+          "end": 6,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest3",
+          "pool": "adults",
+          "start": 6,
+          "end": 8,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest4",
+          "pool": "adults",
+          "start": 8,
+          "end": 10,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest5",
+          "pool": "adults",
+          "start": 10,
+          "end": 12,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest6",
+          "pool": "adults",
+          "start": 12,
+          "end": 14,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest7",
+          "pool": "adults",
+          "start": 14,
+          "end": 16,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest8",
+          "pool": "adults",
+          "start": 16,
+          "end": 18,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest9",
+          "pool": "adults",
+          "start": 18,
+          "end": 20,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest10",
+          "pool": "adults",
+          "start": 20,
+          "end": 22,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest11",
+          "pool": "adults",
+          "start": 22,
+          "end": 24,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest12",
+          "pool": "adults",
+          "start": 24,
+          "end": 26,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest13",
+          "pool": "adults",
+          "start": 26,
+          "end": 28,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest14",
+          "pool": "adults",
+          "start": 28,
+          "end": 30,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest15",
+          "pool": "adults",
+          "start": 30,
+          "end": 32,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest16",
+          "pool": "adults",
+          "start": 32,
+          "end": 34,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest17",
+          "pool": "adults",
+          "start": 34,
+          "end": 36,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest18",
+          "pool": "adults",
+          "start": 36,
+          "end": 38,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        },
+        {
+          "id": "nest19",
+          "pool": "adults",
+          "start": 38,
+          "end": 40,
+          "site": "giant eagle nesting aggregation",
+          "phase": "initial",
+          "role": "mated pair"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0085",
+          "slot_ids": [
+            "nest0",
+            "nest1",
+            "nest2",
+            "nest3",
+            "nest4",
+            "nest5",
+            "nest6",
+            "nest7",
+            "nest8",
+            "nest9",
+            "nest10",
+            "nest11",
+            "nest12",
+            "nest13",
+            "nest14",
+            "nest15",
+            "nest16",
+            "nest17",
+            "nest18",
+            "nest19"
+          ],
+          "expected_claim_unit": "mated-pair nests",
+          "mode": "disjoint_group_count",
+          "value": 20,
+          "target": 20,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "local nest aggregation",
+          "source_pages": [
+            27
+          ]
+        },
+        {
+          "claim_id": "CEN-0086",
+          "slot_ids": [
+            "adults"
+          ],
+          "expected_claim_unit": "adult giant eagles",
+          "mode": "individual_union",
+          "value": 40,
+          "target": 40,
+          "pool_unit": "living_individual",
+          "result": "exact_slot_measure",
+          "scope": "adult eagle pair members",
+          "source_pages": [
+            27
+          ]
+        }
+      ],
+      "global_additive": false
+    }
+  ],
+  "legacy_audit": [
+    {
+      "id": "sahuagin_nested_offices",
+      "evaluations": [
+        {
+          "claim_id": "CEN-0017",
+          "reported": 5000,
+          "slot_union": 5000,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0018",
+          "reported": 1000,
+          "slot_union": 1000,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0269",
+          "reported": 19,
+          "slot_union": 19,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 240,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 240,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 240,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 240,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 240,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 240,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 240,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 240,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 240,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0184",
+          "reported": 9,
+          "slot_union": 9,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0185",
+          "reported": 270,
+          "slot_union": 270,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0266",
+          "reported": 10,
+          "slot_union": 10,
+          "status": "numerical_union_matches_only"
+        }
+      ],
+      "phase_gaps": [],
+      "note": "Phase gaps may reflect future/dead stock or implicit unchanged residents, not necessarily defects; require lifecycle or carry-forward semantics before full certificate."
+    },
+    {
+      "id": "sahuagin_distinct_offices",
+      "evaluations": [
+        {
+          "claim_id": "CEN-0017",
+          "reported": 5000,
+          "slot_union": 5000,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0018",
+          "reported": 1000,
+          "slot_union": 1000,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0269",
+          "reported": 19,
+          "slot_union": 19,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 245,
+          "status": "needs_explicit_subset_or_group_measure"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 245,
+          "status": "needs_explicit_subset_or_group_measure"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 245,
+          "status": "needs_explicit_subset_or_group_measure"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 245,
+          "status": "needs_explicit_subset_or_group_measure"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 245,
+          "status": "needs_explicit_subset_or_group_measure"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 245,
+          "status": "needs_explicit_subset_or_group_measure"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 245,
+          "status": "needs_explicit_subset_or_group_measure"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 245,
+          "status": "needs_explicit_subset_or_group_measure"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0186",
+          "reported": 240,
+          "slot_union": 245,
+          "status": "needs_explicit_subset_or_group_measure"
+        },
+        {
+          "claim_id": "CEN-0187",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0188",
+          "reported": 160,
+          "slot_union": 160,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0190",
+          "reported": 24,
+          "slot_union": 24,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0265",
+          "reported": 15,
+          "slot_union": 15,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0184",
+          "reported": 9,
+          "slot_union": 9,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0185",
+          "reported": 270,
+          "slot_union": 270,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0266",
+          "reported": 10,
+          "slot_union": 10,
+          "status": "numerical_union_matches_only"
+        }
+      ],
+      "phase_gaps": [],
+      "note": "Phase gaps may reflect future/dead stock or implicit unchanged residents, not necessarily defects; require lifecycle or carry-forward semantics before full certificate."
+    },
+    {
+      "id": "named_sites_single_reference",
+      "evaluations": [
+        {
+          "claim_id": "CEN-0168",
+          "reported": 59000,
+          "slot_union": 59000,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0003",
+          "reported": 2000000,
+          "slot_union": 2000000,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0032",
+          "reported": 2000000,
+          "slot_union": 2000000,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0005",
+          "reported": 500,
+          "slot_union": 500,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0231",
+          "reported": 60,
+          "slot_union": 60,
+          "status": "numerical_union_matches_only"
+        }
+      ],
+      "phase_gaps": [
+        {
+          "phase": "expedition",
+          "pool": "tinker_named",
+          "allocated": 0,
+          "capacity": 59000
+        },
+        {
+          "phase": "expedition",
+          "pool": "prime_fort1",
+          "allocated": 0,
+          "capacity": 500
+        }
+      ],
+      "note": "Phase gaps may reflect future/dead stock or implicit unchanged residents, not necessarily defects; require lifecycle or carry-forward semantics before full certificate."
+    },
+    {
+      "id": "named_sites_distinct",
+      "evaluations": [
+        {
+          "claim_id": "CEN-0168",
+          "reported": 59000,
+          "slot_union": 59000,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0118",
+          "reported": 400,
+          "slot_union": 400,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0003",
+          "reported": 2000000,
+          "slot_union": 2000000,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0032",
+          "reported": 2000000,
+          "slot_union": 2000000,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0004",
+          "reported": 3000,
+          "slot_union": 3000,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0005",
+          "reported": 500,
+          "slot_union": 500,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0005",
+          "reported": 500,
+          "slot_union": 500,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0231",
+          "reported": 60,
+          "slot_union": 60,
+          "status": "numerical_union_matches_only"
+        }
+      ],
+      "phase_gaps": [
+        {
+          "phase": "expedition",
+          "pool": "tinker_named",
+          "allocated": 0,
+          "capacity": 59000
+        },
+        {
+          "phase": "expedition",
+          "pool": "tinker_colony",
+          "allocated": 0,
+          "capacity": 400
+        },
+        {
+          "phase": "expedition",
+          "pool": "fort_limbo",
+          "allocated": 0,
+          "capacity": 3000
+        },
+        {
+          "phase": "expedition",
+          "pool": "prime_fort1",
+          "allocated": 0,
+          "capacity": 500
+        },
+        {
+          "phase": "expedition",
+          "pool": "prime_fort2",
+          "allocated": 0,
+          "capacity": 500
+        }
+      ],
+      "note": "Phase gaps may reflect future/dead stock or implicit unchanged residents, not necessarily defects; require lifecycle or carry-forward semantics before full certificate."
+    },
+    {
+      "id": "githyanki_two_contexts",
+      "evaluations": [
+        {
+          "claim_id": "CEN-0028",
+          "reported": 1081,
+          "slot_union": 1081,
+          "status": "numerical_union_matches_only"
+        }
+      ],
+      "phase_gaps": [],
+      "note": "Phase gaps may reflect future/dead stock or implicit unchanged residents, not necessarily defects; require lifecycle or carry-forward semantics before full certificate."
+    },
+    {
+      "id": "genie_visitors",
+      "evaluations": [
+        {
+          "claim_id": "CEN-0169",
+          "reported": 30,
+          "slot_union": 30,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0171",
+          "reported": 10,
+          "slot_union": 10,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0104",
+          "reported": 30,
+          "slot_union": 30,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0170",
+          "reported": 10,
+          "slot_union": 10,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0226",
+          "reported": 4,
+          "slot_union": 4,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0099",
+          "reported": 40,
+          "slot_union": 40,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0100",
+          "reported": 80,
+          "slot_union": 80,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0227",
+          "reported": 4,
+          "slot_union": 4,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0228",
+          "reported": 40,
+          "slot_union": 40,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0258",
+          "reported": 6,
+          "slot_union": 6,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0229",
+          "reported": 20,
+          "slot_union": 20,
+          "status": "numerical_union_matches_only"
+        }
+      ],
+      "phase_gaps": [
+        {
+          "phase": "visit_A",
+          "pool": "djinn",
+          "allocated": 0,
+          "capacity": 30
+        },
+        {
+          "phase": "visit_A",
+          "pool": "elementals",
+          "allocated": 0,
+          "capacity": 10
+        },
+        {
+          "phase": "visit_A",
+          "pool": "dao",
+          "allocated": 0,
+          "capacity": 40
+        },
+        {
+          "phase": "visit_A",
+          "pool": "dao_captives",
+          "allocated": 0,
+          "capacity": 80
+        },
+        {
+          "phase": "visit_A",
+          "pool": "efreet",
+          "allocated": 0,
+          "capacity": 40
+        },
+        {
+          "phase": "visit_A",
+          "pool": "pashas",
+          "allocated": 0,
+          "capacity": 6
+        },
+        {
+          "phase": "visit_A",
+          "pool": "marids",
+          "allocated": 0,
+          "capacity": 20
+        },
+        {
+          "phase": "visit_B",
+          "pool": "djinn",
+          "allocated": 0,
+          "capacity": 30
+        },
+        {
+          "phase": "visit_B",
+          "pool": "elementals",
+          "allocated": 0,
+          "capacity": 10
+        },
+        {
+          "phase": "visit_B",
+          "pool": "dao_captives",
+          "allocated": 0,
+          "capacity": 80
+        },
+        {
+          "phase": "visit_B",
+          "pool": "efreet",
+          "allocated": 0,
+          "capacity": 40
+        },
+        {
+          "phase": "visit_B",
+          "pool": "pashas",
+          "allocated": 0,
+          "capacity": 6
+        },
+        {
+          "phase": "visit_B",
+          "pool": "marids",
+          "allocated": 0,
+          "capacity": 20
+        }
+      ],
+      "note": "Phase gaps may reflect future/dead stock or implicit unchanged residents, not necessarily defects; require lifecycle or carry-forward semantics before full certificate."
+    },
+    {
+      "id": "whales_nested",
+      "evaluations": [
+        {
+          "claim_id": "CEN-0247",
+          "reported": 1,
+          "slot_union": 1,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0248",
+          "reported": 20,
+          "slot_union": 20,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0249",
+          "reported": 100,
+          "slot_union": 100,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0247",
+          "reported": 1,
+          "slot_union": 1,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0248",
+          "reported": 20,
+          "slot_union": 20,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0249",
+          "reported": 100,
+          "slot_union": 100,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        }
+      ],
+      "phase_gaps": [],
+      "note": "Phase gaps may reflect future/dead stock or implicit unchanged residents, not necessarily defects; require lifecycle or carry-forward semantics before full certificate."
+    },
+    {
+      "id": "whales_disjoint",
+      "evaluations": [
+        {
+          "claim_id": "CEN-0247",
+          "reported": 1,
+          "slot_union": 1,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0248",
+          "reported": 20,
+          "slot_union": 20,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0249",
+          "reported": 100,
+          "slot_union": 100,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0247",
+          "reported": 1,
+          "slot_union": 1,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0248",
+          "reported": 20,
+          "slot_union": 20,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0249",
+          "reported": 100,
+          "slot_union": 100,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0246",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        }
+      ],
+      "phase_gaps": [],
+      "note": "Phase gaps may reflect future/dead stock or implicit unchanged residents, not necessarily defects; require lifecycle or carry-forward semantics before full certificate."
+    },
+    {
+      "id": "captive_network_initial",
+      "evaluations": [
+        {
+          "claim_id": "CEN-0020",
+          "reported": 2000,
+          "slot_union": 2000,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0021",
+          "reported": 4000,
+          "slot_union": 4000,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0097",
+          "reported": 50,
+          "slot_union": 50,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0098",
+          "reported": 40,
+          "slot_union": 40,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0046",
+          "reported": 1280,
+          "slot_union": 1280,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0047",
+          "reported": 512,
+          "slot_union": 512,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0134",
+          "reported": 100,
+          "slot_union": 100,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0191",
+          "reported": 200,
+          "slot_union": 200,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0064",
+          "reported": 1,
+          "slot_union": 1,
+          "status": "numerical_union_matches_only"
+        }
+      ],
+      "phase_gaps": [],
+      "note": "Phase gaps may reflect future/dead stock or implicit unchanged residents, not necessarily defects; require lifecycle or carry-forward semantics before full certificate."
+    },
+    {
+      "id": "neogi_cohort",
+      "evaluations": [
+        {
+          "claim_id": "CEN-0179",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0176",
+          "reported": 40,
+          "slot_union": 40,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0177",
+          "reported": 6,
+          "slot_union": 6,
+          "status": "numerical_union_matches_only"
+        },
+        {
+          "claim_id": "CEN-0178",
+          "reported": 8,
+          "slot_union": 8,
+          "status": "numerical_union_matches_only"
+        }
+      ],
+      "phase_gaps": [
+        {
+          "phase": "initial",
+          "pool": "brood",
+          "allocated": 0,
+          "capacity": 40
+        },
+        {
+          "phase": "emergence",
+          "pool": "ordinary",
+          "allocated": 0,
+          "capacity": 8
+        },
+        {
+          "phase": "emergence",
+          "pool": "master",
+          "allocated": 0,
+          "capacity": 1
+        },
+        {
+          "phase": "emergence",
+          "pool": "hulks",
+          "allocated": 0,
+          "capacity": 8
+        },
+        {
+          "phase": "post_cannibalism",
+          "pool": "ordinary",
+          "allocated": 0,
+          "capacity": 8
+        },
+        {
+          "phase": "post_cannibalism",
+          "pool": "master",
+          "allocated": 0,
+          "capacity": 1
+        },
+        {
+          "phase": "post_cannibalism",
+          "pool": "brood",
+          "allocated": 6,
+          "capacity": 40
+        },
+        {
+          "phase": "post_cannibalism",
+          "pool": "hulks",
+          "allocated": 0,
+          "capacity": 8
+        },
+        {
+          "phase": "alternative_defense",
+          "pool": "ordinary",
+          "allocated": 0,
+          "capacity": 8
+        },
+        {
+          "phase": "alternative_defense",
+          "pool": "master",
+          "allocated": 0,
+          "capacity": 1
+        },
+        {
+          "phase": "alternative_defense",
+          "pool": "brood",
+          "allocated": 8,
+          "capacity": 40
+        },
+        {
+          "phase": "alternative_defense",
+          "pool": "hulks",
+          "allocated": 0,
+          "capacity": 8
+        }
+      ],
+      "note": "Phase gaps may reflect future/dead stock or implicit unchanged residents, not necessarily defects; require lifecycle or carry-forward semantics before full certificate."
+    }
+  ],
+  "summary": {
+    "certificates": 19,
+    "new_exact_or_lower_claims": 66,
+    "distinct_exact_or_lower_claims": 66,
+    "prior_reference_claims": 47,
+    "union_coverage": 113,
+    "legacy_union_mismatches": 9,
+    "legacy_phase_gap_records": 32,
+    "assertions": 540
+  },
+  "global_census": null,
+  "prime_area": null
+}
