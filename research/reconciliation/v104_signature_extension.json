@@ -1,0 +1,553 @@
+{
+  "version": "V104",
+  "scope": "Chosen additional local signatures for previously unmatched table clauses; matching only, not physical placement, source proof of coexistence, or native-plane assignment.",
+  "templates": [
+    {
+      "id": "mountain_lake",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:mountain",
+        "terrain:lake",
+        "terrain:freshwater",
+        "terrain:lake_shore",
+        "terrain:cave",
+        "condition:remote",
+        "condition:deep"
+      ],
+      "expected": [
+        "S0098"
+      ],
+      "note": "Amethyst shore and underwater cave lairs; lake water and mountain are interface, not simultaneous homogeneous medium.",
+      "placement": null
+    },
+    {
+      "id": "extinct_volcano",
+      "literals": [
+        "climate:subtropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:volcano",
+        "terrain:mountain",
+        "terrain:cave",
+        "condition:extinct",
+        "condition:rocky"
+      ],
+      "expected": [
+        "S0100"
+      ],
+      "note": "Extinct volcano is a distinct condition from active volcano.",
+      "placement": null
+    },
+    {
+      "id": "dry_temperate_hills",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:hill",
+        "terrain:mountain",
+        "terrain:cave",
+        "terrain:land",
+        "condition:arid",
+        "condition:rocky"
+      ],
+      "expected": [
+        "S0104"
+      ],
+      "note": "Copper dragon narrow caves, dry hills/mountains; possible local red dragon conflict.",
+      "placement": null
+    },
+    {
+      "id": "subarctic_plain",
+      "literals": [
+        "climate:subarctic",
+        "plane:prime",
+        "terrain:plain",
+        "terrain:land",
+        "terrain:grassland",
+        "condition:outside"
+      ],
+      "expected": [
+        "S0138",
+        "S0139"
+      ],
+      "note": "Historical table clauses; no asserted actual mammoth/mastodon forage productivity.",
+      "placement": null
+    },
+    {
+      "id": "temperate_shallow_sea",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:marine",
+        "terrain:aquatic",
+        "terrain:reef",
+        "condition:shallow"
+      ],
+      "expected": [
+        "S0142"
+      ],
+      "note": "Sea elf shallow marine site; seaweed cover source context.",
+      "placement": null
+    },
+    {
+      "id": "remote_tropical_island",
+      "literals": [
+        "climate:tropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:island",
+        "terrain:land",
+        "terrain:jungle",
+        "terrain:mountain",
+        "condition:remote"
+      ],
+      "expected": [
+        "S0158",
+        "S0293",
+        "S0440"
+      ],
+      "note": "Gargantua island preference; also tropical hill/mountain lizard and bird-maiden candidate. Actual cohabitation not assumed.",
+      "placement": null
+    },
+    {
+      "id": "unpopulated_rolling_hill",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:hill",
+        "terrain:land",
+        "terrain:plain",
+        "condition:unpopulated",
+        "condition:remote",
+        "condition:outside"
+      ],
+      "expected": [
+        "S0243"
+      ],
+      "note": "Hippogriff preferred 10–40 mi² group hunting/grazing area and protected nest; not fixed minimum.",
+      "placement": null
+    },
+    {
+      "id": "dark_moist_underground",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:underground",
+        "terrain:cave",
+        "condition:dark",
+        "condition:moist",
+        "condition:damp"
+      ],
+      "expected": [
+        "S0270"
+      ],
+      "note": "Larval stage and fungal/host context retained from V100; medium does not alone fulfill dependency.",
+      "placement": null
+    },
+    {
+      "id": "forested_ridge",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:forest",
+        "terrain:ridge",
+        "terrain:mountain",
+        "terrain:cave",
+        "condition:remote"
+      ],
+      "expected": [
+        "S0276",
+        "S0483"
+      ],
+      "note": "Kirre Athas setting-specific origin retained; forest ridge candidate not proof of Prime native status. Wyvern cliff caves overlook forest or jungle.",
+      "placement": null
+    },
+    {
+      "id": "broken_temperate_land",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:wasteland",
+        "terrain:broken_terrain",
+        "terrain:ravine",
+        "terrain:land",
+        "terrain:cave",
+        "condition:rocky"
+      ],
+      "expected": [
+        "S0288"
+      ],
+      "note": "Leucrotta ravines and rock spires, lairs may be caves/ruins.",
+      "placement": null
+    },
+    {
+      "id": "desert_crypt",
+      "literals": [
+        "climate:subtropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:desert",
+        "terrain:underground",
+        "terrain:tomb",
+        "condition:dry",
+        "condition:dark"
+      ],
+      "expected": [
+        "V6A004"
+      ],
+      "note": "Mummy requires production/death conditions; desert underground placement does not independently establish population.",
+      "placement": null
+    },
+    {
+      "id": "dim_aquatic",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:freshwater",
+        "terrain:cave",
+        "condition:dimly_lit"
+      ],
+      "expected": [
+        "S0351"
+      ],
+      "note": "Inherited crystal ooze aquatic dim-light clause; salinity unresolved, freshwater chosen solely for candidate.",
+      "placement": null
+    },
+    {
+      "id": "wild_temperate_shore",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:marine",
+        "terrain:freshwater",
+        "terrain:wilderness",
+        "terrain:coast",
+        "terrain:aquatic",
+        "condition:remote"
+      ],
+      "expected": [
+        "S0399"
+      ],
+      "note": "Sirine alternative aquatic contexts; tags denote composite interface, not mixed salinity of water.",
+      "placement": null
+    },
+    {
+      "id": "tropical_reef",
+      "literals": [
+        "climate:tropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:marine",
+        "terrain:aquatic",
+        "terrain:reef",
+        "condition:shallow"
+      ],
+      "expected": [
+        "S0414",
+        "S0430"
+      ],
+      "note": "Sea snake and sea sprite table match; separate predatory/reef ecology and transient sea snake aggregation remain.",
+      "placement": null
+    },
+    {
+      "id": "warm_hill",
+      "literals": [
+        "climate:subtropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:hill",
+        "terrain:land",
+        "condition:outside"
+      ],
+      "expected": [
+        "S0421"
+      ],
+      "note": "Inherited warm hill clause; warm label convention.",
+      "placement": null
+    },
+    {
+      "id": "deep_marine_cavern",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:marine",
+        "terrain:aquatic",
+        "terrain:sea_bed",
+        "terrain:cave",
+        "condition:very_deep",
+        "condition:dark"
+      ],
+      "expected": [
+        "S0436"
+      ],
+      "note": "Kraken lairs thousands of feet below surface, large cavern complexes with captive breeding humans. No exact depth or volume; V104 1500-ft canyon does not meet this separately.",
+      "placement": null
+    },
+    {
+      "id": "arid_land",
+      "literals": [
+        "climate:tropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:land",
+        "terrain:desert",
+        "terrain:plain",
+        "condition:arid"
+      ],
+      "expected": [
+        "V7A019"
+      ],
+      "note": "Thri-kreen arid land clause; no assumed native plane or population density.",
+      "placement": null
+    },
+    {
+      "id": "underground_pool",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:underground",
+        "terrain:pool",
+        "terrain:aquatic",
+        "terrain:cave",
+        "condition:dark"
+      ],
+      "expected": [
+        "V49A006"
+      ],
+      "note": "Giant bloodworm table context; no source salinity inferred.",
+      "placement": null
+    }
+  ],
+  "rows": [
+    {
+      "profile_id": "S0098",
+      "matching_templates": [
+        "mountain_lake"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0100",
+      "matching_templates": [
+        "extinct_volcano"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0104",
+      "matching_templates": [
+        "dry_temperate_hills"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0138",
+      "matching_templates": [
+        "subarctic_plain"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0139",
+      "matching_templates": [
+        "subarctic_plain"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0142",
+      "matching_templates": [
+        "temperate_shallow_sea"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0158",
+      "matching_templates": [
+        "remote_tropical_island"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0243",
+      "matching_templates": [
+        "unpopulated_rolling_hill"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0270",
+      "matching_templates": [
+        "dark_moist_underground"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0276",
+      "matching_templates": [
+        "forested_ridge"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0288",
+      "matching_templates": [
+        "broken_temperate_land"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0293",
+      "matching_templates": [
+        "remote_tropical_island"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "V6A004",
+      "matching_templates": [
+        "desert_crypt"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0351",
+      "matching_templates": [
+        "dim_aquatic"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0399",
+      "matching_templates": [
+        "wild_temperate_shore"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0414",
+      "matching_templates": [
+        "tropical_reef"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0421",
+      "matching_templates": [
+        "warm_hill"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0430",
+      "matching_templates": [
+        "tropical_reef"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0436",
+      "matching_templates": [
+        "deep_marine_cavern"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0440",
+      "matching_templates": [
+        "remote_tropical_island"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "V7A019",
+      "matching_templates": [
+        "dry_temperate_hills",
+        "arid_land"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "S0483",
+      "matching_templates": [
+        "forested_ridge"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    },
+    {
+      "profile_id": "V49A006",
+      "matching_templates": [
+        "underground_pool"
+      ],
+      "status": "conditional_table_match_only",
+      "actual_placement": null
+    }
+  ],
+  "additional_constraints": [
+    {
+      "profile_id": "S0436",
+      "printed_page": 331,
+      "kind": "depth_and_resource",
+      "depth_ft": null,
+      "source_extent": "thousands of feet",
+      "site": "large undersea cavern complex",
+      "resource": "human captive breeding stock, serves and feeds kraken",
+      "note": "Do not assume quantitative cavern volume, stable captive rate, or 1500-ft sahuagin canyon compatibility."
+    },
+    {
+      "profile_id": "S0098",
+      "printed_page": 70,
+      "kind": "interface",
+      "note": "Amethyst mountain lake shore and subaqueous caves; conflict with red and white dragons is local, not global exclusion."
+    },
+    {
+      "profile_id": "S0243",
+      "printed_page": 190,
+      "kind": "group_range",
+      "area_range_sq_mi": [
+        10,
+        40
+      ],
+      "note": "Preferred grazing/hunting area; group nest distinct; no imposed minimum."
+    },
+    {
+      "profile_id": "S0276",
+      "printed_page": 213,
+      "kind": "setting_origin",
+      "note": "Athas forests and jungles explicit; preserve named setting provenance and literal/analogue choice."
+    }
+  ],
+  "checks": {
+    "target_count": true,
+    "all_targets_matched": true,
+    "expected_matches": true,
+    "no_allocations": true,
+    "kraken_depth_unquantified": true
+  },
+  "global_census": null,
+  "prime_area": null
+}
