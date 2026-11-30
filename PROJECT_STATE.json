@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V94",
-  "phase": "census scope review and nonadditive identity policy projection",
+  "baseline": "V95",
+  "phase": "minimum-world census routing and provisional planar context inventory",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V94 targeted extracted primary text; no fresh checksum or original image checks.",
+    "scope": "V95 targeted extracted primary text; no fresh checksum or original page image checks.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -1002,6 +1002,53 @@
       "global_census": null,
       "prime_area": null,
       "scope": "Scope review and deterministic obligation projection, not final independent identity reconciliation. Targeted extracted text, no fresh image/checksum verification. JS assertions executed; standalone Node and Python validators not run."
+    },
+    "v95": {
+      "new_scoped_claims": 34,
+      "cumulative_scoped_claims": 257,
+      "previously_untouched_groups_routed": 481,
+      "explicit_new_scope_reviews": 113,
+      "automated_pending_routes": 368,
+      "route_status_counts": {
+        "life_history_duration_candidate": 164,
+        "resource_or_consumption_candidate": 31,
+        "manual_review_needed_unclassified": 27,
+        "encounter_association_or_composition_candidate": 19,
+        "identity_lifecycle_dependency": 61,
+        "natal_output_or_reproductive_timing_candidate": 56,
+        "spatial_or_geographic_context": 3,
+        "ecological_behavior_or_activity_candidate": 17,
+        "taxonomic_breadth_unresolved": 1,
+        "spatial_habitat_candidate": 27,
+        "scoped_claim_drafted": 19,
+        "prior_claim_component": 1,
+        "prior_claim_evidence_link": 4,
+        "planar_or_summoning_context": 5,
+        "identity_or_conversion_candidate": 15,
+        "explicit_followup_or_membership": 18,
+        "composition_membership": 1,
+        "manufacture_or_magical_persistence_candidate": 12
+      },
+      "additional_prior_group_rechecks": 24,
+      "claim_patches": 4,
+      "plane_profile_rows": 693,
+      "explicit_plane_context_profiles": 16,
+      "connection_candidates": 6,
+      "site_obligations": 5,
+      "spatial_contexts": 4,
+      "assertions_passed": 22,
+      "queue_dispositions": {
+        "v95_routed_pending_individual_adjudication": 368,
+        "v94_scope_review": 235,
+        "v93_count_scope_review": 115,
+        "v92_scoped_or_identity_review_not_exhaustive": 28,
+        "v95_explicit_scope_review": 113,
+        "linked_to_v91_scoped_claim_not_exhaustively_adjudicated": 13,
+        "linked_to_v90_draft_claim": 12
+      },
+      "global_census": null,
+      "prime_area": null,
+      "scope": "Complete initial queue routing, not completion of census adjudication. Automated routes explicitly remain pending. Targeted primary extracted source only, no fresh hash or visual inspection. JS assertions run; standalone Node and Python validators not run."
     }
   },
   "objective": {
