@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V92",
-  "phase": "minimum-world scoped census and identity adjudication",
+  "baseline": "V93",
+  "phase": "minimum-world batch census scope reconciliation",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -76,7 +76,7 @@
       355,
       374
     ],
-    "scope": "V92 checksum independently matched, 391 pages. Fresh original image checks printed pp163,204,214,251; extracted text pp32,163,191,204,205,214,228,245,249,251,299; partial OCR on p163, resolved visually.",
+    "scope": "V93 checksum independently matched 391-page mounted PDF; targeted extracted prose, no fresh visual checks; per-claim status distinguishes historical-only.",
     "completeness_image_audit_ranges": [
       [
         5,
@@ -956,6 +956,27 @@
       "global_census": null,
       "prime_area": null,
       "scope": "Incremental high-impact overlay; 4 fresh original image checks, 11 extracted pages inspected; JS assertions executed; standalone Node and Python catalogue validator not run."
+    },
+    "v93": {
+      "new_scoped_claims": 99,
+      "cumulative_scoped_claims": 167,
+      "scope_decisions": 115,
+      "high_priority_pending_at_start": 115,
+      "high_priority_scope_reviewed": 115,
+      "source_context_aliases": 41,
+      "source_text_checked_claims": 78,
+      "historical_only_claims": 21,
+      "queue_dispositions": {
+        "pending_individual_adjudication": 716,
+        "v93_count_scope_review": 115,
+        "v92_scoped_or_identity_review_not_exhaustive": 28,
+        "linked_to_v91_scoped_claim_not_exhaustively_adjudicated": 13,
+        "linked_to_v90_draft_claim": 12
+      },
+      "assertions_passed": 21,
+      "global_census": null,
+      "prime_area": null,
+      "scope": "Batch scope review, not exhaustive source adjudication. No fresh image checks. JS structural assertions executed; standalone Node and Python catalogue validator not run."
     }
   },
   "objective": {
