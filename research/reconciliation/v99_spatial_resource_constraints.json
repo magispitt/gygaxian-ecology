@@ -1,0 +1,3589 @@
+{
+  "version": "V99",
+  "base": "V98",
+  "source": {
+    "id": "MM2E_1994",
+    "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "checksum_matched": true,
+    "pdf_pages": 391,
+    "printed_to_pdf_offset": 3,
+    "image_checked_printed_pages": [
+      80,
+      206,
+      251,
+      353,
+      359
+    ],
+    "note": "Fresh source text review of listed spatial and dragon entries; individual numeric table values not newly transcribed unless image-checked. Source text extraction may contain OCR errors."
+  },
+  "scope": "Evidence routing, targeted source interpretations and conditional numerical feasibility; not authoritative universal requirements or a complete physical world.",
+  "global_census": null,
+  "prime_area": null,
+  "spatial_reviews": [
+    {
+      "evidence_id": "OBS-00121",
+      "printed_page": 33,
+      "subject": "Bulette",
+      "semantic": "upper_extent",
+      "source_paraphrase": "Up to 30 square miles; no lair; mated pair may share territory; other predators rarely share it; moves after food exhaustion.",
+      "decision": "Do not impose 30 as a minimum or two territories for two members.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00138",
+      "printed_page": 43,
+      "subject": "Chimera",
+      "semantic": "upper_extent",
+      "source_paraphrase": "May roam as much as 20 square miles; prey includes other monsters and intelligent inhabitants.",
+      "decision": "Upper reference, not fixed exclusion or minimum.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00182",
+      "printed_page": 88,
+      "subject": "Dragon turtle",
+      "semantic": "upper_extent_with_intraspecific_exclusion",
+      "source_paraphrase": "Up to 50 square miles of open water; other turtles normally excluded except mating; same-sex fights; fresh or salt water, water-accessible cave.",
+      "decision": "A 50-square-mile reservation is illustrative, not necessary minimum; no universal exclusion of aquatic species.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00398",
+      "printed_page": 187,
+      "subject": "Hell hound",
+      "semantic": "overlapping_den_range",
+      "source_paraphrase": "5–14 square miles per pack around den; explicit overlap. Native fiery extraplanar packs and Prime summoned/escaped animals discussed separately.",
+      "decision": "Area clause not plane-specific; cannot combine native 40 with Prime encounter 8 to establish density.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00405",
+      "printed_page": 190,
+      "subject": "Hippogriff",
+      "semantic": "group_preferred_range",
+      "source_paraphrase": "10–40 square miles preferred grazing/hunting area, protected nest; herd 1–3 adult males, equal mares, remainder immature.",
+      "decision": "Group not per individual. No proof maximum range coincides with maximum encounter.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00531",
+      "printed_page": 234,
+      "subject": "Werebear",
+      "semantic": "individual_claim_shared_resource",
+      "source_paraphrase": "1–4 square miles claimed; fishing grounds shared among werebears.",
+      "decision": "Do not impose disjoint fish resources or fully exclusive ranges.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00544",
+      "printed_page": 239,
+      "subject": "Weretiger",
+      "semantic": "individual_range",
+      "source_paraphrase": "7–10 square miles in wild; homes often near human habitation.",
+      "decision": "Wild form context; not separate resident stock for transformed forms.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00565",
+      "printed_page": 246,
+      "subject": "Manticore",
+      "semantic": "range_with_overlap",
+      "source_paraphrase": "20 or more square miles may include at least one human settlement; overlaps with manticores and other predators including dragons.",
+      "decision": "Conditional 20 reference; no finite upper; shared settlement possible. No universal exclusion.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00705",
+      "printed_page": 295,
+      "subject": "Strangleweed",
+      "semantic": "local_patch",
+      "source_paraphrase": "Oval surface patch 3d4 square feet with separate 3d4 hanging fronds.",
+      "decision": "Fronds are not independent plants; no regional density.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00167",
+      "printed_page": 67,
+      "subject": "Green dragon",
+      "semantic": "feature_extent",
+      "source_paraphrase": "Entire forest or wood claimed; older forests preferred; lair in underground chambers.",
+      "decision": "Forest polygon must be represented independently; no numerical area.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00168",
+      "printed_page": 68,
+      "subject": "Red dragon",
+      "semantic": "visibility_extent",
+      "source_paraphrase": "Visible domain from elevated perch; large deep caves preferred.",
+      "decision": "Visibility depends on relief and occlusion; no numerical territorial radius.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00175",
+      "printed_page": 80,
+      "subject": "Brown dragon",
+      "semantic": "subsurface_depth",
+      "source_paraphrase": "Desert burrows nearly 1000 feet below sand, vast chambers; preferred meat but can subsist for prolonged periods on mineral material.",
+      "decision": "Approximate depth only; no chamber footprint or volume.",
+      "verification": "fresh original image and/or extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00852",
+      "printed_page": 359,
+      "subject": "Leviathan",
+      "semantic": "ordinary_basin_occupancy",
+      "source_paraphrase": "Ordinarily one per ocean; may hibernate on ocean floor for years.",
+      "decision": "No ocean area or depth threshold; residence is not permanent strict exclusivity.",
+      "verification": "fresh original image and/or extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00853",
+      "printed_page": 359,
+      "subject": "Leviathan",
+      "semantic": "periodic_migration",
+      "source_paraphrase": "Centennial six-month Arctic gathering for mating and conference.",
+      "decision": "At least two participants conditional on requiring mating; ordinary separate basins and seasonal shared access.",
+      "verification": "fresh original image and/or extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00854",
+      "printed_page": 359,
+      "subject": "Leviathan",
+      "semantic": "associated_stock",
+      "source_paraphrase": "Per participant 2d10 giant whales plus 10d10 other whales.",
+      "decision": "Concurrent gathering attendance; not independent global whales if same resident stocks reused.",
+      "verification": "fresh original image and/or extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00760",
+      "printed_page": 321,
+      "subject": "Giant sea snake",
+      "semantic": "temporary_aggregation_dimensions",
+      "source_paraphrase": "Hundreds or thousands, often 100 yards wide and 30 miles long; mating vs migration uncertain.",
+      "decision": "Rectangular packing envelope only; no exact population or permanent territory.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00448",
+      "printed_page": 206,
+      "subject": "Velvet ant swarm",
+      "semantic": "transient_ground_packing",
+      "source_paraphrase": "Approximate 100 insects per square foot; swarm 1d100×1000.",
+      "decision": "Area measures active swarm, not habitat, density or prey productivity.",
+      "verification": "fresh original image and/or extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00450",
+      "printed_page": 206,
+      "subject": "Grasshopper/locust swarm",
+      "semantic": "transient_ground_and_air_packing",
+      "source_paraphrase": "About 20 insects per square foot, and approximate 20 per cubic foot in flight; grasshopper 1d100×10000, locust twice that.",
+      "decision": "Ground and air alternatives; locust is grasshopper type; identity nonadditive pending policy.",
+      "verification": "fresh original image and/or extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00629",
+      "printed_page": 266,
+      "subject": "Naga",
+      "semantic": "ambiguous_square_extent",
+      "source_paraphrase": "General naga prose gives usual quarter-mile-square foraging area.",
+      "decision": "Interpret side length 0.25 miles only as conditional; dark naga entry separately scoped; no exclusive area.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00008",
+      "printed_page": 53,
+      "subject": "Deepspawn",
+      "semantic": "soft_spacing_3d",
+      "source_paraphrase": "Lairs seldom within 30 miles; underground individuals on different levels can be much closer.",
+      "decision": "Soft spacing, vertical exception; not circular individual territories.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00727",
+      "printed_page": 303,
+      "subject": "Roc",
+      "semantic": "soft_nest_spacing",
+      "source_paraphrase": "Warm highest mountains; nests rarely within 20 miles; prey includes large animals.",
+      "decision": "Spacing only if separate nests; two adults may share nest; not 20-mile-radius territory.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00785",
+      "printed_page": 332,
+      "subject": "Stirge",
+      "semantic": "diameter_and_depletion",
+      "source_paraphrase": "Colony range one mile across, mobile after exhausting blood supply.",
+      "decision": "Circle is conditional; depletion makes snapshot location inadequate for persistence.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00098",
+      "printed_page": 13,
+      "subject": "Banshee",
+      "semantic": "harmful_influence_zone",
+      "source_paraphrase": "Senses living creatures five miles away; nighttime attacks, vegetation withering and eventual desolation within five miles.",
+      "decision": "Conditional protected exclusion from productive living habitat; not instantaneous sterilization or exact circular surface.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00029",
+      "printed_page": 214,
+      "subject": "Kobold",
+      "semantic": "clan_control_radius",
+      "source_paraphrase": "Up to ten families per clan; clan usually controls ten-mile radius around lair.",
+      "decision": "Adult male tribe count is different denominator; shared lair geometry not resolved.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00618",
+      "printed_page": 259,
+      "subject": "Muckdweller",
+      "semantic": "community_hunting_radius",
+      "source_paraphrase": "5d4 lair residents; community hunting radius about two miles; larval aquatic and adult terrestrial.",
+      "decision": "Not proof lair equals community; preserve nested muddy shoreline and water.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00646",
+      "printed_page": 273,
+      "subject": "Merrow",
+      "semantic": "mixed_medium_territory",
+      "source_paraphrase": "Typical tribe controls ten–fifteen mile radius; shallow freshwater cave depths 50–250 feet; forages on land.",
+      "decision": "Territory may span freshwater and land; cannot divide total residents by lake area.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00779",
+      "printed_page": 329,
+      "subject": "Nixie",
+      "semantic": "tribal_control_radius",
+      "source_paraphrase": "Three–five mile radius; tribes 20–80, typically 10–15 families of 4–8; excess families split off.",
+      "decision": "Family-product conflict retained; water/land fraction not known.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00067",
+      "printed_page": 40,
+      "subject": "Cave fisher",
+      "semantic": "local_linear_extent",
+      "source_paraphrase": "No more than four per lair; territory no larger than about 300 feet either side; small flying prey.",
+      "decision": "Linear corridor extent, not two-dimensional radius.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00266",
+      "printed_page": 129,
+      "subject": "Jann",
+      "semantic": "qualitative_wide_nomadic_extent",
+      "source_paraphrase": "Tribal territory can extend hundreds of miles in any direction; oasis-based nomadism.",
+      "decision": "Not a precise minimum; can dominate scale if interpreted strictly; no conversion without explicit policy.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00871",
+      "printed_page": 368,
+      "subject": "Yeti",
+      "semantic": "family_foraging_extent",
+      "source_paraphrase": "Usual foraging 15 miles in all directions from lair; adult male, 1–3 females, 50% chance of 1–6 young.",
+      "decision": "Conditional family occupancy not homogeneous density; polar caves and food scarce.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00591",
+      "printed_page": 251,
+      "subject": "Illithid",
+      "semantic": "defended_territory_from_psionic_range",
+      "source_paraphrase": "Elder brain telepathy 2–5 miles defines community's claimed/defended territory; raids beyond it; underground city 200–2000 illithids plus at least two captives per illithid.",
+      "decision": "Correct prior overly narrow mental-influence-only interpretation. No uniform Euclidean subterranean geometry or regional density.",
+      "verification": "fresh original image and/or extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00031",
+      "printed_page": 178,
+      "subject": "Griffon",
+      "semantic": "hunting_distance",
+      "source_paraphrase": "Hunt plains and forests within 20 miles of lair; mated pairs nest near other pride lairs.",
+      "decision": "Individual/pair/pride share not certain; not 20-mile exclusive radius.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00720",
+      "printed_page": 301,
+      "subject": "Remorhaz",
+      "semantic": "shared_unspecified_range",
+      "source_paraphrase": "60-mile hunting range; tolerates other remorhaz except after game depletion.",
+      "decision": "No shape, radius or width specified; explicit conditional overlap.",
+      "verification": "fresh extracted prose",
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00836",
+      "printed_page": 353,
+      "subject": "Unicorn",
+      "semantic": "confirmed_family_reference",
+      "source_paraphrase": "Image confirms encounter 1–6, family woodland 400 square miles, approximately 20×20; travelers may pass/hunt benignly.",
+      "decision": "Prior OCR 1–5 is wrong; canonical 1–6 is correct. No canonical change.",
+      "verification": "fresh original image and/or extracted prose",
+      "executable": false
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "PAIR-004",
+      "status": "blocked_denominator",
+      "note": "Clan radius and tribe adult-male count cannot be joined; 10 families/clan does not supply tribe clan count.",
+      "regional_density": null,
+      "executable": false
+    },
+    {
+      "pair_id": "PAIR-005",
+      "status": "blocked_plane_scope",
+      "note": "Native 2d20 pack and den range context insufficient for direct join; explicit range overlap.",
+      "regional_density": null,
+      "executable": false
+    },
+    {
+      "pair_id": "PAIR-006",
+      "status": "blocked_denominator",
+      "note": "Lair count versus community range; stage-specific water access.",
+      "regional_density": null,
+      "executable": false
+    },
+    {
+      "pair_id": "PAIR-007",
+      "status": "conditional_social_scope",
+      "note": "Same tribe plausible; 64-member illustrative maximum, 10–15 mile radial envelope; no measured density or aquatic fraction.",
+      "regional_density": null,
+      "executable": false
+    },
+    {
+      "pair_id": "PAIR-008",
+      "status": "conditional_social_scope_conflict",
+      "note": "Same tribe but alternative 80 and 120 family-product scenarios; 3–5 mile radius not occupied habitat.",
+      "regional_density": null,
+      "executable": false
+    },
+    {
+      "pair_id": "PAIR-009",
+      "status": "linear_only",
+      "note": "Same lair scope; 4 maximum and extent up to 300 ft each side. No width/height.",
+      "regional_density": null,
+      "executable": false
+    },
+    {
+      "pair_id": "PAIR-010",
+      "status": "qualitative_only",
+      "note": "Tribe range hundreds of miles; no definite numerical radius or habitat occupancy.",
+      "regional_density": null,
+      "executable": false
+    },
+    {
+      "pair_id": "PAIR-011",
+      "status": "conditional_family_range",
+      "note": "Family 10 at joint conditional maxima; 15-mile foraging distance; no density or exclusivity.",
+      "regional_density": null,
+      "executable": false
+    },
+    {
+      "pair_id": "PAIR-012",
+      "status": "corrected_scope_geometry_blocked",
+      "note": "Source explicitly connects elder brain telepathic range to defended territory. City and captives nested. No valid surface density.",
+      "regional_density": null,
+      "executable": false
+    }
+  ],
+  "dragon_contexts": [
+    {
+      "printed_page": 65,
+      "subject": "Black",
+      "profile_candidates": [
+        "S0094"
+      ],
+      "habitat": "swamps, marshes, rain forests and jungles; damp subterranean caves",
+      "qualification": "wet and humid",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 66,
+      "subject": "Blue",
+      "profile_candidates": [
+        "S0095"
+      ],
+      "habitat": "desert, arid windy plains or hot humid badlands",
+      "qualification": "open views; desert variant conflicts with brown dragons",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 67,
+      "subject": "Green",
+      "profile_candidates": [
+        "S0096"
+      ],
+      "habitat": "temperate/subtropical old woods, subterranean chambers",
+      "qualification": "whole forest domain; local opposition with mist dragons and destructive behavior toward unicorn forests",
+      "geometry": "feature extent",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 68,
+      "subject": "Red",
+      "profile_candidates": [
+        "S0097"
+      ],
+      "habitat": "high hills or mountains; deep caves",
+      "qualification": "visible terrain from perch, offspring dispersed at young adult",
+      "geometry": "viewshed",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 69,
+      "subject": "White",
+      "profile_candidates": [
+        "V32A001"
+      ],
+      "habitat": "cold and icy regions",
+      "qualification": "cold climate preference; some hunt crystal dragons",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 70,
+      "subject": "Amethyst",
+      "profile_candidates": [
+        "S0098"
+      ],
+      "habitat": "temperate/cold mountain lakes (historical table retained)",
+      "qualification": "fish and gemstones preferred; no inherent enemy species stated",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 71,
+      "subject": "Crystal",
+      "profile_candidates": [
+        "S0099"
+      ],
+      "habitat": "cold open mountainous regions with clear skies",
+      "qualification": "some white dragons hunt them",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 72,
+      "subject": "Emerald",
+      "profile_candidates": [
+        "S0100"
+      ],
+      "habitat": "lair-based mutual protection of young; sometimes near sapphire dragons",
+      "qualification": "association not co-occupancy guarantee",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 73,
+      "subject": "Sapphire",
+      "profile_candidates": [
+        "V32A002"
+      ],
+      "habitat": "historical table clause retained only; no fresh specific prose conclusion",
+      "qualification": "no new constraint promoted",
+      "geometry": "none quantified",
+      "source_status": "historical_only_pending_specific_review",
+      "executable": false
+    },
+    {
+      "printed_page": 74,
+      "subject": "Topaz",
+      "profile_candidates": [
+        "S0101"
+      ],
+      "habitat": "temperate/cold seacoasts; dry cave below waterline possible",
+      "qualification": "hostility toward bronze dragons",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 75,
+      "subject": "Brass",
+      "profile_candidates": [
+        "S0102"
+      ],
+      "habitat": "arid warm deserts or dry steppes; high caves with basking locations",
+      "qualification": "shared broad habitat with yellow dragon but not guaranteed peaceful overlap",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 76,
+      "subject": "Bronze",
+      "profile_candidates": [
+        "S0103"
+      ],
+      "habitat": "deep fresh or salt water proximity; dry caves accessed via water",
+      "qualification": "water adjacency, dry nesting substrate",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 77,
+      "subject": "Copper",
+      "profile_candidates": [
+        "S0104"
+      ],
+      "habitat": "dry rocky uplands; narrow caves and maze",
+      "qualification": "rocky terrain and constructed features",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 78,
+      "subject": "Gold",
+      "profile_candidates": [
+        "S0105"
+      ],
+      "habitat": "any climate; secluded solid-stone lair, cave or castle",
+      "qualification": "site substrate rather than fixed biome",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 79,
+      "subject": "Silver",
+      "profile_candidates": [
+        "S0106"
+      ],
+      "habitat": "secluded peaks or enchanted cloud lairs with solid floor",
+      "qualification": "cloud nesting requires support; overlap conflict with cloud dragons",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 80,
+      "subject": "Brown",
+      "profile_candidates": [
+        "S0107"
+      ],
+      "habitat": "deserts often near settlement; deep sand burrows",
+      "qualification": "nearly 1000 feet below sand, conflict with blue dragons; mineral food supplement",
+      "geometry": "depth",
+      "source_status": "fresh_original_image",
+      "executable": false
+    },
+    {
+      "printed_page": 81,
+      "subject": "Cloud",
+      "profile_candidates": [
+        "S0108"
+      ],
+      "habitat": "magical cloud islands with solid egg/treasure floor",
+      "qualification": "same broad aerial habitat as silver, conflict",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 82,
+      "subject": "Deep",
+      "profile_candidates": [
+        "S0109"
+      ],
+      "habitat": "well-defended Underdark caverns; young initially tied to birth lair",
+      "qualification": "stage-specific subterranean occupancy",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 83,
+      "subject": "Mercury",
+      "profile_candidates": [
+        "S0110"
+      ],
+      "habitat": "historical table clause retained only; no fresh specific prose conclusion",
+      "qualification": "no new constraint promoted",
+      "geometry": "none quantified",
+      "source_status": "historical_only_pending_specific_review",
+      "executable": false
+    },
+    {
+      "printed_page": 84,
+      "subject": "Mist",
+      "profile_candidates": [
+        "S0111"
+      ],
+      "habitat": "waterfalls, rapids, coastlines or frequent heavy rain; damp grottoes",
+      "qualification": "occasional conflict with forest green dragons",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 85,
+      "subject": "Shadow",
+      "profile_candidates": [
+        "S0112"
+      ],
+      "habitat": "Prime ruins/shadowy underground lairs; also Plane of Shadow thickets/castles/caves",
+      "qualification": "separate residence contexts; native origin not resolved solely by this wording",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 86,
+      "subject": "Steel",
+      "profile_candidates": [
+        "S0113"
+      ],
+      "habitat": "temperate cities; human lodging and strong storage",
+      "qualification": "urban residents in alternate forms; not new individuals for human form",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    },
+    {
+      "printed_page": 87,
+      "subject": "Yellow",
+      "profile_candidates": [
+        "S0114"
+      ],
+      "habitat": "sandy deserts; broad habitat overlap with brass",
+      "qualification": "highly territorial; same-kind only mating exception",
+      "geometry": "none quantified",
+      "source_status": "fresh_prose_or_historical_table_explicitly_marked",
+      "executable": false
+    }
+  ],
+  "routing": [
+    {
+      "evidence_id": "OBS-00029",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "radius",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00031",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "distance_from_lair",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00046",
+      "kinds": [
+        "typed",
+        "area_measure",
+        "context"
+      ],
+      "route": "explicit_area_reference",
+      "geometry": "area",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00051",
+      "kinds": [
+        "typed"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "area",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00055",
+      "kinds": [
+        "typed",
+        "context"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "non_numeric",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00066",
+      "kinds": [
+        "typed"
+      ],
+      "route": "count_scope",
+      "geometry": "count",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00067",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "extent_either_side",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00080",
+      "kinds": [
+        "typed",
+        "area_measure",
+        "context"
+      ],
+      "route": "explicit_area_reference",
+      "geometry": "area",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00098",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "radius",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00121",
+      "kinds": [
+        "typed",
+        "area_measure"
+      ],
+      "route": "explicit_area_reference",
+      "geometry": "area",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00138",
+      "kinds": [
+        "typed",
+        "area_measure"
+      ],
+      "route": "explicit_area_reference",
+      "geometry": "area",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00167",
+      "kinds": [
+        "typed"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "feature_extent",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00168",
+      "kinds": [
+        "typed"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "visibility_extent",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00182",
+      "kinds": [
+        "typed",
+        "area_measure"
+      ],
+      "route": "explicit_area_reference",
+      "geometry": "area",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00187",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "distance_from_lair",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00188",
+      "kinds": [
+        "typed"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "relative_distance",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00222",
+      "kinds": [
+        "typed"
+      ],
+      "route": "count_scope",
+      "geometry": "count",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00248",
+      "kinds": [
+        "typed"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "area",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00275",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "distance_from_lair",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00283",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "distance",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00299",
+      "kinds": [
+        "typed"
+      ],
+      "route": "count_scope",
+      "geometry": "count",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00398",
+      "kinds": [
+        "typed",
+        "area_measure"
+      ],
+      "route": "explicit_area_reference",
+      "geometry": "area",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00405",
+      "kinds": [
+        "typed",
+        "area_measure"
+      ],
+      "route": "explicit_area_reference",
+      "geometry": "area",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00480",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "distance_from_lair",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00492",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "ambiguous_linear_area",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00499",
+      "kinds": [
+        "typed"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "distance",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00531",
+      "kinds": [
+        "typed",
+        "area_measure"
+      ],
+      "route": "explicit_area_reference",
+      "geometry": "area",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00544",
+      "kinds": [
+        "typed",
+        "area_measure"
+      ],
+      "route": "explicit_area_reference",
+      "geometry": "area",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00565",
+      "kinds": [
+        "typed",
+        "area_measure"
+      ],
+      "route": "explicit_area_reference",
+      "geometry": "area",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00591",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "distance",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00592",
+      "kinds": [
+        "typed"
+      ],
+      "route": "count_scope",
+      "geometry": "count",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00618",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "radius",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00619",
+      "kinds": [
+        "typed",
+        "distance",
+        "context"
+      ],
+      "route": "distance_not_area",
+      "geometry": "diameter",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00646",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "radius",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00649",
+      "kinds": [
+        "typed"
+      ],
+      "route": "count_scope",
+      "geometry": "count",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00655",
+      "kinds": [
+        "typed",
+        "distance",
+        "context"
+      ],
+      "route": "distance_not_area",
+      "geometry": "distance",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00665",
+      "kinds": [
+        "typed"
+      ],
+      "route": "count_scope",
+      "geometry": "multiple_counts",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00675",
+      "kinds": [
+        "typed",
+        "area_measure"
+      ],
+      "route": "explicit_area_reference",
+      "geometry": "area",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00720",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "unspecified_distance",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00739",
+      "kinds": [
+        "typed",
+        "context"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "compound_distance",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00742",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "distance_from_home",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00754",
+      "kinds": [
+        "typed",
+        "distance",
+        "context"
+      ],
+      "route": "distance_not_area",
+      "geometry": "radius",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00779",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "radius",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00785",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "diameter",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00836",
+      "kinds": [
+        "typed",
+        "area_measure",
+        "context"
+      ],
+      "route": "explicit_area_reference",
+      "geometry": "area",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00867",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "width",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00871",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "distance_from_lair",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00875",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "radius",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00008",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "distance",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00059",
+      "kinds": [
+        "typed"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "distance_from_lair",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00156",
+      "kinds": [
+        "typed"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "radius",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00166",
+      "kinds": [
+        "typed"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "distance",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00266",
+      "kinds": [
+        "typed"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "unspecified_distance",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00448",
+      "kinds": [
+        "typed"
+      ],
+      "route": "transient_packing",
+      "geometry": "areal_packing",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00450",
+      "kinds": [
+        "typed"
+      ],
+      "route": "transient_packing",
+      "geometry": "compound_packing",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00629",
+      "kinds": [
+        "typed",
+        "context"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "square_width",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00690",
+      "kinds": [
+        "typed"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "length",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00705",
+      "kinds": [
+        "typed",
+        "area_measure",
+        "context"
+      ],
+      "route": "explicit_area_reference",
+      "geometry": "area",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00727",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "distance",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00743",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "distance",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00760",
+      "kinds": [
+        "typed"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "compound_dimensions",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00772",
+      "kinds": [
+        "typed"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "time",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00809",
+      "kinds": [
+        "typed",
+        "distance"
+      ],
+      "route": "distance_not_area",
+      "geometry": "radius",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00853",
+      "kinds": [
+        "typed",
+        "context"
+      ],
+      "route": "typed_other_geometry",
+      "geometry": "time",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00854",
+      "kinds": [
+        "typed"
+      ],
+      "route": "count_scope",
+      "geometry": "count",
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00792",
+      "kinds": [
+        "typed"
+      ],
+      "route": "count_scope",
+      "geometry": "count",
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00017",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00022",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00024",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00027",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00028",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00032",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00040",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00079",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00102",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00115",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00117",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00134",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00135",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00198",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00203",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00235",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00262",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00265",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00270",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00271",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00277",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00280",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00281",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00284",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00288",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00298",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00307",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00309",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00316",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00320",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00327",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00331",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00336",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00358",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00359",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00363",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00384",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00388",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00397",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00475",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00489",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00504",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00562",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00580",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00594",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00606",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00615",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00623",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00632",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00680",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00686",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00773",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00810",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00818",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00825",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00829",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00863",
+      "kinds": [
+        "count"
+      ],
+      "route": "count_scope",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00009",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00010",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00021",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00025",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00026",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00034",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00036",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00044",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00050",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00052",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00054",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00057",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00058",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00074",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00075",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00077",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00078",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00096",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00113",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00116",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00119",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00124",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00127",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00130",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00139",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00146",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00154",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00155",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00158",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00165",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00180",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00214",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00219",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00224",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00272",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00289",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00300",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00303",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00308",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00315",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00334",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00345",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00346",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00348",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00366",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00368",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00375",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00395",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00403",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00428",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00429",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00437",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00438",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00444",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00452",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00459",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00476",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00477",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00478",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00484",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00490",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00491",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00505",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00506",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00509",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00510",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00511",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00518",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00525",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00527",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00539",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00540",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00545",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00554",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00557",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00559",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00560",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00569",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00590",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00605",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00639",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00642",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00644",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00645",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00661",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00666",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00671",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00676",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00681",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00695",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00715",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00728",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00729",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00731",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00735",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00736",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00741",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00744",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00777",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00778",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00783",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00788",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00789",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00797",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00798",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00799",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00802",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00812",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00814",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00816",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00817",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00835",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00845",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00860",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00870",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "V64-E001",
+      "kinds": [
+        "triage"
+      ],
+      "route": "historical_triage_pending",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00049",
+      "kinds": [
+        "context"
+      ],
+      "route": "context_review",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00852",
+      "kinds": [
+        "context",
+        "context"
+      ],
+      "route": "context_review",
+      "geometry": null,
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00175",
+      "kinds": [
+        "context"
+      ],
+      "route": "context_review",
+      "geometry": null,
+      "source_recheck": true,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00197",
+      "kinds": [
+        "context"
+      ],
+      "route": "context_review",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00104",
+      "kinds": [
+        "context"
+      ],
+      "route": "context_review",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00241",
+      "kinds": [
+        "context"
+      ],
+      "route": "context_review",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00242",
+      "kinds": [
+        "context"
+      ],
+      "route": "context_review",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00228",
+      "kinds": [
+        "context"
+      ],
+      "route": "context_review",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    },
+    {
+      "evidence_id": "OBS-00602",
+      "kinds": [
+        "context"
+      ],
+      "route": "context_review",
+      "geometry": null,
+      "source_recheck": false,
+      "executable": false
+    }
+  ],
+  "geometry_scenarios": {
+    "annual_days": 365,
+    "land_reference": {
+      "v98_envelope_sq_mi": 10000,
+      "conditional_banshee_radius_mi": 5,
+      "assumption": "If all 10,000 square miles are required productive land, reserve a separate idealized circular banshee zone; overlap is not automatically prohibited by source, because aarakocra range may contain unproductive area."
+    },
+    "marine_reference": {
+      "saltwater_turtle_upper_reference_sq_mi": 50,
+      "sahuagin_offshore_mi": [
+        22,
+        40
+      ],
+      "sahuagin_lair_depth_ft": [
+        100,
+        1500
+      ],
+      "sea_snake_width_yards": 100,
+      "sea_snake_length_mi": 30,
+      "assumption": "50 sq mi is chosen design reference not source minimum. Separate freshwater and saltwater habitat, coastline and offshore access; no volume or total ocean minimum implied."
+    },
+    "freshwater_reference": {
+      "merrow_depth_ft": [
+        50,
+        250
+      ],
+      "merrow_range_radius_mi": [
+        10,
+        15
+      ],
+      "nixie_radius_mi": [
+        3,
+        5
+      ],
+      "assumption": "Idealized circular total horizontal range only, not aquatic area or density; overlapping mixed-medium zones possible; no full feasibility."
+    },
+    "subterranean_reference": {
+      "illithid_radius_mi": [
+        2,
+        5
+      ],
+      "illithid_city_max": 2000,
+      "captive_min_per_illithid": 2,
+      "brown_dragon_depth_ft_approx": 1000,
+      "cave_fisher_half_extent_ft": 300,
+      "deepspawn_soft_spacing_mi": 30,
+      "assumption": "Range circle/sphere are alternative mathematical envelopes, not evidence for actual occupied volume; use distinct levels and habitat network."
+    },
+    "swarm_packing": [
+      {
+        "claim": "CEN-0022",
+        "count": 100000,
+        "ground_per_sq_ft": 100,
+        "air_per_cu_ft": null
+      },
+      {
+        "claim": "CEN-0023",
+        "count": 1000000,
+        "ground_per_sq_ft": 20,
+        "air_per_cu_ft": 20
+      },
+      {
+        "claim": "CEN-0024",
+        "count": 2000000,
+        "ground_per_sq_ft": 20,
+        "air_per_cu_ft": 20
+      }
+    ],
+    "leviathan": {
+      "conditional_breeding_participants": 2,
+      "ordinary_basin_contexts": 2,
+      "giant_whales_per_participant_max": 20,
+      "other_whales_per_participant_max": 100,
+      "assumption": "Require two different breeding participants and ordinary separate residence; allow seasonal shared arctic aggregation. No claim distinct basins are mandatory under all source interpretations, no independent census sum."
+    }
+  },
+  "resources": {
+    "source": {
+      "page": 366,
+      "subject": "adult wyvern",
+      "daily_prey_equivalents_per_adult": 1,
+      "unit": "one man-sized to large prey equivalent; not kilograms"
+    },
+    "adult_scenarios": [
+      2,
+      4,
+      6
+    ],
+    "sustainable_yield_per_sq_mi_per_year": [
+      0.1,
+      0.25,
+      0.5,
+      1,
+      2,
+      5,
+      10
+    ],
+    "assumptions": "Hypothetical sustainable edible prey-equivalent yield, after other mortality/consumption, averaged over usable feeding land. No real-world or fantasy calibration asserted. Other predators, nonadult intake, hunting success, spatial accessibility, prey species, mortality, and seasonal variation not yet included.",
+    "additional_unquantified": [
+      {
+        "page": 303,
+        "subject": "Roc",
+        "note": "three daily food-search periods, fourth feeding if young; not automatically one successful prey per search"
+      },
+      {
+        "page": 33,
+        "subject": "Bulette",
+        "note": "resource exhaustion causes relocation; no sustainable rate stated"
+      },
+      {
+        "page": 332,
+        "subject": "Stirge",
+        "note": "blood depletion forces movement; no quantified sustainable rate"
+      },
+      {
+        "page": 251,
+        "subject": "Illithid",
+        "note": "brains and captives; at least two captives per resident is a stock not a feeding rate"
+      },
+      {
+        "page": 80,
+        "subject": "Brown dragon",
+        "note": "mineral food sustains over long periods; mass/energy yield unknown"
+      }
+    ]
+  },
+  "derived": {
+    "routing_counts": {
+      "distance_not_area": 26,
+      "explicit_area_reference": 13,
+      "typed_other_geometry": 17,
+      "count_scope": 65,
+      "transient_packing": 2,
+      "historical_triage_pending": 116,
+      "context_review": 9
+    },
+    "land": {
+      "conditional_separate_banshee_area_sq_mi": 78.53981633974483,
+      "conditional_productive_plus_banshee_sq_mi": 10078.539816339744
+    },
+    "marine": {
+      "sea_snake_rectangular_envelope_sq_mi": 1.7045454545454546,
+      "offshore_reference": [
+        22,
+        40
+      ],
+      "depth_reference_ft": [
+        100,
+        1500
+      ]
+    },
+    "freshwater": {
+      "merrow_circle_envelope_sq_mi": [
+        314.1592653589793,
+        706.8583470577034
+      ],
+      "nixie_circle_envelope_sq_mi": [
+        28.274333882308138,
+        78.53981633974483
+      ]
+    },
+    "subterranean": {
+      "illithid_circle_projection_sq_mi": [
+        12.566370614359172,
+        78.53981633974483
+      ],
+      "illithid_sphere_envelope_cu_mi": [
+        33.510321638291124,
+        523.5987755982989
+      ],
+      "conditional_captive_min": 4000
+    },
+    "swarm": [
+      {
+        "claim": "CEN-0022",
+        "count": 100000,
+        "ground_sq_ft": 1000,
+        "ground_sq_mi": 0.00003587006427915519,
+        "air_cu_ft": null
+      },
+      {
+        "claim": "CEN-0023",
+        "count": 1000000,
+        "ground_sq_ft": 50000,
+        "ground_sq_mi": 0.0017935032139577594,
+        "air_cu_ft": 50000
+      },
+      {
+        "claim": "CEN-0024",
+        "count": 2000000,
+        "ground_sq_ft": 100000,
+        "ground_sq_mi": 0.0035870064279155188,
+        "air_cu_ft": 100000
+      }
+    ],
+    "leviathan": {
+      "giant_whales": 40,
+      "other_whales": 200
+    },
+    "resource": [
+      {
+        "adult_wyverns": 2,
+        "annual_prey_equivalents": 730,
+        "area_by_yield": [
+          {
+            "yield": 0.1,
+            "area_sq_mi": 7300,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 0.25,
+            "area_sq_mi": 2920,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 0.5,
+            "area_sq_mi": 1460,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 1,
+            "area_sq_mi": 730,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 2,
+            "area_sq_mi": 365,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 5,
+            "area_sq_mi": 146,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 10,
+            "area_sq_mi": 73,
+            "exceeds_v98_envelope": false
+          }
+        ]
+      },
+      {
+        "adult_wyverns": 4,
+        "annual_prey_equivalents": 1460,
+        "area_by_yield": [
+          {
+            "yield": 0.1,
+            "area_sq_mi": 14600,
+            "exceeds_v98_envelope": true
+          },
+          {
+            "yield": 0.25,
+            "area_sq_mi": 5840,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 0.5,
+            "area_sq_mi": 2920,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 1,
+            "area_sq_mi": 1460,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 2,
+            "area_sq_mi": 730,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 5,
+            "area_sq_mi": 292,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 10,
+            "area_sq_mi": 146,
+            "exceeds_v98_envelope": false
+          }
+        ]
+      },
+      {
+        "adult_wyverns": 6,
+        "annual_prey_equivalents": 2190,
+        "area_by_yield": [
+          {
+            "yield": 0.1,
+            "area_sq_mi": 21900,
+            "exceeds_v98_envelope": true
+          },
+          {
+            "yield": 0.25,
+            "area_sq_mi": 8760,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 0.5,
+            "area_sq_mi": 4380,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 1,
+            "area_sq_mi": 2190,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 2,
+            "area_sq_mi": 1095,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 5,
+            "area_sq_mi": 438,
+            "exceeds_v98_envelope": false
+          },
+          {
+            "yield": 10,
+            "area_sq_mi": 219,
+            "exceeds_v98_envelope": false
+          }
+        ]
+      }
+    ],
+    "critical_wyvern_yield_6_per_sq_mi_year": 0.219
+  },
+  "assertions": {
+    "full_spatial_register": true,
+    "review_ids_exist": true,
+    "review_ids_unique": true,
+    "review_flags_match": true,
+    "all_nine_pairs": true,
+    "pairs_non_density": true,
+    "dragon_pages_complete": true,
+    "dragon_profiles_linked": true,
+    "no_geometry_promoted": true,
+    "source_scope": true,
+    "swarm_correct": true,
+    "sea_snake_conversion": true,
+    "captives_not_omitted": true,
+    "leviathan_attendance": true,
+    "annual_resource": true,
+    "resource_monotone": true,
+    "yield_breakpoint": true,
+    "unresolved_global": true,
+    "all_routes_counted": true,
+    "v98_envelope_consistent": true,
+    "claims_valid": true
+  }
+}
