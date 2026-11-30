@@ -1,0 +1,17 @@
+import fs from 'node:fs';
+const read=p=>JSON.parse(fs.readFileSync(new URL('../research/reconciliation/'+p,import.meta.url),'utf8'));
+const a=["v97_claims.json","v103_claim_coverage.json","v102_scoped_stock_ledger.json","v97_context.json"].map(read);
+function build(a,policy){
+ const [raw,prior,l]=a,by=new Map(raw.claims.map(x=>[x.id,x])),old=new Map(prior.claim_coverage.map(x=>[x.claim_id,x]));
+ const format=n=>`CEN-${String(n).padStart(4,"0")}`;
+ const scenarios=policy.groups.map(([id,nums,note,kind])=>({id,kind,note,scope:nums.map(n=>{const c=by.get(format(n));if(!c||c.target===null)throw Error("invalid "+n);return {claim_id:c.id,unit:c.unit,scope:c.scope,plane:c.plane,target:c.target,reference_slots:c.target,kind:c.kind,source_note:c.note,allocation_status:kind==="structure"?"structure_or_capacity_reference":kind==="role"?"role_slots_not_independent_stock":kind==="alternative"?"local_alternative_reference":kind==="event"?"event_slots_not_residents":kind==="associated"?"associated_stock_unassigned_identity":"conditional_scoped_reference",actual_individual_assignment:null}}),global_additive:false}));
+ const touched=new Map();for(const s of scenarios)for(const r of s.scope){if(touched.has(r.claim_id))throw Error("duplicate "+r.claim_id);touched.set(r.claim_id,s.id);}
+ const special={"CEN-0157":"conflicting nixie 120 endpoint; preserve without exact simultaneous claim", "CEN-0267":"mutation incidence denominator, not count; keep rate reference"};
+ const rows=prior.claim_coverage.map(x=>({...x,v104_scenario:touched.get(x.claim_id)??null,v104_status:x.status==="conditional_numeric_reference_met"?"prior_conditional_numeric_match":x.target===null?"unknown_numeric":touched.has(x.claim_id)?"new_scoped_reference_reserved":special[x.claim_id]?"diagnostic_not_population":"still_unrouted",blocker:special[x.claim_id]??null}));
+ const count=rows.reduce((r,x)=>(r[x.v104_status]=(r[x.v104_status]??0)+1,r),{});
+ const remaining=rows.filter(x=>x.v104_status==="still_unrouted").map(x=>x.claim_id);
+ const checks={all_claims:rows.length===270,unique:new Set(rows.map(x=>x.claim_id)).size===270,prior_100:count.prior_conditional_numeric_match===100,unknown_14:count.unknown_numeric===14,no_silent_override:[...touched.keys()].every(id=>old.get(id).status!=="conditional_numeric_reference_met"),all_scenarios_nonadditive:scenarios.every(x=>!x.global_additive),no_individual_assignment:scenarios.every(x=>x.scope.every(y=>y.actual_individual_assignment===null)),alternative_groups_preserved:raw.alternative_groups.every(g=>g.members.every(id=>touched.has(id)||old.get(id).status==="conditional_numeric_reference_met")),illithid_initial_retained:policy.illithid.initial_reference.illithids===2000&&policy.illithid.initial_reference.captives_minimum===4000,scope_complete:remaining.length===0};
+ if(Object.values(checks).some(x=>!x))throw Error(JSON.stringify({checks,remaining}));
+ return {version:"V104",scope:"All remaining finite reference claims routed into explicitly typed local stock/site/event scenarios or diagnostic nonpopulation records. Reference slots are not solved individual membership, a proof of numeric satisfaction, or a global census. Fresh review only pages listed in policy; inherited claims otherwise.",scenarios,rows,counts:count,checks,global_census:null,prime_area:null};
+}
+const d=build(a,read('v104_stock_policy.json'));if(JSON.stringify(d)!==JSON.stringify(read('v104_stock_coverage.json')))throw Error('coverage mismatch');console.log(JSON.stringify(d.checks,null,2));
