@@ -1,0 +1,584 @@
+{
+  "version": "V103",
+  "source_id": "MM2E_1994",
+  "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "fresh_prose_pages": [
+    132,
+    158,
+    216,
+    265,
+    268,
+    357,
+    359
+  ],
+  "scope": "Conditional numerical claim evaluation and region-signature screening. No physical assignments, no global sums. A passing numeric reference does not establish every scope, site, identity, habitat or persistence condition.",
+  "evaluation_maps": {
+    "wemic_nested": {
+      "CEN-0025": 52,
+      "CEN-0026": 1560,
+      "CEN-0027": 12480
+    },
+    "merfolk": {
+      "CEN-0038": 600,
+      "CEN-0039": 600,
+      "CEN-0040": 600,
+      "CEN-0041": 1800
+    },
+    "manscorpion": {
+      "CEN-0058": 400,
+      "CEN-0059": 8,
+      "CEN-0060": 26,
+      "CEN-0061": 54,
+      "CEN-0062": 3
+    },
+    "tabaxi": {
+      "CEN-0074": 56,
+      "CEN-0075": 12,
+      "CEN-0076": 68
+    },
+    "tako": {
+      "CEN-0077": 12,
+      "CEN-0078": 2,
+      "CEN-0079": 6,
+      "CEN-0080": 20
+    },
+    "brain_mole": {
+      "CEN-0088": 8,
+      "CEN-0089": 144
+    },
+    "derro": {
+      "CEN-0096": 42,
+      "CEN-0097": 50
+    },
+    "stone_giant": {
+      "CEN-0113": 10,
+      "CEN-0114": 80
+    },
+    "COMP-001": {
+      "CEN-0129": 400,
+      "CEN-0253": 100,
+      "CEN-0254": 50,
+      "CEN-0255": 550,
+      "CEN-0256": 32,
+      "CEN-0257": 582,
+      "CEN-0130": 80,
+      "CEN-0132": 200
+    },
+    "COMP-002": {
+      "CEN-0043": 400,
+      "CEN-0044": 240,
+      "CEN-0045": 640,
+      "CEN-0046": 1280
+    },
+    "COMP-003": {
+      "CEN-0043": 400,
+      "CEN-0259": 50,
+      "CEN-0260": 18,
+      "CEN-0261": 9
+    },
+    "COMP-004": {
+      "CEN-0051": 200,
+      "CEN-0052": 300,
+      "CEN-0055": 30,
+      "CEN-0262": 21
+    },
+    "COMP-005": {
+      "CEN-0051": 200,
+      "CEN-0055": 30,
+      "CEN-0262": 21
+    },
+    "COMP-006": {
+      "CEN-0010": 400,
+      "CEN-0065": 20,
+      "CEN-0066": 9,
+      "CEN-0263": 30
+    },
+    "COMP-007": {
+      "CEN-0154": 80,
+      "CEN-0189": 8,
+      "CEN-0264": 9
+    },
+    "COMP-008": {
+      "CEN-0186": 240,
+      "CEN-0187": 80,
+      "CEN-0188": 160,
+      "CEN-0190": 24,
+      "CEN-0265": 15
+    },
+    "nixie_80": {
+      "CEN-0156": 80,
+      "CEN-0157": 80
+    },
+    "nixie_120": {
+      "CEN-0156": 120,
+      "CEN-0157": 120
+    },
+    "myconid_200": {
+      "CEN-0012": 200,
+      "CEN-0013": 10,
+      "CEN-0242": 20
+    },
+    "myconid_201": {
+      "CEN-0012": 201,
+      "CEN-0013": 10,
+      "CEN-0242": 20
+    },
+    "neogi_cohort": {
+      "CEN-0176": 40,
+      "CEN-0177": 6,
+      "CEN-0178": 8
+    },
+    "yellow_musk": {
+      "CEN-0250": 12,
+      "CEN-0251": 6,
+      "CEN-0268": 6
+    },
+    "illithid_city": {
+      "CEN-0020": 2000,
+      "CEN-0021": 4000,
+      "CEN-0064": 1
+    },
+    "tinker_named": {
+      "CEN-0168": 59000,
+      "CEN-0118": 0
+    },
+    "tinker_distinct": {
+      "CEN-0168": 59000,
+      "CEN-0118": 400
+    },
+    "githzerai_min_sites": {
+      "CEN-0003": 2000000,
+      "CEN-0004": 0,
+      "CEN-0005": 500,
+      "CEN-0032": 2000000
+    },
+    "githzerai_multiple_sites": {
+      "CEN-0003": 2000000,
+      "CEN-0004": 3000,
+      "CEN-0005": 500,
+      "CEN-0032": 2000000
+    },
+    "orc_nested": {
+      "CEN-0014": 0,
+      "CEN-0015": 0,
+      "CEN-0016": 20000
+    },
+    "orc_distinct": {
+      "CEN-0014": 400,
+      "CEN-0015": 2000,
+      "CEN-0016": 20000
+    },
+    "sahuagin_capital": {
+      "CEN-0017": 5000,
+      "CEN-0018": 1000,
+      "CEN-0269": 19
+    },
+    "sahuagin_provinces": {
+      "CEN-0017": 5000,
+      "CEN-0018": 1000,
+      "CEN-0184": 9,
+      "CEN-0186": 240,
+      "CEN-0187": 80,
+      "CEN-0188": 160,
+      "CEN-0190": 24
+    },
+    "whale_shared_attendance": {
+      "CEN-0246": 8,
+      "CEN-0247": 1,
+      "CEN-0248": 20,
+      "CEN-0249": 100
+    },
+    "whale_disjoint_attendance": {
+      "CEN-0246": 8,
+      "CEN-0247": 1,
+      "CEN-0248": 20,
+      "CEN-0249": 100
+    },
+    "swarm_shared": {
+      "CEN-0024": 2000000
+    },
+    "swarm_distinct": {
+      "CEN-0023": 1000000,
+      "CEN-0024": 2000000
+    }
+  },
+  "evaluation_qualifications": {
+    "COMP-001:CEN-0130": "Base-only female reference computed separately; actual full denominator 582 gives 117. Not independent females.",
+    "COMP-001:CEN-0132": "Base-only captive reference computed separately; full scenario 291. Not independent captives.",
+    "COMP-003:CEN-0043": "400 ordinary males are a subset of 477 adult males, not total.",
+    "COMP-004:CEN-0052": "Female denominator ordinary warriors only.",
+    "COMP-007:CEN-0154": "Egg stock explicitly excluded from resident subtotal and must be reserved separately.",
+    "COMP-007:CEN-0189": "Associated shark stock required separately; not in resident subtotal.",
+    "COMP-007:CEN-0264": "Band officers explicitly included in scenario male stock; roles may overlap lair offices.",
+    "COMP-008:CEN-0188": "Egg stock excluded from resident subtotal.",
+    "COMP-008:CEN-0190": "Associated sharks required separately; not in resident subtotal.",
+    "COMP-008:CEN-0265": "Designated offices assumed additional male/female stock as described in V97.",
+    "sahuagin_capital:CEN-0269": "Potentially nested offices within royal retinue; conditional membership not independent stock.",
+    "sahuagin_provinces:CEN-0017": "V98 combined capital reference 6000 decomposed into 5000 plus 1000 minimum retinue.",
+    "sahuagin_provinces:CEN-0018": "V98 combined capital reference includes minimum retinue, not an exact upper.",
+    "githzerai_multiple_sites:CEN-0005": "500 per fortress, not 1000 per site.",
+    "githzerai_min_sites:CEN-0032": "Named capital used as typical city reference; no extra city assumed.",
+    "githzerai_multiple_sites:CEN-0032": "Named capital used as typical city reference; no extra city assumed.",
+    "neogi_cohort:CEN-0178": "Alternative premature release is drawn from future brood; not simultaneous additional stock.",
+    "yellow_musk:CEN-0268": "Capacity not extra hosts; same six as CEN-0251.",
+    "yellow_musk:CEN-0250": "Structures, not individuals.",
+    "whale_shared_attendance:CEN-0249": "Assumes overlap with distinct common-whale attendant pool; role not independent additional stock.",
+    "swarm_shared:CEN-0024": "Maximum locust swarm; no separate ordinary grasshopper count evidenced."
+  },
+  "additional_scenarios": [
+    {
+      "id": "gnoll_base",
+      "refs": {
+        "CEN-0006": 200,
+        "CEN-0007": 100,
+        "CEN-0008": 600,
+        "CEN-0009": 30
+      },
+      "stocks": {
+        "adult_males": 200,
+        "adult_females": 100,
+        "young": 600,
+        "residents": 900,
+        "captives": 30
+      },
+      "note": "p158, leadership and elite guards included in base males by assumption; at least 30 slaves. Surface/underground associated guards alternative."
+    },
+    {
+      "id": "gnoll_distinct_offices",
+      "refs": {
+        "CEN-0006": 200
+      },
+      "stocks": {
+        "ordinary_males": 200,
+        "additional_leaders": 10,
+        "chieftain": 1,
+        "elite_guards": 12,
+        "all_males": 223,
+        "females": 112,
+        "young": 670,
+        "residents": 1005,
+        "captives_min": 34
+      },
+      "note": "p158, assume all roles additional adult males, ceil female and slave ratios, young twice all adults. Source does not unambiguously require disjoint roles."
+    },
+    {
+      "id": "cloud_giant_network",
+      "refs": {
+        "CEN-0105": 6,
+        "CEN-0106": 9,
+        "CEN-0107": 3
+      },
+      "stocks": {
+        "clans": 9,
+        "members_per_clan": 6,
+        "immatures_per_lair": 3,
+        "residents": 54,
+        "immatures": 27,
+        "adults": 27
+      },
+      "note": "p132, one clan knows up to eight others; assume all nine distinct, maximal and half immature in their lairs. No proof all know each other."
+    },
+    {
+      "id": "neogi_host_stock",
+      "refs": {
+        "CEN-0179": 8
+      },
+      "stocks": {
+        "ordinary_neogi": 8,
+        "personal_umber_hulks": 8,
+        "combined_live_stock": 16
+      },
+      "note": "p268, encounter fallback eight ordinary neogi and one personal umber hulk each; separate species/host stock; not proof 8 unrelated umber hulks outside this group."
+    },
+    {
+      "id": "aarakocra_tribe",
+      "refs": {
+        "CEN-0001": 30
+      },
+      "stocks": {
+        "tribe_members": 30
+      },
+      "note": "p5, tribal design maximum; V98 hunting reference, no independent second encounter group."
+    },
+    {
+      "id": "merrow_mixed_tribe",
+      "refs": {
+        "CEN-0149": 64
+      },
+      "stocks": {
+        "tribe_reference": 64
+      },
+      "note": "p273 V99/V102 conditional tribal reference; mixed range, not lake density."
+    },
+    {
+      "id": "tarrasque_unique",
+      "refs": {
+        "CEN-0019": 1
+      },
+      "stocks": {
+        "known_individual": 1
+      },
+      "note": "Inherited V97 one known individual; active/dormant states not separate stock."
+    },
+    {
+      "id": "velvet_ant_swarm",
+      "refs": {
+        "CEN-0022": 100000
+      },
+      "stocks": {
+        "swarm_insects": 100000
+      },
+      "note": "Inherited V99 count endpoint; transient packing not regional population density."
+    }
+  ],
+  "climate_bands": [
+    "arctic",
+    "subarctic",
+    "temperate",
+    "subtropical",
+    "tropical"
+  ],
+  "climate_range_tags": {
+    "subarctic_to_subtropical": [
+      "subarctic",
+      "temperate",
+      "subtropical"
+    ],
+    "subarctic_to_temperate": [
+      "subarctic",
+      "temperate"
+    ],
+    "subarctic_to_tropical": [
+      "subarctic",
+      "temperate",
+      "subtropical",
+      "tropical"
+    ],
+    "subtropical_to_tropical": [
+      "subtropical",
+      "tropical"
+    ],
+    "temperate_to_subarctic": [
+      "subarctic",
+      "temperate"
+    ],
+    "temperate_to_subtropical": [
+      "temperate",
+      "subtropical"
+    ],
+    "temperate_to_tropical": [
+      "temperate",
+      "subtropical",
+      "tropical"
+    ],
+    "cold_to_subarctic": [
+      "arctic",
+      "subarctic"
+    ],
+    "warm_temperate_to_tropical": [
+      "subtropical",
+      "tropical"
+    ]
+  },
+  "templates": [
+    [
+      "temperate_forest",
+      "temperate",
+      "land forest hill meadow treetop wilderness",
+      "oak_present remote outside",
+      [
+        "desert"
+      ]
+    ],
+    [
+      "temperate_mountains",
+      "temperate",
+      "land mountain hill ridge cave underground",
+      "rocky high_altitude remote dark",
+      [
+        "desert"
+      ]
+    ],
+    [
+      "temperate_plains",
+      "temperate",
+      "land plain grassland open_region meadow",
+      "pastoral outside",
+      [
+        "mountain",
+        "desert"
+      ]
+    ],
+    [
+      "temperate_settlement",
+      "temperate",
+      "land city",
+      "urban inhabited human_presence refuse_present books_present",
+      [
+        "mountain",
+        "desert"
+      ]
+    ],
+    [
+      "temperate_farm",
+      "temperate",
+      "land plain meadow grassland",
+      "pastoral rural human_presence inhabited outside",
+      [
+        "mountain",
+        "desert"
+      ]
+    ],
+    [
+      "temperate_wetland",
+      "temperate",
+      "land swamp bog marsh wetland river_bank",
+      "wet damp moist outside",
+      [
+        "desert",
+        "mountain"
+      ]
+    ],
+    [
+      "temperate_freshwater",
+      "temperate",
+      "aquatic freshwater lake river pool lake_shore",
+      "large_water_area shallow wet",
+      [
+        "desert"
+      ]
+    ],
+    [
+      "temperate_freshwater_deep",
+      "temperate",
+      "aquatic freshwater lake cave underground",
+      "large_water_area deep dark wet",
+      []
+    ],
+    [
+      "temperate_coast",
+      "temperate",
+      "land coast sea_shore marine aquatic",
+      "wet outside",
+      [
+        "desert"
+      ]
+    ],
+    [
+      "temperate_marine",
+      "temperate",
+      "aquatic marine sea_bed reef",
+      "deep large_water_area",
+      []
+    ],
+    [
+      "warm_marine",
+      "subtropical",
+      "aquatic marine sea_bed reef",
+      "deep large_water_area",
+      []
+    ],
+    [
+      "warm_coast",
+      "subtropical",
+      "coast sea_shore land marine aquatic",
+      "wet outside",
+      [
+        "desert"
+      ]
+    ],
+    [
+      "tropical_forest",
+      "tropical",
+      "land jungle forest treetop wilderness",
+      "wet moist remote outside",
+      [
+        "desert"
+      ]
+    ],
+    [
+      "tropical_plain",
+      "tropical",
+      "land plain grassland open_region",
+      "outside remote",
+      [
+        "mountain",
+        "desert"
+      ]
+    ],
+    [
+      "tropical_freshwater",
+      "tropical",
+      "aquatic freshwater river lake pool",
+      "large_water_area shallow wet",
+      []
+    ],
+    [
+      "desert",
+      "subtropical",
+      "land desert plain oasis",
+      "arid sandy dry outside remote",
+      []
+    ],
+    [
+      "subarctic_forest",
+      "subarctic",
+      "land forest mountain cave",
+      "rocky remote dark",
+      [
+        "desert"
+      ]
+    ],
+    [
+      "arctic_land",
+      "arctic",
+      "land plain mountain hill tundra cave",
+      "remote rocky",
+      [
+        "desert"
+      ]
+    ],
+    [
+      "arctic_marine",
+      "arctic",
+      "aquatic marine sea_bed",
+      "deep large_water_area",
+      []
+    ],
+    [
+      "underground",
+      "temperate",
+      "underground cave chamber dungeon labyrinth",
+      "dark damp deep",
+      []
+    ],
+    [
+      "underground_city",
+      "temperate",
+      "underground cave city chamber",
+      "dark inhabited urban",
+      []
+    ],
+    [
+      "cloud_island",
+      "temperate",
+      "air cloud cloud_island",
+      "high_altitude magical",
+      []
+    ],
+    [
+      "ruin_crypt",
+      "temperate",
+      "land ruin grave_area tomb dungeon underground",
+      "dark desolate remote",
+      []
+    ],
+    [
+      "volcanic_region",
+      "subtropical",
+      "land mountain volcano cave",
+      "rocky arid",
+      []
+    ]
+  ]
+}
