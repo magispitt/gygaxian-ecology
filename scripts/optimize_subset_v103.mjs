@@ -1,0 +1,42 @@
+import fs from 'node:fs';
+const read=p=>JSON.parse(fs.readFileSync(new URL('../research/reconciliation/'+p,import.meta.url),'utf8'));
+function solve(policy){
+ const t=policy.assumptions.temperate,r=policy.assumptions.resource,s=policy.assumptions.spatial;
+ function periodic(supply,demand,retention,capacity){
+  const run=x=>{let stock=x,minimum=Infinity,steps=[];for(let q=0;q<supply.length;q++){let after=stock+supply[q]-demand[q];minimum=Math.min(minimum,after);stock=Math.min(capacity,retention*after);steps.push({after_demand:after,closing:stock});}return {minimum,closing:stock,steps};};
+  if(run(capacity).minimum < -1e-8)return {feasible:false,reason:"capacity"};
+  let lo=0,hi=capacity;for(let k=0;k<80;k++){let m=(lo+hi)/2;if(run(m).minimum>=-1e-9)hi=m;else lo=m;}
+  let f=run(hi);return {feasible:f.closing+1e-7>=hi,opening:hi,closing:f.closing,steps:f.steps,reason:f.closing+1e-7>=hi?null:"nonperiodic"};
+ }
+ const seasonal=[];
+ for(const yieldRate of r.prey_yield)for(const comp of r.competition)for(const retention of r.retention){
+  const annualDemand=r.wyvern_adults*r.days+comp,demand=Array(4).fill(annualDemand/4);
+  const test=A=>periodic(r.quarter_fractions.map(f=>f*yieldRate*A),demand,retention,r.reserve_cap_per_mi2*A);
+  let lo=0,hi=annualDemand/yieldRate;while(!test(hi).feasible){hi*=2;if(hi>1e9)throw Error("unbounded search");}
+  for(let k=0;k<70;k++){const m=(lo+hi)/2;if(test(m).feasible)hi=m;else lo=m;}
+  const witness=test(hi+1e-5);seasonal.push({id:`Y${yieldRate}-C${comp}-R${retention}`,yield:yieldRate,competition:comp,retention,annual_demand:annualDemand,annual_only_area:annualDemand/yieldRate,minimum_seasonal_area:hi,bracket:[lo,hi],relative_seasonal_penalty:hi/(annualDemand/yieldRate)-1,reserve_capacity:r.reserve_cap_per_mi2*(hi+1e-5),witness_area:hi+1e-5,witness});
+ }
+ const land=[];
+ for(const prey of seasonal)for(const population of r.tinker_populations)for(const foodYield of r.tinker_yield_kg_mi2_year){
+  const farm=population*r.food_per_tinker_kg_year/foodYield,preyArea=prey.witness_area;
+  const budgetBounds={hunting:t.aarakocra_envelope,core_and_farm:t.forest_core_area+t.rock_core_area+farm,resource_and_farm:t.rock_core_area+farm+prey.minimum_seasonal_area};
+  const lower=Math.max(...Object.values(budgetBounds));
+  const stripBounds={hunting:t.aarakocra_envelope,strip_and_farm:t.forest_strip_area+t.rock_strip_area+farm,resource_and_farm:t.rock_strip_area+farm+preyArea};
+  const upper=Math.max(...Object.values(stripBounds)),height=upper/t.width_mi,farmEnd=65+farm/t.width_mi,feeding=upper-t.rock_strip_area-farm;
+  const witness={outer_box:[0,0,t.width_mi,height],farm_box:[0,65,t.width_mi,farmEnd],forest_box:[0,0,t.width_mi,45],rock_box:[0,45,t.width_mi,65],other_feeding_box:[0,farmEnd,t.width_mi,height],feeding_area:feeding,hunting_envelope:[0,0,100,100],resource_pass:periodic(r.quarter_fractions.map(f=>f*prey.yield*feeding),Array(4).fill(prey.annual_demand/4),prey.retention,r.reserve_cap_per_mi2*feeding).feasible};
+  land.push({id:`${prey.id}-N${population}-F${foodYield}`,prey_id:prey.id,tinker_population:population,crop_yield:foodYield,farm_area:farm,abstract_lower:lower,strip_witness_area:upper,packing_gap:upper-lower,lower_binding:Object.keys(budgetBounds).filter(k=>Math.abs(budgetBounds[k]-lower)<1e-6),strip_binding:Object.keys(stripBounds).filter(k=>Math.abs(stripBounds[k]-upper)<1e-6),witness});
+ }
+ const fruit=[];for(const kg of r.winged_mass_kg)for(const yieldRate of r.fruit_yield_kg_mi2_year){const demand=r.winged_serpent_count*10*kg*r.days;fruit.push({assumed_mass_kg:kg,annual_fruit_kg:demand,yield_kg_mi2_year:yieldRate,orchard_area:demand/yieldRate,scope:"annual-only tropical fruit production; no seasonal/freshness feasibility"});}
+ const freshwater=[true,false].map(nested=>{const merrow=Math.PI*s.lake_merrow_radius_mi**2*s.merrow_water_fraction,nixie=Math.PI*s.nixie_radius_mi**2;return {nested_allowed:nested,merrow_water_reference:merrow,nixie_water_reference:nixie,water_budget: nested?Math.max(merrow,nixie):merrow+nixie,qualification:"area-only abstraction, shore shape, actual occupancy and hostile interactions unresolved"}});
+ const marine=s.marine_coast_width_mi.map(w=>({width_mi:w,coast_strip_area:w*s.offshore_distance_mi,area_budget:Math.max(w*s.offshore_distance_mi,s.dragon_turtle_reservation)+s.second_basin_reference_area+s.arctic_reference_area+s.channel_reference_area,qualification:"chosen separate basin/Arctic/channel proxy; not whale capacity, actual geometry or necessary area"}));
+ const exclusions=s.fort_count.flatMap(n=>s.fort_radius_mi.map(radius=>({forts:n,assumed_radius:radius,fort_area:n*Math.PI*radius**2,banshee_area:Math.PI*s.blight_radius_mi**2,disjoint_reference:n*Math.PI*radius**2+Math.PI*s.blight_radius_mi**2,scope:"assumed disjoint nonproductive area only, gith radius unknown"})));
+ const maedar=[1,10,50,100,400,1000,1197].map(b=>({offspring:b,expected_maedar:b*.0025,probability_at_least_one:1-(1-.0025)**b,assumptions:"independent outcomes and all maedar offspring survive; lifetime offspring count not stated"}));
+ const neogi=[3,4,5,6].map(early=>({early_survivors:early,minimum_product_conversion_times_later_survival:1/early,scope:"Conditional lifetime replacement; terminal conversion probability × subsequent reproductive survival must meet threshold; no time rate or probability inferred"}));
+ const illithid=[0.1,0.25,0.4,0.49,0.5].map(survival=>({survival,R:2*survival,expected_after_10_generations:2000*(2*survival)**10,external_replacement_per_generation:Math.max(0,2000*(1-2*survival)),consistent_with_most_die:survival<.5}));
+ const otherResource={crimson_death:{victims_per_52_week_year:52,reference_population:1,renewable_victim_supply:null},thought_eater:{daily_PSP_per_individual:72,fallback_population:3,conditional_daily_PSP_total:216,full_reserve_hours:[101/3,200/3],reference_plane:"Border Ethereal",source_PSP_supply:null},winged_serpent:fruit};
+ const coreArea=b=>(b[2]-b[0])*(b[3]-b[1]),intersection=(a,b)=>Math.max(0,Math.min(a[2],b[2])-Math.max(a[0],b[0]))*Math.max(0,Math.min(a[3],b[3])-Math.max(a[1],b[1]));
+ const cores=[...t.forest_rectangles,...t.rock_rectangles],checks={forest_sum:t.forest_rectangles.reduce((a,x)=>a+coreArea(x.box),0)===t.forest_core_area,rock_sum:t.rock_rectangles.reduce((a,x)=>a+coreArea(x.box),0)===t.rock_core_area,core_nonoverlap:cores.every((x,j)=>cores.slice(j+1).every(y=>intersection(x.box,y.box)===0)),seasonal_count:seasonal.length===24,all_periodic:seasonal.every(x=>x.witness.feasible&&x.witness.closing+1e-6>=x.witness.opening&&x.witness.steps.every(q=>q.after_demand>=-1e-6&&q.closing<=x.reserve_capacity+1e-6)),seasonal_not_below_annual:seasonal.every(x=>x.minimum_seasonal_area+1e-5>=x.annual_only_area),seasonal_brackets:seasonal.every(x=>x.bracket[1]-x.bracket[0]<1e-5),land_count:land.length===144,bound_order:land.every(x=>x.strip_witness_area+1e-7>=x.abstract_lower),resource_witness:land.every(x=>x.witness.resource_pass),farm_disjoint_from_cores:land.every(x=>cores.every(c=>intersection(c.box,x.witness.farm_box)===0)),outer_contains_cores:land.every(x=>cores.every(c=>intersection(c.box,x.witness.outer_box)===coreArea(c.box))),outer_contains_hunt:land.every(x=>intersection(x.witness.hunting_envelope,x.witness.outer_box)===10000),food_mass:land.every(x=>Math.abs(x.farm_area*x.crop_yield-x.tinker_population*r.food_per_tinker_kg_year)<1e-5),freshwater_nesting:freshwater[0].water_budget<=freshwater[1].water_budget,maedar_threshold:maedar.find(x=>x.offspring===400).expected_maedar===1,neogi_threshold:neogi[0].minimum_product_conversion_times_later_survival===1/3,illithid_conflict:illithid.filter(x=>x.consistent_with_most_die).every(x=>x.R<1)};
+ if(Object.values(checks).some(x=>!x))throw Error(JSON.stringify(checks));
+ return {version:"V103",scope:policy.assumptions.scope,seasonal,land,fruit,freshwater,marine,exclusions,persistence:{maedar,neogi,illithid,notes:"Illithid expected decline conditional on literal closed lineage. Maedar rarity is not proof of impossibility because fecundity and survival unknown. Neogi conversion consumes the parent; Great Old Master not an independent reproducing species. Immigration redistributes population and cannot repair global closed-lineage deficit."},otherResource,checks,global_census:null,prime_area:null};
+}
+const d=solve(read('v103_optimization_policy.json'));if(JSON.stringify(d)!==JSON.stringify(read('v103_subset_optimizer.json')))throw Error('V103 mismatch');console.log(JSON.stringify(d.checks,null,2));
