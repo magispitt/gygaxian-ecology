@@ -1127,7 +1127,9 @@
       "assertions_passed": 24,
       "global_census": null,
       "prime_area": null,
-      "scope": "Deterministic compilation of historical data, with explicit provisional scope links and reference geometry. No new source checks, no full placement or census allocation."
+      "scope": "Deterministic compilation of historical data, with explicit provisional scope links and reference geometry. No new source checks, no full placement or census allocation.",
+      "component_files": 12,
+      "component_reconstruction_check": "passed on deterministic compiler output in connector JS; committed combined blob present, full connector read unavailable"
     }
   },
   "objective": {

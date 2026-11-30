@@ -1,0 +1,187 @@
+{
+  "version": "V97",
+  "scope": "Lossless component files of compiled V97 register; use these when combined file exceeds connector read limit.",
+  "combined_path": "research/reconciliation/minimum_world_constraints_v97.json",
+  "combined_blob_sha": "aa8767544380ecd31c6e0a90fb4472a3cf419b87",
+  "components": [
+    {
+      "path": "research/reconciliation/v97_claims.json",
+      "keys": [
+        "claims",
+        "patch_audit",
+        "scope_relationships",
+        "alternative_groups"
+      ],
+      "array_lengths": {
+        "claims": 270,
+        "patch_audit": 37,
+        "scope_relationships": 36,
+        "alternative_groups": 8
+      },
+      "characters": 248277
+    },
+    {
+      "path": "research/reconciliation/v97_profiles_1.json",
+      "keys": [
+        "profiles"
+      ],
+      "array_lengths": {
+        "profiles": 175
+      },
+      "characters": 182783
+    },
+    {
+      "path": "research/reconciliation/v97_profiles_2.json",
+      "keys": [
+        "profiles"
+      ],
+      "array_lengths": {
+        "profiles": 175
+      },
+      "characters": 176050
+    },
+    {
+      "path": "research/reconciliation/v97_profiles_3.json",
+      "keys": [
+        "profiles"
+      ],
+      "array_lengths": {
+        "profiles": 175
+      },
+      "characters": 174021
+    },
+    {
+      "path": "research/reconciliation/v97_profiles_4.json",
+      "keys": [
+        "profiles"
+      ],
+      "array_lengths": {
+        "profiles": 168
+      },
+      "characters": 183040
+    },
+    {
+      "path": "research/reconciliation/v97_evidence_1.json",
+      "keys": [
+        "evidence"
+      ],
+      "array_lengths": {
+        "evidence": 225
+      },
+      "characters": 95420
+    },
+    {
+      "path": "research/reconciliation/v97_evidence_2.json",
+      "keys": [
+        "evidence"
+      ],
+      "array_lengths": {
+        "evidence": 225
+      },
+      "characters": 92600
+    },
+    {
+      "path": "research/reconciliation/v97_evidence_3.json",
+      "keys": [
+        "evidence"
+      ],
+      "array_lengths": {
+        "evidence": 225
+      },
+      "characters": 97462
+    },
+    {
+      "path": "research/reconciliation/v97_evidence_4.json",
+      "keys": [
+        "evidence"
+      ],
+      "array_lengths": {
+        "evidence": 209
+      },
+      "characters": 91530
+    },
+    {
+      "path": "research/reconciliation/v97_spatial.json",
+      "keys": [
+        "spatial_evidence",
+        "spatial_pairs",
+        "unlinked_spatial_contexts",
+        "area_reference_scenarios",
+        "area_fraction_sensitivity",
+        "other_geometry"
+      ],
+      "array_lengths": {
+        "spatial_evidence": 248,
+        "spatial_pairs": 12,
+        "unlinked_spatial_contexts": 1,
+        "area_reference_scenarios": 3,
+        "area_fraction_sensitivity": 4,
+        "other_geometry": 6
+      },
+      "characters": 146865
+    },
+    {
+      "path": "research/reconciliation/v97_identity.json",
+      "keys": [
+        "variant_obligations",
+        "relationship_obligations",
+        "identity_records"
+      ],
+      "array_lengths": {
+        "variant_obligations": 137,
+        "relationship_obligations": 220,
+        "identity_records": 3
+      },
+      "characters": 221869
+    },
+    {
+      "path": "research/reconciliation/v97_context.json",
+      "keys": [
+        "version",
+        "base",
+        "source_status",
+        "composition_scenarios",
+        "site_obligations",
+        "connection_candidates",
+        "global_census",
+        "prime_area",
+        "executable",
+        "assertions"
+      ],
+      "array_lengths": {
+        "composition_scenarios": 8,
+        "site_obligations": 5,
+        "connection_candidates": 15,
+        "assertions": 24
+      },
+      "characters": 9454
+    }
+  ],
+  "key_order": [
+    "version",
+    "base",
+    "source_status",
+    "claims",
+    "patch_audit",
+    "scope_relationships",
+    "alternative_groups",
+    "profiles",
+    "evidence",
+    "variant_obligations",
+    "relationship_obligations",
+    "identity_records",
+    "composition_scenarios",
+    "site_obligations",
+    "connection_candidates",
+    "spatial_evidence",
+    "spatial_pairs",
+    "unlinked_spatial_contexts",
+    "area_reference_scenarios",
+    "area_fraction_sensitivity",
+    "other_geometry",
+    "global_census",
+    "prime_area",
+    "executable",
+    "assertions"
+  ]
+}
