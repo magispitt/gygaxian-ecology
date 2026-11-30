@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V104",
-  "phase": "complete scoped claim routing, tightened land packing, mixed-water geometry and resource budgets, remaining signature matches",
+  "baseline": "V105",
+  "phase": "conditional integer population certificates, exact context signature cover, integrated subset geography and renewal sensitivities",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -373,6 +373,25 @@
       358,
       359,
       366
+    ],
+    "v105_scope": "Local PDF SHA-256 verified; fresh extracted prose on listed pages; no statistical image transcription. Numeric records otherwise inherited; githyanki Prime roster candidate pending evidence reconciliation.",
+    "v105_pages": [
+      126,
+      127,
+      128,
+      129,
+      154,
+      155,
+      156,
+      163,
+      191,
+      216,
+      244,
+      251,
+      268,
+      306,
+      307,
+      331
     ]
   },
   "confirmed_missing_profiles": [],
@@ -1821,6 +1840,67 @@
         "scripts/compile_stock_coverage_v104.mjs",
         "scripts/optimize_multihabitat_v104.mjs",
         "scripts/compile_signature_extension_v104.mjs"
+      ]
+    },
+    "v105": {
+      "certificates": 10,
+      "distinct_claims_with_conditional_certificates": 47,
+      "claim_evaluations": 232,
+      "certificate_pools": 135,
+      "certificate_occupancy_slots": 339,
+      "githyanki_prime_lair_candidate": 61,
+      "captive_network_initial_slots": 5090,
+      "signature_templates": 42,
+      "exact_cover_eligible": 422,
+      "greedy_signatures": 35,
+      "minimum_signatures": 34,
+      "search_nodes": 36,
+      "source_gap_candidates": 75,
+      "conditional_site_bindings": 32,
+      "integrated_geometry_cases": 192,
+      "integrated_reservation_range": [
+        11724.429173528852,
+        46141.362283358256
+      ],
+      "captive_sensitivity_cases": 144,
+      "captive_nondeclining_cases": 51,
+      "neogi_host_cases": 12,
+      "source_pages": [
+        126,
+        127,
+        128,
+        129,
+        154,
+        155,
+        156,
+        163,
+        191,
+        216,
+        244,
+        251,
+        268,
+        306,
+        307,
+        331
+      ],
+      "source_checksum_matched": true,
+      "certificate_assertions": 7,
+      "local_certificate_assertions": 35,
+      "context_assertions": 11,
+      "integrated_assertions": 13,
+      "committed_data_checks": 12,
+      "global_census": null,
+      "prime_area": null,
+      "scope": "Ten conditional anonymous interval pool certificates, not combined; 47 distinct claims have at least one matching conditional certificate reference, repeated evaluations are per site/attendant/alternative. Interval checks reject simultaneous use of same pool identities at different sites, not all role semantics or biological viability; some reference evaluations refer to subsets within larger slots, not exact verified assignment. 5090 captive slots across five initial distinct sites, most species unresolved; not full census or connected renewable pool. Githyanki Prime roster upper 61 newly identified derived candidate, not canonical claim. Exact 34-of-42 signature cardinality cover of 422 eligible table-clause profiles, not an area optimization, cohabitation or plane assignment proof; 220 missing clauses, 51 explicit contexts excluded. 192 integrated subset reservation geometries under existing resource assumptions, with chosen deep-water patches; not world bounds or proven ecological feasibility. Captive and host scenarios use hypothetical rates; no demographic solution assumed for illithids. Local source extracted-text review; connector JS assertions executed, standalone Node/Python repository validators not run. Canonical source tables unchanged.",
+      "artifacts": [
+        "research/reconciliation/v105_certificate_policy.json",
+        "research/reconciliation/v105_population_certificates.json",
+        "research/reconciliation/v105_context_assignment.json",
+        "research/reconciliation/v105_integrated_policy.json",
+        "research/reconciliation/v105_integrated_subsets.json",
+        "scripts/compile_population_certificates_v105.mjs",
+        "scripts/solve_context_assignment_v105.mjs",
+        "scripts/compile_integrated_subsets_v105.mjs"
       ]
     }
   },
