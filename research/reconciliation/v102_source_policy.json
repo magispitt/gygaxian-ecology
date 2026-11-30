@@ -1,0 +1,85 @@
+{
+  "version": "V102",
+  "source": {
+    "id": "MM2E_1994",
+    "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "checksum_matched": true,
+    "extracted_printed_pages": [
+      80,
+      117,
+      118,
+      129,
+      146,
+      156,
+      161,
+      251,
+      307,
+      318,
+      359,
+      366
+    ],
+    "verification": "fresh extracted local PDF text; no new statistical image verification"
+  },
+  "reviews": [
+    {
+      "page": 251,
+      "profile": "S0320",
+      "type": "persistence_conflict",
+      "note": "Hermaphrodites each can produce one tadpole twice in a lifetime; most die before adulthood during initial ten years. Closed lineage expected replacement below one if adult reproductive output <=2 and cohort survival <0.5. No immigration or unstated reproduction assumed. Lifespan about 125 years does not identify age-specific mortality."
+    },
+    {
+      "page": 366,
+      "profile": "S0483",
+      "type": "resource_qualification",
+      "note": "Adults normally consume prey equivalent daily; carrion eaten only in desperation. V101 perfect storage is not routine biological feasibility; distinguish accessible living prey reserve from preserved carcasses and emergency feeding."
+    },
+    {
+      "page": 359,
+      "profile": "S0473",
+      "type": "nested_association",
+      "note": "Normally one leviathan per ocean; century gathering in Arctic waters lasts six months; per leviathan 2d10 giant whales and 10d10 other whales. Giant whales also attended by 2d4 common whales. Joint maximal attendance conditional; other-whale and common-whale sets may overlap only if compatible."
+    },
+    {
+      "page": 80,
+      "profile": "S0107",
+      "type": "depth_and_conflict",
+      "note": "Desert near settlements often; lairs nearly 1000 feet beneath sand; blue dragons attack brown dragons; meat preferred but minerals sustain over prolonged periods. No quantified exclusive territory or mineral intake."
+    },
+    {
+      "page": 129,
+      "profile": "S0167",
+      "type": "soft_extent",
+      "note": "Nomadic oasis-to-oasis activity, territory can extend hundreds of miles in any direction; no fixed minimum or exact radius. Prime primary residence."
+    },
+    {
+      "page": 146,
+      "profile": "V7A005",
+      "type": "alternative_lair_contexts",
+      "note": "Cloud islands 60%, mountain peaks 20%, underwater 10%; 10% unaccounted for. Do not renormalize or require three separate lairs without all-context policy."
+    },
+    {
+      "page": 156,
+      "profile": "S0192",
+      "type": "distinct_site_exclusion",
+      "note": "Prime fortresses plural, each about 500, on dusty plains; no plants/animals for many miles; radius unknown. Limbo capital and native forts separate from Prime."
+    },
+    {
+      "page": 161,
+      "profile": "S0199",
+      "type": "named_site_scope",
+      "note": "Named Krynn settlement of about 59000; other colonies exist on Krynn and elsewhere, seldom exceed 200–400; not hard upper."
+    },
+    {
+      "page": 307,
+      "profile": "S0392",
+      "type": "marine_hostility",
+      "note": "Sharks befriended; raids on coast and hostility to other aquatic peoples. Local conflict not proof globally disjoint oceans. Ordinary offshore distances not capital-specific."
+    }
+  ],
+  "assumptions": {
+    "site_policy": "Preserve alternatives for named site literal vs analogue and simultaneous distinct site categories; not decided",
+    "all_context_policy": "Single context vs separate site coverage evaluated conditionally; not user decision",
+    "year_days": 365,
+    "stock_scope": "Scoped exact integer reference scenarios use source upper endpoints or conditional arithmetic, not global census. Counts unknown remain null."
+  }
+}
