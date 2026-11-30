@@ -1,0 +1,5898 @@
+{
+  "version": "V101",
+  "base": "V100",
+  "nodes": [
+    {
+      "id": "land",
+      "labels": [
+        "terrestrial",
+        "wetland",
+        "remote_wilderness",
+        "desert",
+        "loose_sand",
+        "cold_mountain",
+        "woodland_edge",
+        "plain",
+        "woodland",
+        "feral_range",
+        "desolate_zone",
+        "temperate_land",
+        "tropical_land",
+        "remote_woodland",
+        "glacier",
+        "jungle",
+        "mountain",
+        "prehistoric_region",
+        "mobile_foraging",
+        "arboreal",
+        "herd_range"
+      ],
+      "area": null,
+      "capacity": null,
+      "kind": "physical_medium"
+    },
+    {
+      "id": "freshwater",
+      "labels": [
+        "freshwater",
+        "cold_freshwater",
+        "warm_freshwater"
+      ],
+      "area": null,
+      "capacity": null,
+      "kind": "physical_medium"
+    },
+    {
+      "id": "marine",
+      "labels": [
+        "marine",
+        "warm_marine"
+      ],
+      "area": null,
+      "capacity": null,
+      "kind": "physical_medium"
+    },
+    {
+      "id": "water_unspecified",
+      "labels": [
+        "water_unspecified",
+        "underwater_castle"
+      ],
+      "area": null,
+      "capacity": null,
+      "kind": "context_or_dependency"
+    },
+    {
+      "id": "subsurface",
+      "labels": [
+        "subsurface",
+        "cave",
+        "burrow",
+        "crypt",
+        "aquatic_cave"
+      ],
+      "area": null,
+      "capacity": null,
+      "kind": "physical_medium"
+    },
+    {
+      "id": "aerial",
+      "labels": [
+        "air",
+        "cloud_island"
+      ],
+      "area": null,
+      "capacity": null,
+      "kind": "physical_medium"
+    },
+    {
+      "id": "interface",
+      "labels": [
+        "settlement_edge"
+      ],
+      "area": null,
+      "capacity": null,
+      "kind": "context_or_dependency"
+    },
+    {
+      "id": "settlement",
+      "labels": [
+        "settlement",
+        "fortified_site",
+        "ruin",
+        "farm",
+        "community_site",
+        "military_site",
+        "guard_site",
+        "grave_area",
+        "battlefield",
+        "wall_site"
+      ],
+      "area": null,
+      "capacity": null,
+      "kind": "context_or_dependency"
+    },
+    {
+      "id": "route",
+      "labels": [
+        "ship",
+        "known_worlds",
+        "route"
+      ],
+      "area": null,
+      "capacity": null,
+      "kind": "context_or_dependency"
+    },
+    {
+      "id": "dependency",
+      "labels": [
+        "nest_site",
+        "colony_site",
+        "living_host",
+        "carrion_site",
+        "managed_stock",
+        "creator_site",
+        "former_warrior",
+        "dragon_lair",
+        "emotion_site",
+        "death_site",
+        "stone_host"
+      ],
+      "area": null,
+      "capacity": null,
+      "kind": "context_or_dependency"
+    },
+    {
+      "id": "offworld",
+      "labels": [
+        "wildspace"
+      ],
+      "area": null,
+      "capacity": null,
+      "kind": "context_or_dependency"
+    },
+    {
+      "id": "planar",
+      "labels": [
+        "lower_planes",
+        "evil_planes_unspecified",
+        "unknown_planes",
+        "ethereal",
+        "negative_material"
+      ],
+      "area": null,
+      "capacity": null,
+      "kind": "context_or_dependency"
+    },
+    {
+      "id": "unresolved",
+      "labels": [
+        "prime"
+      ],
+      "area": null,
+      "capacity": null,
+      "kind": "context_or_dependency"
+    }
+  ],
+  "edges": [
+    {
+      "from": "land",
+      "to": "freshwater",
+      "relation": "shore and mixed-medium foraging",
+      "instantiated": false
+    },
+    {
+      "from": "land",
+      "to": "marine",
+      "relation": "coast and raids",
+      "instantiated": false
+    },
+    {
+      "from": "freshwater",
+      "to": "interface",
+      "relation": "shore/river/wetland nesting",
+      "instantiated": false
+    },
+    {
+      "from": "marine",
+      "to": "interface",
+      "relation": "coast/tidal nesting",
+      "instantiated": false
+    },
+    {
+      "from": "land",
+      "to": "subsurface",
+      "relation": "vertical cave access",
+      "instantiated": false
+    },
+    {
+      "from": "freshwater",
+      "to": "subsurface",
+      "relation": "aquatic caves",
+      "instantiated": false
+    },
+    {
+      "from": "marine",
+      "to": "subsurface",
+      "relation": "flooded/dry cave interfaces",
+      "instantiated": false
+    },
+    {
+      "from": "land",
+      "to": "aerial",
+      "relation": "flight and nesting",
+      "instantiated": false
+    },
+    {
+      "from": "land",
+      "to": "settlement",
+      "relation": "nested towns/farms",
+      "instantiated": false
+    },
+    {
+      "from": "marine",
+      "to": "settlement",
+      "relation": "underwater cities",
+      "instantiated": false
+    },
+    {
+      "from": "subsurface",
+      "to": "settlement",
+      "relation": "tunnels/underground cities",
+      "instantiated": false
+    },
+    {
+      "from": "aerial",
+      "to": "settlement",
+      "relation": "cloud castle; support unresolved",
+      "instantiated": false
+    },
+    {
+      "from": "settlement",
+      "to": "route",
+      "relation": "shared transport and occupations",
+      "instantiated": false
+    },
+    {
+      "from": "settlement",
+      "to": "dependency",
+      "relation": "host, creator and stock access",
+      "instantiated": false
+    },
+    {
+      "from": "planar",
+      "to": "dependency",
+      "relation": "summoning or resource linkage",
+      "instantiated": false
+    },
+    {
+      "from": "route",
+      "to": "offworld",
+      "relation": "ship travel",
+      "instantiated": false
+    }
+  ],
+  "planes": [
+    {
+      "from": "Elemental Plane of Air",
+      "to": "Prime Material",
+      "mechanism": "summoning; invisible stalker return",
+      "profiles": [
+        "S0125",
+        "S0271"
+      ],
+      "source": "pp99,208",
+      "direction": "both; distinct mechanisms"
+    },
+    {
+      "from": "Elemental Plane of Earth",
+      "to": "Prime Material",
+      "mechanism": "summoning, dao visits/settlement, pech migration",
+      "profiles": [
+        "S0126",
+        "S0164",
+        "S0131"
+      ],
+      "source": "pp99,102,127",
+      "direction": "both contexts; route details unresolved"
+    },
+    {
+      "from": "Elemental Plane of Fire",
+      "to": "Prime Material",
+      "mechanism": "summoning, genie travel",
+      "profiles": [
+        "S0127",
+        "S0165"
+      ],
+      "source": "pp100,126,128",
+      "direction": "both contexts"
+    },
+    {
+      "from": "Elemental Plane of Water",
+      "to": "Prime Material",
+      "mechanism": "summoning, genie travel",
+      "profiles": [
+        "S0128",
+        "S0166"
+      ],
+      "source": "pp100,126,128",
+      "direction": "both contexts"
+    },
+    {
+      "from": "Limbo",
+      "to": "Prime Material",
+      "mechanism": "githzerai native fortresses and Prime fortresses",
+      "profiles": [
+        "S0192"
+      ],
+      "source": "p156",
+      "direction": "connection required; direct route not proved"
+    },
+    {
+      "from": "Limbo",
+      "to": "Outer/Inner Planes (unspecified)",
+      "mechanism": "rrakkma expeditions",
+      "profiles": [
+        "S0192"
+      ],
+      "source": "p156",
+      "direction": "outbound and return context; paths unresolved"
+    },
+    {
+      "from": "Elysium",
+      "to": "Prime Material",
+      "mechanism": "moon dog travel; phoenix alternate lairs",
+      "profiles": [
+        "S0090",
+        "S0362"
+      ],
+      "source": "pp58,289",
+      "direction": "both contexts; no direct portal asserted"
+    },
+    {
+      "from": "Astral Plane",
+      "to": "Prime Material",
+      "mechanism": "githyanki underground bases; pirate ship return to wildspace",
+      "profiles": [
+        "S0191",
+        "S0190"
+      ],
+      "source": "pp152–154",
+      "direction": "travel, not permanent portal"
+    },
+    {
+      "from": "Border Ethereal",
+      "to": "Prime Material",
+      "mechanism": "thought eater transplanar psionic sensing and feeding",
+      "profiles": [
+        "S0449"
+      ],
+      "source": "p341",
+      "direction": "resource interaction only; Prime residence fatal"
+    },
+    {
+      "from": "Elemental Plane of Water",
+      "to": "Prime Material",
+      "mechanism": "nereid exile/escape; water weird captivity",
+      "profiles": [
+        "S0133",
+        "S0134"
+      ],
+      "source": "p104",
+      "direction": "migration/binding, not permanent portal"
+    },
+    {
+      "from": "Lower Planes (unspecified)",
+      "to": "Prime Material",
+      "mechanism": "mephit dispatch by creators",
+      "profiles": [
+        "S0261",
+        "S0262",
+        "S0263",
+        "S0264",
+        "S0265",
+        "S0266"
+      ],
+      "source": "p202",
+      "direction": "missions, not mandatory breeding habitat"
+    },
+    {
+      "from": "Lower Planes (unspecified)",
+      "to": "Hades",
+      "mechanism": "nightmare gathering-related service at Gloom Meet",
+      "profiles": [
+        "S0337"
+      ],
+      "source": "p269",
+      "direction": "periodic event; native Lower Plane not specified"
+    },
+    {
+      "from": "Elemental Plane of Fire",
+      "to": "Prime Material",
+      "mechanism": "salamander visits; short summons rumored",
+      "profiles": [
+        "V6A034"
+      ],
+      "source": "p103",
+      "direction": "visit; summoning qualified"
+    },
+    {
+      "from": "Elemental Plane of Air",
+      "to": "Prime Material",
+      "mechanism": "historical skriaxit summoning/fusion; current Prime home",
+      "profiles": [
+        "S0136"
+      ],
+      "source": "p106",
+      "direction": "historical origin, not ongoing connectivity requirement"
+    },
+    {
+      "from": "Astral/Ethereal/Elemental Air",
+      "to": "Prime Material",
+      "mechanism": "clerical aerial servant summons; monthly native winds",
+      "profiles": [
+        "S0130"
+      ],
+      "source": "p101",
+      "direction": "service and resource access, alternative native locations"
+    },
+    {
+      "from": "Nirvana",
+      "to": "guarded site (plane unspecified)",
+      "mechanism": "spectator summons and return",
+      "profiles": [
+        "V5005"
+      ],
+      "source": "pp23–24"
+    },
+    {
+      "from": "Evil planes (unspecified)",
+      "to": "Prime Material",
+      "mechanism": "imp familiar summons and spirit return",
+      "profiles": [
+        "S0259"
+      ],
+      "source": "p201"
+    },
+    {
+      "from": "Prime Material",
+      "to": "Ethereal",
+      "mechanism": "phase spider attack/retreat, native origin unresolved",
+      "profiles": [
+        "S0426"
+      ],
+      "source": "p327"
+    },
+    {
+      "from": "Negative Material",
+      "to": "Prime Material",
+      "mechanism": "wraith existence/juju animation linkage; not direct travel",
+      "profiles": [
+        "S0482",
+        "S0493"
+      ],
+      "source": "pp365,373"
+    }
+  ],
+  "identityRoutes": [
+    {
+      "key": "variant:VAR-0001",
+      "id": "VAR-0001",
+      "kind": "association",
+      "targets": [
+        "S0033"
+      ],
+      "counting": "physical_individuals_not_automatically_additional",
+      "stock_rule": "linked_stock_no_automatic_addition",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0002",
+      "id": "VAR-0002",
+      "kind": "identity_state",
+      "targets": [
+        "V5001"
+      ],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0003",
+      "id": "VAR-0003",
+      "kind": "identity_state",
+      "targets": [
+        "V5001"
+      ],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0004",
+      "id": "VAR-0004",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V5001"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0005",
+      "id": "VAR-0005",
+      "kind": "identity_state",
+      "targets": [
+        "V5006"
+      ],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0006",
+      "id": "VAR-0006",
+      "kind": "identity_state",
+      "targets": [
+        "V5006"
+      ],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0007",
+      "id": "VAR-0007",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V5001"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0008",
+      "id": "VAR-0008",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V5001"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0009",
+      "id": "VAR-0009",
+      "kind": "unresolved",
+      "targets": [],
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0010",
+      "id": "VAR-0010",
+      "kind": "unresolved",
+      "targets": [],
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0011",
+      "id": "VAR-0011",
+      "kind": "unresolved",
+      "targets": [],
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0012",
+      "id": "VAR-0012",
+      "kind": "unresolved",
+      "targets": [],
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0013",
+      "id": "VAR-0013",
+      "kind": "reference_only",
+      "targets": [
+        "C0013"
+      ],
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0014",
+      "id": "VAR-0014",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0042"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0015",
+      "id": "VAR-0015",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0076"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0016",
+      "id": "VAR-0016",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0077"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0017",
+      "id": "VAR-0017",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0077"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0018",
+      "id": "VAR-0018",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0078"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0019",
+      "id": "VAR-0019",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0080"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0020",
+      "id": "VAR-0020",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0082"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0021",
+      "id": "VAR-0021",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0082"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0022",
+      "id": "VAR-0022",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0080"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0023",
+      "id": "VAR-0023",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0135"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0024",
+      "id": "VAR-0024",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0135"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0025",
+      "id": "VAR-0025",
+      "kind": "identity_state",
+      "targets": [
+        "S0136"
+      ],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0026",
+      "id": "VAR-0026",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0141"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0027",
+      "id": "VAR-0027",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0141"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0028",
+      "id": "VAR-0028",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0141"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0029",
+      "id": "VAR-0029",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0141"
+      ],
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0030",
+      "id": "VAR-0030",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0392",
+        "S0142"
+      ],
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0031",
+      "id": "VAR-0031",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0142",
+        "S0141"
+      ],
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0032",
+      "id": "VAR-0032",
+      "kind": "identity_state",
+      "targets": [
+        "S0160"
+      ],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0033",
+      "id": "VAR-0033",
+      "kind": "identity_state",
+      "targets": [
+        "S0160"
+      ],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0034",
+      "id": "VAR-0034",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0161"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0035",
+      "id": "VAR-0035",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0163"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0036",
+      "id": "VAR-0036",
+      "kind": "identity_state",
+      "targets": [
+        "S0167"
+      ],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0037",
+      "id": "VAR-0037",
+      "kind": "identity_state",
+      "targets": [
+        "S0167"
+      ],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0038",
+      "id": "VAR-0038",
+      "kind": "identity_state",
+      "targets": [
+        "S0167"
+      ],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0039",
+      "id": "VAR-0039",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0040",
+      "id": "VAR-0040",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0251"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0041",
+      "id": "VAR-0041",
+      "kind": "nonadditive_category",
+      "targets": [],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0042",
+      "id": "VAR-0042",
+      "kind": "shared_population",
+      "targets": [
+        "C0041"
+      ],
+      "counting": "partition_or_subset_of_shared_pool",
+      "stock_rule": "shared_population_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0043",
+      "id": "VAR-0043",
+      "kind": "shared_population",
+      "targets": [
+        "C0050"
+      ],
+      "counting": "partition_or_subset_of_shared_pool",
+      "stock_rule": "shared_population_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0044",
+      "id": "VAR-0044",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0272"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0045",
+      "id": "VAR-0045",
+      "kind": "identity_state",
+      "targets": [
+        "S0272"
+      ],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0046",
+      "id": "VAR-0046",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0289"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0047",
+      "id": "VAR-0047",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0308"
+      ],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0048",
+      "id": "VAR-0048",
+      "kind": "identity_unresolved",
+      "targets": [
+        "C0074"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0049",
+      "id": "VAR-0049",
+      "kind": "shared_population",
+      "targets": [
+        "C0091"
+      ],
+      "counting": "partition_or_subset_of_shared_pool",
+      "stock_rule": "shared_population_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0050",
+      "id": "VAR-0050",
+      "kind": "reference_only",
+      "targets": [],
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0051",
+      "id": "VAR-0051",
+      "kind": "reference_only",
+      "targets": [],
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0052",
+      "id": "VAR-0052",
+      "kind": "reference_only",
+      "targets": [
+        "S0309"
+      ],
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0053",
+      "id": "VAR-0053",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0054",
+      "id": "VAR-0054",
+      "kind": "reference_only",
+      "targets": [
+        "S0053"
+      ],
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0055",
+      "id": "VAR-0055",
+      "kind": "unresolved",
+      "targets": [],
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0056",
+      "id": "VAR-0056",
+      "kind": "nonadditive_category",
+      "targets": [
+        "C0112"
+      ],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0057",
+      "id": "VAR-0057",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0320"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0058",
+      "id": "VAR-0058",
+      "kind": "identity_state",
+      "targets": [
+        "S0335"
+      ],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0059",
+      "id": "VAR-0059",
+      "kind": "reference_only",
+      "targets": [
+        "S0342"
+      ],
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0060",
+      "id": "VAR-0060",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0354"
+      ],
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0061",
+      "id": "VAR-0061",
+      "kind": "unresolved",
+      "targets": [
+        "S0358"
+      ],
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0062",
+      "id": "VAR-0062",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0359"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0063",
+      "id": "VAR-0063",
+      "kind": "shared_population",
+      "targets": [
+        "S0387"
+      ],
+      "counting": "partition_or_subset_of_shared_pool",
+      "stock_rule": "shared_population_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0064",
+      "id": "VAR-0064",
+      "kind": "shared_population",
+      "targets": [
+        "S0387"
+      ],
+      "counting": "partition_or_subset_of_shared_pool",
+      "stock_rule": "shared_population_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0065",
+      "id": "VAR-0065",
+      "kind": "shared_population",
+      "targets": [
+        "S0386"
+      ],
+      "counting": "partition_or_subset_of_shared_pool",
+      "stock_rule": "shared_population_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0066",
+      "id": "VAR-0066",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V7A011"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0067",
+      "id": "VAR-0067",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V7A011"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0068",
+      "id": "VAR-0068",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V7A011"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0069",
+      "id": "VAR-0069",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0390"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0070",
+      "id": "VAR-0070",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0392"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0071",
+      "id": "VAR-0071",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V7A007"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0072",
+      "id": "VAR-0072",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V7A007"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0073",
+      "id": "VAR-0073",
+      "kind": "identity_state",
+      "targets": [
+        "V7A007"
+      ],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0074",
+      "id": "VAR-0074",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0404",
+        "S0405"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0075",
+      "id": "VAR-0075",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0404",
+        "S0405"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0076",
+      "id": "VAR-0076",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0404",
+        "S0405"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0077",
+      "id": "VAR-0077",
+      "kind": "identity_state",
+      "targets": [],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0078",
+      "id": "VAR-0078",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0413"
+      ],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0079",
+      "id": "VAR-0079",
+      "kind": "nonadditive_category",
+      "targets": [],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0080",
+      "id": "VAR-0080",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0424"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0081",
+      "id": "VAR-0081",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0425"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0082",
+      "id": "VAR-0082",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0425"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0083",
+      "id": "VAR-0083",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0425"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0084",
+      "id": "VAR-0084",
+      "kind": "association",
+      "targets": [
+        "S0425"
+      ],
+      "counting": "physical_individuals_not_automatically_additional",
+      "stock_rule": "linked_stock_no_automatic_addition",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0085",
+      "id": "VAR-0085",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0428"
+      ],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0086",
+      "id": "VAR-0086",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0428"
+      ],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0087",
+      "id": "VAR-0087",
+      "kind": "unresolved",
+      "targets": [
+        "V10A001"
+      ],
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0088",
+      "id": "VAR-0088",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0441"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0089",
+      "id": "VAR-0089",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0441"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0090",
+      "id": "VAR-0090",
+      "kind": "identity_state",
+      "targets": [
+        "S0443",
+        "S0444"
+      ],
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0091",
+      "id": "VAR-0091",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0092",
+      "id": "VAR-0092",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V7A019"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0093",
+      "id": "VAR-0093",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V7A019"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0094",
+      "id": "VAR-0094",
+      "kind": "individual_reference",
+      "targets": [
+        "S0450"
+      ],
+      "counting": "not extra species; actuality and setting scope pending",
+      "stock_rule": "specific_identity_check",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0095",
+      "id": "VAR-0095",
+      "kind": "individual_reference",
+      "targets": [
+        "S0450"
+      ],
+      "counting": "not extra species; actuality and setting scope pending",
+      "stock_rule": "specific_identity_check",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0096",
+      "id": "VAR-0096",
+      "kind": "individual_reference",
+      "targets": [
+        "S0450"
+      ],
+      "counting": "not extra species; actuality and setting scope pending",
+      "stock_rule": "specific_identity_check",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0097",
+      "id": "VAR-0097",
+      "kind": "individual_reference",
+      "targets": [
+        "S0450"
+      ],
+      "counting": "not extra species; actuality and setting scope pending",
+      "stock_rule": "specific_identity_check",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0098",
+      "id": "VAR-0098",
+      "kind": "individual_reference",
+      "targets": [
+        "S0450"
+      ],
+      "counting": "not extra species; actuality and setting scope pending",
+      "stock_rule": "specific_identity_check",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0099",
+      "id": "VAR-0099",
+      "kind": "unresolved",
+      "targets": [
+        "S0450"
+      ],
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0100",
+      "id": "VAR-0100",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0458"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0101",
+      "id": "VAR-0101",
+      "kind": "unresolved",
+      "targets": [
+        "S0467"
+      ],
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0102",
+      "id": "VAR-0102",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0469"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0103",
+      "id": "VAR-0103",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0471"
+      ],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0104",
+      "id": "VAR-0104",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V49A005"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0105",
+      "id": "VAR-0105",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V49A005"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0106",
+      "id": "VAR-0106",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0487"
+      ],
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0107",
+      "id": "VAR-0107",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0487"
+      ],
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0108",
+      "id": "VAR-0108",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0487"
+      ],
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0109",
+      "id": "VAR-0109",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0083"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0110",
+      "id": "VAR-0110",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0083"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0111",
+      "id": "VAR-0111",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0083"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0112",
+      "id": "VAR-0112",
+      "kind": "individual_reference",
+      "targets": [
+        "S0450"
+      ],
+      "counting": "not extra species; actuality and setting scope pending",
+      "stock_rule": "specific_identity_check",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0113",
+      "id": "VAR-0113",
+      "kind": "individual_reference",
+      "targets": [
+        "S0450"
+      ],
+      "counting": "not extra species; actuality and setting scope pending",
+      "stock_rule": "specific_identity_check",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0114",
+      "id": "VAR-0114",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0115",
+      "id": "VAR-0115",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0116",
+      "id": "VAR-0116",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0117",
+      "id": "VAR-0117",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0118",
+      "id": "VAR-0118",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0119",
+      "id": "VAR-0119",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0120",
+      "id": "VAR-0120",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0121",
+      "id": "VAR-0121",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0122",
+      "id": "VAR-0122",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0123",
+      "id": "VAR-0123",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0124",
+      "id": "VAR-0124",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0125",
+      "id": "VAR-0125",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0126",
+      "id": "VAR-0126",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0127",
+      "id": "VAR-0127",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0128",
+      "id": "VAR-0128",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0129",
+      "id": "VAR-0129",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0471"
+      ],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0130",
+      "id": "VAR-0130",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0471"
+      ],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0131",
+      "id": "VAR-0131",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0471"
+      ],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0132",
+      "id": "VAR-0132",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0308"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0133",
+      "id": "VAR-0133",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0308"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0134",
+      "id": "VAR-0134",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0308"
+      ],
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0135",
+      "id": "VAR-0135",
+      "kind": "nonadditive_category",
+      "targets": [
+        "C0008"
+      ],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0136",
+      "id": "VAR-0136",
+      "kind": "nonadditive_category",
+      "targets": [
+        "C0008"
+      ],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "variant:VAR-0137",
+      "id": "VAR-0137",
+      "kind": "nonadditive_category",
+      "targets": [
+        "C0008"
+      ],
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0001",
+      "id": "REL-0001",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0204"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0002",
+      "id": "REL-0002",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0205"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0003",
+      "id": "REL-0003",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0206"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0004",
+      "id": "REL-0004",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0207"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0005",
+      "id": "REL-0005",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0208"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0006",
+      "id": "REL-0006",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0209"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0007",
+      "id": "REL-0007",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0210"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0008",
+      "id": "REL-0008",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0211"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0009",
+      "id": "REL-0009",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0212"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0010",
+      "id": "REL-0010",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0213"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0011",
+      "id": "REL-0011",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0214"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0012",
+      "id": "REL-0012",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0215"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0013",
+      "id": "REL-0013",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0216"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0014",
+      "id": "REL-0014",
+      "kind": "reference_only",
+      "targets": [
+        "S0309"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0098"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0015",
+      "id": "REL-0015",
+      "kind": "reference_only",
+      "targets": [
+        "S0309"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0099"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0016",
+      "id": "REL-0016",
+      "kind": "reference_only",
+      "targets": [
+        "S0309"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0100"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0017",
+      "id": "REL-0017",
+      "kind": "reference_only",
+      "targets": [
+        "S0309"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0101"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0018",
+      "id": "REL-0018",
+      "kind": "reference_only",
+      "targets": [
+        "S0309"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0102"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0019",
+      "id": "REL-0019",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0103"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0020",
+      "id": "REL-0020",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0104"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0021",
+      "id": "REL-0021",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0105"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0022",
+      "id": "REL-0022",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0106"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0023",
+      "id": "REL-0023",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0107"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0024",
+      "id": "REL-0024",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0108"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0025",
+      "id": "REL-0025",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0109"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0026",
+      "id": "REL-0026",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0110"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0027",
+      "id": "REL-0027",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0111"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0028",
+      "id": "REL-0028",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0112"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0029",
+      "id": "REL-0029",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0113"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0030",
+      "id": "REL-0030",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0114"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0031",
+      "id": "REL-0031",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0115"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0032",
+      "id": "REL-0032",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0116"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0033",
+      "id": "REL-0033",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0117"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0034",
+      "id": "REL-0034",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0118"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0035",
+      "id": "REL-0035",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0119"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0036",
+      "id": "REL-0036",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0120"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0037",
+      "id": "REL-0037",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0121"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0038",
+      "id": "REL-0038",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0122"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0039",
+      "id": "REL-0039",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0123"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0040",
+      "id": "REL-0040",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0124"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0041",
+      "id": "REL-0041",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0125"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0042",
+      "id": "REL-0042",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0126"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0043",
+      "id": "REL-0043",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A008"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0044",
+      "id": "REL-0044",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A009"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0045",
+      "id": "REL-0045",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A010"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0046",
+      "id": "REL-0046",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A011"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0047",
+      "id": "REL-0047",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A012"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0048",
+      "id": "REL-0048",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A013"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0049",
+      "id": "REL-0049",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A014"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0050",
+      "id": "REL-0050",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A015"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0051",
+      "id": "REL-0051",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A016"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0052",
+      "id": "REL-0052",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A017"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0053",
+      "id": "REL-0053",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A018"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0054",
+      "id": "REL-0054",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A019"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0055",
+      "id": "REL-0055",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A020"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0056",
+      "id": "REL-0056",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A021"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0057",
+      "id": "REL-0057",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A022"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0058",
+      "id": "REL-0058",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A023"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0059",
+      "id": "REL-0059",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A024"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0060",
+      "id": "REL-0060",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A025"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0061",
+      "id": "REL-0061",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A026"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0062",
+      "id": "REL-0062",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A027"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0063",
+      "id": "REL-0063",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A028"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0064",
+      "id": "REL-0064",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A029"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0065",
+      "id": "REL-0065",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A030"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0066",
+      "id": "REL-0066",
+      "kind": "nonadditive_category",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V6A031"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0067",
+      "id": "REL-0067",
+      "kind": "identity_state",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0439"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0068",
+      "id": "REL-0068",
+      "kind": "identity_state",
+      "targets": [
+        "S0193"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0194"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0069",
+      "id": "REL-0069",
+      "kind": "identity_state",
+      "targets": [
+        "S0336"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0335"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0070",
+      "id": "REL-0070",
+      "kind": "identity_state",
+      "targets": [
+        "C0120"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "C0119"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0071",
+      "id": "REL-0071",
+      "kind": "identity_state",
+      "targets": [
+        "S0144"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0143"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0072",
+      "id": "REL-0072",
+      "kind": "identity_state",
+      "targets": [
+        "V7A003"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V7A004"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0073",
+      "id": "REL-0073",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0313"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0314"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0074",
+      "id": "REL-0074",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0313"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0315"
+      },
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0075",
+      "id": "REL-0075",
+      "kind": "identity_state",
+      "targets": [
+        "S0316"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0315"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0076",
+      "id": "REL-0076",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0420"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0418"
+      },
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0077",
+      "id": "REL-0077",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0420"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0419"
+      },
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0078",
+      "id": "REL-0078",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0420"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0421"
+      },
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0079",
+      "id": "REL-0079",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0441"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0442"
+      },
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0080",
+      "id": "REL-0080",
+      "kind": "shared_population",
+      "targets": [
+        "S0444"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0443"
+      },
+      "counting": "partition_or_subset_of_shared_pool",
+      "stock_rule": "shared_population_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0081",
+      "id": "REL-0081",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0439"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "S0440"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0082",
+      "id": "REL-0082",
+      "kind": "identity_state",
+      "targets": [
+        "GROUP:HUMAN"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V49A009"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:REL-0083",
+      "id": "REL-0083",
+      "kind": "production_dependency",
+      "targets": [
+        "S0487"
+      ],
+      "subject": {
+        "kind": "profile",
+        "id": "V49A009"
+      },
+      "counting": "production_not_independent_breeding_species",
+      "stock_rule": "input_output_distinct_scope",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0001",
+      "id": "VAR-0001",
+      "kind": "association",
+      "targets": [
+        "S0033"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0001",
+        "name": "Crawler (director mount)"
+      },
+      "counting": "physical_individuals_not_automatically_additional",
+      "stock_rule": "linked_stock_no_automatic_addition",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0002",
+      "id": "VAR-0002",
+      "kind": "identity_state",
+      "targets": [
+        "V5001"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0002",
+        "name": "Beholder Mage"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0003",
+      "id": "VAR-0003",
+      "kind": "identity_state",
+      "targets": [
+        "V5001"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0003",
+        "name": "Elder Orb"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0004",
+      "id": "VAR-0004",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V5001"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0004",
+        "name": "Orbus"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0005",
+      "id": "VAR-0005",
+      "kind": "identity_state",
+      "targets": [
+        "V5006"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0005",
+        "name": "Doomsphere"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0006",
+      "id": "VAR-0006",
+      "kind": "identity_state",
+      "targets": [
+        "V5006"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0006",
+        "name": "Kasharin"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0007",
+      "id": "VAR-0007",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V5001"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0007",
+        "name": "Astereater"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0008",
+      "id": "VAR-0008",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V5001"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0008",
+        "name": "Gorbel"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0009",
+      "id": "VAR-0009",
+      "kind": "unresolved",
+      "targets": [],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0009",
+        "name": "Emre"
+      },
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0010",
+      "id": "VAR-0010",
+      "kind": "unresolved",
+      "targets": [],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0010",
+        "name": "Kingfisher"
+      },
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0011",
+      "id": "VAR-0011",
+      "kind": "unresolved",
+      "targets": [],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0011",
+        "name": "Skyfisher"
+      },
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0012",
+      "id": "VAR-0012",
+      "kind": "unresolved",
+      "targets": [],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0012",
+        "name": "Wari"
+      },
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0013",
+      "id": "VAR-0013",
+      "kind": "reference_only",
+      "targets": [
+        "C0013"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0013",
+        "name": "Crow"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0014",
+      "id": "VAR-0014",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0042"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0014",
+        "name": "Advanced Bullywug"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0015",
+      "id": "VAR-0015",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0076"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0015",
+        "name": "Paleocinthus"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0016",
+      "id": "VAR-0016",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0077"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0016",
+        "name": "Compsognathus"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0017",
+      "id": "VAR-0017",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0077"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0017",
+        "name": "Struthiomimus"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0018",
+      "id": "VAR-0018",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0078"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0018",
+        "name": "Brachiosaurus"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0019",
+      "id": "VAR-0019",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0080"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0019",
+        "name": "Iguanodon"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0020",
+      "id": "VAR-0020",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0082"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0020",
+        "name": "Dacentrus"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0021",
+      "id": "VAR-0021",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0082"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0021",
+        "name": "Kentrosaurus"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0022",
+      "id": "VAR-0022",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0080"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0022",
+        "name": "Trachodon"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0023",
+      "id": "VAR-0023",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0135"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0023",
+        "name": "Arctic Tempest"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0024",
+      "id": "VAR-0024",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0135"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0024",
+        "name": "Black Cloud of Vengeance"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0025",
+      "id": "VAR-0025",
+      "kind": "identity_state",
+      "targets": [
+        "S0136"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0025",
+        "name": "Great Skriax"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0026",
+      "id": "VAR-0026",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0141"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0026",
+        "name": "Grey Elf"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0027",
+      "id": "VAR-0027",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0141"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0027",
+        "name": "Faerie Elf"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0028",
+      "id": "VAR-0028",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0141"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0028",
+        "name": "Wood Elf (Sylvan)"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0029",
+      "id": "VAR-0029",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0141"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0029",
+        "name": "Half-Elf"
+      },
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0030",
+      "id": "VAR-0030",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0392",
+        "S0142"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0030",
+        "name": "Malenti"
+      },
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0031",
+      "id": "VAR-0031",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0142",
+        "S0141"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0031",
+        "name": "Aquatic/Land Elf Hybrid"
+      },
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0032",
+      "id": "VAR-0032",
+      "kind": "identity_state",
+      "targets": [
+        "S0160"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0032",
+        "name": "Insectoid Gargantua larva"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0033",
+      "id": "VAR-0033",
+      "kind": "identity_state",
+      "targets": [
+        "S0160"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0033",
+        "name": "Insectoid Gargantua pupa"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0034",
+      "id": "VAR-0034",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0161"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0034",
+        "name": "Kapoacinth"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0035",
+      "id": "VAR-0035",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0163"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0035",
+        "name": "Noble Djinn"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0036",
+      "id": "VAR-0036",
+      "kind": "identity_state",
+      "targets": [
+        "S0167"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0036",
+        "name": "Jann sheik"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0037",
+      "id": "VAR-0037",
+      "kind": "identity_state",
+      "targets": [
+        "S0167"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0037",
+        "name": "Jann amir"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0038",
+      "id": "VAR-0038",
+      "kind": "identity_state",
+      "targets": [
+        "S0167"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0038",
+        "name": "Jann vizier"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0039",
+      "id": "VAR-0039",
+      "kind": "reference_only",
+      "targets": [
+        "S0203"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0039",
+        "name": "General golem template"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0040",
+      "id": "VAR-0040",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0251"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0040",
+        "name": "Steppe Pony"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0041",
+      "id": "VAR-0041",
+      "kind": "nonadditive_category",
+      "targets": [],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0041",
+        "name": "Human occupational profiles"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0042",
+      "id": "VAR-0042",
+      "kind": "shared_population",
+      "targets": [
+        "C0041"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0042",
+        "name": "Giant ant queen"
+      },
+      "counting": "partition_or_subset_of_shared_pool",
+      "stock_rule": "shared_population_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0043",
+      "id": "VAR-0043",
+      "kind": "shared_population",
+      "targets": [
+        "C0050"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0043",
+        "name": "Bumblebee queen"
+      },
+      "counting": "partition_or_subset_of_shared_pool",
+      "stock_rule": "shared_population_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0044",
+      "id": "VAR-0044",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0272"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0044",
+        "name": "Vampiric Ixitxachitl"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0045",
+      "id": "VAR-0045",
+      "kind": "identity_state",
+      "targets": [
+        "S0272"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0045",
+        "name": "Greater vampiric Ixitxachitl"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0046",
+      "id": "VAR-0046",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0289"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0046",
+        "name": "Archlich"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0047",
+      "id": "VAR-0047",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0308"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0047",
+        "name": "Werewolf subspecies"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0048",
+      "id": "VAR-0048",
+      "kind": "identity_unresolved",
+      "targets": [
+        "C0074"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0048",
+        "name": "Alothere (giant boar)"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0049",
+      "id": "VAR-0049",
+      "kind": "shared_population",
+      "targets": [
+        "C0091"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0049",
+        "name": "Deer (wild stag)"
+      },
+      "counting": "partition_or_subset_of_shared_pool",
+      "stock_rule": "shared_population_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0050",
+      "id": "VAR-0050",
+      "kind": "reference_only",
+      "targets": [],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0050",
+        "name": "Minimal mammals"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0051",
+      "id": "VAR-0051",
+      "kind": "reference_only",
+      "targets": [],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0051",
+        "name": "Giant mammals"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0052",
+      "id": "VAR-0052",
+      "kind": "reference_only",
+      "targets": [
+        "S0309"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0052",
+        "name": "Herd mammal template"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0053",
+      "id": "VAR-0053",
+      "kind": "reference_only",
+      "targets": [
+        "S0310"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0053",
+        "name": "Small mammal template"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0054",
+      "id": "VAR-0054",
+      "kind": "reference_only",
+      "targets": [
+        "S0053"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0054",
+        "name": "House cat"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0055",
+      "id": "VAR-0055",
+      "kind": "unresolved",
+      "targets": [],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0055",
+        "name": "Giant pig"
+      },
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0056",
+      "id": "VAR-0056",
+      "kind": "nonadditive_category",
+      "targets": [
+        "C0112"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0056",
+        "name": "Monkey aggregate"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0057",
+      "id": "VAR-0057",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0320"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0057",
+        "name": "Psionic mind flayer"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0058",
+      "id": "VAR-0058",
+      "kind": "identity_state",
+      "targets": [
+        "S0335"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0058",
+        "name": "Neogi Reaver"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0059",
+      "id": "VAR-0059",
+      "kind": "reference_only",
+      "targets": [
+        "S0342"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0059",
+        "name": "Merrow index cross-reference"
+      },
+      "counting": "no_independent_reference_count",
+      "stock_rule": "no_extra_reference_stock",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0060",
+      "id": "VAR-0060",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0354"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0060",
+        "name": "Half-orc"
+      },
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0061",
+      "id": "VAR-0061",
+      "kind": "unresolved",
+      "targets": [
+        "S0358"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0061",
+        "name": "Arctic owlbear"
+      },
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0062",
+      "id": "VAR-0062",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0359"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0062",
+        "name": "Greater Pegasus"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0063",
+      "id": "VAR-0063",
+      "kind": "shared_population",
+      "targets": [
+        "S0387"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0063",
+        "name": "Rakshasa rajah"
+      },
+      "counting": "partition_or_subset_of_shared_pool",
+      "stock_rule": "shared_population_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0064",
+      "id": "VAR-0064",
+      "kind": "shared_population",
+      "targets": [
+        "S0387"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0064",
+        "name": "Rakshasa maharajah"
+      },
+      "counting": "partition_or_subset_of_shared_pool",
+      "stock_rule": "shared_population_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0065",
+      "id": "VAR-0065",
+      "kind": "shared_population",
+      "targets": [
+        "S0386"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0065",
+        "name": "Rakshasi"
+      },
+      "counting": "partition_or_subset_of_shared_pool",
+      "stock_rule": "shared_population_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0066",
+      "id": "VAR-0066",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V7A011"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0066",
+        "name": "Black rat"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0067",
+      "id": "VAR-0067",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V7A011"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0067",
+        "name": "Brown rat (sewer/wharf rat)"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0068",
+      "id": "VAR-0068",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V7A011"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0068",
+        "name": "Brush rat (trade/pack rat)"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0069",
+      "id": "VAR-0069",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0390"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0069",
+        "name": "Storoper"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0070",
+      "id": "VAR-0070",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0392"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0070",
+        "name": "Four-armed sahuagin"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0071",
+      "id": "VAR-0071",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V7A007"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0071",
+        "name": "Freshwater selkie"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0072",
+      "id": "VAR-0072",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V7A007"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0072",
+        "name": "Saltwater selkie"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0073",
+      "id": "VAR-0073",
+      "kind": "identity_state",
+      "targets": [
+        "V7A007"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0073",
+        "name": "Selkie leader"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0074",
+      "id": "VAR-0074",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0404",
+        "S0405"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0074",
+        "name": "Green slaad"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0075",
+      "id": "VAR-0075",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0404",
+        "S0405"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0075",
+        "name": "Gray slaad"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0076",
+      "id": "VAR-0076",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0404",
+        "S0405"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0076",
+        "name": "Death slaad"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0077",
+      "id": "VAR-0077",
+      "kind": "identity_state",
+      "targets": [],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0077",
+        "name": "Elder serpent"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0078",
+      "id": "VAR-0078",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0413"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0078",
+        "name": "Giant cobra"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0079",
+      "id": "VAR-0079",
+      "kind": "nonadditive_category",
+      "targets": [],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0079",
+        "name": "Jaculi"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0080",
+      "id": "VAR-0080",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0424"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0080",
+        "name": "Watch spider"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0081",
+      "id": "VAR-0081",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0425"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0081",
+        "name": "Giant water spider"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0082",
+      "id": "VAR-0082",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0425"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0082",
+        "name": "Flying spider"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0083",
+      "id": "VAR-0083",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0425"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0083",
+        "name": "Trap-door spider"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0084",
+      "id": "VAR-0084",
+      "kind": "association",
+      "targets": [
+        "S0425"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0084",
+        "name": "Steeder"
+      },
+      "counting": "physical_individuals_not_automatically_additional",
+      "stock_rule": "linked_stock_no_automatic_addition",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0085",
+      "id": "VAR-0085",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0428"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0085",
+        "name": "Whisper spider"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0086",
+      "id": "VAR-0086",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0428"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0086",
+        "name": "Giant marine spider"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0087",
+      "id": "VAR-0087",
+      "kind": "unresolved",
+      "targets": [
+        "V10A001"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0087",
+        "name": "Jungle stirge"
+      },
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0088",
+      "id": "VAR-0088",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0441"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0088",
+        "name": "Leopard tabaxi"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0089",
+      "id": "VAR-0089",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0441"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0089",
+        "name": "Jaguar tabaxi"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0090",
+      "id": "VAR-0090",
+      "kind": "identity_state",
+      "targets": [
+        "S0443",
+        "S0444"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0090",
+        "name": "Juvenile tako"
+      },
+      "counting": "same_individual_not_double_counted_across_states; simultaneous_stock_pending",
+      "stock_rule": "same_individual_state_candidate",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0091",
+      "id": "VAR-0091",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0091",
+        "name": "Other named tanar'ri types"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0092",
+      "id": "VAR-0092",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V7A019"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0092",
+        "name": "Tohr-kreen"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0093",
+      "id": "VAR-0093",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V7A019"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0093",
+        "name": "Xixchil"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0094",
+      "id": "VAR-0094",
+      "kind": "individual_reference",
+      "targets": [
+        "S0450"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0094",
+        "name": "Algorn"
+      },
+      "counting": "not extra species; actuality and setting scope pending",
+      "stock_rule": "specific_identity_check",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0095",
+      "id": "VAR-0095",
+      "kind": "individual_reference",
+      "targets": [
+        "S0450"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0095",
+        "name": "Girzon"
+      },
+      "counting": "not extra species; actuality and setting scope pending",
+      "stock_rule": "specific_identity_check",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0096",
+      "id": "VAR-0096",
+      "kind": "individual_reference",
+      "targets": [
+        "S0450"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0096",
+        "name": "Malephus"
+      },
+      "counting": "not extra species; actuality and setting scope pending",
+      "stock_rule": "specific_identity_check",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0097",
+      "id": "VAR-0097",
+      "kind": "individual_reference",
+      "targets": [
+        "S0450"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0097",
+        "name": "Mane"
+      },
+      "counting": "not extra species; actuality and setting scope pending",
+      "stock_rule": "specific_identity_check",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0098",
+      "id": "VAR-0098",
+      "kind": "individual_reference",
+      "targets": [
+        "S0450"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0098",
+        "name": "Porphyl"
+      },
+      "counting": "not extra species; actuality and setting scope pending",
+      "stock_rule": "specific_identity_check",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0099",
+      "id": "VAR-0099",
+      "kind": "unresolved",
+      "targets": [
+        "S0450"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0099",
+        "name": "Greater titan"
+      },
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0100",
+      "id": "VAR-0100",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0458"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0100",
+        "name": "Spirit troll"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0101",
+      "id": "VAR-0101",
+      "kind": "unresolved",
+      "targets": [
+        "S0467"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0101",
+        "name": "Saltwater vodyanoi"
+      },
+      "counting": "no mandatory numerical floor or merge",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0102",
+      "id": "VAR-0102",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0469"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0102",
+        "name": "Eastern vampire"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0103",
+      "id": "VAR-0103",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0471"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0103",
+        "name": "Common whale constituent species"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0104",
+      "id": "VAR-0104",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V49A005"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0104",
+        "name": "Mottled worm"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0105",
+      "id": "VAR-0105",
+      "kind": "identity_unresolved",
+      "targets": [
+        "V49A005"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0105",
+        "name": "Thunderherder"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0106",
+      "id": "VAR-0106",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0487"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0106",
+        "name": "Yuan-ti pureblood"
+      },
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0107",
+      "id": "VAR-0107",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0487"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0107",
+        "name": "Yuan-ti half-breed"
+      },
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0108",
+      "id": "VAR-0108",
+      "kind": "reproductive_relation",
+      "targets": [
+        "S0487"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0108",
+        "name": "Yuan-ti abomination"
+      },
+      "counting": "relationship_not_equivalence; no automatic census_sum",
+      "stock_rule": "parent_or_stage_dependency",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0109",
+      "id": "VAR-0109",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0083"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0109",
+        "name": "Monoclonius"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0110",
+      "id": "VAR-0110",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0083"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0110",
+        "name": "Pentaceratops"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0111",
+      "id": "VAR-0111",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0083"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0111",
+        "name": "Styracosaurus"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0112",
+      "id": "VAR-0112",
+      "kind": "individual_reference",
+      "targets": [
+        "S0450"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0112",
+        "name": "Jeuron"
+      },
+      "counting": "not extra species; actuality and setting scope pending",
+      "stock_rule": "specific_identity_check",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0113",
+      "id": "VAR-0113",
+      "kind": "individual_reference",
+      "targets": [
+        "S0450"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0113",
+        "name": "Syllia"
+      },
+      "counting": "not extra species; actuality and setting scope pending",
+      "stock_rule": "specific_identity_check",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0114",
+      "id": "VAR-0114",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0114",
+        "name": "Dretch"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0115",
+      "id": "VAR-0115",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0115",
+        "name": "Manes"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0116",
+      "id": "VAR-0116",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0116",
+        "name": "Rutterkin"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0117",
+      "id": "VAR-0117",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0117",
+        "name": "Alu-fiend"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0118",
+      "id": "VAR-0118",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0118",
+        "name": "Bar-lgura"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0119",
+      "id": "VAR-0119",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0119",
+        "name": "Cambion"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0120",
+      "id": "VAR-0120",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0120",
+        "name": "Succubus"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0121",
+      "id": "VAR-0121",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0121",
+        "name": "Babau"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0122",
+      "id": "VAR-0122",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0122",
+        "name": "Chasme"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0123",
+      "id": "VAR-0123",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0123",
+        "name": "Nabassu"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0124",
+      "id": "VAR-0124",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0124",
+        "name": "Glabrezu"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0125",
+      "id": "VAR-0125",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0125",
+        "name": "Hezrou"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0126",
+      "id": "VAR-0126",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0126",
+        "name": "Nalfeshnee"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0127",
+      "id": "VAR-0127",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0127",
+        "name": "Vrock"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0128",
+      "id": "VAR-0128",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0445",
+        "S0446"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0128",
+        "name": "Molydeus"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0129",
+      "id": "VAR-0129",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0471"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0129",
+        "name": "Blue whale"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0130",
+      "id": "VAR-0130",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0471"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0130",
+        "name": "Hump-backed whale"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0131",
+      "id": "VAR-0131",
+      "kind": "nonadditive_category",
+      "targets": [
+        "S0471"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0131",
+        "name": "Sperm whale"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0132",
+      "id": "VAR-0132",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0308"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0132",
+        "name": "Werewolf secondary form 1"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0133",
+      "id": "VAR-0133",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0308"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0133",
+        "name": "Werewolf secondary form 2"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0134",
+      "id": "VAR-0134",
+      "kind": "identity_unresolved",
+      "targets": [
+        "S0308"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0134",
+        "name": "Werewolf secondary form 3"
+      },
+      "counting": "no_merge_or_independent_count_without_identity_resolution",
+      "stock_rule": "blocked",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0135",
+      "id": "VAR-0135",
+      "kind": "nonadditive_category",
+      "targets": [
+        "C0008"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0135",
+        "name": "Ostrich"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0136",
+      "id": "VAR-0136",
+      "kind": "nonadditive_category",
+      "targets": [
+        "C0008"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0136",
+        "name": "Emu"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    },
+    {
+      "key": "relationship:VAR-0137",
+      "id": "VAR-0137",
+      "kind": "nonadditive_category",
+      "targets": [
+        "C0008"
+      ],
+      "subject": {
+        "kind": "candidate",
+        "id": "VAR-0137",
+        "name": "Rhea"
+      },
+      "counting": "category_not_extra_population; constituent_counts_unresolved",
+      "stock_rule": "category_membership_not_additive",
+      "execution": false
+    }
+  ],
+  "identity_note": "137 variant IDs also appear among 220 relationship IDs. Preserve 357 representations, not 357 independent obligations; no automatic additions.",
+  "geometry": {
+    "boxes": [
+      {
+        "id": "LAND",
+        "medium": "land",
+        "box": [
+          0,
+          0,
+          100,
+          100
+        ]
+      },
+      {
+        "id": "LAKE",
+        "medium": "freshwater",
+        "box": [
+          100,
+          0,
+          130,
+          30
+        ]
+      },
+      {
+        "id": "SEA",
+        "medium": "marine",
+        "box": [
+          0,
+          100,
+          100,
+          140
+        ]
+      },
+      {
+        "id": "BLIGHT",
+        "medium": "land",
+        "box": [
+          100,
+          30,
+          110,
+          40
+        ]
+      }
+    ],
+    "placements": [
+      {
+        "id": "A",
+        "profile": "S0001",
+        "box": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "individuals": 30,
+        "habitat": [
+          "temperate",
+          "mountain"
+        ],
+        "role": "hunting_envelope",
+        "region": "LAND",
+        "status": "inherited V98 scenario"
+      },
+      {
+        "id": "B0",
+        "profile": "S0031",
+        "box": [
+          0,
+          30,
+          20,
+          50
+        ],
+        "individuals": 1,
+        "habitat": [
+          "temperate",
+          "land",
+          "cliff_cave"
+        ],
+        "role": "territory",
+        "region": "LAND",
+        "status": "inherited V98 scenario"
+      },
+      {
+        "id": "B1",
+        "profile": "S0031",
+        "box": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "individuals": 1,
+        "habitat": [
+          "temperate",
+          "land",
+          "cliff_cave"
+        ],
+        "role": "territory",
+        "region": "LAND",
+        "status": "inherited V98 scenario"
+      },
+      {
+        "id": "U0",
+        "profile": "S0468",
+        "box": [
+          0,
+          0,
+          20,
+          20
+        ],
+        "individuals": 2,
+        "habitat": [
+          "temperate",
+          "forest",
+          "dell",
+          "remote"
+        ],
+        "role": "family_territory",
+        "region": "LAND",
+        "status": "inherited V98 scenario"
+      },
+      {
+        "id": "U1",
+        "profile": "S0468",
+        "box": [
+          20,
+          0,
+          40,
+          20
+        ],
+        "individuals": 2,
+        "habitat": [
+          "temperate",
+          "forest",
+          "dell",
+          "remote"
+        ],
+        "role": "family_territory",
+        "region": "LAND",
+        "status": "inherited V98 scenario"
+      },
+      {
+        "id": "U2",
+        "profile": "S0468",
+        "box": [
+          40,
+          0,
+          60,
+          20
+        ],
+        "individuals": 2,
+        "habitat": [
+          "temperate",
+          "forest",
+          "dell",
+          "remote"
+        ],
+        "role": "family_territory",
+        "region": "LAND",
+        "status": "inherited V98 scenario"
+      },
+      {
+        "id": "W0",
+        "profile": "S0483",
+        "box": [
+          0,
+          60,
+          25,
+          85
+        ],
+        "individuals": 2,
+        "habitat": [
+          "temperate",
+          "mountain",
+          "forest",
+          "cave"
+        ],
+        "role": "hypothetical_square_territory",
+        "region": "LAND",
+        "status": "inherited V98 scenario"
+      },
+      {
+        "id": "W1",
+        "profile": "S0483",
+        "box": [
+          25,
+          60,
+          50,
+          85
+        ],
+        "individuals": 2,
+        "habitat": [
+          "temperate",
+          "mountain",
+          "forest",
+          "cave"
+        ],
+        "role": "hypothetical_square_territory",
+        "region": "LAND",
+        "status": "inherited V98 scenario"
+      },
+      {
+        "id": "W2",
+        "profile": "S0483",
+        "box": [
+          50,
+          60,
+          75,
+          85
+        ],
+        "individuals": 2,
+        "habitat": [
+          "temperate",
+          "mountain",
+          "forest",
+          "cave"
+        ],
+        "role": "hypothetical_square_territory",
+        "region": "LAND",
+        "status": "inherited V98 scenario"
+      },
+      {
+        "id": "O",
+        "profile": "S0358",
+        "box": [
+          60,
+          0,
+          62,
+          1
+        ],
+        "individuals": 8,
+        "habitat": [
+          "temperate",
+          "forest",
+          "cave_or_stump"
+        ],
+        "role": "pair_core",
+        "region": "LAND",
+        "status": "inherited V98 scenario"
+      },
+      {
+        "id": "TURTLE",
+        "profile": "S0115",
+        "box": [
+          0,
+          100,
+          10,
+          105
+        ],
+        "individuals": 1,
+        "region": "SEA",
+        "status": "chosen 50 mi² upper extent, not minimum"
+      },
+      {
+        "id": "MERROW",
+        "profile": "S0342",
+        "box": [
+          100,
+          0,
+          130,
+          30
+        ],
+        "individuals": 64,
+        "region": "LAKE",
+        "status": "chosen 30x30 reservation; 15-mile circular mixed territory not aquatic density; land access along shore"
+      },
+      {
+        "id": "NIXIE",
+        "profile": "S0432",
+        "box": [
+          110,
+          10,
+          120,
+          20
+        ],
+        "individuals": 80,
+        "region": "LAKE",
+        "status": "conditional 5-mile radial envelope, overlap untested, alternative 120 conflict retained"
+      },
+      {
+        "id": "BANSHEE",
+        "profile": "S0011",
+        "box": [
+          100,
+          30,
+          110,
+          40
+        ],
+        "individuals": 1,
+        "region": "BLIGHT",
+        "status": "5-mile circular blight enclosed; separate productive land assumption"
+      },
+      {
+        "id": "SAHUAGIN",
+        "profile": "S0392",
+        "point": [
+          50,
+          130
+        ],
+        "depth_ft": 1500,
+        "individuals": 6000,
+        "region": "SEA",
+        "status": "illustrative capital point, 30 miles offshore chosen from ordinary lair reference, not capital-specific requirement"
+      },
+      {
+        "id": "WEED",
+        "profile": "C0026",
+        "point": [
+          105,
+          5
+        ],
+        "depth_ft": 30,
+        "individuals": null,
+        "region": "LAKE",
+        "status": "25–40 ft source range; no colony dimensions beyond prior evidence assumed"
+      },
+      {
+        "id": "ILLITHID",
+        "profile": "S0320",
+        "point": [
+          80,
+          50
+        ],
+        "depth_ft": null,
+        "individuals": 2000,
+        "captives": 4000,
+        "region": "LAND",
+        "status": "subsurface projection only; occupied volume unresolved"
+      },
+      {
+        "id": "BROWN",
+        "profile": "S0107",
+        "point": null,
+        "depth_ft": 1000,
+        "individuals": null,
+        "region": null,
+        "status": "unplaced desert and depth reference"
+      }
+    ],
+    "footprint_sq_mi": 15000,
+    "land_sq_mi": 10100,
+    "freshwater_sq_mi": 900,
+    "marine_sq_mi": 4000,
+    "scope": "Chosen rectangular reservation geometry, not a necessary area or feasible physical world. No bathymetry, climate fit, actual resource access, compatibility or persistence proof; separate ocean basins, Arctic, desert and cloud sites unresolved."
+  },
+  "resource": {
+    "scope": "hypothetical sustainable prey equivalents, no biomass conversion or actual storage proof",
+    "cases": [
+      {
+        "yield": 0.1,
+        "annual_supply": 1000,
+        "wyvern_demand": 2190,
+        "remaining_for_other_consumers": -1190
+      },
+      {
+        "yield": 0.25,
+        "annual_supply": 2500,
+        "wyvern_demand": 2190,
+        "remaining_for_other_consumers": 310
+      },
+      {
+        "yield": 0.5,
+        "annual_supply": 5000,
+        "wyvern_demand": 2190,
+        "remaining_for_other_consumers": 2810
+      },
+      {
+        "yield": 1,
+        "annual_supply": 10000,
+        "wyvern_demand": 2190,
+        "remaining_for_other_consumers": 7810
+      },
+      {
+        "yield": 2,
+        "annual_supply": 20000,
+        "wyvern_demand": 2190,
+        "remaining_for_other_consumers": 17810
+      }
+    ],
+    "seasonal": [
+      {
+        "id": "even_supply",
+        "supply": [
+          625,
+          625,
+          625,
+          625
+        ],
+        "demand": [
+          547.5,
+          547.5,
+          547.5,
+          547.5
+        ],
+        "annual_supply": 2500,
+        "annual_demand": 2190,
+        "no_storage_pass": true,
+        "minimum_opening_storage": 0,
+        "annual_net": 310
+      },
+      {
+        "id": "winter_shortage",
+        "supply": [
+          200,
+          800,
+          850,
+          650
+        ],
+        "demand": [
+          547.5,
+          547.5,
+          547.5,
+          547.5
+        ],
+        "annual_supply": 2500,
+        "annual_demand": 2190,
+        "no_storage_pass": false,
+        "minimum_opening_storage": 347.5,
+        "annual_net": 310
+      }
+    ],
+    "stock_examples": [
+      {
+        "id": "illithid",
+        "residents": 2000,
+        "captives": 4000,
+        "total_site_occupants": 6000,
+        "global_additive": false
+      },
+      {
+        "id": "kuo_toa",
+        "residents": 1015,
+        "captives": 338,
+        "total_site_occupants": 1353,
+        "global_additive": false
+      },
+      {
+        "id": "sahuagin",
+        "resident_reference": 10320,
+        "eggs": 1440,
+        "associated_sharks": 216,
+        "global_additive": false
+      },
+      {
+        "id": "dragon",
+        "conditional_family_profiles": 23,
+        "global_additive": false
+      }
+    ]
+  },
+  "checks": {
+    "all_profiles": true,
+    "gap_all": true,
+    "context_nodes": true,
+    "branch_nodes": true,
+    "edges": true,
+    "identity_representations": true,
+    "shared_variant_ids": true,
+    "identity_no_execution": true,
+    "plane_refs": true,
+    "region_nonoverlap": true,
+    "box_containment": true,
+    "point_containment": true,
+    "profile_refs": true,
+    "area": true,
+    "sea_offset": true,
+    "seasonal_shortfall": true,
+    "global_null": true
+  },
+  "global_census": null,
+  "prime_area": null
+}
