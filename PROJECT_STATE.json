@@ -1978,6 +1978,33 @@
         "research/reconciliation/v108_geography_witnesses.json",
         "scripts/compile_geography_v108.mjs"
       ]
+    },
+    "v109": {
+      "combined_cases": 55296,
+      "extension_cases": 288,
+      "prior_cases": 192,
+      "site_candidates": 29,
+      "total_reservation_range": [
+        14153.960742915904,
+        54612.768789327034
+      ],
+      "area_saved_range": [
+        2980.7881296831692,
+        8965.707233140114
+      ],
+      "mean_saved_extension": 5636.275472548604,
+      "new_certificates": 9,
+      "new_claims": 13,
+      "conditional_reference_union": 126,
+      "assertions": 638803,
+      "scope": "All 192 V105 geometries × 288 reconstructed compact V108 extensions, dedicated wemic prey and marine parcels, no resource sharing credited. Geometry and assumed floor/volume only; no capacity or global world claim. Nine new conditional local membership certificates (frost, stone, nixie, yellow musk), separate from geographic extension; extracted primary prose p140,145,291,329, no visual verification. Canonical tables unchanged; connector compiler executed; standalone validators not run.",
+      "global_census": null,
+      "prime_area": null,
+      "artifacts": [
+        "research/reconciliation/v109_compact_integration_policy.json",
+        "research/reconciliation/v109_compact_integration.json",
+        "scripts/compile_compact_integration_v109.mjs"
+      ]
     }
   },
   "objective": {

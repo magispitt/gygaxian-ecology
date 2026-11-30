@@ -1,0 +1,43 @@
+{
+  "version": "V109",
+  "source_review": [
+    {
+      "page": 140,
+      "pdf": 143,
+      "subject": "frost giants",
+      "method": "fresh extracted prose",
+      "note": "Typical lair 9–16, half immature; large band 3–4 times normal size, denominator conditional; guard checks scale by eight in larger groups, yeti and white dragons conditional; captives any race. Arctic glaciated land, primarily meat."
+    },
+    {
+      "page": 145,
+      "pdf": 148,
+      "subject": "stone giants",
+      "method": "fresh extracted prose",
+      "note": "Typically at most ten in clan, two to eight clans per range, one-quarter each adult sex and half offspring at 8+, no integer exact sex ratio for ten. Cave bear guards conditional; fresh food only, keep giant goats."
+    },
+    {
+      "page": 329,
+      "pdf": 332,
+      "subject": "nixies",
+      "method": "fresh extracted prose",
+      "note": "20–80 tribe, 10–15 families of 4–8; joint upper endpoint conflicts with tribe endpoint. Alternative gar/pike guards, herded fish, one-year human captive service with water breathing. No automatic permanent captive census."
+    },
+    {
+      "page": 291,
+      "pdf": 295,
+      "subject": "yellow musk creeper and zombie",
+      "method": "fresh extracted prose",
+      "note": "2d6 flowers, one zombie per two flowers, only man-sized humanoid hosts; approximately two months service then departure at least 200 ft and death/seedling. Same host identity through conversion; no indefinite standing stock without replacement."
+    }
+  ],
+  "geometry": {
+    "land_width_mi": 100,
+    "minimum_transition_width_mi": 1,
+    "minimum_jungle_plot_mi": 1,
+    "marine_minimum_plot_mi": 0.1,
+    "marine_attach_offset_mi": 1,
+    "notes": "Constructive separated extension: preserve all V105 land, lake, marine and kraken reservations. Append a dedicated wemic prey band to southern land boundary, then disjoint compact site parcels; no shared food yield credit. Preserve 20x20 kobold control square and 1-mi castle plots as chosen design values; separately reserve wemic habitation area, not credited as prey production. Two dedicated marine parcels abut V105 warm1 at y>=H+1 outside canyon; climate labels are hypothetical patches and not an actual ocean circulation model. Physical adjacency only, not travel/settlement feasibility. Compare against sum of earlier reservations as diagnostic baseline only, not global area."
+  },
+  "stock_note": "Use inherited V108 stock/occupancy policy including 512 goblin captives and ordinary/special kuo-toa alternatives; no new global population count. New frost/stone/nixie/host certificates not included in integrated geometry (except inherited nixie spatial patch; stock still not allocated there).",
+  "resource_note": "Separate wemic meat yield from V105 prey/farms, no cross-consumer double count. 9 independent intake/yield combinations for sensitivity. No prey species or actual production rates established. Other food, guards, ventilation, captive eligibility, food and water routes not solved."
+}
