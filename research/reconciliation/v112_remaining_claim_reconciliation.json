@@ -1,0 +1,2774 @@
+{
+  "version": "V112",
+  "scope": "Inherited V97 claim/evidence scope unless explicitly freshly reviewed. Fresh extracted prose pp16,154,180,197–200,306–307; no image statistical check or checksum recheck. No canonical baseline file overwrite. Effective claim overlay explicitly versioned. Conditional references are not complete census or capacity.",
+  "summary": {
+    "prior_matched": 189,
+    "new_matched_base": 65,
+    "group_certificates": 20,
+    "typed_local_reference_witnesses": 36,
+    "effective_claim_count": 271,
+    "effective_matched": 255,
+    "base_claim_count": 270,
+    "base_matched": 254,
+    "unquantified": 14,
+    "nonstock_or_conflicted": 2,
+    "remaining_unclassified": 0,
+    "human_role_profiles": 24,
+    "human_context_overlays": 16,
+    "human_disjoint_encounter_slots": 2208,
+    "human_arithmetic_lower_bound": 300,
+    "assertions": 265
+  },
+  "group_certificates": [
+    {
+      "id": "derro_existing_city_subset",
+      "note": "Existing V105 50 derro includes 42 ordinary, 3 savants and 5 apprentices; same local stock, not additional.",
+      "pools": {
+        "ordinary": 42,
+        "savants": 3,
+        "apprentices": 5
+      },
+      "refs": [
+        [
+          96,
+          "ordinary",
+          0,
+          42
+        ]
+      ],
+      "existing": "captive_network_initial/derro",
+      "evaluations": [
+        {
+          "claim_id": "CEN-0096",
+          "value": 42,
+          "unit": "ordinary derro",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "ordinary derro lair members",
+          "evidence_ids": [
+            "OBS-00203"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "grippli_nested_roles",
+      "note": "30 male defenders, 30 females, 6 young; mother and 3 mates nested conditionally.",
+      "pools": {
+        "male": 30,
+        "female": 30,
+        "young": 6
+      },
+      "refs": [
+        [
+          175,
+          "male",
+          0,
+          30
+        ],
+        [
+          175,
+          "female",
+          0,
+          30
+        ],
+        [
+          175,
+          "young",
+          0,
+          6
+        ],
+        [
+          124,
+          "male",
+          0,
+          3
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0175",
+          "value": 66,
+          "unit": "grippli",
+          "kind": "derived_conditional",
+          "phase": "local_reference",
+          "scope": "base village subtotal",
+          "evidence_ids": [
+            "OBS-00372",
+            "OBS-00373",
+            "OBS-00374"
+          ]
+        },
+        {
+          "claim_id": "CEN-0124",
+          "value": 3,
+          "unit": "grippli males",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "tribe mother mates",
+          "evidence_ids": [
+            "OBS-00375"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "grippli_distinct_roles",
+      "note": "Alternative 66 base plus mother and three mates distinct; 70 local residents.",
+      "pools": {
+        "male": 30,
+        "female": 30,
+        "young": 6,
+        "mother": 1,
+        "mates": 3
+      },
+      "refs": [
+        [
+          175,
+          "male",
+          0,
+          30
+        ],
+        [
+          175,
+          "female",
+          0,
+          30
+        ],
+        [
+          175,
+          "young",
+          0,
+          6
+        ],
+        [
+          124,
+          "mates",
+          0,
+          3
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0175",
+          "value": 66,
+          "unit": "grippli",
+          "kind": "derived_conditional",
+          "phase": "local_reference",
+          "scope": "base village subtotal",
+          "evidence_ids": [
+            "OBS-00372",
+            "OBS-00373",
+            "OBS-00374"
+          ]
+        },
+        {
+          "claim_id": "CEN-0124",
+          "value": 3,
+          "unit": "grippli males",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "tribe mother mates",
+          "evidence_ids": [
+            "OBS-00375"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "ordinary_sahuagin_lair_distinct",
+      "note": "80 normal band members plus 9 band offices plus 1 baron/9 guards/120 females/40 hatchlings; ordinary lair, not prince or capital; additional priests unresolved. Distinct offices scenario only.",
+      "pools": {
+        "band": 80,
+        "band_officers": 9,
+        "baron_guards": 10,
+        "female": 120,
+        "hatchling": 40,
+        "eggs": 80,
+        "sharks": 8
+      },
+      "refs": [
+        [
+          153,
+          "baron_guards",
+          0,
+          10
+        ],
+        [
+          153,
+          "female",
+          0,
+          120
+        ],
+        [
+          153,
+          "hatchling",
+          0,
+          40
+        ],
+        [
+          154,
+          "eggs",
+          0,
+          80
+        ],
+        [
+          189,
+          "sharks",
+          0,
+          8
+        ],
+        [
+          264,
+          "band_officers",
+          0,
+          9
+        ]
+      ],
+      "units": {
+        "eggs": "egg"
+      },
+      "evaluations": [
+        {
+          "claim_id": "CEN-0153",
+          "value": 170,
+          "unit": "sahuagin",
+          "kind": "derived_conditional",
+          "phase": "local_reference",
+          "scope": "additional lair residents",
+          "evidence_ids": [
+            "OBS-00736"
+          ]
+        },
+        {
+          "claim_id": "CEN-0154",
+          "value": 80,
+          "unit": "eggs",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "additional lair eggs",
+          "evidence_ids": [
+            "OBS-00736"
+          ]
+        },
+        {
+          "claim_id": "CEN-0189",
+          "value": 8,
+          "unit": "associated sharks",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "ordinary lair sharks",
+          "evidence_ids": [
+            "OBS-00738"
+          ]
+        },
+        {
+          "claim_id": "CEN-0264",
+          "value": 9,
+          "unit": "roles",
+          "kind": "derived_conditional",
+          "phase": "local_reference",
+          "scope": "band additional officers at normal encounter maximum",
+          "evidence_ids": []
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "lammasu_monthly_nested",
+      "note": "36 lesser and 8 greater at meeting; 6 lesser and 2 greater co-resident subset at other time. No simultaneous meeting and home stock.",
+      "pools": {
+        "lesser": 36,
+        "greater": 8
+      },
+      "refs": [
+        [
+          181,
+          "lesser",
+          0,
+          36
+        ],
+        [
+          182,
+          "greater",
+          0,
+          8
+        ],
+        [
+          240,
+          "greater",
+          0,
+          2
+        ],
+        [
+          241,
+          "lesser",
+          0,
+          6
+        ]
+      ],
+      "phases": {
+        "181": "meeting",
+        "182": "meeting",
+        "240": "home",
+        "241": "home"
+      },
+      "evaluations": [
+        {
+          "claim_id": "CEN-0181",
+          "value": 36,
+          "unit": "lesser lammasu",
+          "kind": "derived_conditional",
+          "phase": "meeting",
+          "scope": "monthly leadership meeting",
+          "evidence_ids": [
+            "OBS-00485"
+          ]
+        },
+        {
+          "claim_id": "CEN-0182",
+          "value": 8,
+          "unit": "greater lammasu",
+          "kind": "derived_conditional",
+          "phase": "meeting",
+          "scope": "monthly leadership meeting",
+          "evidence_ids": [
+            "OBS-00485"
+          ]
+        },
+        {
+          "claim_id": "CEN-0240",
+          "value": 2,
+          "unit": "greater lammasu",
+          "kind": "finite_maximum",
+          "phase": "home",
+          "scope": "greater lammasu co-residence",
+          "evidence_ids": [
+            "OBS-00486"
+          ]
+        },
+        {
+          "claim_id": "CEN-0241",
+          "value": 6,
+          "unit": "lesser lammasu",
+          "kind": "open_ended_minimum",
+          "phase": "home",
+          "scope": "greater-associated pride",
+          "evidence_ids": [
+            "OBS-00486"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "hag_covey_associated",
+      "note": "One generic covey; joint guard and captive presence conditional, no multiplication by hag subtype. Evil giant species unresolved.",
+      "pools": {
+        "hags": 3,
+        "ogres": 8,
+        "giants": 4,
+        "captives": 2
+      },
+      "refs": [
+        [
+          197,
+          "hags",
+          0,
+          3
+        ],
+        [
+          198,
+          "ogres",
+          0,
+          8
+        ],
+        [
+          199,
+          "giants",
+          0,
+          4
+        ],
+        [
+          237,
+          "captives",
+          0,
+          2
+        ]
+      ],
+      "units": {
+        "captives": "captive_entity"
+      },
+      "evaluations": [
+        {
+          "claim_id": "CEN-0197",
+          "value": 3,
+          "unit": "hags",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "hag covey",
+          "evidence_ids": [
+            "OBS-00378"
+          ]
+        },
+        {
+          "claim_id": "CEN-0198",
+          "value": 8,
+          "unit": "associated ogres",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "conditional covey guards",
+          "evidence_ids": [
+            "OBS-00379"
+          ]
+        },
+        {
+          "claim_id": "CEN-0199",
+          "value": 4,
+          "unit": "associated evil giants",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "conditional covey guards",
+          "evidence_ids": [
+            "OBS-00379"
+          ]
+        },
+        {
+          "claim_id": "CEN-0237",
+          "value": 2,
+          "unit": "associated captives",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "conditional covey captives",
+          "evidence_ids": [
+            "OBS-00380"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "pech_inclusive",
+      "note": "40 total; 16 adult male,16 adult female,8 young (50% of females); conditional inclusive scenario.",
+      "pools": {
+        "male": 16,
+        "female": 16,
+        "young": 8
+      },
+      "refs": [
+        [
+          172,
+          "male",
+          0,
+          16
+        ],
+        [
+          172,
+          "female",
+          0,
+          16
+        ],
+        [
+          172,
+          "young",
+          0,
+          8
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0172",
+          "value": 40,
+          "unit": "pech",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "lair",
+          "evidence_ids": [
+            "OBS-00222",
+            "OBS-00223"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "pech_adult_denominator",
+      "note": "40 adults plus 10 young, conditional upper 50% of 20 females. Adult-denominator interpretation not source-resolved.",
+      "pools": {
+        "male": 20,
+        "female": 20,
+        "young": 10
+      },
+      "refs": [
+        [
+          172,
+          "male",
+          0,
+          20
+        ],
+        [
+          172,
+          "female",
+          0,
+          20
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0172",
+          "value": 40,
+          "unit": "pech",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "lair",
+          "evidence_ids": [
+            "OBS-00222",
+            "OBS-00223"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "gopher_colony",
+      "note": "20 encountered plus 200 hidden members, conditional arithmetic only.",
+      "pools": {
+        "encounter": 20,
+        "hidden": 200
+      },
+      "refs": [
+        [
+          204,
+          "encounter",
+          0,
+          20
+        ],
+        [
+          204,
+          "hidden",
+          0,
+          200
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0204",
+          "value": 220,
+          "unit": "gophers",
+          "kind": "derived_conditional",
+          "phase": "local_reference",
+          "scope": "conditional colony encounter and hidden members",
+          "evidence_ids": [
+            "OBS-00559"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "bumblebee_nest_encounter",
+      "note": "12 workers/other encountered plus queen; not whole colony.",
+      "pools": {
+        "encountered": 12,
+        "queen": 1
+      },
+      "refs": [
+        [
+          200,
+          "encountered",
+          0,
+          12
+        ],
+        [
+          200,
+          "queen",
+          0,
+          1
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0200",
+          "value": 13,
+          "unit": "bumblebees including queen",
+          "kind": "derived_conditional",
+          "phase": "local_reference",
+          "scope": "nest encounter",
+          "evidence_ids": [
+            "OBS-00444"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "su_monster_family",
+      "note": "Two parents and two young; clan count unknown.",
+      "pools": {
+        "parents": 2,
+        "young": 2
+      },
+      "refs": [
+        [
+          159,
+          "parents",
+          0,
+          2
+        ],
+        [
+          159,
+          "young",
+          0,
+          2
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0159",
+          "value": 4,
+          "unit": "su-monsters",
+          "kind": "derived_conditional",
+          "phase": "local_reference",
+          "scope": "family",
+          "evidence_ids": [
+            "OBS-00788"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "orc_underground_guard_reference",
+      "note": "One 200-orc underground lair scenario with 5 ogres; do not scale to city or add to existing ogre tribe without assignment.",
+      "pools": {
+        "orc": 200,
+        "ogre": 5
+      },
+      "refs": [
+        [
+          243,
+          "ogre",
+          0,
+          5
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0243",
+          "value": 5,
+          "unit": "associated ogres",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "conditional ogres per 200 orcs",
+          "evidence_ids": [
+            "OBS-00670"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "beholder_control_ordinary",
+      "note": "Ordinary controlled group alternative; controller not included in associated stock.",
+      "pools": {
+        "ordinary": 10
+      },
+      "refs": [
+        [
+          83,
+          "ordinary",
+          0,
+          10
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0083",
+          "value": 10,
+          "unit": "associated ordinary beholders",
+          "kind": "derived_conditional",
+          "phase": "local_reference",
+          "scope": "controlled ordinary beholder group",
+          "evidence_ids": [
+            "OBS-00113"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "beholder_control_kin",
+      "note": "Abomination kin alternative; species composition unresolved.",
+      "pools": {
+        "kin": 20
+      },
+      "refs": [
+        [
+          84,
+          "kin",
+          0,
+          20
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0084",
+          "value": 20,
+          "unit": "associated abomination kin",
+          "kind": "derived_conditional",
+          "phase": "local_reference",
+          "scope": "controlled abomination kin group",
+          "evidence_ids": [
+            "OBS-00113"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "storm_guard_rocs",
+      "note": "Land/aerial guard alternative; not simultaneous with griffons or underwater stock.",
+      "pools": {
+        "rocs": 2
+      },
+      "refs": [
+        [
+          211,
+          "rocs",
+          0,
+          2
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0211",
+          "value": 2,
+          "unit": "associated rocs",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "land/aerial guard alternative",
+          "evidence_ids": [
+            "OBS-00305"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "storm_guard_griffons",
+      "note": "Land/aerial guard alternative.",
+      "pools": {
+        "griffons": 4
+      },
+      "refs": [
+        [
+          212,
+          "griffons",
+          0,
+          4
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0212",
+          "value": 4,
+          "unit": "associated griffons",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "land/aerial guard alternative",
+          "evidence_ids": [
+            "OBS-00305"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "storm_guard_sea_lions",
+      "note": "Underwater lair only.",
+      "pools": {
+        "sea_lions": 8
+      },
+      "refs": [
+        [
+          213,
+          "sea_lions",
+          0,
+          8
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0213",
+          "value": 8,
+          "unit": "associated sea lions",
+          "kind": "derived_conditional",
+          "phase": "local_reference",
+          "scope": "underwater guards",
+          "evidence_ids": [
+            "OBS-00306"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "migratory_grasshopper",
+      "note": "Grasshopper form swarm; temporal or alternative identity with locust unresolved.",
+      "pools": {
+        "grasshoppers": 1000000
+      },
+      "refs": [
+        [
+          23,
+          "grasshoppers",
+          0,
+          1000000
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0023",
+          "value": 1000000,
+          "unit": "insects",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "grasshopper migratory swarm",
+          "evidence_ids": [
+            "OBS-00449",
+            "OBS-00450"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "migratory_locust",
+      "note": "Locust form swarm; no automatic addition to grasshopper swarm.",
+      "pools": {
+        "locusts": 2000000
+      },
+      "refs": [
+        [
+          24,
+          "locusts",
+          0,
+          2000000
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0024",
+          "value": 2000000,
+          "unit": "insects",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "locust migratory swarm",
+          "evidence_ids": [
+            "OBS-00449",
+            "OBS-00450"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "id": "svirf_related_captives_partial",
+      "note": "Additional lair males and young only; tribe families and encounter base unresolved.",
+      "pools": {
+        "male": 6,
+        "young": 30
+      },
+      "refs": [
+        [
+          72,
+          "male",
+          0,
+          6
+        ],
+        [
+          73,
+          "young",
+          0,
+          30
+        ]
+      ],
+      "evaluations": [
+        {
+          "claim_id": "CEN-0072",
+          "value": 6,
+          "unit": "adult males",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "additional lair males",
+          "evidence_ids": [
+            "OBS-00054",
+            "OBS-00134",
+            "OBS-00135"
+          ]
+        },
+        {
+          "claim_id": "CEN-0073",
+          "value": 30,
+          "unit": "young",
+          "kind": "finite_maximum",
+          "phase": "local_reference",
+          "scope": "lair young",
+          "evidence_ids": [
+            "OBS-00054",
+            "OBS-00135"
+          ]
+        }
+      ],
+      "global_additive": false,
+      "capacity_verified": false
+    }
+  ],
+  "typed_local_references": [
+    {
+      "claim_id": "CEN-0019",
+      "profile_id": "S0447",
+      "profile_name": "Tarrasque",
+      "reference": 1,
+      "unit": "individual",
+      "reference_type": "unique_entity",
+      "scope": "unique known individual",
+      "source_note": "One known; no implied reproductive population.",
+      "evidence_ids": [],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0019_local",
+        "count": 1,
+        "unit": "individual",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0022",
+      "profile_id": "S0267",
+      "profile_name": "Insect Swarm, Velvet Ants",
+      "reference": 100000,
+      "unit": "insects",
+      "reference_type": "migratory_encounter",
+      "scope": "velvet ant migratory swarm",
+      "source_note": "One maximum swarm, not a resident population or annual production.",
+      "evidence_ids": [
+        "OBS-00447",
+        "OBS-00448"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0022_local",
+        "count": 100000,
+        "unit": "insects",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0031",
+      "profile_id": "S0445",
+      "profile_name": "Tanar'ri, Balor",
+      "reference": 24,
+      "unit": "balors",
+      "reference_type": "open_lower_reference",
+      "scope": "known balors",
+      "source_note": "At least 24 known; not a maximum or a single settlement. Source describes itinerancy in Abyss.",
+      "evidence_ids": [
+        "OBS-00792"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0031_local",
+        "count": 24,
+        "unit": "balors",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0057",
+      "profile_id": "C0048",
+      "profile_name": "Insect, Bee (Worker)",
+      "reference": 200,
+      "unit": "worker bees",
+      "reference_type": "hive_encounter",
+      "scope": "worker-bee hive encounter",
+      "source_note": "Printed worker encounter 1–10; at hive ×20. Hive encounter floor scenario, not census of queen/worker/soldier colony.",
+      "evidence_ids": [
+        "OBS-00443"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0057_local",
+        "count": 200,
+        "unit": "worker bees",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0081",
+      "profile_id": "S0397",
+      "profile_name": "Shedu, Lesser",
+      "reference": 6,
+      "unit": "lesser shedu",
+      "reference_type": "open_lower_reference",
+      "scope": "greater-led herd",
+      "source_note": "Six or more lesser shedu; greater leader separately present, finite upper not specified.",
+      "evidence_ids": [
+        "OBS-00078"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0081_local",
+        "count": 6,
+        "unit": "lesser shedu",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0087",
+      "profile_id": "C0006",
+      "profile_name": "Bird, Eblis",
+      "reference": 8,
+      "unit": "huts",
+      "reference_type": "structure_unit",
+      "scope": "community structures",
+      "source_note": "2d4 huts; no occupants-per-hut rule, no creature count derived.",
+      "evidence_ids": [
+        "OBS-00117"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0087_local",
+        "count": 8,
+        "unit": "huts",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0090",
+      "profile_id": "S0045",
+      "profile_name": "Cat, Great: Jaguar",
+      "reference": 3,
+      "unit": "cubs",
+      "reference_type": "conditional_young",
+      "scope": "conditional lair cubs",
+      "source_note": "75% chance, 1–3; not recruitment.",
+      "evidence_ids": [
+        "OBS-00124"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0090_local",
+        "count": 3,
+        "unit": "cubs",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0093",
+      "profile_id": "S0051",
+      "profile_name": "Cat, Great: Wild Tiger",
+      "reference": 3,
+      "unit": "cubs",
+      "reference_type": "conditional_young_per_female",
+      "scope": "conditional cubs per female",
+      "source_note": "One to three; 25% chance of lair presence, not annual output.",
+      "evidence_ids": [
+        "OBS-00130"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0093_local",
+        "count": 3,
+        "unit": "cubs",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0119",
+      "profile_id": "S0200",
+      "profile_name": "Gnome, Forest",
+      "reference": 99,
+      "unit": "forest gnomes",
+      "reference_type": "soft_integer_endpoint",
+      "scope": "small village upper integer",
+      "source_note": "Less than 100 as typical village description, conditional integer endpoint, not species cap.",
+      "evidence_ids": [
+        "OBS-00336"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0119_local",
+        "count": 99,
+        "unit": "forest gnomes",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0123",
+      "profile_id": "S0226",
+      "profile_name": "Gremlin, Jermlaine",
+      "reference": 16,
+      "unit": "families",
+      "reference_type": "family_unit",
+      "scope": "clan",
+      "source_note": "4d4 families; members-per-family not established.",
+      "evidence_ids": [
+        "OBS-00363"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0123_local",
+        "count": 16,
+        "unit": "families",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0126",
+      "profile_id": "S0236",
+      "profile_name": "Harpy",
+      "reference": 6,
+      "unit": "harpies",
+      "reference_type": "approximate_group",
+      "scope": "typical lair",
+      "source_note": "Approximately six, not maximum.",
+      "evidence_ids": [
+        "OBS-00388"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0126_local",
+        "count": 6,
+        "unit": "harpies",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0133",
+      "profile_id": "S0287",
+      "profile_name": "Leprechaun",
+      "reference": 20,
+      "unit": "leprechauns",
+      "reference_type": "local_group",
+      "scope": "family clan",
+      "source_note": "Up to 20; child ratio may refer to encountered adults rather than clan total.",
+      "evidence_ids": [
+        "OBS-00489"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0133_local",
+        "count": 20,
+        "unit": "leprechauns",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0141",
+      "profile_id": "S0321",
+      "profile_name": "Minotaur",
+      "reference": 8,
+      "unit": "minotaurs",
+      "reference_type": "local_group",
+      "scope": "community",
+      "source_note": "Up to eight.",
+      "evidence_ids": [
+        "OBS-00594"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0141_local",
+        "count": 8,
+        "unit": "minotaurs",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0142",
+      "profile_id": "S0324",
+      "profile_name": "Mold Man",
+      "reference": 4,
+      "unit": "packs",
+      "reference_type": "pack_unit",
+      "scope": "settlement thorny packs",
+      "source_note": "1–4 packs; thorny members-per-pack unresolved.",
+      "evidence_ids": [
+        "OBS-00606"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0142_local",
+        "count": 4,
+        "unit": "packs",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0143",
+      "profile_id": "S0326",
+      "profile_name": "Muckdweller",
+      "reference": 20,
+      "unit": "muckdwellers",
+      "reference_type": "local_group",
+      "scope": "lair",
+      "source_note": "5d4.",
+      "evidence_ids": [
+        "OBS-00615"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0143_local",
+        "count": 20,
+        "unit": "muckdwellers",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0144",
+      "profile_id": "S0334",
+      "profile_name": "Naga, Dark",
+      "reference": 3,
+      "unit": "dark nagas",
+      "reference_type": "local_group",
+      "scope": "stable family",
+      "source_note": "Two or three; not a maximum for all nearby animals.",
+      "evidence_ids": [
+        "OBS-00632"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0144_local",
+        "count": 3,
+        "unit": "dark nagas",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0152",
+      "profile_id": "S0363",
+      "profile_name": "Piercer",
+      "reference": 10,
+      "unit": "piercers",
+      "reference_type": "approximate_group",
+      "scope": "typical colony",
+      "source_note": "About ten, not a finite maximum.",
+      "evidence_ids": [
+        "OBS-00686"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0152_local",
+        "count": 10,
+        "unit": "piercers",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0165",
+      "profile_id": "V49A005",
+      "profile_name": "Purple Worm",
+      "reference": 100,
+      "unit": "thunderherders",
+      "reference_type": "herd_variant",
+      "scope": "desert thunderherder herd",
+      "source_note": "10–100; distinct habitat variant, not independent species assumed.",
+      "evidence_ids": [
+        "OBS-00863"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0165_local",
+        "count": 100,
+        "unit": "thunderherders",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0167",
+      "profile_id": "V7A003",
+      "profile_name": "Lizard Man",
+      "reference": 150,
+      "unit": "lizard men",
+      "reference_type": "soft_reference",
+      "scope": "typical tribe soft threshold",
+      "source_note": "Rarely more than 150; not finite upper.",
+      "evidence_ids": [
+        "V64-E001"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0167_local",
+        "count": 150,
+        "unit": "lizard men",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0174",
+      "profile_id": "S0141",
+      "profile_name": "Elf",
+      "reference": 200,
+      "unit": "elves",
+      "reference_type": "soft_reference",
+      "scope": "independent band",
+      "source_note": "Usually no more than 200; female/child ratios apply to male camp encounters, not necessarily total band.",
+      "evidence_ids": [
+        "OBS-00232",
+        "OBS-00233",
+        "OBS-00234"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0174_local",
+        "count": 200,
+        "unit": "elves",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0183",
+      "profile_id": "S0343",
+      "profile_name": "Half-Ogre",
+      "reference": 200,
+      "unit": "all residents",
+      "reference_type": "mixed_species_stock",
+      "scope": "mixed humanoid settlement",
+      "source_note": "Mixed community of 5–200 residents, not 200 half-ogres.",
+      "evidence_ids": [
+        "OBS-00649"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0183_local",
+        "count": 200,
+        "unit": "all residents",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0192",
+      "profile_id": "S0057",
+      "profile_name": "Cave Fisher",
+      "reference": 4,
+      "unit": "cave fishers",
+      "reference_type": "local_group",
+      "scope": "lair",
+      "source_note": "No more than four per lair.",
+      "evidence_ids": [
+        "OBS-00066"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0192_local",
+        "count": 4,
+        "unit": "cave fishers",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0195",
+      "profile_id": "C0033",
+      "profile_name": "Fish, Piranha",
+      "reference": 50,
+      "unit": "ordinary piranhas",
+      "reference_type": "school",
+      "scope": "school",
+      "source_note": "5–50, not density.",
+      "evidence_ids": [
+        "OBS-00243"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0195_local",
+        "count": 50,
+        "unit": "ordinary piranhas",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0196",
+      "profile_id": "C0005",
+      "profile_name": "Bird, Eagle (Wild)",
+      "reference": 12,
+      "unit": "wild eagles",
+      "reference_type": "temporary_aggregation",
+      "scope": "rich feeding area aggregation",
+      "source_note": "1d8+4 occasionally; not resident population.",
+      "evidence_ids": [
+        "OBS-00116"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0196_local",
+        "count": 12,
+        "unit": "wild eagles",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0201",
+      "profile_id": "S0278",
+      "profile_name": "Urd",
+      "reference": 6,
+      "unit": "urd roles",
+      "reference_type": "role_membership",
+      "scope": "lair shamans",
+      "source_note": "1d6; leadership inclusion unresolved.",
+      "evidence_ids": [
+        "OBS-00473"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0201_local",
+        "count": 6,
+        "unit": "urd roles",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0202",
+      "profile_id": "C0066",
+      "profile_name": "Insect, Termite Giant Harvester (Worker)",
+      "reference": 120,
+      "unit": "termite workers",
+      "reference_type": "chamber_encounter",
+      "scope": "reproductive chamber worker encounter",
+      "source_note": "Twice historical encounter upper 60; not entire colony.",
+      "evidence_ids": [
+        "OBS-00503"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0202_local",
+        "count": 120,
+        "unit": "termite workers",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0203",
+      "profile_id": "C0065",
+      "profile_name": "Insect, Termite Giant Harvester (Soldier)",
+      "reference": 36,
+      "unit": "termite soldiers",
+      "reference_type": "chamber_encounter",
+      "scope": "reproductive chamber soldier encounter",
+      "source_note": "Twice historical encounter upper 18; not entire colony.",
+      "evidence_ids": [
+        "OBS-00503"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0203_local",
+        "count": 36,
+        "unit": "termite soldiers",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0220",
+      "profile_id": "S0477",
+      "profile_name": "Will-o'-Wisp",
+      "reference": 3,
+      "unit": "will-o'-wisps",
+      "reference_type": "temporary_aggregation",
+      "scope": "cooperative hunting group",
+      "source_note": "Up to three, conditional 10% event, not breeding population.",
+      "evidence_ids": [
+        "OBS-00858"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0220_local",
+        "count": 3,
+        "unit": "will-o'-wisps",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0221",
+      "profile_id": "S0375",
+      "profile_name": "Plant, Intelligent: Quickwood",
+      "reference": 8,
+      "unit": "associated ordinary oaks",
+      "reference_type": "ordinary_tree_object",
+      "scope": "controlled trees",
+      "source_note": "2d4, within one mile; not extra creature species.",
+      "evidence_ids": [
+        "OBS-00703"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0221_local",
+        "count": 8,
+        "unit": "associated ordinary oaks",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0222",
+      "profile_id": "S0455",
+      "profile_name": "Treant",
+      "reference": 2,
+      "unit": "ordinary tree objects",
+      "reference_type": "temporarily_animated_tree_object",
+      "scope": "temporarily animated trees",
+      "source_note": "Capacity, not permanent treants.",
+      "evidence_ids": [
+        "OBS-00809"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0222_local",
+        "count": 2,
+        "unit": "ordinary tree objects",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0230",
+      "profile_id": "S0183",
+      "profile_name": "Giant, Jungle",
+      "reference": 6,
+      "unit": "associated dragonflies",
+      "reference_type": "associated_stock",
+      "scope": "conditional giant dragonfly associates",
+      "source_note": "50% chance 1–6; not additional to compatible dragonfly population by default.",
+      "evidence_ids": [
+        "OBS-00291"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0230_local",
+        "count": 6,
+        "unit": "associated dragonflies",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0235",
+      "profile_id": "S0228",
+      "profile_name": "Grimlock",
+      "reference": 2,
+      "unit": "associated illithids",
+      "reference_type": "associated_stock",
+      "scope": "conditional mind flayer association",
+      "source_note": "2% chance of 1–2; association does not change biological identity.",
+      "evidence_ids": [
+        "OBS-00369"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0235_local",
+        "count": 2,
+        "unit": "associated illithids",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0236",
+      "profile_id": "S0220",
+      "profile_name": "Grell, Patriarch",
+      "reference": 1,
+      "unit": "grell patriarchs",
+      "reference_type": "role_membership",
+      "scope": "patriarch per hive",
+      "source_note": "One per hive, worker/philosopher stocks separate; no total hive count inferred.",
+      "evidence_ids": [
+        "OBS-00356"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0236_local",
+        "count": 1,
+        "unit": "grell patriarchs",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0239",
+      "profile_id": "S0273",
+      "profile_name": "Jackalwere",
+      "reference": 6,
+      "unit": "associated normal jackals",
+      "reference_type": "associated_stock",
+      "scope": "conditional jackal companions",
+      "source_note": "20% chance of 1–6; distinguish jackalwere identity from ordinary jackals.",
+      "evidence_ids": [
+        "OBS-00463"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0239_local",
+        "count": 6,
+        "unit": "associated normal jackals",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0244",
+      "profile_id": "S0448",
+      "profile_name": "Tasloi",
+      "reference": 6,
+      "unit": "associated giant spiders",
+      "reference_type": "associated_stock",
+      "scope": "trained giant spiders",
+      "source_note": "60% chance of 1d6; source does not establish whether simultaneous with wasps.",
+      "evidence_ids": [
+        "OBS-00800"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0244_local",
+        "count": 6,
+        "unit": "associated giant spiders",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    },
+    {
+      "claim_id": "CEN-0245",
+      "profile_id": "S0448",
+      "profile_name": "Tasloi",
+      "reference": 8,
+      "unit": "associated giant wasps",
+      "reference_type": "associated_stock",
+      "scope": "trained giant wasps",
+      "source_note": "20% chance of 2d4; co-occurrence unresolved.",
+      "evidence_ids": [
+        "OBS-00800"
+      ],
+      "source_verification": "inherited V97; no fresh image verification",
+      "local_reference_witness": {
+        "pool_id": "CEN-0245_local",
+        "count": 8,
+        "unit": "associated giant wasps",
+        "allocation": null
+      },
+      "global_additive": false,
+      "capacity_verified": false
+    }
+  ],
+  "unquantified": [
+    {
+      "claim_id": "CEN-0035",
+      "profile_id": "S0295",
+      "reference": null,
+      "scope": "tribe size; vague upper",
+      "unit": "locathah",
+      "note": "Locathah several hundred upper vague; 20 lower and 121 leadership witness, 200 encounter fallback only.",
+      "status": "unquantified_retained",
+      "evidence_ids": [
+        "OBS-00017"
+      ]
+    },
+    {
+      "claim_id": "CEN-0063",
+      "profile_id": "S0387",
+      "reference": null,
+      "scope": "outer-planar maharajah island community",
+      "unit": "rakshasas",
+      "note": "Maharajah outer-planar island, hundreds, precise plane and finite upper unknown.",
+      "status": "unquantified_retained",
+      "evidence_ids": [
+        "OBS-00715"
+      ]
+    },
+    {
+      "claim_id": "CEN-0071",
+      "profile_id": "S0058",
+      "reference": null,
+      "scope": "tribe families",
+      "unit": "families",
+      "note": "Families at least 3–4, upwards of 20; no finite upper or members per family.",
+      "status": "unquantified_retained",
+      "evidence_ids": [
+        "OBS-00052"
+      ]
+    },
+    {
+      "claim_id": "CEN-0101",
+      "profile_id": "S0164",
+      "reference": null,
+      "scope": "named Great Dismal Delve",
+      "unit": "dao",
+      "note": "Named Great Dismal Delve population and physical area unresolved.",
+      "status": "unquantified_retained",
+      "evidence_ids": []
+    },
+    {
+      "claim_id": "CEN-0102",
+      "profile_id": "S0164",
+      "reference": null,
+      "scope": "Prime deep-cave residence",
+      "unit": "dao",
+      "note": "Distinct Prime deep-cave dao context; count unspecified.",
+      "status": "unquantified_retained",
+      "evidence_ids": []
+    },
+    {
+      "claim_id": "CEN-0103",
+      "profile_id": "S0165",
+      "reference": null,
+      "scope": "named City of Brass",
+      "unit": "efreet",
+      "note": "Named City of Brass comparison qualitative, not finite count.",
+      "status": "unquantified_retained",
+      "evidence_ids": []
+    },
+    {
+      "claim_id": "CEN-0115",
+      "profile_id": "S0186",
+      "reference": null,
+      "scope": "lair demographic shares",
+      "unit": "stone giants",
+      "note": "Stone giant ratio exact at multiples of four; ten-member upper requires rounding; retain V109 alternatives.",
+      "status": "unquantified_retained",
+      "evidence_ids": [
+        "OBS-00300"
+      ]
+    },
+    {
+      "claim_id": "CEN-0131",
+      "profile_id": "S0279",
+      "reference": null,
+      "scope": "young composition",
+      "unit": "noncombatant young",
+      "note": "Kuo-toa inclusive young ratio; V100 conditional scenarios retained; no fixed denominator.",
+      "status": "unquantified_retained",
+      "evidence_ids": [
+        "OBS-00475",
+        "OBS-00477"
+      ]
+    },
+    {
+      "claim_id": "CEN-0163",
+      "profile_id": "S0461",
+      "reference": null,
+      "scope": "large hunting attack group",
+      "unit": "saltwater trolls",
+      "note": "Saltwater troll attack group several dozen, no finite upper.",
+      "status": "unquantified_retained",
+      "evidence_ids": [
+        "OBS-00825"
+      ]
+    },
+    {
+      "claim_id": "CEN-0173",
+      "profile_id": "S0132",
+      "reference": null,
+      "scope": "immature abundance",
+      "unit": "immature sandlings",
+      "note": "Immature sandlings thousands possible, no finite upper.",
+      "status": "unquantified_retained",
+      "evidence_ids": [
+        "OBS-00227"
+      ]
+    },
+    {
+      "claim_id": "CEN-0180",
+      "profile_id": "S0414",
+      "reference": null,
+      "scope": "occasional floating gathering",
+      "unit": "giant sea snakes",
+      "note": "Giant sea snake gathering hundreds/thousands; footprint separate from count.",
+      "status": "unquantified_retained",
+      "evidence_ids": [
+        "OBS-00760"
+      ]
+    },
+    {
+      "claim_id": "CEN-0193",
+      "profile_id": "S0015",
+      "reference": null,
+      "scope": "roost",
+      "unit": "ordinary bats",
+      "note": "Ordinary bat roost thousands, no finite upper.",
+      "status": "unquantified_retained",
+      "evidence_ids": [
+        "OBS-00099"
+      ]
+    },
+    {
+      "claim_id": "CEN-0252",
+      "profile_id": "S0070",
+      "reference": null,
+      "scope": "manufacture batch cap",
+      "unit": "created claws",
+      "note": "Created claw batch cap equals creator level; symbolic constraint batch <= level.",
+      "status": "unquantified_retained",
+      "evidence_ids": [
+        "OBS-00149"
+      ]
+    },
+    {
+      "claim_id": "CEN-0270",
+      "profile_id": "S0192",
+      "reference": null,
+      "scope": "Prime fortresses' surrounding wasteland",
+      "unit": "area unresolved",
+      "note": "Githzerai Prime fortress wasteland radius unknown; no assumed area.",
+      "status": "unquantified_retained",
+      "evidence_ids": []
+    }
+  ],
+  "nonstock_or_conflicted": [
+    {
+      "claim_id": "CEN-0082",
+      "reference": 30,
+      "unit": "night hunters",
+      "status": "conflict_unresolved",
+      "note": "Fresh p16 prose usually over 30; historical table upper 30 conflicts. 31 is a candidate integer threshold only, not a maximum."
+    },
+    {
+      "claim_id": "CEN-0267",
+      "reference": 216,
+      "unit": "sahuagin per one four-armed mutation (approximate denominator)",
+      "status": "ratio_not_stock",
+      "note": "Approximate one in 216 four-armed mutation incidence; no population floor or deterministic guarantee."
+    }
+  ],
+  "human_role_model": {
+    "roles": [
+      {
+        "profile_id": "V6A008",
+        "name": "Human NPC: Aborigine/Caveman",
+        "encounter_reference": 100,
+        "context": [
+          "cave",
+          "woodland",
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A009",
+        "name": "Human NPC: Adventurer",
+        "encounter_reference": 8,
+        "context": [
+          "route",
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A010",
+        "name": "Human NPC: Bandit/Brigand",
+        "encounter_reference": 200,
+        "context": [
+          "route",
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A011",
+        "name": "Human NPC: Barbarian/Nomad",
+        "encounter_reference": 300,
+        "context": [
+          "route",
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A012",
+        "name": "Human NPC: Berserker/Dervish",
+        "encounter_reference": 100,
+        "context": [
+          "route",
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A013",
+        "name": "Human NPC: Farmer/Herder",
+        "encounter_reference": 20,
+        "context": [
+          "farm",
+          "managed_stock"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A014",
+        "name": "Human NPC: Gentry",
+        "encounter_reference": 20,
+        "context": [
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A015",
+        "name": "Human NPC: Knight",
+        "encounter_reference": 4,
+        "context": [
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A016",
+        "name": "Human NPC: Mercenary",
+        "encounter_reference": 100,
+        "context": [
+          "route",
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A017",
+        "name": "Human NPC: Merchant Sailor/Fisherman",
+        "encounter_reference": 80,
+        "context": [
+          "ship",
+          "water_unspecified"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A018",
+        "name": "Human NPC: Merchant/Trader",
+        "encounter_reference": 300,
+        "context": [
+          "route",
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A019",
+        "name": "Human NPC: Middle Class",
+        "encounter_reference": 40,
+        "context": [
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A020",
+        "name": "Human NPC: Peasant/Serf",
+        "encounter_reference": 100,
+        "context": [
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A021",
+        "name": "Human NPC: Pilgrim",
+        "encounter_reference": 100,
+        "context": [
+          "route",
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A022",
+        "name": "Human NPC: Pirate/Buccaneer",
+        "encounter_reference": 300,
+        "context": [
+          "ship",
+          "water_unspecified"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A023",
+        "name": "Human NPC: Police/Constabulary",
+        "encounter_reference": 20,
+        "context": [
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A024",
+        "name": "Human NPC: Priest",
+        "encounter_reference": 8,
+        "context": [
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A025",
+        "name": "Human NPC: Sailor",
+        "encounter_reference": 80,
+        "context": [
+          "ship",
+          "water_unspecified"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A026",
+        "name": "Human NPC: Slaver",
+        "encounter_reference": 100,
+        "context": [
+          "route",
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A027",
+        "name": "Human NPC: Soldier",
+        "encounter_reference": 100,
+        "context": [
+          "route",
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A028",
+        "name": "Human NPC: Thief/Thug",
+        "encounter_reference": 8,
+        "context": [
+          "route",
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A029",
+        "name": "Human NPC: Tradesman/Craftsman",
+        "encounter_reference": 12,
+        "context": [
+          "settlement"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A030",
+        "name": "Human NPC: Tribesman",
+        "encounter_reference": 100,
+        "context": [
+          "settlement",
+          "farm"
+        ],
+        "independent_species": false
+      },
+      {
+        "profile_id": "V6A031",
+        "name": "Human NPC: Wizard",
+        "encounter_reference": 8,
+        "context": [
+          "settlement"
+        ],
+        "independent_species": false
+      }
+    ],
+    "all_disjoint_base_encounter_slots": 2208,
+    "fully_reused_arithmetic_lower_bound": 300,
+    "actual_population": null,
+    "note": "Human encounter maxima inherited from catalogue, no table re-transcription; temporal max is arithmetic lower bound only, all-disjoint total is a slot count not a sufficient census. Additional followers and demographics unresolved. No use of role slots as independent species.",
+    "disjoint_slot_witness": [
+      {
+        "profile_id": "V6A008",
+        "start": 0,
+        "end": 100
+      },
+      {
+        "profile_id": "V6A009",
+        "start": 100,
+        "end": 108
+      },
+      {
+        "profile_id": "V6A010",
+        "start": 108,
+        "end": 308
+      },
+      {
+        "profile_id": "V6A011",
+        "start": 308,
+        "end": 608
+      },
+      {
+        "profile_id": "V6A012",
+        "start": 608,
+        "end": 708
+      },
+      {
+        "profile_id": "V6A013",
+        "start": 708,
+        "end": 728
+      },
+      {
+        "profile_id": "V6A014",
+        "start": 728,
+        "end": 748
+      },
+      {
+        "profile_id": "V6A015",
+        "start": 748,
+        "end": 752
+      },
+      {
+        "profile_id": "V6A016",
+        "start": 752,
+        "end": 852
+      },
+      {
+        "profile_id": "V6A017",
+        "start": 852,
+        "end": 932
+      },
+      {
+        "profile_id": "V6A018",
+        "start": 932,
+        "end": 1232
+      },
+      {
+        "profile_id": "V6A019",
+        "start": 1232,
+        "end": 1272
+      },
+      {
+        "profile_id": "V6A020",
+        "start": 1272,
+        "end": 1372
+      },
+      {
+        "profile_id": "V6A021",
+        "start": 1372,
+        "end": 1472
+      },
+      {
+        "profile_id": "V6A022",
+        "start": 1472,
+        "end": 1772
+      },
+      {
+        "profile_id": "V6A023",
+        "start": 1772,
+        "end": 1792
+      },
+      {
+        "profile_id": "V6A024",
+        "start": 1792,
+        "end": 1800
+      },
+      {
+        "profile_id": "V6A025",
+        "start": 1800,
+        "end": 1880
+      },
+      {
+        "profile_id": "V6A026",
+        "start": 1880,
+        "end": 1980
+      },
+      {
+        "profile_id": "V6A027",
+        "start": 1980,
+        "end": 2080
+      },
+      {
+        "profile_id": "V6A028",
+        "start": 2080,
+        "end": 2088
+      },
+      {
+        "profile_id": "V6A029",
+        "start": 2088,
+        "end": 2100
+      },
+      {
+        "profile_id": "V6A030",
+        "start": 2100,
+        "end": 2200
+      },
+      {
+        "profile_id": "V6A031",
+        "start": 2200,
+        "end": 2208
+      }
+    ]
+  },
+  "habitat_overlays": [
+    {
+      "profile_id": "V6A010",
+      "printed_page": 197,
+      "context": "mobile brigand/bandit group; lair context candidate",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A011",
+      "printed_page": 197,
+      "context": "nomadic or simple village dwelling",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A012",
+      "printed_page": 197,
+      "context": "religious nomadic dervish alternative",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A013",
+      "printed_page": 197,
+      "context": "farm or grazing land and herd markets",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A014",
+      "printed_page": 197,
+      "context": "upper-class households with servants and guards",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A017",
+      "printed_page": 198,
+      "context": "ship, river ferry, fishing setting",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A018",
+      "printed_page": 198,
+      "context": "merchant group includes nonmerchant drovers/guards; no species distinction",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A020",
+      "printed_page": 198,
+      "context": "agricultural holdings and trades",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A021",
+      "printed_page": 198,
+      "context": "journey to/from holy site",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A022",
+      "printed_page": 199,
+      "context": "seafaring pirate groups and ships",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A025",
+      "printed_page": 200,
+      "context": "government seagoing patrol or military mission",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A026",
+      "printed_page": 200,
+      "context": "mobile slaver group and captives",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A027",
+      "printed_page": 200,
+      "context": "patrol or military journey",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A029",
+      "printed_page": 200,
+      "context": "craft and trade role",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A030",
+      "printed_page": 200,
+      "context": "village-based hunting, fishing and farming",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    },
+    {
+      "profile_id": "V6A031",
+      "printed_page": 200,
+      "context": "mobile or local NPC wizard activity",
+      "source_status": "fresh extracted prose; role context only",
+      "placement": null,
+      "independent_population": null
+    }
+  ],
+  "claim_migration": {
+    "version": "V112",
+    "base_claim_count": 270,
+    "effective_claim_count": 271,
+    "claim_additions": [
+      {
+        "id": "CEN-0271",
+        "profile_id": "S0191",
+        "scope": "typical Prime underground lair",
+        "target": 61,
+        "minimum": 31,
+        "unit": "githyanki",
+        "kind": "derived_conditional",
+        "plane": "prime_material_candidate",
+        "printed_pages": [
+          154
+        ],
+        "evidence_ids": [
+          "OBS-V112-001"
+        ],
+        "legacy_ids": [
+          "SUP-001"
+        ],
+        "note": "Distinct from CEN-0028 Astral stronghold. 11 fixed roles plus 20–50 lower ranks; red dragons outside lair only. Conditional simultaneous site stock; possible temporal movement.",
+        "verification": "V112 fresh extracted primary prose; no original image check",
+        "aggregation": "not_additive_until_scope_identity_placement",
+        "introduced": "V112",
+        "constraint_type": "settlement_or_resident_stock",
+        "numeric_interpretation": "conditional_arithmetic_not_unconditional",
+        "executable_population_floor": false
+      }
+    ],
+    "evidence_additions": [
+      {
+        "group_id": "OBS-V112-001",
+        "subject": "Githyanki",
+        "measure": "Prime lair role roster",
+        "printed_page": 154,
+        "profile_candidates": [
+          "S0191"
+        ],
+        "claim_ids": [
+          "CEN-0271"
+        ],
+        "role_counts": {
+          "leader": 1,
+          "captains": 2,
+          "knight": 1,
+          "warlocks": 2,
+          "sergeants": 3,
+          "gish": 2,
+          "lower_ranks": 50
+        },
+        "source_status": "fresh extracted primary prose"
+      }
+    ],
+    "profile_overlays": [
+      {
+        "profile_id": "S0191",
+        "append_claim_ids": [
+          "CEN-0271"
+        ],
+        "append_evidence_group_ids": [
+          "OBS-V112-001"
+        ],
+        "previous_claim_ids": [
+          "CEN-0028"
+        ],
+        "previous_evidence_group_ids": [
+          "OBS-00315"
+        ],
+        "prime_context": "underground military lair"
+      }
+    ],
+    "legacy_aliases": {
+      "SUP-001": "CEN-0271"
+    },
+    "audit": {
+      "previous": 270,
+      "after": 271,
+      "prior_astral_claim": "CEN-0028",
+      "baseline_files_unchanged": true
+    },
+    "certificate": {
+      "claim_id": "CEN-0271",
+      "roles": {
+        "leader": 1,
+        "captains": 2,
+        "knight": 1,
+        "warlocks": 2,
+        "sergeants": 3,
+        "gish": 2,
+        "lower_ranks": 50
+      },
+      "reference": 61,
+      "site": "Prime underground lair candidate",
+      "global_additive": false
+    }
+  },
+  "matched_claim_ids": [
+    "CEN-0003",
+    "CEN-0004",
+    "CEN-0005",
+    "CEN-0017",
+    "CEN-0018",
+    "CEN-0020",
+    "CEN-0021",
+    "CEN-0028",
+    "CEN-0032",
+    "CEN-0046",
+    "CEN-0047",
+    "CEN-0064",
+    "CEN-0097",
+    "CEN-0098",
+    "CEN-0099",
+    "CEN-0100",
+    "CEN-0104",
+    "CEN-0118",
+    "CEN-0134",
+    "CEN-0168",
+    "CEN-0169",
+    "CEN-0170",
+    "CEN-0171",
+    "CEN-0176",
+    "CEN-0177",
+    "CEN-0178",
+    "CEN-0179",
+    "CEN-0184",
+    "CEN-0185",
+    "CEN-0186",
+    "CEN-0187",
+    "CEN-0188",
+    "CEN-0190",
+    "CEN-0191",
+    "CEN-0226",
+    "CEN-0227",
+    "CEN-0228",
+    "CEN-0229",
+    "CEN-0231",
+    "CEN-0246",
+    "CEN-0247",
+    "CEN-0248",
+    "CEN-0249",
+    "CEN-0258",
+    "CEN-0265",
+    "CEN-0266",
+    "CEN-0269",
+    "CEN-0006",
+    "CEN-0007",
+    "CEN-0008",
+    "CEN-0009",
+    "CEN-0215",
+    "CEN-0216",
+    "CEN-0214",
+    "CEN-0010",
+    "CEN-0033",
+    "CEN-0034",
+    "CEN-0011",
+    "CEN-0065",
+    "CEN-0066",
+    "CEN-0263",
+    "CEN-0067",
+    "CEN-0068",
+    "CEN-0043",
+    "CEN-0044",
+    "CEN-0045",
+    "CEN-0259",
+    "CEN-0260",
+    "CEN-0261",
+    "CEN-0048",
+    "CEN-0049",
+    "CEN-0050",
+    "CEN-0051",
+    "CEN-0052",
+    "CEN-0053",
+    "CEN-0054",
+    "CEN-0055",
+    "CEN-0262",
+    "CEN-0056",
+    "CEN-0038",
+    "CEN-0039",
+    "CEN-0040",
+    "CEN-0041",
+    "CEN-0042",
+    "CEN-0129",
+    "CEN-0253",
+    "CEN-0254",
+    "CEN-0255",
+    "CEN-0256",
+    "CEN-0257",
+    "CEN-0130",
+    "CEN-0132",
+    "CEN-0012",
+    "CEN-0013",
+    "CEN-0242",
+    "CEN-0025",
+    "CEN-0026",
+    "CEN-0027",
+    "CEN-0016",
+    "CEN-0014",
+    "CEN-0015",
+    "CEN-0077",
+    "CEN-0078",
+    "CEN-0079",
+    "CEN-0080",
+    "CEN-0074",
+    "CEN-0075",
+    "CEN-0076",
+    "CEN-0105",
+    "CEN-0106",
+    "CEN-0107",
+    "CEN-0085",
+    "CEN-0086",
+    "CEN-0111",
+    "CEN-0209",
+    "CEN-0208",
+    "CEN-0113",
+    "CEN-0114",
+    "CEN-0210",
+    "CEN-0156",
+    "CEN-0218",
+    "CEN-0219",
+    "CEN-0157",
+    "CEN-0250",
+    "CEN-0251",
+    "CEN-0268",
+    "CEN-0001",
+    "CEN-0002",
+    "CEN-0029",
+    "CEN-0030",
+    "CEN-0225",
+    "CEN-0194",
+    "CEN-0224",
+    "CEN-0094",
+    "CEN-0095",
+    "CEN-0036",
+    "CEN-0037",
+    "CEN-0058",
+    "CEN-0059",
+    "CEN-0060",
+    "CEN-0061",
+    "CEN-0062",
+    "CEN-0069",
+    "CEN-0070",
+    "CEN-0088",
+    "CEN-0089",
+    "CEN-0091",
+    "CEN-0092",
+    "CEN-0108",
+    "CEN-0109",
+    "CEN-0110",
+    "CEN-0112",
+    "CEN-0116",
+    "CEN-0117",
+    "CEN-0232",
+    "CEN-0233",
+    "CEN-0234",
+    "CEN-0120",
+    "CEN-0121",
+    "CEN-0122",
+    "CEN-0125",
+    "CEN-0127",
+    "CEN-0128",
+    "CEN-0135",
+    "CEN-0136",
+    "CEN-0137",
+    "CEN-0138",
+    "CEN-0139",
+    "CEN-0140",
+    "CEN-0145",
+    "CEN-0146",
+    "CEN-0147",
+    "CEN-0148",
+    "CEN-0149",
+    "CEN-0150",
+    "CEN-0151",
+    "CEN-0158",
+    "CEN-0160",
+    "CEN-0161",
+    "CEN-0162",
+    "CEN-0166",
+    "CEN-0205",
+    "CEN-0206",
+    "CEN-0164",
+    "CEN-0207",
+    "CEN-0155",
+    "CEN-0217",
+    "CEN-0223",
+    "CEN-0238",
+    "CEN-0096",
+    "CEN-0175",
+    "CEN-0124",
+    "CEN-0153",
+    "CEN-0154",
+    "CEN-0189",
+    "CEN-0264",
+    "CEN-0181",
+    "CEN-0182",
+    "CEN-0240",
+    "CEN-0241",
+    "CEN-0197",
+    "CEN-0198",
+    "CEN-0199",
+    "CEN-0237",
+    "CEN-0172",
+    "CEN-0204",
+    "CEN-0200",
+    "CEN-0159",
+    "CEN-0243",
+    "CEN-0083",
+    "CEN-0084",
+    "CEN-0211",
+    "CEN-0212",
+    "CEN-0213",
+    "CEN-0023",
+    "CEN-0024",
+    "CEN-0072",
+    "CEN-0073",
+    "CEN-0019",
+    "CEN-0022",
+    "CEN-0031",
+    "CEN-0057",
+    "CEN-0081",
+    "CEN-0087",
+    "CEN-0090",
+    "CEN-0093",
+    "CEN-0119",
+    "CEN-0123",
+    "CEN-0126",
+    "CEN-0133",
+    "CEN-0141",
+    "CEN-0142",
+    "CEN-0143",
+    "CEN-0144",
+    "CEN-0152",
+    "CEN-0165",
+    "CEN-0167",
+    "CEN-0174",
+    "CEN-0183",
+    "CEN-0192",
+    "CEN-0195",
+    "CEN-0196",
+    "CEN-0201",
+    "CEN-0202",
+    "CEN-0203",
+    "CEN-0220",
+    "CEN-0221",
+    "CEN-0222",
+    "CEN-0230",
+    "CEN-0235",
+    "CEN-0236",
+    "CEN-0239",
+    "CEN-0244",
+    "CEN-0245",
+    "CEN-0271"
+  ],
+  "global_census": null,
+  "prime_area": null
+}

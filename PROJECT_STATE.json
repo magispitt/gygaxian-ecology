@@ -2057,6 +2057,33 @@
         "research/reconciliation/v111_population_context_certificates.json",
         "scripts/compile_population_context_v111.mjs"
       ]
+    },
+    "v112": {
+      "prior_matched": 189,
+      "new_matched_base": 65,
+      "group_certificates": 20,
+      "typed_local_reference_witnesses": 36,
+      "effective_claim_count": 271,
+      "effective_matched": 255,
+      "base_claim_count": 270,
+      "base_matched": 254,
+      "unquantified": 14,
+      "nonstock_or_conflicted": 2,
+      "remaining_unclassified": 0,
+      "human_role_profiles": 24,
+      "human_context_overlays": 16,
+      "human_disjoint_encounter_slots": 2208,
+      "human_arithmetic_lower_bound": 300,
+      "assertions": 265,
+      "scope": "All 81 previously unmatched baseline claims dispositioned: 65 conditional reference matches, 14 unquantified and 2 nonstock/conflicted. Effective V112 claim overlay migrates SUP-001 to CEN-0271 with evidence/profile links, immutable V97 baseline 270 retained; effective denominator 271. 20 multi-pool/alternative certificates plus typed local references, not a combined census. Human encounter roles modelled as disjoint slots and arithmetic lower bound, no demographic/role coexistence proof. Fresh extracted prose pp16,154,180,197–200,306–307; other source evidence inherited. No new physical allocations or rate assumptions. Connector compiler executed; standalone validators not run.",
+      "global_census": null,
+      "prime_area": null,
+      "artifacts": [
+        "research/reconciliation/v112_remaining_claim_policy.json",
+        "research/reconciliation/v112_remaining_claim_reconciliation.json",
+        "research/reconciliation/v112_effective_claim_overlay.json",
+        "scripts/compile_remaining_claims_v112.mjs"
+      ]
     }
   },
   "objective": {

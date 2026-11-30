@@ -1,0 +1,99 @@
+{
+  "version": "V112",
+  "base_claim_count": 270,
+  "effective_claim_count": 271,
+  "claim_additions": [
+    {
+      "id": "CEN-0271",
+      "profile_id": "S0191",
+      "scope": "typical Prime underground lair",
+      "target": 61,
+      "minimum": 31,
+      "unit": "githyanki",
+      "kind": "derived_conditional",
+      "plane": "prime_material_candidate",
+      "printed_pages": [
+        154
+      ],
+      "evidence_ids": [
+        "OBS-V112-001"
+      ],
+      "legacy_ids": [
+        "SUP-001"
+      ],
+      "note": "Distinct from CEN-0028 Astral stronghold. 11 fixed roles plus 20–50 lower ranks; red dragons outside lair only. Conditional simultaneous site stock; possible temporal movement.",
+      "verification": "V112 fresh extracted primary prose; no original image check",
+      "aggregation": "not_additive_until_scope_identity_placement",
+      "introduced": "V112",
+      "constraint_type": "settlement_or_resident_stock",
+      "numeric_interpretation": "conditional_arithmetic_not_unconditional",
+      "executable_population_floor": false
+    }
+  ],
+  "evidence_additions": [
+    {
+      "group_id": "OBS-V112-001",
+      "subject": "Githyanki",
+      "measure": "Prime lair role roster",
+      "printed_page": 154,
+      "profile_candidates": [
+        "S0191"
+      ],
+      "claim_ids": [
+        "CEN-0271"
+      ],
+      "role_counts": {
+        "leader": 1,
+        "captains": 2,
+        "knight": 1,
+        "warlocks": 2,
+        "sergeants": 3,
+        "gish": 2,
+        "lower_ranks": 50
+      },
+      "source_status": "fresh extracted primary prose"
+    }
+  ],
+  "profile_overlays": [
+    {
+      "profile_id": "S0191",
+      "append_claim_ids": [
+        "CEN-0271"
+      ],
+      "append_evidence_group_ids": [
+        "OBS-V112-001"
+      ],
+      "previous_claim_ids": [
+        "CEN-0028"
+      ],
+      "previous_evidence_group_ids": [
+        "OBS-00315"
+      ],
+      "prime_context": "underground military lair"
+    }
+  ],
+  "legacy_aliases": {
+    "SUP-001": "CEN-0271"
+  },
+  "audit": {
+    "previous": 270,
+    "after": 271,
+    "prior_astral_claim": "CEN-0028",
+    "baseline_files_unchanged": true
+  },
+  "certificate": {
+    "claim_id": "CEN-0271",
+    "roles": {
+      "leader": 1,
+      "captains": 2,
+      "knight": 1,
+      "warlocks": 2,
+      "sergeants": 3,
+      "gish": 2,
+      "lower_ranks": 50
+    },
+    "reference": 61,
+    "site": "Prime underground lair candidate",
+    "global_additive": false
+  }
+}

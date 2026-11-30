@@ -1,0 +1,599 @@
+{
+  "version": "V112",
+  "method": "Inherited V97 claim/evidence scope unless explicitly freshly reviewed. Fresh extracted prose pp16,154,180,197–200,306–307; no image statistical check or checksum recheck. No canonical baseline file overwrite. Effective claim overlay explicitly versioned. Conditional references are not complete census or capacity.",
+  "special": {
+    "82": {
+      "status": "conflict_unresolved",
+      "note": "Fresh p16 prose usually over 30; historical table upper 30 conflicts. 31 is a candidate integer threshold only, not a maximum."
+    },
+    "267": {
+      "status": "ratio_not_stock",
+      "note": "Approximate one in 216 four-armed mutation incidence; no population floor or deterministic guarantee."
+    }
+  },
+  "groups": [
+    {
+      "id": "derro_existing_city_subset",
+      "note": "Existing V105 50 derro includes 42 ordinary, 3 savants and 5 apprentices; same local stock, not additional.",
+      "pools": {
+        "ordinary": 42,
+        "savants": 3,
+        "apprentices": 5
+      },
+      "refs": [
+        [
+          96,
+          "ordinary",
+          0,
+          42
+        ]
+      ],
+      "existing": "captive_network_initial/derro"
+    },
+    {
+      "id": "grippli_nested_roles",
+      "note": "30 male defenders, 30 females, 6 young; mother and 3 mates nested conditionally.",
+      "pools": {
+        "male": 30,
+        "female": 30,
+        "young": 6
+      },
+      "refs": [
+        [
+          175,
+          "male",
+          0,
+          30
+        ],
+        [
+          175,
+          "female",
+          0,
+          30
+        ],
+        [
+          175,
+          "young",
+          0,
+          6
+        ],
+        [
+          124,
+          "male",
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "grippli_distinct_roles",
+      "note": "Alternative 66 base plus mother and three mates distinct; 70 local residents.",
+      "pools": {
+        "male": 30,
+        "female": 30,
+        "young": 6,
+        "mother": 1,
+        "mates": 3
+      },
+      "refs": [
+        [
+          175,
+          "male",
+          0,
+          30
+        ],
+        [
+          175,
+          "female",
+          0,
+          30
+        ],
+        [
+          175,
+          "young",
+          0,
+          6
+        ],
+        [
+          124,
+          "mates",
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "ordinary_sahuagin_lair_distinct",
+      "note": "80 normal band members plus 9 band offices plus 1 baron/9 guards/120 females/40 hatchlings; ordinary lair, not prince or capital; additional priests unresolved. Distinct offices scenario only.",
+      "pools": {
+        "band": 80,
+        "band_officers": 9,
+        "baron_guards": 10,
+        "female": 120,
+        "hatchling": 40,
+        "eggs": 80,
+        "sharks": 8
+      },
+      "refs": [
+        [
+          153,
+          "baron_guards",
+          0,
+          10
+        ],
+        [
+          153,
+          "female",
+          0,
+          120
+        ],
+        [
+          153,
+          "hatchling",
+          0,
+          40
+        ],
+        [
+          154,
+          "eggs",
+          0,
+          80
+        ],
+        [
+          189,
+          "sharks",
+          0,
+          8
+        ],
+        [
+          264,
+          "band_officers",
+          0,
+          9
+        ]
+      ],
+      "units": {
+        "eggs": "egg"
+      }
+    },
+    {
+      "id": "lammasu_monthly_nested",
+      "note": "36 lesser and 8 greater at meeting; 6 lesser and 2 greater co-resident subset at other time. No simultaneous meeting and home stock.",
+      "pools": {
+        "lesser": 36,
+        "greater": 8
+      },
+      "refs": [
+        [
+          181,
+          "lesser",
+          0,
+          36
+        ],
+        [
+          182,
+          "greater",
+          0,
+          8
+        ],
+        [
+          240,
+          "greater",
+          0,
+          2
+        ],
+        [
+          241,
+          "lesser",
+          0,
+          6
+        ]
+      ],
+      "phases": {
+        "181": "meeting",
+        "182": "meeting",
+        "240": "home",
+        "241": "home"
+      }
+    },
+    {
+      "id": "hag_covey_associated",
+      "note": "One generic covey; joint guard and captive presence conditional, no multiplication by hag subtype. Evil giant species unresolved.",
+      "pools": {
+        "hags": 3,
+        "ogres": 8,
+        "giants": 4,
+        "captives": 2
+      },
+      "refs": [
+        [
+          197,
+          "hags",
+          0,
+          3
+        ],
+        [
+          198,
+          "ogres",
+          0,
+          8
+        ],
+        [
+          199,
+          "giants",
+          0,
+          4
+        ],
+        [
+          237,
+          "captives",
+          0,
+          2
+        ]
+      ],
+      "units": {
+        "captives": "captive_entity"
+      }
+    },
+    {
+      "id": "pech_inclusive",
+      "note": "40 total; 16 adult male,16 adult female,8 young (50% of females); conditional inclusive scenario.",
+      "pools": {
+        "male": 16,
+        "female": 16,
+        "young": 8
+      },
+      "refs": [
+        [
+          172,
+          "male",
+          0,
+          16
+        ],
+        [
+          172,
+          "female",
+          0,
+          16
+        ],
+        [
+          172,
+          "young",
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "pech_adult_denominator",
+      "note": "40 adults plus 10 young, conditional upper 50% of 20 females. Adult-denominator interpretation not source-resolved.",
+      "pools": {
+        "male": 20,
+        "female": 20,
+        "young": 10
+      },
+      "refs": [
+        [
+          172,
+          "male",
+          0,
+          20
+        ],
+        [
+          172,
+          "female",
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "id": "gopher_colony",
+      "note": "20 encountered plus 200 hidden members, conditional arithmetic only.",
+      "pools": {
+        "encounter": 20,
+        "hidden": 200
+      },
+      "refs": [
+        [
+          204,
+          "encounter",
+          0,
+          20
+        ],
+        [
+          204,
+          "hidden",
+          0,
+          200
+        ]
+      ]
+    },
+    {
+      "id": "bumblebee_nest_encounter",
+      "note": "12 workers/other encountered plus queen; not whole colony.",
+      "pools": {
+        "encountered": 12,
+        "queen": 1
+      },
+      "refs": [
+        [
+          200,
+          "encountered",
+          0,
+          12
+        ],
+        [
+          200,
+          "queen",
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "su_monster_family",
+      "note": "Two parents and two young; clan count unknown.",
+      "pools": {
+        "parents": 2,
+        "young": 2
+      },
+      "refs": [
+        [
+          159,
+          "parents",
+          0,
+          2
+        ],
+        [
+          159,
+          "young",
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "orc_underground_guard_reference",
+      "note": "One 200-orc underground lair scenario with 5 ogres; do not scale to city or add to existing ogre tribe without assignment.",
+      "pools": {
+        "orc": 200,
+        "ogre": 5
+      },
+      "refs": [
+        [
+          243,
+          "ogre",
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "beholder_control_ordinary",
+      "note": "Ordinary controlled group alternative; controller not included in associated stock.",
+      "pools": {
+        "ordinary": 10
+      },
+      "refs": [
+        [
+          83,
+          "ordinary",
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "beholder_control_kin",
+      "note": "Abomination kin alternative; species composition unresolved.",
+      "pools": {
+        "kin": 20
+      },
+      "refs": [
+        [
+          84,
+          "kin",
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "id": "storm_guard_rocs",
+      "note": "Land/aerial guard alternative; not simultaneous with griffons or underwater stock.",
+      "pools": {
+        "rocs": 2
+      },
+      "refs": [
+        [
+          211,
+          "rocs",
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "storm_guard_griffons",
+      "note": "Land/aerial guard alternative.",
+      "pools": {
+        "griffons": 4
+      },
+      "refs": [
+        [
+          212,
+          "griffons",
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "storm_guard_sea_lions",
+      "note": "Underwater lair only.",
+      "pools": {
+        "sea_lions": 8
+      },
+      "refs": [
+        [
+          213,
+          "sea_lions",
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "migratory_grasshopper",
+      "note": "Grasshopper form swarm; temporal or alternative identity with locust unresolved.",
+      "pools": {
+        "grasshoppers": 1000000
+      },
+      "refs": [
+        [
+          23,
+          "grasshoppers",
+          0,
+          1000000
+        ]
+      ]
+    },
+    {
+      "id": "migratory_locust",
+      "note": "Locust form swarm; no automatic addition to grasshopper swarm.",
+      "pools": {
+        "locusts": 2000000
+      },
+      "refs": [
+        [
+          24,
+          "locusts",
+          0,
+          2000000
+        ]
+      ]
+    },
+    {
+      "id": "svirf_related_captives_partial",
+      "note": "Additional lair males and young only; tribe families and encounter base unresolved.",
+      "pools": {
+        "male": 6,
+        "young": 30
+      },
+      "refs": [
+        [
+          72,
+          "male",
+          0,
+          6
+        ],
+        [
+          73,
+          "young",
+          0,
+          30
+        ]
+      ]
+    }
+  ],
+  "unknown_notes": {
+    "35": "Locathah several hundred upper vague; 20 lower and 121 leadership witness, 200 encounter fallback only.",
+    "63": "Maharajah outer-planar island, hundreds, precise plane and finite upper unknown.",
+    "71": "Families at least 3–4, upwards of 20; no finite upper or members per family.",
+    "101": "Named Great Dismal Delve population and physical area unresolved.",
+    "102": "Distinct Prime deep-cave dao context; count unspecified.",
+    "103": "Named City of Brass comparison qualitative, not finite count.",
+    "115": "Stone giant ratio exact at multiples of four; ten-member upper requires rounding; retain V109 alternatives.",
+    "131": "Kuo-toa inclusive young ratio; V100 conditional scenarios retained; no fixed denominator.",
+    "163": "Saltwater troll attack group several dozen, no finite upper.",
+    "173": "Immature sandlings thousands possible, no finite upper.",
+    "180": "Giant sea snake gathering hundreds/thousands; footprint separate from count.",
+    "193": "Ordinary bat roost thousands, no finite upper.",
+    "252": "Created claw batch cap equals creator level; symbolic constraint batch <= level.",
+    "270": "Githzerai Prime fortress wasteland radius unknown; no assumed area."
+  },
+  "human_contexts": [
+    [
+      "V6A010",
+      197,
+      "mobile brigand/bandit group; lair context candidate"
+    ],
+    [
+      "V6A011",
+      197,
+      "nomadic or simple village dwelling"
+    ],
+    [
+      "V6A012",
+      197,
+      "religious nomadic dervish alternative"
+    ],
+    [
+      "V6A013",
+      197,
+      "farm or grazing land and herd markets"
+    ],
+    [
+      "V6A014",
+      197,
+      "upper-class households with servants and guards"
+    ],
+    [
+      "V6A017",
+      198,
+      "ship, river ferry, fishing setting"
+    ],
+    [
+      "V6A018",
+      198,
+      "merchant group includes nonmerchant drovers/guards; no species distinction"
+    ],
+    [
+      "V6A020",
+      198,
+      "agricultural holdings and trades"
+    ],
+    [
+      "V6A021",
+      198,
+      "journey to/from holy site"
+    ],
+    [
+      "V6A022",
+      199,
+      "seafaring pirate groups and ships"
+    ],
+    [
+      "V6A025",
+      200,
+      "government seagoing patrol or military mission"
+    ],
+    [
+      "V6A026",
+      200,
+      "mobile slaver group and captives"
+    ],
+    [
+      "V6A027",
+      200,
+      "patrol or military journey"
+    ],
+    [
+      "V6A029",
+      200,
+      "craft and trade role"
+    ],
+    [
+      "V6A030",
+      200,
+      "village-based hunting, fishing and farming"
+    ],
+    [
+      "V6A031",
+      200,
+      "mobile or local NPC wizard activity"
+    ]
+  ],
+  "notes": "Human encounter maxima inherited from catalogue, no table re-transcription; temporal max is arithmetic lower bound only, all-disjoint total is a slot count not a sufficient census. Additional followers and demographics unresolved. No use of role slots as independent species."
+}
