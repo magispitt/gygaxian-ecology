@@ -1,0 +1,50 @@
+{
+  "version": "V105",
+  "source": {
+    "id": "MM2E_1994",
+    "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "fresh_extracted_pages": [
+      216,
+      251,
+      268,
+      307,
+      331
+    ],
+    "note": "Fresh local prose reviewed; no source-calibrated rates for captive reproduction, kraken feeding, shark intake, leviathan consumption or chamber density."
+  },
+  "resource_policy": {
+    "initial_only": [
+      "illithid captive stock and elder-brain",
+      "kraken captive population unspecified",
+      "neogi initial personal umber hulk stock"
+    ],
+    "assumptions": "All annual recruit/loss/harvest fractions below illustrative net demographic parameters. Recruitment refers to recruits reaching counted stock, not births. No source probability or lifetime inference. A deterministic constant-size arithmetic witness is not a viability analysis or ethical endorsement of fictional captive use."
+  },
+  "geometry_policy": {
+    "land_reference_population": 59400,
+    "crop_yield": 10000,
+    "land_prey_yields": [
+      0.1,
+      0.25,
+      0.5,
+      1
+    ],
+    "land_competition": 0,
+    "land_retention": 0.95,
+    "marine_width": 25,
+    "marine_yields": [
+      1000,
+      10000,
+      100000
+    ],
+    "kraken_canyon_area_mi2": [
+      1,
+      10
+    ],
+    "assumed_depth_ft": [
+      3000,
+      6000
+    ],
+    "notes": "Chosen depth examples satisfy qualitative thousands-of-feet wording, not exact source minima. Separate canyon surface patch from marine feeding bands; volume is water-column proxy, not cavern space. All land strip, lake half-disk and marine rectangles are placed disjoint except boundaries; land half-disk overlaps selected land hunting range. Marine resource scenarios exclude leviathan and shark intake, other species and kraken consumption; expanded sahuagin office scenario not tested here. Lake/land resource compatibility unknown."
+  }
+}
