@@ -1,0 +1,6706 @@
+{
+  "version": "V103",
+  "scope": "Conditional numerical claim evaluation and region-signature screening. No physical assignments, no global sums. A passing numeric reference does not establish every scope, site, identity, habitat or persistence condition.",
+  "claim_counts": {
+    "conditional_numeric_reference_met": 100,
+    "no_scenario": 139,
+    "linked_not_evaluated": 16,
+    "unresolved_numeric": 14,
+    "evaluated_not_met_or_conflict": 1
+  },
+  "claim_coverage": [
+    {
+      "claim_id": "CEN-0001",
+      "profile_id": "S0001",
+      "target": 30,
+      "unit": "members",
+      "scope": "tribe",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "aarakocra_tribe"
+      ],
+      "evaluations": [
+        {
+          "scenario": "aarakocra_tribe",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0002",
+      "profile_id": "S0002",
+      "target": 4,
+      "unit": "individuals",
+      "scope": "brood",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0003",
+      "profile_id": "S0192",
+      "target": 2000000,
+      "unit": "githzerai",
+      "scope": "Shra'kt'lor named capital",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "githzerai_min_sites",
+        "githzerai_multiple_sites"
+      ],
+      "evaluations": [
+        {
+          "scenario": "githzerai_min_sites",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "githzerai_multiple_sites",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0004",
+      "profile_id": "S0192",
+      "target": 3000,
+      "unit": "githzerai",
+      "scope": "typical native fortress",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "githzerai_min_sites",
+        "githzerai_multiple_sites"
+      ],
+      "evaluations": [
+        {
+          "scenario": "githzerai_min_sites",
+          "outcome": "below_reference"
+        },
+        {
+          "scenario": "githzerai_multiple_sites",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0005",
+      "profile_id": "S0192",
+      "target": 500,
+      "unit": "githzerai",
+      "scope": "Prime fortress",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "githzerai_min_sites",
+        "githzerai_multiple_sites"
+      ],
+      "evaluations": [
+        {
+          "scenario": "githzerai_min_sites",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "githzerai_multiple_sites",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0006",
+      "profile_id": "S0195",
+      "target": 200,
+      "unit": "adult males",
+      "scope": "lair adult males",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "gnoll_base",
+        "gnoll_distinct_offices"
+      ],
+      "evaluations": [
+        {
+          "scenario": "gnoll_base",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "gnoll_distinct_offices",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0007",
+      "profile_id": "S0195",
+      "target": 100,
+      "unit": "adult females",
+      "scope": "lair base females",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "gnoll_base"
+      ],
+      "evaluations": [
+        {
+          "scenario": "gnoll_base",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0008",
+      "profile_id": "S0195",
+      "target": 600,
+      "unit": "young",
+      "scope": "lair base young",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "gnoll_base"
+      ],
+      "evaluations": [
+        {
+          "scenario": "gnoll_base",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0009",
+      "profile_id": "S0195",
+      "target": 30,
+      "unit": "associated captives",
+      "scope": "lair slaves",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "gnoll_base"
+      ],
+      "evaluations": [
+        {
+          "scenario": "gnoll_base",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0010",
+      "profile_id": "S0277",
+      "target": 400,
+      "unit": "adult males",
+      "scope": "tribe base males",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "COMP-006"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-006",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0011",
+      "profile_id": "S0277",
+      "target": 300,
+      "unit": "eggs",
+      "scope": "lair eggs",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "COMP-006"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0012",
+      "profile_id": "S0330",
+      "target": 200,
+      "unit": "individuals",
+      "scope": "lair printed count",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "myconid_200",
+        "myconid_201"
+      ],
+      "evaluations": [
+        {
+          "scenario": "myconid_200",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "myconid_201",
+          "outcome": "diagnostic_scope_conflict"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0013",
+      "profile_id": "S0330",
+      "target": 10,
+      "unit": "circles",
+      "scope": "community circles",
+      "role": "site_or_social_unit",
+      "linked_scenarios": [
+        "myconid_200",
+        "myconid_201"
+      ],
+      "evaluations": [
+        {
+          "scenario": "myconid_200",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "myconid_201",
+          "outcome": "diagnostic_scope_conflict"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0014",
+      "profile_id": "S0354",
+      "target": 400,
+      "unit": "orcs",
+      "scope": "fort",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "orc_nested",
+        "orc_distinct"
+      ],
+      "evaluations": [
+        {
+          "scenario": "orc_nested",
+          "outcome": "below_reference"
+        },
+        {
+          "scenario": "orc_distinct",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0015",
+      "profile_id": "S0354",
+      "target": 2000,
+      "unit": "orcs",
+      "scope": "mining community",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "orc_nested",
+        "orc_distinct"
+      ],
+      "evaluations": [
+        {
+          "scenario": "orc_nested",
+          "outcome": "below_reference"
+        },
+        {
+          "scenario": "orc_distinct",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0016",
+      "profile_id": "S0354",
+      "target": 20000,
+      "unit": "orcs",
+      "scope": "city",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "orc_nested",
+        "orc_distinct"
+      ],
+      "evaluations": [
+        {
+          "scenario": "orc_nested",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "orc_distinct",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0017",
+      "profile_id": "S0392",
+      "target": 5000,
+      "unit": "sahuagin",
+      "scope": "reported capital residents",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008",
+        "sahuagin_capital",
+        "sahuagin_provinces"
+      ],
+      "evaluations": [
+        {
+          "scenario": "sahuagin_capital",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "sahuagin_provinces",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0018",
+      "profile_id": "S0392",
+      "target": 1000,
+      "unit": "sahuagin",
+      "scope": "reported royal retinue",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008",
+        "sahuagin_capital",
+        "sahuagin_provinces"
+      ],
+      "evaluations": [
+        {
+          "scenario": "sahuagin_capital",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "sahuagin_provinces",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0019",
+      "profile_id": "S0447",
+      "target": 1,
+      "unit": "individual",
+      "scope": "unique known individual",
+      "role": "specific_entity",
+      "linked_scenarios": [
+        "tarrasque_unique"
+      ],
+      "evaluations": [
+        {
+          "scenario": "tarrasque_unique",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0020",
+      "profile_id": "S0320",
+      "target": 2000,
+      "unit": "illithids",
+      "scope": "underground city",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "illithid_city"
+      ],
+      "evaluations": [
+        {
+          "scenario": "illithid_city",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0021",
+      "profile_id": "S0320",
+      "target": 4000,
+      "unit": "associated captives",
+      "scope": "city captives",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "illithid_city"
+      ],
+      "evaluations": [
+        {
+          "scenario": "illithid_city",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0022",
+      "profile_id": "S0267",
+      "target": 100000,
+      "unit": "insects",
+      "scope": "velvet ant migratory swarm",
+      "role": "time_or_event_stock",
+      "linked_scenarios": [
+        "velvet_ant_swarm"
+      ],
+      "evaluations": [
+        {
+          "scenario": "velvet_ant_swarm",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0023",
+      "profile_id": "S0268",
+      "target": 1000000,
+      "unit": "insects",
+      "scope": "grasshopper migratory swarm",
+      "role": "time_or_event_stock",
+      "linked_scenarios": [
+        "swarm_shared",
+        "swarm_distinct"
+      ],
+      "evaluations": [
+        {
+          "scenario": "swarm_distinct",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0024",
+      "profile_id": "S0268",
+      "target": 2000000,
+      "unit": "insects",
+      "scope": "locust migratory swarm",
+      "role": "time_or_event_stock",
+      "linked_scenarios": [
+        "swarm_shared",
+        "swarm_distinct"
+      ],
+      "evaluations": [
+        {
+          "scenario": "swarm_shared",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "swarm_distinct",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0025",
+      "profile_id": "S0470",
+      "target": 52,
+      "unit": "wemics",
+      "scope": "pride base members",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "wemic_nested"
+      ],
+      "evaluations": [
+        {
+          "scenario": "wemic_nested",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0026",
+      "profile_id": "S0470",
+      "target": 1560,
+      "unit": "wemics",
+      "scope": "tribe base members",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "wemic_nested"
+      ],
+      "evaluations": [
+        {
+          "scenario": "wemic_nested",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0027",
+      "profile_id": "S0470",
+      "target": 12480,
+      "unit": "wemics",
+      "scope": "clan or nation base members",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "wemic_nested"
+      ],
+      "evaluations": [
+        {
+          "scenario": "wemic_nested",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0028",
+      "profile_id": "S0191",
+      "target": 1081,
+      "unit": "githyanki",
+      "scope": "Astral stronghold residents",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0029",
+      "profile_id": "S0198",
+      "target": 1000,
+      "unit": "svirfneblin",
+      "scope": "reported underground city",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0030",
+      "profile_id": "S0142",
+      "target": 400,
+      "unit": "normal inhabitants",
+      "scope": "aquatic elf community",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0031",
+      "profile_id": "S0445",
+      "target": 24,
+      "unit": "balors",
+      "scope": "known balors",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0032",
+      "profile_id": "S0192",
+      "target": 100000,
+      "unit": "githzerai",
+      "scope": "typical Limbo city",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "githzerai_min_sites",
+        "githzerai_multiple_sites"
+      ],
+      "evaluations": [
+        {
+          "scenario": "githzerai_min_sites",
+          "outcome": "meets_reported_lower_reference"
+        },
+        {
+          "scenario": "githzerai_multiple_sites",
+          "outcome": "meets_reported_lower_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0033",
+      "profile_id": "S0277",
+      "target": 200,
+      "unit": "females",
+      "scope": "conditional lair females",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "COMP-006"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0034",
+      "profile_id": "S0277",
+      "target": 40,
+      "unit": "young",
+      "scope": "conditional lair young",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "COMP-006"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0035",
+      "profile_id": "S0295",
+      "target": null,
+      "unit": "locathah",
+      "scope": "tribe size; vague upper",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "unresolved_numeric",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0036",
+      "profile_id": "S0295",
+      "target": 13,
+      "unit": "locathah roles",
+      "scope": "large-clan leadership and guard membership",
+      "role": "role_subset",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0037",
+      "profile_id": "S0295",
+      "target": 16,
+      "unit": "associated moray eels",
+      "scope": "stronghold moray guard animals",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0038",
+      "profile_id": "S0317",
+      "target": 600,
+      "unit": "adult males",
+      "scope": "community adult males",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "merfolk"
+      ],
+      "evaluations": [
+        {
+          "scenario": "merfolk",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0039",
+      "profile_id": "S0317",
+      "target": 600,
+      "unit": "adult females",
+      "scope": "community females",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "merfolk"
+      ],
+      "evaluations": [
+        {
+          "scenario": "merfolk",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0040",
+      "profile_id": "S0317",
+      "target": 600,
+      "unit": "subadults",
+      "scope": "community subadults",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "merfolk"
+      ],
+      "evaluations": [
+        {
+          "scenario": "merfolk",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0041",
+      "profile_id": "S0317",
+      "target": 1800,
+      "unit": "merfolk",
+      "scope": "community base total",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "merfolk"
+      ],
+      "evaluations": [
+        {
+          "scenario": "merfolk",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0042",
+      "profile_id": "S0317",
+      "target": 18,
+      "unit": "associated barracudas",
+      "scope": "community trained barracudas",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0043",
+      "profile_id": "S0202",
+      "target": 400,
+      "unit": "adult male warriors",
+      "scope": "tribe base adult male warriors",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "COMP-002",
+        "COMP-003"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-002",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "COMP-003",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0044",
+      "profile_id": "S0202",
+      "target": 240,
+      "unit": "adult females",
+      "scope": "base adult females",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "COMP-002",
+        "COMP-003"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-002",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0045",
+      "profile_id": "S0202",
+      "target": 640,
+      "unit": "children",
+      "scope": "base children",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "COMP-002",
+        "COMP-003"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-002",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0046",
+      "profile_id": "S0202",
+      "target": 1280,
+      "unit": "goblins",
+      "scope": "base tribe subtotal",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "COMP-002",
+        "COMP-003"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-002",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0047",
+      "profile_id": "S0202",
+      "target": 512,
+      "unit": "associated captives",
+      "scope": "base tribe associated captive stock",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "COMP-002",
+        "COMP-003"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0048",
+      "profile_id": "S0202",
+      "target": 40,
+      "unit": "associated worgs",
+      "scope": "conditional mounted force unmounted worgs",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "COMP-002",
+        "COMP-003"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0049",
+      "profile_id": "S0202",
+      "target": 30,
+      "unit": "associated worgs",
+      "scope": "conditional lair worg guards",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "COMP-002",
+        "COMP-003"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0050",
+      "profile_id": "S0202",
+      "target": 12,
+      "unit": "associated bugbears",
+      "scope": "conditional lair bugbear guards",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "COMP-002",
+        "COMP-003"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0051",
+      "profile_id": "S0244",
+      "target": 200,
+      "unit": "adult male warriors",
+      "scope": "tribe base adult male warriors",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "COMP-004",
+        "COMP-005"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-004",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "COMP-005",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0052",
+      "profile_id": "S0244",
+      "target": 300,
+      "unit": "adult females",
+      "scope": "base females",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "COMP-004",
+        "COMP-005"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-004",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0053",
+      "profile_id": "S0244",
+      "target": 600,
+      "unit": "children",
+      "scope": "base children",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "COMP-004",
+        "COMP-005"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0054",
+      "profile_id": "S0244",
+      "target": 1100,
+      "unit": "hobgoblins",
+      "scope": "base tribe subtotal",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "COMP-004",
+        "COMP-005"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0055",
+      "profile_id": "S0244",
+      "target": 30,
+      "unit": "officer roles",
+      "scope": "additional sergeants and assistants at base 200",
+      "role": "role_subset",
+      "linked_scenarios": [
+        "COMP-004",
+        "COMP-005"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-004",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "COMP-005",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0056",
+      "profile_id": "S0244",
+      "target": 12,
+      "unit": "associated carnivorous apes",
+      "scope": "conditional subterranean guard apes",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "COMP-004",
+        "COMP-005"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0057",
+      "profile_id": "C0048",
+      "target": 200,
+      "unit": "worker bees",
+      "scope": "worker-bee hive encounter",
+      "role": "time_or_event_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0058",
+      "profile_id": "S0311",
+      "target": 400,
+      "unit": "manscorpions",
+      "scope": "underground city",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "manscorpion"
+      ],
+      "evaluations": [
+        {
+          "scenario": "manscorpion",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0059",
+      "profile_id": "S0311",
+      "target": 8,
+      "unit": "manscorpions",
+      "scope": "patrol squad",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "manscorpion"
+      ],
+      "evaluations": [
+        {
+          "scenario": "manscorpion",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0060",
+      "profile_id": "S0311",
+      "target": 26,
+      "unit": "manscorpions",
+      "scope": "guard swarm",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "manscorpion"
+      ],
+      "evaluations": [
+        {
+          "scenario": "manscorpion",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0061",
+      "profile_id": "S0311",
+      "target": 54,
+      "unit": "manscorpions",
+      "scope": "two-swarm command formation",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "manscorpion"
+      ],
+      "evaluations": [
+        {
+          "scenario": "manscorpion",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0062",
+      "profile_id": "S0311",
+      "target": 3,
+      "unit": "manscorpion roles",
+      "scope": "lair royal and clerical roles",
+      "role": "role_subset",
+      "linked_scenarios": [
+        "manscorpion"
+      ],
+      "evaluations": [
+        {
+          "scenario": "manscorpion",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0063",
+      "profile_id": "S0387",
+      "target": null,
+      "unit": "rakshasas",
+      "scope": "outer-planar maharajah island community",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "unresolved_numeric",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0064",
+      "profile_id": "S0320",
+      "target": 1,
+      "unit": "composite elder-brain entity",
+      "scope": "community elder-brain",
+      "role": "composite_not_constituent_sum",
+      "linked_scenarios": [
+        "illithid_city"
+      ],
+      "evaluations": [
+        {
+          "scenario": "illithid_city",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0065",
+      "profile_id": "S0277",
+      "target": 20,
+      "unit": "kobold roles",
+      "scope": "lair bodyguards",
+      "role": "role_subset",
+      "linked_scenarios": [
+        "COMP-006"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-006",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0066",
+      "profile_id": "S0277",
+      "target": 9,
+      "unit": "kobold roles",
+      "scope": "chief and chief guards",
+      "role": "role_subset",
+      "linked_scenarios": [
+        "COMP-006"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-006",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0067",
+      "profile_id": "S0277",
+      "target": 5,
+      "unit": "associated wild boars",
+      "scope": "conditional lair guard boars",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "COMP-006"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0068",
+      "profile_id": "S0277",
+      "target": 4,
+      "unit": "associated giant weasels",
+      "scope": "conditional lair guard giant weasels",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "COMP-006"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0069",
+      "profile_id": "S25A001",
+      "target": 60,
+      "unit": "ordinary broken ones",
+      "scope": "tribal ordinary members",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0070",
+      "profile_id": "S0039",
+      "target": 6,
+      "unit": "greater broken ones",
+      "scope": "greater leaders at base 60",
+      "role": "role_subset",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0071",
+      "profile_id": "S0058",
+      "target": null,
+      "unit": "families",
+      "scope": "tribe families",
+      "role": "site_or_social_unit",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "unresolved_numeric",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0072",
+      "profile_id": "S0058",
+      "target": 6,
+      "unit": "adult males",
+      "scope": "additional lair males",
+      "role": "member_subset",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0073",
+      "profile_id": "S0058",
+      "target": 30,
+      "unit": "young",
+      "scope": "lair young",
+      "role": "stage_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0074",
+      "profile_id": "S0441",
+      "target": 56,
+      "unit": "tabaxi in hunts",
+      "scope": "full clan hunts",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "tabaxi"
+      ],
+      "evaluations": [
+        {
+          "scenario": "tabaxi",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0075",
+      "profile_id": "S0441",
+      "target": 12,
+      "unit": "young",
+      "scope": "lair young",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "tabaxi"
+      ],
+      "evaluations": [
+        {
+          "scenario": "tabaxi",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0076",
+      "profile_id": "S0441",
+      "target": 68,
+      "unit": "tabaxi",
+      "scope": "base clan subtotal",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "tabaxi"
+      ],
+      "evaluations": [
+        {
+          "scenario": "tabaxi",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0077",
+      "profile_id": "S0443",
+      "target": 12,
+      "unit": "males",
+      "scope": "tribe adult males",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "tako"
+      ],
+      "evaluations": [
+        {
+          "scenario": "tako",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0078",
+      "profile_id": "S0444",
+      "target": 2,
+      "unit": "females",
+      "scope": "tribe adult females",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "tako"
+      ],
+      "evaluations": [
+        {
+          "scenario": "tako",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0079",
+      "profile_id": "S0443",
+      "target": 6,
+      "unit": "young",
+      "scope": "tribe young",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "tako"
+      ],
+      "evaluations": [
+        {
+          "scenario": "tako",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0080",
+      "profile_id": "S0443",
+      "target": 20,
+      "unit": "tako",
+      "scope": "shared tribe subtotal",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "tako"
+      ],
+      "evaluations": [
+        {
+          "scenario": "tako",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0081",
+      "profile_id": "S0397",
+      "target": 6,
+      "unit": "lesser shedu",
+      "scope": "greater-led herd",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0082",
+      "profile_id": "S0019",
+      "target": 30,
+      "unit": "night hunters",
+      "scope": "lair size reference",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0083",
+      "profile_id": "S0032",
+      "target": 10,
+      "unit": "associated ordinary beholders",
+      "scope": "controlled ordinary beholder group",
+      "role": "time_or_event_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0084",
+      "profile_id": "S0032",
+      "target": 20,
+      "unit": "associated abomination kin",
+      "scope": "controlled abomination kin group",
+      "role": "time_or_event_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0085",
+      "profile_id": "C0004",
+      "target": 20,
+      "unit": "mated-pair nests",
+      "scope": "local nest aggregation",
+      "role": "site_or_social_unit",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0086",
+      "profile_id": "C0004",
+      "target": 40,
+      "unit": "adult giant eagles",
+      "scope": "adult eagle pair members",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0087",
+      "profile_id": "C0006",
+      "target": 8,
+      "unit": "huts",
+      "scope": "community structures",
+      "role": "site_or_social_unit",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0088",
+      "profile_id": "S0038",
+      "target": 8,
+      "unit": "brain moles",
+      "scope": "family",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "brain_mole"
+      ],
+      "evaluations": [
+        {
+          "scenario": "brain_mole",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0089",
+      "profile_id": "S0038",
+      "target": 144,
+      "unit": "brain moles",
+      "scope": "reported town of families",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "brain_mole"
+      ],
+      "evaluations": [
+        {
+          "scenario": "brain_mole",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0090",
+      "profile_id": "S0045",
+      "target": 3,
+      "unit": "cubs",
+      "scope": "conditional lair cubs",
+      "role": "stage_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0091",
+      "profile_id": "S0047",
+      "target": 10,
+      "unit": "cubs",
+      "scope": "lair cubs",
+      "role": "stage_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0092",
+      "profile_id": "S0047",
+      "target": 23,
+      "unit": "lions",
+      "scope": "pride plus lair cubs",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0093",
+      "profile_id": "S0051",
+      "target": 3,
+      "unit": "cubs",
+      "scope": "conditional cubs per female",
+      "role": "stage_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0094",
+      "profile_id": "S0091",
+      "target": 5,
+      "unit": "associated swordfish",
+      "scope": "community swordfish guards",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0095",
+      "profile_id": "S0091",
+      "target": 3,
+      "unit": "associated narwhals",
+      "scope": "community narwhal guards",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0096",
+      "profile_id": "S0123",
+      "target": 42,
+      "unit": "ordinary derro",
+      "scope": "ordinary derro lair members",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "derro"
+      ],
+      "evaluations": [
+        {
+          "scenario": "derro",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0097",
+      "profile_id": "S0123",
+      "target": 50,
+      "unit": "derro",
+      "scope": "lair resident subtotal",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "derro"
+      ],
+      "evaluations": [
+        {
+          "scenario": "derro",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0098",
+      "profile_id": "S0123",
+      "target": 40,
+      "unit": "associated human captives",
+      "scope": "lair captives",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0099",
+      "profile_id": "S0164",
+      "target": 40,
+      "unit": "dao",
+      "scope": "elemental mazework",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0100",
+      "profile_id": "S0164",
+      "target": 80,
+      "unit": "associated elemental/non-elemental captives",
+      "scope": "mazework captives",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0101",
+      "profile_id": "S0164",
+      "target": null,
+      "unit": "dao",
+      "scope": "named Great Dismal Delve",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "unresolved_numeric",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0102",
+      "profile_id": "S0164",
+      "target": null,
+      "unit": "dao",
+      "scope": "Prime deep-cave residence",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "unresolved_numeric",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0103",
+      "profile_id": "S0165",
+      "target": null,
+      "unit": "efreet",
+      "scope": "named City of Brass",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "unresolved_numeric",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0104",
+      "profile_id": "S0167",
+      "target": 30,
+      "unit": "jann",
+      "scope": "tribe",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0105",
+      "profile_id": "S0172",
+      "target": 6,
+      "unit": "cloud giants",
+      "scope": "clan",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "cloud_giant_network"
+      ],
+      "evaluations": [
+        {
+          "scenario": "cloud_giant_network",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0106",
+      "profile_id": "S0172",
+      "target": 9,
+      "unit": "clans",
+      "scope": "known clan network",
+      "role": "site_or_social_unit",
+      "linked_scenarios": [
+        "cloud_giant_network"
+      ],
+      "evaluations": [
+        {
+          "scenario": "cloud_giant_network",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0107",
+      "profile_id": "S0172",
+      "target": 3,
+      "unit": "immature giants",
+      "scope": "immature clan members",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "cloud_giant_network"
+      ],
+      "evaluations": [
+        {
+          "scenario": "cloud_giant_network",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0108",
+      "profile_id": "S0173",
+      "target": 80,
+      "unit": "fighting cyclopskin",
+      "scope": "largest reported tribe",
+      "role": "member_subset",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0109",
+      "profile_id": "S0177",
+      "target": 16,
+      "unit": "firbolgs",
+      "scope": "clan",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0110",
+      "profile_id": "S0178",
+      "target": 20,
+      "unit": "fire giants",
+      "scope": "lair",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0111",
+      "profile_id": "S0181",
+      "target": 16,
+      "unit": "frost giants",
+      "scope": "lair",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0112",
+      "profile_id": "S0182",
+      "target": 16,
+      "unit": "hill giants",
+      "scope": "lair",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0113",
+      "profile_id": "S0186",
+      "target": 10,
+      "unit": "stone giants",
+      "scope": "clan",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "stone_giant"
+      ],
+      "evaluations": [
+        {
+          "scenario": "stone_giant",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0114",
+      "profile_id": "S0186",
+      "target": 80,
+      "unit": "stone giants",
+      "scope": "mountain-range clan network",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "stone_giant"
+      ],
+      "evaluations": [
+        {
+          "scenario": "stone_giant",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0115",
+      "profile_id": "S0186",
+      "target": null,
+      "unit": "stone giants",
+      "scope": "lair demographic shares",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "stone_giant"
+      ],
+      "evaluations": [],
+      "status": "unresolved_numeric",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0116",
+      "profile_id": "V7A006",
+      "target": 72,
+      "unit": "verbeeg",
+      "scope": "lair base total",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0117",
+      "profile_id": "S0197",
+      "target": 400,
+      "unit": "rock gnomes",
+      "scope": "lair inhabitants",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0118",
+      "profile_id": "S0199",
+      "target": 400,
+      "unit": "tinker gnomes",
+      "scope": "ordinary colony reference",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "tinker_named",
+        "tinker_distinct"
+      ],
+      "evaluations": [
+        {
+          "scenario": "tinker_named",
+          "outcome": "below_reference"
+        },
+        {
+          "scenario": "tinker_distinct",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0119",
+      "profile_id": "S0200",
+      "target": 99,
+      "unit": "forest gnomes",
+      "scope": "small village upper integer",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0120",
+      "profile_id": "S0217",
+      "target": 4,
+      "unit": "gorgons",
+      "scope": "typical group",
+      "role": "member_subset",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0121",
+      "profile_id": "S0224",
+      "target": 24,
+      "unit": "mite females",
+      "scope": "lair females",
+      "role": "member_subset",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0122",
+      "profile_id": "S0224",
+      "target": 24,
+      "unit": "mite children",
+      "scope": "lair children",
+      "role": "stage_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0123",
+      "profile_id": "S0226",
+      "target": 16,
+      "unit": "families",
+      "scope": "clan",
+      "role": "site_or_social_unit",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0124",
+      "profile_id": "S0229",
+      "target": 3,
+      "unit": "grippli males",
+      "scope": "tribe mother mates",
+      "role": "role_subset",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0125",
+      "profile_id": "S0233",
+      "target": 300,
+      "unit": "halflings",
+      "scope": "generic halfling village",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0126",
+      "profile_id": "S0236",
+      "target": 6,
+      "unit": "harpies",
+      "scope": "typical lair",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0127",
+      "profile_id": "S0240",
+      "target": 40,
+      "unit": "hell hounds",
+      "scope": "native-plane pack",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0128",
+      "profile_id": "S0242",
+      "target": 8,
+      "unit": "hippocampi",
+      "scope": "wild herd",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0129",
+      "profile_id": "S0279",
+      "target": 400,
+      "unit": "2nd-level males",
+      "scope": "lair ordinary male fighters",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "COMP-001"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-001",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0130",
+      "profile_id": "S0279",
+      "target": 80,
+      "unit": "females",
+      "scope": "base female scenario",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "COMP-001"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-001",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0131",
+      "profile_id": "S0279",
+      "target": null,
+      "unit": "noncombatant young",
+      "scope": "young composition",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "COMP-001"
+      ],
+      "evaluations": [],
+      "status": "unresolved_numeric",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0132",
+      "profile_id": "S0279",
+      "target": 200,
+      "unit": "associated captives",
+      "scope": "base captive scenario",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "COMP-001"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-001",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0133",
+      "profile_id": "S0287",
+      "target": 20,
+      "unit": "leprechauns",
+      "scope": "family clan",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0134",
+      "profile_id": "S0272",
+      "target": 100,
+      "unit": "ixitxachitl",
+      "scope": "typical community",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0135",
+      "profile_id": "S0301",
+      "target": 6,
+      "unit": "werebats",
+      "scope": "family",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0136",
+      "profile_id": "S0301",
+      "target": 200,
+      "unit": "associated ordinary bats",
+      "scope": "lair ordinary bats",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0137",
+      "profile_id": "S0301",
+      "target": 10,
+      "unit": "associated giant bats",
+      "scope": "lair giant bats",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0138",
+      "profile_id": "S0306",
+      "target": 24,
+      "unit": "wereravens",
+      "scope": "family",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0139",
+      "profile_id": "S0306",
+      "target": 100,
+      "unit": "associated ordinary ravens",
+      "scope": "lair ravens",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0140",
+      "profile_id": "S0308",
+      "target": 8,
+      "unit": "werewolves",
+      "scope": "family pack",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0141",
+      "profile_id": "S0321",
+      "target": 8,
+      "unit": "minotaurs",
+      "scope": "community",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0142",
+      "profile_id": "S0324",
+      "target": 4,
+      "unit": "packs",
+      "scope": "settlement thorny packs",
+      "role": "site_or_social_unit",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0143",
+      "profile_id": "S0326",
+      "target": 20,
+      "unit": "muckdwellers",
+      "scope": "lair",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0144",
+      "profile_id": "S0334",
+      "target": 3,
+      "unit": "dark nagas",
+      "scope": "stable family",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0145",
+      "profile_id": "S0340",
+      "target": 40,
+      "unit": "ogres",
+      "scope": "tribe base members",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0146",
+      "profile_id": "S0340",
+      "target": 8,
+      "unit": "associated captives",
+      "scope": "conditional lair captives",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0147",
+      "profile_id": "S0341",
+      "target": 5,
+      "unit": "ogre magi females",
+      "scope": "tribe females",
+      "role": "member_subset",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0148",
+      "profile_id": "S0341",
+      "target": 3,
+      "unit": "ogre magi children",
+      "scope": "tribe children",
+      "role": "stage_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0149",
+      "profile_id": "S0342",
+      "target": 64,
+      "unit": "merrow",
+      "scope": "typical tribe",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "merrow_mixed_tribe"
+      ],
+      "evaluations": [
+        {
+          "scenario": "merrow_mixed_tribe",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0150",
+      "profile_id": "S0360",
+      "target": 8,
+      "unit": "perytons",
+      "scope": "nest residents",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0151",
+      "profile_id": "S0360",
+      "target": 4,
+      "unit": "eggs",
+      "scope": "conditional nest eggs",
+      "role": "stage_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0152",
+      "profile_id": "S0363",
+      "target": 10,
+      "unit": "piercers",
+      "scope": "typical colony",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0153",
+      "profile_id": "S0392",
+      "target": 170,
+      "unit": "sahuagin",
+      "scope": "additional lair residents",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0154",
+      "profile_id": "S0392",
+      "target": 80,
+      "unit": "eggs",
+      "scope": "additional lair eggs",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-007",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0155",
+      "profile_id": "S0430",
+      "target": 5,
+      "unit": "families",
+      "scope": "community",
+      "role": "site_or_social_unit",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0156",
+      "profile_id": "S0432",
+      "target": 80,
+      "unit": "nixies",
+      "scope": "tribe",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "nixie_80",
+        "nixie_120"
+      ],
+      "evaluations": [
+        {
+          "scenario": "nixie_80",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "nixie_120",
+          "outcome": "diagnostic_scope_conflict"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0157",
+      "profile_id": "S0432",
+      "target": 120,
+      "unit": "nixies",
+      "scope": "family-count joint endpoint",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "nixie_80",
+        "nixie_120"
+      ],
+      "evaluations": [
+        {
+          "scenario": "nixie_80",
+          "outcome": "below_reference"
+        },
+        {
+          "scenario": "nixie_120",
+          "outcome": "diagnostic_scope_conflict"
+        }
+      ],
+      "status": "evaluated_not_met_or_conflict",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0158",
+      "profile_id": "S0433",
+      "target": 144,
+      "unit": "atomies",
+      "scope": "village",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0159",
+      "profile_id": "S0438",
+      "target": 4,
+      "unit": "su-monsters",
+      "scope": "family",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0160",
+      "profile_id": "S0456",
+      "target": 60,
+      "unit": "tritons",
+      "scope": "additional lair males",
+      "role": "member_subset",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0161",
+      "profile_id": "S0456",
+      "target": 12,
+      "unit": "associated sea lions",
+      "scope": "conditional lair sea lion guards",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0162",
+      "profile_id": "S0458",
+      "target": 12,
+      "unit": "trolls",
+      "scope": "pack",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0163",
+      "profile_id": "S0461",
+      "target": null,
+      "unit": "saltwater trolls",
+      "scope": "large hunting attack group",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "unresolved_numeric",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0164",
+      "profile_id": "S0465",
+      "target": 12,
+      "unit": "ice trolls",
+      "scope": "group",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0165",
+      "profile_id": "V49A005",
+      "target": 100,
+      "unit": "thunderherders",
+      "scope": "desert thunderherder herd",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0166",
+      "profile_id": "S0486",
+      "target": 10,
+      "unit": "yeti",
+      "scope": "family",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0167",
+      "profile_id": "V7A003",
+      "target": 150,
+      "unit": "lizard men",
+      "scope": "typical tribe soft threshold",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0168",
+      "profile_id": "S0199",
+      "target": 59000,
+      "unit": "tinker gnomes",
+      "scope": "named Mount Nevermind settlement",
+      "role": "resident_site_stock",
+      "linked_scenarios": [
+        "tinker_named",
+        "tinker_distinct"
+      ],
+      "evaluations": [
+        {
+          "scenario": "tinker_named",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "tinker_distinct",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0169",
+      "profile_id": "S0163",
+      "target": 30,
+      "unit": "djinn",
+      "scope": "typical landhold",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0170",
+      "profile_id": "S0163",
+      "target": 10,
+      "unit": "associated jann",
+      "scope": "landhold jann",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0171",
+      "profile_id": "S0163",
+      "target": 10,
+      "unit": "associated elemental creatures",
+      "scope": "landhold elemental inhabitants",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0172",
+      "profile_id": "S0131",
+      "target": 40,
+      "unit": "pech",
+      "scope": "lair",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0173",
+      "profile_id": "S0132",
+      "target": null,
+      "unit": "immature sandlings",
+      "scope": "immature abundance",
+      "role": "stage_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "unresolved_numeric",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0174",
+      "profile_id": "S0141",
+      "target": 200,
+      "unit": "elves",
+      "scope": "independent band",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0175",
+      "profile_id": "S0229",
+      "target": 66,
+      "unit": "grippli",
+      "scope": "base village subtotal",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0176",
+      "profile_id": "S0336",
+      "target": 40,
+      "unit": "newly emerged neogi",
+      "scope": "emerging brood",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "neogi_cohort"
+      ],
+      "evaluations": [
+        {
+          "scenario": "neogi_cohort",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0177",
+      "profile_id": "S0336",
+      "target": 6,
+      "unit": "surviving neogi",
+      "scope": "surviving brood",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "neogi_cohort"
+      ],
+      "evaluations": [
+        {
+          "scenario": "neogi_cohort",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0178",
+      "profile_id": "S0336",
+      "target": 8,
+      "unit": "young neogi",
+      "scope": "conditional defensive release",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "neogi_cohort"
+      ],
+      "evaluations": [
+        {
+          "scenario": "neogi_cohort",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0179",
+      "profile_id": "S0335",
+      "target": 8,
+      "unit": "associated umber hulks",
+      "scope": "personal slave obligations at encounter fallback",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "neogi_host_stock"
+      ],
+      "evaluations": [
+        {
+          "scenario": "neogi_host_stock",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0180",
+      "profile_id": "S0414",
+      "target": null,
+      "unit": "giant sea snakes",
+      "scope": "occasional floating gathering",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "unresolved_numeric",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0181",
+      "profile_id": "S0282",
+      "target": 36,
+      "unit": "lesser lammasu",
+      "scope": "monthly leadership meeting",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0182",
+      "profile_id": "S0283",
+      "target": 8,
+      "unit": "greater lammasu",
+      "scope": "monthly leadership meeting",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0183",
+      "profile_id": "S0343",
+      "target": 200,
+      "unit": "all residents",
+      "scope": "mixed humanoid settlement",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0184",
+      "profile_id": "S0392",
+      "target": 9,
+      "unit": "provinces",
+      "scope": "kingdom provincial hierarchy",
+      "role": "site_or_social_unit",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008",
+        "sahuagin_provinces"
+      ],
+      "evaluations": [
+        {
+          "scenario": "sahuagin_provinces",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0185",
+      "profile_id": "S0392",
+      "target": 270,
+      "unit": "nobles",
+      "scope": "provincial nobles",
+      "role": "role_subset",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0186",
+      "profile_id": "S0392",
+      "target": 240,
+      "unit": "females",
+      "scope": "prince lair females",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008",
+        "sahuagin_provinces"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-008",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "sahuagin_provinces",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0187",
+      "profile_id": "S0392",
+      "target": 80,
+      "unit": "hatchlings",
+      "scope": "prince lair hatchlings",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008",
+        "sahuagin_provinces"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-008",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "sahuagin_provinces",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0188",
+      "profile_id": "S0392",
+      "target": 160,
+      "unit": "eggs",
+      "scope": "prince lair eggs",
+      "role": "stage_stock",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008",
+        "sahuagin_provinces"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-008",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "sahuagin_provinces",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0189",
+      "profile_id": "S0392",
+      "target": 8,
+      "unit": "associated sharks",
+      "scope": "ordinary lair sharks",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-007",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0190",
+      "profile_id": "S0392",
+      "target": 24,
+      "unit": "associated sharks",
+      "scope": "prince lair sharks",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008",
+        "sahuagin_provinces"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-008",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "sahuagin_provinces",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0191",
+      "profile_id": "S0272",
+      "target": 200,
+      "unit": "associated captives",
+      "scope": "enslaved humanoid residents",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0192",
+      "profile_id": "S0057",
+      "target": 4,
+      "unit": "cave fishers",
+      "scope": "lair",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0193",
+      "profile_id": "S0015",
+      "target": null,
+      "unit": "ordinary bats",
+      "scope": "roost",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "unresolved_numeric",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0194",
+      "profile_id": "S0091",
+      "target": 20,
+      "unit": "dolphins",
+      "scope": "school",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0195",
+      "profile_id": "C0033",
+      "target": 50,
+      "unit": "ordinary piranhas",
+      "scope": "school",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0196",
+      "profile_id": "C0005",
+      "target": 12,
+      "unit": "wild eagles",
+      "scope": "rich feeding area aggregation",
+      "role": "time_or_event_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0197",
+      "profile_id": "S0230",
+      "target": 3,
+      "unit": "hags",
+      "scope": "hag covey",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0198",
+      "profile_id": "S0230",
+      "target": 8,
+      "unit": "associated ogres",
+      "scope": "conditional covey guards",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0199",
+      "profile_id": "S0230",
+      "target": 4,
+      "unit": "associated evil giants",
+      "scope": "conditional covey guards",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0200",
+      "profile_id": "C0050",
+      "target": 13,
+      "unit": "bumblebees including queen",
+      "scope": "nest encounter",
+      "role": "time_or_event_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0201",
+      "profile_id": "S0278",
+      "target": 6,
+      "unit": "urd roles",
+      "scope": "lair shamans",
+      "role": "role_subset",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0202",
+      "profile_id": "C0066",
+      "target": 120,
+      "unit": "termite workers",
+      "scope": "reproductive chamber worker encounter",
+      "role": "time_or_event_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0203",
+      "profile_id": "C0065",
+      "target": 36,
+      "unit": "termite soldiers",
+      "scope": "reproductive chamber soldier encounter",
+      "role": "time_or_event_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0204",
+      "profile_id": "C0108",
+      "target": 220,
+      "unit": "gophers",
+      "scope": "conditional colony encounter and hidden members",
+      "role": "time_or_event_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0205",
+      "profile_id": "S0464",
+      "target": 12,
+      "unit": "giant trolls",
+      "scope": "tribal group",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0206",
+      "profile_id": "S0464",
+      "target": 12,
+      "unit": "associated ordinary trolls",
+      "scope": "lair servants",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0207",
+      "profile_id": "S0465",
+      "target": 20,
+      "unit": "associated humans or demihumans",
+      "scope": "lair captives",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0208",
+      "profile_id": "S0181",
+      "target": 64,
+      "unit": "frost giants",
+      "scope": "large band scenario",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0209",
+      "profile_id": "S0181",
+      "target": 6,
+      "unit": "associated winter wolves",
+      "scope": "conditional guards",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0210",
+      "profile_id": "S0186",
+      "target": 8,
+      "unit": "associated cave bears",
+      "scope": "conditional guards",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0211",
+      "profile_id": "V7A005",
+      "target": 2,
+      "unit": "associated rocs",
+      "scope": "land/aerial guard alternative",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0212",
+      "profile_id": "V7A005",
+      "target": 4,
+      "unit": "associated griffons",
+      "scope": "land/aerial guard alternative",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0213",
+      "profile_id": "V7A005",
+      "target": 8,
+      "unit": "associated sea lions",
+      "scope": "underwater guards",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0214",
+      "profile_id": "S0195",
+      "target": 3,
+      "unit": "associated trolls",
+      "scope": "subterranean guards",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0215",
+      "profile_id": "S0195",
+      "target": 16,
+      "unit": "associated hyenas",
+      "scope": "surface pets alternative",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0216",
+      "profile_id": "S0195",
+      "target": 12,
+      "unit": "associated hyaenodons",
+      "scope": "surface pets alternative",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0217",
+      "profile_id": "S0430",
+      "target": 6,
+      "unit": "associated large carnivorous fish",
+      "scope": "conditional fish guards",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0218",
+      "profile_id": "S0432",
+      "target": 2,
+      "unit": "associated gar",
+      "scope": "guard fish alternative",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0219",
+      "profile_id": "S0432",
+      "target": 5,
+      "unit": "associated pike",
+      "scope": "guard fish alternative",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0220",
+      "profile_id": "S0477",
+      "target": 3,
+      "unit": "will-o'-wisps",
+      "scope": "cooperative hunting group",
+      "role": "time_or_event_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0221",
+      "profile_id": "S0375",
+      "target": 8,
+      "unit": "associated ordinary oaks",
+      "scope": "controlled trees",
+      "role": "capacity_or_ratio_not_population",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0222",
+      "profile_id": "S0455",
+      "target": 2,
+      "unit": "ordinary tree objects",
+      "scope": "temporarily animated trees",
+      "role": "capacity_or_ratio_not_population",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0223",
+      "profile_id": "S0074",
+      "target": 1,
+      "unit": "created crypt things",
+      "scope": "per-tomb guardian limit",
+      "role": "capacity_or_ratio_not_population",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0224",
+      "profile_id": "S0091",
+      "target": 4,
+      "unit": "additional dolphin communities",
+      "scope": "neighboring communities conditional",
+      "role": "site_or_social_unit",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0225",
+      "profile_id": "S0142",
+      "target": 20,
+      "unit": "associated dolphins",
+      "scope": "community associated dolphins",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0226",
+      "profile_id": "S0165",
+      "target": 4,
+      "unit": "associated jann",
+      "scope": "outpost temporary visitors alternative",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0227",
+      "profile_id": "S0165",
+      "target": 4,
+      "unit": "associated dao",
+      "scope": "outpost temporary visitors alternative",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0228",
+      "profile_id": "S0165",
+      "target": 40,
+      "unit": "efreet",
+      "scope": "native outpost count",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0229",
+      "profile_id": "S0166",
+      "target": 20,
+      "unit": "marids",
+      "scope": "native household",
+      "role": "resident_site_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0230",
+      "profile_id": "S0183",
+      "target": 6,
+      "unit": "associated dragonflies",
+      "scope": "conditional giant dragonfly associates",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0231",
+      "profile_id": "S0192",
+      "target": 60,
+      "unit": "githzerai warriors",
+      "scope": "rrakkma expedition warriors",
+      "role": "time_or_event_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0232",
+      "profile_id": "S0197",
+      "target": 30,
+      "unit": "associated badgers",
+      "scope": "burrowing ally alternative",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0233",
+      "profile_id": "S0197",
+      "target": 12,
+      "unit": "associated giant badgers",
+      "scope": "burrowing ally alternative",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0234",
+      "profile_id": "S0197",
+      "target": 8,
+      "unit": "associated wolverines",
+      "scope": "burrowing ally alternative",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0235",
+      "profile_id": "S0228",
+      "target": 2,
+      "unit": "associated illithids",
+      "scope": "conditional mind flayer association",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0236",
+      "profile_id": "S0220",
+      "target": 1,
+      "unit": "grell patriarchs",
+      "scope": "patriarch per hive",
+      "role": "role_subset",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0237",
+      "profile_id": "S0230",
+      "target": 2,
+      "unit": "associated captives",
+      "scope": "conditional covey captives",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0238",
+      "profile_id": "V6A030",
+      "target": 50,
+      "unit": "associated captives",
+      "scope": "conditional tribal captives",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0239",
+      "profile_id": "S0273",
+      "target": 6,
+      "unit": "associated normal jackals",
+      "scope": "conditional jackal companions",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0240",
+      "profile_id": "S0283",
+      "target": 2,
+      "unit": "greater lammasu",
+      "scope": "greater lammasu co-residence",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0241",
+      "profile_id": "S0282",
+      "target": 6,
+      "unit": "lesser lammasu",
+      "scope": "greater-associated pride",
+      "role": "local_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0242",
+      "profile_id": "S0330",
+      "target": 20,
+      "unit": "myconids",
+      "scope": "circle composition",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "myconid_200",
+        "myconid_201"
+      ],
+      "evaluations": [
+        {
+          "scenario": "myconid_200",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "myconid_201",
+          "outcome": "diagnostic_scope_conflict"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0243",
+      "profile_id": "S0354",
+      "target": 5,
+      "unit": "associated ogres",
+      "scope": "conditional ogres per 200 orcs",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0244",
+      "profile_id": "S0448",
+      "target": 6,
+      "unit": "associated giant spiders",
+      "scope": "trained giant spiders",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0245",
+      "profile_id": "S0448",
+      "target": 8,
+      "unit": "associated giant wasps",
+      "scope": "trained giant wasps",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0246",
+      "profile_id": "S0472",
+      "target": 8,
+      "unit": "associated common whales",
+      "scope": "giant whale attendants",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "whale_shared_attendance",
+        "whale_disjoint_attendance"
+      ],
+      "evaluations": [
+        {
+          "scenario": "whale_shared_attendance",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "whale_disjoint_attendance",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0247",
+      "profile_id": "S0473",
+      "target": 1,
+      "unit": "leviathans",
+      "scope": "ordinary ocean resident",
+      "role": "local_stock",
+      "linked_scenarios": [
+        "whale_shared_attendance",
+        "whale_disjoint_attendance"
+      ],
+      "evaluations": [
+        {
+          "scenario": "whale_shared_attendance",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "whale_disjoint_attendance",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0248",
+      "profile_id": "S0473",
+      "target": 20,
+      "unit": "associated giant whales",
+      "scope": "centennial gathering attendants per leviathan",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "whale_shared_attendance",
+        "whale_disjoint_attendance"
+      ],
+      "evaluations": [
+        {
+          "scenario": "whale_shared_attendance",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "whale_disjoint_attendance",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0249",
+      "profile_id": "S0473",
+      "target": 100,
+      "unit": "associated other whales",
+      "scope": "centennial gathering attendants per leviathan",
+      "role": "dependent_or_associated_stock",
+      "linked_scenarios": [
+        "whale_shared_attendance",
+        "whale_disjoint_attendance"
+      ],
+      "evaluations": [
+        {
+          "scenario": "whale_shared_attendance",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "whale_disjoint_attendance",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0250",
+      "profile_id": "S0370",
+      "target": 12,
+      "unit": "flowers",
+      "scope": "flower inventory",
+      "role": "capacity_or_ratio_not_population",
+      "linked_scenarios": [
+        "yellow_musk"
+      ],
+      "evaluations": [
+        {
+          "scenario": "yellow_musk",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0251",
+      "profile_id": "S0371",
+      "target": 6,
+      "unit": "yellow musk zombies",
+      "scope": "host capacity scenario",
+      "role": "capacity_or_ratio_not_population",
+      "linked_scenarios": [
+        "yellow_musk"
+      ],
+      "evaluations": [
+        {
+          "scenario": "yellow_musk",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0252",
+      "profile_id": "S0070",
+      "target": null,
+      "unit": "created claws",
+      "scope": "manufacture batch cap",
+      "role": "capacity_or_ratio_not_population",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "unresolved_numeric",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0253",
+      "profile_id": "S0279",
+      "target": 100,
+      "unit": "fighters of level 3 or 4",
+      "scope": "higher-level lair fighter tier A",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "COMP-001"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-001",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0254",
+      "profile_id": "S0279",
+      "target": 50,
+      "unit": "fighters of level 5 or 6",
+      "scope": "higher-level lair fighter tier B",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "COMP-001"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-001",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0255",
+      "profile_id": "S0279",
+      "target": 550,
+      "unit": "fighters",
+      "scope": "base and higher-level fighter subtotal",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "COMP-001"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-001",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0256",
+      "profile_id": "S0279",
+      "target": 32,
+      "unit": "role holders",
+      "scope": "additional specified lair leadership and monitors",
+      "role": "role_subset",
+      "linked_scenarios": [
+        "COMP-001"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-001",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0257",
+      "profile_id": "S0279",
+      "target": 582,
+      "unit": "kuo-toa",
+      "scope": "base fighters and listed lair offices subtotal",
+      "role": "member_subset",
+      "linked_scenarios": [
+        "COMP-001"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-001",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0258",
+      "profile_id": "S0165",
+      "target": 6,
+      "unit": "efreet roles",
+      "scope": "grand sultan's great pashas",
+      "role": "role_subset",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "no_scenario",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0259",
+      "profile_id": "S0202",
+      "target": 50,
+      "unit": "roles",
+      "scope": "leader and assistant roles at 400 ordinary warriors",
+      "role": "role_subset",
+      "linked_scenarios": [
+        "COMP-002",
+        "COMP-003"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-003",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0260",
+      "profile_id": "S0202",
+      "target": 18,
+      "unit": "roles",
+      "scope": "subchief and guard roles at 400 ordinary warriors",
+      "role": "role_subset",
+      "linked_scenarios": [
+        "COMP-002",
+        "COMP-003"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-003",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0261",
+      "profile_id": "S0202",
+      "target": 9,
+      "unit": "roles",
+      "scope": "chief and personal guard roles",
+      "role": "role_subset",
+      "linked_scenarios": [
+        "COMP-002",
+        "COMP-003"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-003",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0262",
+      "profile_id": "S0244",
+      "target": 21,
+      "unit": "roles",
+      "scope": "chief and subchief bodyguard roles",
+      "role": "role_subset",
+      "linked_scenarios": [
+        "COMP-004",
+        "COMP-005"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-004",
+          "outcome": "equals_numeric_reference"
+        },
+        {
+          "scenario": "COMP-005",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0263",
+      "profile_id": "S0277",
+      "target": 30,
+      "unit": "roles",
+      "scope": "band leaders and bodyguards at base 400",
+      "role": "role_subset",
+      "linked_scenarios": [
+        "COMP-006"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-006",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0264",
+      "profile_id": "S0392",
+      "target": 9,
+      "unit": "roles",
+      "scope": "band additional officers at normal encounter maximum",
+      "role": "time_or_event_stock",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-007",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0265",
+      "profile_id": "S0392",
+      "target": 15,
+      "unit": "roles",
+      "scope": "prince stronghold designated offices",
+      "role": "role_subset",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008",
+        "sahuagin_provinces"
+      ],
+      "evaluations": [
+        {
+          "scenario": "COMP-008",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0266",
+      "profile_id": "S0392",
+      "target": 10,
+      "unit": "four-armed sahuagin role holders",
+      "scope": "reported four-armed king and princes",
+      "role": "role_subset",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0267",
+      "profile_id": "S0392",
+      "target": 216,
+      "unit": "sahuagin per one four-armed mutation (approximate denominator)",
+      "scope": "reported ordinary mutation incidence",
+      "role": "capacity_or_ratio_not_population",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008"
+      ],
+      "evaluations": [],
+      "status": "linked_not_evaluated",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0268",
+      "profile_id": "S0370",
+      "target": 6,
+      "unit": "converted hosts per creeper",
+      "scope": "plant control capacity",
+      "role": "capacity_or_ratio_not_population",
+      "linked_scenarios": [
+        "yellow_musk"
+      ],
+      "evaluations": [
+        {
+          "scenario": "yellow_musk",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0269",
+      "profile_id": "S0392",
+      "target": 19,
+      "unit": "roles",
+      "scope": "royal guard and high priestess entourage",
+      "role": "role_subset",
+      "linked_scenarios": [
+        "COMP-007",
+        "COMP-008",
+        "sahuagin_capital"
+      ],
+      "evaluations": [
+        {
+          "scenario": "sahuagin_capital",
+          "outcome": "equals_numeric_reference"
+        }
+      ],
+      "status": "conditional_numeric_reference_met",
+      "allocated_stock": null,
+      "global_additive": false
+    },
+    {
+      "claim_id": "CEN-0270",
+      "profile_id": "S0192",
+      "target": null,
+      "unit": "area unresolved",
+      "scope": "Prime fortresses' surrounding wasteland",
+      "role": "capacity_or_ratio_not_population",
+      "linked_scenarios": [],
+      "evaluations": [],
+      "status": "unresolved_numeric",
+      "allocated_stock": null,
+      "global_additive": false
+    }
+  ],
+  "evaluations": [
+    {
+      "scenario": "wemic_nested",
+      "claim_id": "CEN-0025",
+      "unit": "wemics",
+      "scope": "pride base members",
+      "target": 52,
+      "scenario_value": 52,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "wemic_nested",
+      "claim_id": "CEN-0026",
+      "unit": "wemics",
+      "scope": "tribe base members",
+      "target": 1560,
+      "scenario_value": 1560,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "wemic_nested",
+      "claim_id": "CEN-0027",
+      "unit": "wemics",
+      "scope": "clan or nation base members",
+      "target": 12480,
+      "scenario_value": 12480,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "merfolk",
+      "claim_id": "CEN-0038",
+      "unit": "adult males",
+      "scope": "community adult males",
+      "target": 600,
+      "scenario_value": 600,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "merfolk",
+      "claim_id": "CEN-0039",
+      "unit": "adult females",
+      "scope": "community females",
+      "target": 600,
+      "scenario_value": 600,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "merfolk",
+      "claim_id": "CEN-0040",
+      "unit": "subadults",
+      "scope": "community subadults",
+      "target": 600,
+      "scenario_value": 600,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "merfolk",
+      "claim_id": "CEN-0041",
+      "unit": "merfolk",
+      "scope": "community base total",
+      "target": 1800,
+      "scenario_value": 1800,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "manscorpion",
+      "claim_id": "CEN-0058",
+      "unit": "manscorpions",
+      "scope": "underground city",
+      "target": 400,
+      "scenario_value": 400,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "manscorpion",
+      "claim_id": "CEN-0059",
+      "unit": "manscorpions",
+      "scope": "patrol squad",
+      "target": 8,
+      "scenario_value": 8,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "manscorpion",
+      "claim_id": "CEN-0060",
+      "unit": "manscorpions",
+      "scope": "guard swarm",
+      "target": 26,
+      "scenario_value": 26,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "manscorpion",
+      "claim_id": "CEN-0061",
+      "unit": "manscorpions",
+      "scope": "two-swarm command formation",
+      "target": 54,
+      "scenario_value": 54,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "manscorpion",
+      "claim_id": "CEN-0062",
+      "unit": "manscorpion roles",
+      "scope": "lair royal and clerical roles",
+      "target": 3,
+      "scenario_value": 3,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "tabaxi",
+      "claim_id": "CEN-0074",
+      "unit": "tabaxi in hunts",
+      "scope": "full clan hunts",
+      "target": 56,
+      "scenario_value": 56,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "tabaxi",
+      "claim_id": "CEN-0075",
+      "unit": "young",
+      "scope": "lair young",
+      "target": 12,
+      "scenario_value": 12,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "tabaxi",
+      "claim_id": "CEN-0076",
+      "unit": "tabaxi",
+      "scope": "base clan subtotal",
+      "target": 68,
+      "scenario_value": 68,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "tako",
+      "claim_id": "CEN-0077",
+      "unit": "males",
+      "scope": "tribe adult males",
+      "target": 12,
+      "scenario_value": 12,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "tako",
+      "claim_id": "CEN-0078",
+      "unit": "females",
+      "scope": "tribe adult females",
+      "target": 2,
+      "scenario_value": 2,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "tako",
+      "claim_id": "CEN-0079",
+      "unit": "young",
+      "scope": "tribe young",
+      "target": 6,
+      "scenario_value": 6,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "tako",
+      "claim_id": "CEN-0080",
+      "unit": "tako",
+      "scope": "shared tribe subtotal",
+      "target": 20,
+      "scenario_value": 20,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "brain_mole",
+      "claim_id": "CEN-0088",
+      "unit": "brain moles",
+      "scope": "family",
+      "target": 8,
+      "scenario_value": 8,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "brain_mole",
+      "claim_id": "CEN-0089",
+      "unit": "brain moles",
+      "scope": "reported town of families",
+      "target": 144,
+      "scenario_value": 144,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "derro",
+      "claim_id": "CEN-0096",
+      "unit": "ordinary derro",
+      "scope": "ordinary derro lair members",
+      "target": 42,
+      "scenario_value": 42,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "derro",
+      "claim_id": "CEN-0097",
+      "unit": "derro",
+      "scope": "lair resident subtotal",
+      "target": 50,
+      "scenario_value": 50,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "stone_giant",
+      "claim_id": "CEN-0113",
+      "unit": "stone giants",
+      "scope": "clan",
+      "target": 10,
+      "scenario_value": 10,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "stone_giant",
+      "claim_id": "CEN-0114",
+      "unit": "stone giants",
+      "scope": "mountain-range clan network",
+      "target": 80,
+      "scenario_value": 80,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-001",
+      "claim_id": "CEN-0129",
+      "unit": "2nd-level males",
+      "scope": "lair ordinary male fighters",
+      "target": 400,
+      "scenario_value": 400,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-001",
+      "claim_id": "CEN-0253",
+      "unit": "fighters of level 3 or 4",
+      "scope": "higher-level lair fighter tier A",
+      "target": 100,
+      "scenario_value": 100,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-001",
+      "claim_id": "CEN-0254",
+      "unit": "fighters of level 5 or 6",
+      "scope": "higher-level lair fighter tier B",
+      "target": 50,
+      "scenario_value": 50,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-001",
+      "claim_id": "CEN-0255",
+      "unit": "fighters",
+      "scope": "base and higher-level fighter subtotal",
+      "target": 550,
+      "scenario_value": 550,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-001",
+      "claim_id": "CEN-0256",
+      "unit": "role holders",
+      "scope": "additional specified lair leadership and monitors",
+      "target": 32,
+      "scenario_value": 32,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-001",
+      "claim_id": "CEN-0257",
+      "unit": "kuo-toa",
+      "scope": "base fighters and listed lair offices subtotal",
+      "target": 582,
+      "scenario_value": 582,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-001",
+      "claim_id": "CEN-0130",
+      "unit": "females",
+      "scope": "base female scenario",
+      "target": 80,
+      "scenario_value": 80,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Base-only female reference computed separately; actual full denominator 582 gives 117. Not independent females.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-001",
+      "claim_id": "CEN-0132",
+      "unit": "associated captives",
+      "scope": "base captive scenario",
+      "target": 200,
+      "scenario_value": 200,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Base-only captive reference computed separately; full scenario 291. Not independent captives.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-002",
+      "claim_id": "CEN-0043",
+      "unit": "adult male warriors",
+      "scope": "tribe base adult male warriors",
+      "target": 400,
+      "scenario_value": 400,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-002",
+      "claim_id": "CEN-0044",
+      "unit": "adult females",
+      "scope": "base adult females",
+      "target": 240,
+      "scenario_value": 240,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-002",
+      "claim_id": "CEN-0045",
+      "unit": "children",
+      "scope": "base children",
+      "target": 640,
+      "scenario_value": 640,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-002",
+      "claim_id": "CEN-0046",
+      "unit": "goblins",
+      "scope": "base tribe subtotal",
+      "target": 1280,
+      "scenario_value": 1280,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-003",
+      "claim_id": "CEN-0043",
+      "unit": "adult male warriors",
+      "scope": "tribe base adult male warriors",
+      "target": 400,
+      "scenario_value": 400,
+      "outcome": "equals_numeric_reference",
+      "qualification": "400 ordinary males are a subset of 477 adult males, not total.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-003",
+      "claim_id": "CEN-0259",
+      "unit": "roles",
+      "scope": "leader and assistant roles at 400 ordinary warriors",
+      "target": 50,
+      "scenario_value": 50,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-003",
+      "claim_id": "CEN-0260",
+      "unit": "roles",
+      "scope": "subchief and guard roles at 400 ordinary warriors",
+      "target": 18,
+      "scenario_value": 18,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-003",
+      "claim_id": "CEN-0261",
+      "unit": "roles",
+      "scope": "chief and personal guard roles",
+      "target": 9,
+      "scenario_value": 9,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-004",
+      "claim_id": "CEN-0051",
+      "unit": "adult male warriors",
+      "scope": "tribe base adult male warriors",
+      "target": 200,
+      "scenario_value": 200,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-004",
+      "claim_id": "CEN-0052",
+      "unit": "adult females",
+      "scope": "base females",
+      "target": 300,
+      "scenario_value": 300,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Female denominator ordinary warriors only.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-004",
+      "claim_id": "CEN-0055",
+      "unit": "officer roles",
+      "scope": "additional sergeants and assistants at base 200",
+      "target": 30,
+      "scenario_value": 30,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-004",
+      "claim_id": "CEN-0262",
+      "unit": "roles",
+      "scope": "chief and subchief bodyguard roles",
+      "target": 21,
+      "scenario_value": 21,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-005",
+      "claim_id": "CEN-0051",
+      "unit": "adult male warriors",
+      "scope": "tribe base adult male warriors",
+      "target": 200,
+      "scenario_value": 200,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-005",
+      "claim_id": "CEN-0055",
+      "unit": "officer roles",
+      "scope": "additional sergeants and assistants at base 200",
+      "target": 30,
+      "scenario_value": 30,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-005",
+      "claim_id": "CEN-0262",
+      "unit": "roles",
+      "scope": "chief and subchief bodyguard roles",
+      "target": 21,
+      "scenario_value": 21,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-006",
+      "claim_id": "CEN-0010",
+      "unit": "adult males",
+      "scope": "tribe base males",
+      "target": 400,
+      "scenario_value": 400,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-006",
+      "claim_id": "CEN-0065",
+      "unit": "kobold roles",
+      "scope": "lair bodyguards",
+      "target": 20,
+      "scenario_value": 20,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-006",
+      "claim_id": "CEN-0066",
+      "unit": "kobold roles",
+      "scope": "chief and chief guards",
+      "target": 9,
+      "scenario_value": 9,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-006",
+      "claim_id": "CEN-0263",
+      "unit": "roles",
+      "scope": "band leaders and bodyguards at base 400",
+      "target": 30,
+      "scenario_value": 30,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-007",
+      "claim_id": "CEN-0154",
+      "unit": "eggs",
+      "scope": "additional lair eggs",
+      "target": 80,
+      "scenario_value": 80,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Egg stock explicitly excluded from resident subtotal and must be reserved separately.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-007",
+      "claim_id": "CEN-0189",
+      "unit": "associated sharks",
+      "scope": "ordinary lair sharks",
+      "target": 8,
+      "scenario_value": 8,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Associated shark stock required separately; not in resident subtotal.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-007",
+      "claim_id": "CEN-0264",
+      "unit": "roles",
+      "scope": "band additional officers at normal encounter maximum",
+      "target": 9,
+      "scenario_value": 9,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Band officers explicitly included in scenario male stock; roles may overlap lair offices.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-008",
+      "claim_id": "CEN-0186",
+      "unit": "females",
+      "scope": "prince lair females",
+      "target": 240,
+      "scenario_value": 240,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-008",
+      "claim_id": "CEN-0187",
+      "unit": "hatchlings",
+      "scope": "prince lair hatchlings",
+      "target": 80,
+      "scenario_value": 80,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-008",
+      "claim_id": "CEN-0188",
+      "unit": "eggs",
+      "scope": "prince lair eggs",
+      "target": 160,
+      "scenario_value": 160,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Egg stock excluded from resident subtotal.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-008",
+      "claim_id": "CEN-0190",
+      "unit": "associated sharks",
+      "scope": "prince lair sharks",
+      "target": 24,
+      "scenario_value": 24,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Associated sharks required separately; not in resident subtotal.",
+      "execution": false
+    },
+    {
+      "scenario": "COMP-008",
+      "claim_id": "CEN-0265",
+      "unit": "roles",
+      "scope": "prince stronghold designated offices",
+      "target": 15,
+      "scenario_value": 15,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Designated offices assumed additional male/female stock as described in V97.",
+      "execution": false
+    },
+    {
+      "scenario": "nixie_80",
+      "claim_id": "CEN-0156",
+      "unit": "nixies",
+      "scope": "tribe",
+      "target": 80,
+      "scenario_value": 80,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "nixie_80",
+      "claim_id": "CEN-0157",
+      "unit": "nixies",
+      "scope": "family-count joint endpoint",
+      "target": 120,
+      "scenario_value": 80,
+      "outcome": "below_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "nixie_120",
+      "claim_id": "CEN-0156",
+      "unit": "nixies",
+      "scope": "tribe",
+      "target": 80,
+      "scenario_value": 120,
+      "outcome": "diagnostic_scope_conflict",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "nixie_120",
+      "claim_id": "CEN-0157",
+      "unit": "nixies",
+      "scope": "family-count joint endpoint",
+      "target": 120,
+      "scenario_value": 120,
+      "outcome": "diagnostic_scope_conflict",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "myconid_200",
+      "claim_id": "CEN-0012",
+      "unit": "individuals",
+      "scope": "lair printed count",
+      "target": 200,
+      "scenario_value": 200,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "myconid_200",
+      "claim_id": "CEN-0013",
+      "unit": "circles",
+      "scope": "community circles",
+      "target": 10,
+      "scenario_value": 10,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "myconid_200",
+      "claim_id": "CEN-0242",
+      "unit": "myconids",
+      "scope": "circle composition",
+      "target": 20,
+      "scenario_value": 20,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "myconid_201",
+      "claim_id": "CEN-0012",
+      "unit": "individuals",
+      "scope": "lair printed count",
+      "target": 200,
+      "scenario_value": 201,
+      "outcome": "diagnostic_scope_conflict",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "myconid_201",
+      "claim_id": "CEN-0013",
+      "unit": "circles",
+      "scope": "community circles",
+      "target": 10,
+      "scenario_value": 10,
+      "outcome": "diagnostic_scope_conflict",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "myconid_201",
+      "claim_id": "CEN-0242",
+      "unit": "myconids",
+      "scope": "circle composition",
+      "target": 20,
+      "scenario_value": 20,
+      "outcome": "diagnostic_scope_conflict",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "neogi_cohort",
+      "claim_id": "CEN-0176",
+      "unit": "newly emerged neogi",
+      "scope": "emerging brood",
+      "target": 40,
+      "scenario_value": 40,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "neogi_cohort",
+      "claim_id": "CEN-0177",
+      "unit": "surviving neogi",
+      "scope": "surviving brood",
+      "target": 6,
+      "scenario_value": 6,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "neogi_cohort",
+      "claim_id": "CEN-0178",
+      "unit": "young neogi",
+      "scope": "conditional defensive release",
+      "target": 8,
+      "scenario_value": 8,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Alternative premature release is drawn from future brood; not simultaneous additional stock.",
+      "execution": false
+    },
+    {
+      "scenario": "yellow_musk",
+      "claim_id": "CEN-0250",
+      "unit": "flowers",
+      "scope": "flower inventory",
+      "target": 12,
+      "scenario_value": 12,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Structures, not individuals.",
+      "execution": false
+    },
+    {
+      "scenario": "yellow_musk",
+      "claim_id": "CEN-0251",
+      "unit": "yellow musk zombies",
+      "scope": "host capacity scenario",
+      "target": 6,
+      "scenario_value": 6,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "yellow_musk",
+      "claim_id": "CEN-0268",
+      "unit": "converted hosts per creeper",
+      "scope": "plant control capacity",
+      "target": 6,
+      "scenario_value": 6,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Capacity not extra hosts; same six as CEN-0251.",
+      "execution": false
+    },
+    {
+      "scenario": "illithid_city",
+      "claim_id": "CEN-0020",
+      "unit": "illithids",
+      "scope": "underground city",
+      "target": 2000,
+      "scenario_value": 2000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "illithid_city",
+      "claim_id": "CEN-0021",
+      "unit": "associated captives",
+      "scope": "city captives",
+      "target": 4000,
+      "scenario_value": 4000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "illithid_city",
+      "claim_id": "CEN-0064",
+      "unit": "composite elder-brain entity",
+      "scope": "community elder-brain",
+      "target": 1,
+      "scenario_value": 1,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "tinker_named",
+      "claim_id": "CEN-0168",
+      "unit": "tinker gnomes",
+      "scope": "named Mount Nevermind settlement",
+      "target": 59000,
+      "scenario_value": 59000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "tinker_named",
+      "claim_id": "CEN-0118",
+      "unit": "tinker gnomes",
+      "scope": "ordinary colony reference",
+      "target": 400,
+      "scenario_value": 0,
+      "outcome": "below_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "tinker_distinct",
+      "claim_id": "CEN-0168",
+      "unit": "tinker gnomes",
+      "scope": "named Mount Nevermind settlement",
+      "target": 59000,
+      "scenario_value": 59000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "tinker_distinct",
+      "claim_id": "CEN-0118",
+      "unit": "tinker gnomes",
+      "scope": "ordinary colony reference",
+      "target": 400,
+      "scenario_value": 400,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "githzerai_min_sites",
+      "claim_id": "CEN-0003",
+      "unit": "githzerai",
+      "scope": "Shra'kt'lor named capital",
+      "target": 2000000,
+      "scenario_value": 2000000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "githzerai_min_sites",
+      "claim_id": "CEN-0004",
+      "unit": "githzerai",
+      "scope": "typical native fortress",
+      "target": 3000,
+      "scenario_value": 0,
+      "outcome": "below_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "githzerai_min_sites",
+      "claim_id": "CEN-0005",
+      "unit": "githzerai",
+      "scope": "Prime fortress",
+      "target": 500,
+      "scenario_value": 500,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "githzerai_min_sites",
+      "claim_id": "CEN-0032",
+      "unit": "githzerai",
+      "scope": "typical Limbo city",
+      "target": 100000,
+      "scenario_value": 2000000,
+      "outcome": "meets_reported_lower_reference",
+      "qualification": "Named capital used as typical city reference; no extra city assumed.",
+      "execution": false
+    },
+    {
+      "scenario": "githzerai_multiple_sites",
+      "claim_id": "CEN-0003",
+      "unit": "githzerai",
+      "scope": "Shra'kt'lor named capital",
+      "target": 2000000,
+      "scenario_value": 2000000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "githzerai_multiple_sites",
+      "claim_id": "CEN-0004",
+      "unit": "githzerai",
+      "scope": "typical native fortress",
+      "target": 3000,
+      "scenario_value": 3000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "githzerai_multiple_sites",
+      "claim_id": "CEN-0005",
+      "unit": "githzerai",
+      "scope": "Prime fortress",
+      "target": 500,
+      "scenario_value": 500,
+      "outcome": "equals_numeric_reference",
+      "qualification": "500 per fortress, not 1000 per site.",
+      "execution": false
+    },
+    {
+      "scenario": "githzerai_multiple_sites",
+      "claim_id": "CEN-0032",
+      "unit": "githzerai",
+      "scope": "typical Limbo city",
+      "target": 100000,
+      "scenario_value": 2000000,
+      "outcome": "meets_reported_lower_reference",
+      "qualification": "Named capital used as typical city reference; no extra city assumed.",
+      "execution": false
+    },
+    {
+      "scenario": "orc_nested",
+      "claim_id": "CEN-0014",
+      "unit": "orcs",
+      "scope": "fort",
+      "target": 400,
+      "scenario_value": 0,
+      "outcome": "below_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "orc_nested",
+      "claim_id": "CEN-0015",
+      "unit": "orcs",
+      "scope": "mining community",
+      "target": 2000,
+      "scenario_value": 0,
+      "outcome": "below_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "orc_nested",
+      "claim_id": "CEN-0016",
+      "unit": "orcs",
+      "scope": "city",
+      "target": 20000,
+      "scenario_value": 20000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "orc_distinct",
+      "claim_id": "CEN-0014",
+      "unit": "orcs",
+      "scope": "fort",
+      "target": 400,
+      "scenario_value": 400,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "orc_distinct",
+      "claim_id": "CEN-0015",
+      "unit": "orcs",
+      "scope": "mining community",
+      "target": 2000,
+      "scenario_value": 2000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "orc_distinct",
+      "claim_id": "CEN-0016",
+      "unit": "orcs",
+      "scope": "city",
+      "target": 20000,
+      "scenario_value": 20000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "sahuagin_capital",
+      "claim_id": "CEN-0017",
+      "unit": "sahuagin",
+      "scope": "reported capital residents",
+      "target": 5000,
+      "scenario_value": 5000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "sahuagin_capital",
+      "claim_id": "CEN-0018",
+      "unit": "sahuagin",
+      "scope": "reported royal retinue",
+      "target": 1000,
+      "scenario_value": 1000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "sahuagin_capital",
+      "claim_id": "CEN-0269",
+      "unit": "roles",
+      "scope": "royal guard and high priestess entourage",
+      "target": 19,
+      "scenario_value": 19,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Potentially nested offices within royal retinue; conditional membership not independent stock.",
+      "execution": false
+    },
+    {
+      "scenario": "sahuagin_provinces",
+      "claim_id": "CEN-0017",
+      "unit": "sahuagin",
+      "scope": "reported capital residents",
+      "target": 5000,
+      "scenario_value": 5000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "V98 combined capital reference 6000 decomposed into 5000 plus 1000 minimum retinue.",
+      "execution": false
+    },
+    {
+      "scenario": "sahuagin_provinces",
+      "claim_id": "CEN-0018",
+      "unit": "sahuagin",
+      "scope": "reported royal retinue",
+      "target": 1000,
+      "scenario_value": 1000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "V98 combined capital reference includes minimum retinue, not an exact upper.",
+      "execution": false
+    },
+    {
+      "scenario": "sahuagin_provinces",
+      "claim_id": "CEN-0184",
+      "unit": "provinces",
+      "scope": "kingdom provincial hierarchy",
+      "target": 9,
+      "scenario_value": 9,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "sahuagin_provinces",
+      "claim_id": "CEN-0186",
+      "unit": "females",
+      "scope": "prince lair females",
+      "target": 240,
+      "scenario_value": 240,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "sahuagin_provinces",
+      "claim_id": "CEN-0187",
+      "unit": "hatchlings",
+      "scope": "prince lair hatchlings",
+      "target": 80,
+      "scenario_value": 80,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "sahuagin_provinces",
+      "claim_id": "CEN-0188",
+      "unit": "eggs",
+      "scope": "prince lair eggs",
+      "target": 160,
+      "scenario_value": 160,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "sahuagin_provinces",
+      "claim_id": "CEN-0190",
+      "unit": "associated sharks",
+      "scope": "prince lair sharks",
+      "target": 24,
+      "scenario_value": 24,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "whale_shared_attendance",
+      "claim_id": "CEN-0246",
+      "unit": "associated common whales",
+      "scope": "giant whale attendants",
+      "target": 8,
+      "scenario_value": 8,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "whale_shared_attendance",
+      "claim_id": "CEN-0247",
+      "unit": "leviathans",
+      "scope": "ordinary ocean resident",
+      "target": 1,
+      "scenario_value": 1,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "whale_shared_attendance",
+      "claim_id": "CEN-0248",
+      "unit": "associated giant whales",
+      "scope": "centennial gathering attendants per leviathan",
+      "target": 20,
+      "scenario_value": 20,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "whale_shared_attendance",
+      "claim_id": "CEN-0249",
+      "unit": "associated other whales",
+      "scope": "centennial gathering attendants per leviathan",
+      "target": 100,
+      "scenario_value": 100,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Assumes overlap with distinct common-whale attendant pool; role not independent additional stock.",
+      "execution": false
+    },
+    {
+      "scenario": "whale_disjoint_attendance",
+      "claim_id": "CEN-0246",
+      "unit": "associated common whales",
+      "scope": "giant whale attendants",
+      "target": 8,
+      "scenario_value": 8,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "whale_disjoint_attendance",
+      "claim_id": "CEN-0247",
+      "unit": "leviathans",
+      "scope": "ordinary ocean resident",
+      "target": 1,
+      "scenario_value": 1,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "whale_disjoint_attendance",
+      "claim_id": "CEN-0248",
+      "unit": "associated giant whales",
+      "scope": "centennial gathering attendants per leviathan",
+      "target": 20,
+      "scenario_value": 20,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "whale_disjoint_attendance",
+      "claim_id": "CEN-0249",
+      "unit": "associated other whales",
+      "scope": "centennial gathering attendants per leviathan",
+      "target": 100,
+      "scenario_value": 100,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "swarm_shared",
+      "claim_id": "CEN-0024",
+      "unit": "insects",
+      "scope": "locust migratory swarm",
+      "target": 2000000,
+      "scenario_value": 2000000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Maximum locust swarm; no separate ordinary grasshopper count evidenced.",
+      "execution": false
+    },
+    {
+      "scenario": "swarm_distinct",
+      "claim_id": "CEN-0023",
+      "unit": "insects",
+      "scope": "grasshopper migratory swarm",
+      "target": 1000000,
+      "scenario_value": 1000000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "swarm_distinct",
+      "claim_id": "CEN-0024",
+      "unit": "insects",
+      "scope": "locust migratory swarm",
+      "target": 2000000,
+      "scenario_value": 2000000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Conditional scenario; no independent census or unconditional source obligation satisfaction.",
+      "execution": false
+    },
+    {
+      "scenario": "gnoll_base",
+      "claim_id": "CEN-0006",
+      "unit": "adult males",
+      "scope": "lair adult males",
+      "target": 200,
+      "scenario_value": 200,
+      "outcome": "equals_numeric_reference",
+      "qualification": "p158, leadership and elite guards included in base males by assumption; at least 30 slaves. Surface/underground associated guards alternative.",
+      "execution": false
+    },
+    {
+      "scenario": "gnoll_base",
+      "claim_id": "CEN-0007",
+      "unit": "adult females",
+      "scope": "lair base females",
+      "target": 100,
+      "scenario_value": 100,
+      "outcome": "equals_numeric_reference",
+      "qualification": "p158, leadership and elite guards included in base males by assumption; at least 30 slaves. Surface/underground associated guards alternative.",
+      "execution": false
+    },
+    {
+      "scenario": "gnoll_base",
+      "claim_id": "CEN-0008",
+      "unit": "young",
+      "scope": "lair base young",
+      "target": 600,
+      "scenario_value": 600,
+      "outcome": "equals_numeric_reference",
+      "qualification": "p158, leadership and elite guards included in base males by assumption; at least 30 slaves. Surface/underground associated guards alternative.",
+      "execution": false
+    },
+    {
+      "scenario": "gnoll_base",
+      "claim_id": "CEN-0009",
+      "unit": "associated captives",
+      "scope": "lair slaves",
+      "target": 30,
+      "scenario_value": 30,
+      "outcome": "equals_numeric_reference",
+      "qualification": "p158, leadership and elite guards included in base males by assumption; at least 30 slaves. Surface/underground associated guards alternative.",
+      "execution": false
+    },
+    {
+      "scenario": "gnoll_distinct_offices",
+      "claim_id": "CEN-0006",
+      "unit": "adult males",
+      "scope": "lair adult males",
+      "target": 200,
+      "scenario_value": 200,
+      "outcome": "equals_numeric_reference",
+      "qualification": "p158, assume all roles additional adult males, ceil female and slave ratios, young twice all adults. Source does not unambiguously require disjoint roles.",
+      "execution": false
+    },
+    {
+      "scenario": "cloud_giant_network",
+      "claim_id": "CEN-0105",
+      "unit": "cloud giants",
+      "scope": "clan",
+      "target": 6,
+      "scenario_value": 6,
+      "outcome": "equals_numeric_reference",
+      "qualification": "p132, one clan knows up to eight others; assume all nine distinct, maximal and half immature in their lairs. No proof all know each other.",
+      "execution": false
+    },
+    {
+      "scenario": "cloud_giant_network",
+      "claim_id": "CEN-0106",
+      "unit": "clans",
+      "scope": "known clan network",
+      "target": 9,
+      "scenario_value": 9,
+      "outcome": "equals_numeric_reference",
+      "qualification": "p132, one clan knows up to eight others; assume all nine distinct, maximal and half immature in their lairs. No proof all know each other.",
+      "execution": false
+    },
+    {
+      "scenario": "cloud_giant_network",
+      "claim_id": "CEN-0107",
+      "unit": "immature giants",
+      "scope": "immature clan members",
+      "target": 3,
+      "scenario_value": 3,
+      "outcome": "equals_numeric_reference",
+      "qualification": "p132, one clan knows up to eight others; assume all nine distinct, maximal and half immature in their lairs. No proof all know each other.",
+      "execution": false
+    },
+    {
+      "scenario": "neogi_host_stock",
+      "claim_id": "CEN-0179",
+      "unit": "associated umber hulks",
+      "scope": "personal slave obligations at encounter fallback",
+      "target": 8,
+      "scenario_value": 8,
+      "outcome": "equals_numeric_reference",
+      "qualification": "p268, encounter fallback eight ordinary neogi and one personal umber hulk each; separate species/host stock; not proof 8 unrelated umber hulks outside this group.",
+      "execution": false
+    },
+    {
+      "scenario": "aarakocra_tribe",
+      "claim_id": "CEN-0001",
+      "unit": "members",
+      "scope": "tribe",
+      "target": 30,
+      "scenario_value": 30,
+      "outcome": "equals_numeric_reference",
+      "qualification": "p5, tribal design maximum; V98 hunting reference, no independent second encounter group.",
+      "execution": false
+    },
+    {
+      "scenario": "merrow_mixed_tribe",
+      "claim_id": "CEN-0149",
+      "unit": "merrow",
+      "scope": "typical tribe",
+      "target": 64,
+      "scenario_value": 64,
+      "outcome": "equals_numeric_reference",
+      "qualification": "p273 V99/V102 conditional tribal reference; mixed range, not lake density.",
+      "execution": false
+    },
+    {
+      "scenario": "tarrasque_unique",
+      "claim_id": "CEN-0019",
+      "unit": "individual",
+      "scope": "unique known individual",
+      "target": 1,
+      "scenario_value": 1,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Inherited V97 one known individual; active/dormant states not separate stock.",
+      "execution": false
+    },
+    {
+      "scenario": "velvet_ant_swarm",
+      "claim_id": "CEN-0022",
+      "unit": "insects",
+      "scope": "velvet ant migratory swarm",
+      "target": 100000,
+      "scenario_value": 100000,
+      "outcome": "equals_numeric_reference",
+      "qualification": "Inherited V99 count endpoint; transient packing not regional population density.",
+      "execution": false
+    }
+  ],
+  "additional_scenarios": [
+    {
+      "id": "gnoll_base",
+      "refs": {
+        "CEN-0006": 200,
+        "CEN-0007": 100,
+        "CEN-0008": 600,
+        "CEN-0009": 30
+      },
+      "stocks": {
+        "adult_males": 200,
+        "adult_females": 100,
+        "young": 600,
+        "residents": 900,
+        "captives": 30
+      },
+      "note": "p158, leadership and elite guards included in base males by assumption; at least 30 slaves. Surface/underground associated guards alternative."
+    },
+    {
+      "id": "gnoll_distinct_offices",
+      "refs": {
+        "CEN-0006": 200
+      },
+      "stocks": {
+        "ordinary_males": 200,
+        "additional_leaders": 10,
+        "chieftain": 1,
+        "elite_guards": 12,
+        "all_males": 223,
+        "females": 112,
+        "young": 670,
+        "residents": 1005,
+        "captives_min": 34
+      },
+      "note": "p158, assume all roles additional adult males, ceil female and slave ratios, young twice all adults. Source does not unambiguously require disjoint roles."
+    },
+    {
+      "id": "cloud_giant_network",
+      "refs": {
+        "CEN-0105": 6,
+        "CEN-0106": 9,
+        "CEN-0107": 3
+      },
+      "stocks": {
+        "clans": 9,
+        "members_per_clan": 6,
+        "immatures_per_lair": 3,
+        "residents": 54,
+        "immatures": 27,
+        "adults": 27
+      },
+      "note": "p132, one clan knows up to eight others; assume all nine distinct, maximal and half immature in their lairs. No proof all know each other."
+    },
+    {
+      "id": "neogi_host_stock",
+      "refs": {
+        "CEN-0179": 8
+      },
+      "stocks": {
+        "ordinary_neogi": 8,
+        "personal_umber_hulks": 8,
+        "combined_live_stock": 16
+      },
+      "note": "p268, encounter fallback eight ordinary neogi and one personal umber hulk each; separate species/host stock; not proof 8 unrelated umber hulks outside this group."
+    },
+    {
+      "id": "aarakocra_tribe",
+      "refs": {
+        "CEN-0001": 30
+      },
+      "stocks": {
+        "tribe_members": 30
+      },
+      "note": "p5, tribal design maximum; V98 hunting reference, no independent second encounter group."
+    },
+    {
+      "id": "merrow_mixed_tribe",
+      "refs": {
+        "CEN-0149": 64
+      },
+      "stocks": {
+        "tribe_reference": 64
+      },
+      "note": "p273 V99/V102 conditional tribal reference; mixed range, not lake density."
+    },
+    {
+      "id": "tarrasque_unique",
+      "refs": {
+        "CEN-0019": 1
+      },
+      "stocks": {
+        "known_individual": 1
+      },
+      "note": "Inherited V97 one known individual; active/dormant states not separate stock."
+    },
+    {
+      "id": "velvet_ant_swarm",
+      "refs": {
+        "CEN-0022": 100000
+      },
+      "stocks": {
+        "swarm_insects": 100000
+      },
+      "note": "Inherited V99 count endpoint; transient packing not regional population density."
+    }
+  ],
+  "template_counts": {
+    "candidate_match_only": 329,
+    "no_table_clause": 220,
+    "separate_context_review": 51,
+    "partial_clause_match_only": 70,
+    "no_template_match": 23
+  },
+  "templates": [
+    {
+      "id": "temperate_forest",
+      "climate": "temperate",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:oak_present",
+        "condition:outside",
+        "condition:remote",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:forest",
+        "terrain:hill",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:treetop",
+        "terrain:wilderness"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "temperate_mountains",
+      "climate": "temperate",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:dark",
+        "condition:high_altitude",
+        "condition:remote",
+        "condition:rocky",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:hill",
+        "terrain:land",
+        "terrain:mountain",
+        "terrain:ridge",
+        "terrain:underground"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "temperate_plains",
+      "climate": "temperate",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:outside",
+        "condition:pastoral",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:open_region",
+        "terrain:plain"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "temperate_settlement",
+      "climate": "temperate",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:books_present",
+        "condition:human_presence",
+        "condition:inhabited",
+        "condition:refuse_present",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:city",
+        "terrain:land"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "temperate_farm",
+      "climate": "temperate",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:human_presence",
+        "condition:inhabited",
+        "condition:outside",
+        "condition:pastoral",
+        "condition:rural",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:plain"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "temperate_wetland",
+      "climate": "temperate",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:damp",
+        "condition:moist",
+        "condition:outside",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:bog",
+        "terrain:land",
+        "terrain:marsh",
+        "terrain:river_bank",
+        "terrain:swamp",
+        "terrain:wetland"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "temperate_freshwater",
+      "climate": "temperate",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:large_water_area",
+        "condition:shallow",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:freshwater",
+        "terrain:lake",
+        "terrain:lake_shore",
+        "terrain:pool",
+        "terrain:river"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "temperate_freshwater_deep",
+      "climate": "temperate",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:deep",
+        "condition:large_water_area",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:cave",
+        "terrain:freshwater",
+        "terrain:lake",
+        "terrain:underground"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "temperate_coast",
+      "climate": "temperate",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:outside",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:coast",
+        "terrain:land",
+        "terrain:marine",
+        "terrain:sea_shore"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "temperate_marine",
+      "climate": "temperate",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:deep",
+        "condition:large_water_area",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:marine",
+        "terrain:reef",
+        "terrain:sea_bed"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "warm_marine",
+      "climate": "subtropical",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:deep",
+        "condition:large_water_area",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:marine",
+        "terrain:reef",
+        "terrain:sea_bed"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "warm_coast",
+      "climate": "subtropical",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:outside",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:coast",
+        "terrain:land",
+        "terrain:marine",
+        "terrain:sea_shore"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "tropical_forest",
+      "climate": "tropical",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!terrain:desert",
+        "climate:tropical",
+        "climate:warm",
+        "condition:moist",
+        "condition:outside",
+        "condition:remote",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:forest",
+        "terrain:jungle",
+        "terrain:land",
+        "terrain:treetop",
+        "terrain:wilderness"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "tropical_plain",
+      "climate": "tropical",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:tropical",
+        "climate:warm",
+        "condition:outside",
+        "condition:remote",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:open_region",
+        "terrain:plain"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "tropical_freshwater",
+      "climate": "tropical",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "climate:tropical",
+        "climate:warm",
+        "condition:large_water_area",
+        "condition:shallow",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:freshwater",
+        "terrain:lake",
+        "terrain:pool",
+        "terrain:river"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "desert",
+      "climate": "subtropical",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:arid",
+        "condition:dry",
+        "condition:outside",
+        "condition:remote",
+        "condition:sandy",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:desert",
+        "terrain:land",
+        "terrain:oasis",
+        "terrain:plain"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "subarctic_forest",
+      "climate": "subarctic",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:cold",
+        "climate:subarctic",
+        "condition:cold_to_subarctic",
+        "condition:dark",
+        "condition:remote",
+        "condition:rocky",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:forest",
+        "terrain:land",
+        "terrain:mountain"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "arctic_land",
+      "climate": "arctic",
+      "literals": [
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:arctic",
+        "climate:cold",
+        "condition:cold_to_subarctic",
+        "condition:remote",
+        "condition:rocky",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:hill",
+        "terrain:land",
+        "terrain:mountain",
+        "terrain:plain",
+        "terrain:tundra"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "arctic_marine",
+      "climate": "arctic",
+      "literals": [
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:arctic",
+        "climate:cold",
+        "condition:cold_to_subarctic",
+        "condition:deep",
+        "condition:large_water_area",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:marine",
+        "terrain:sea_bed"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "underground",
+      "climate": "temperate",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:damp",
+        "condition:dark",
+        "condition:deep",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:dungeon",
+        "terrain:labyrinth",
+        "terrain:underground"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "underground_city",
+      "climate": "temperate",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "cloud_island",
+      "climate": "temperate",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:high_altitude",
+        "condition:magical",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:air",
+        "terrain:cloud",
+        "terrain:cloud_island"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "ruin_crypt",
+      "climate": "temperate",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:desolate",
+        "condition:remote",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:dungeon",
+        "terrain:grave_area",
+        "terrain:land",
+        "terrain:ruin",
+        "terrain:tomb",
+        "terrain:underground"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    },
+    {
+      "id": "volcanic_region",
+      "climate": "subtropical",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:arid",
+        "condition:rocky",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:land",
+        "terrain:mountain",
+        "terrain:volcano"
+      ],
+      "area": null,
+      "authority": "chosen local context signature, not actual climate or geography; known tags only"
+    }
+  ],
+  "checks": {
+    "all_claims": true,
+    "unique_claims": true,
+    "unknown_preserved": true,
+    "all_evaluations": true,
+    "no_global": true,
+    "all_prior_refs": true,
+    "no_conflict_promoted": true,
+    "profile_count": true,
+    "profile_unique": true,
+    "template_count": true,
+    "template_unique": true,
+    "template_noncontradictory": true,
+    "all_matches_valid": true,
+    "no_allocations": true,
+    "gnoll_base": true,
+    "gnoll_distinct": true,
+    "cloud_network": true,
+    "host_not_duplicate": true
+  },
+  "global_census": null,
+  "prime_area": null
+}
