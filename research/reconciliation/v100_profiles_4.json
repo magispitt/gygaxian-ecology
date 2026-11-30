@@ -1,0 +1,6784 @@
+{
+  "rows": [
+    {
+      "profile_id": "S0351",
+      "habitat_id": "HAB-0101",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "condition:dimly_lit",
+            "terrain:aquatic"
+          ],
+          "media": [
+            "water_unspecified"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 2,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0352",
+      "habitat_id": "HAB-0155",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0556",
+      "habitat_id": "HAB-0155",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0353",
+      "habitat_id": "HAB-0155",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0354",
+      "habitat_id": "HAB-0025",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0014",
+        "CEN-0015",
+        "CEN-0016",
+        "CEN-0243"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0014",
+        "CEN-0015",
+        "CEN-0016",
+        "CEN-0243"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 300,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0060"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0355",
+      "habitat_id": "HAB-0025",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 80,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0356",
+      "habitat_id": "HAB-0155",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0357",
+      "habitat_id": "HAB-0155",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0358",
+      "habitat_id": "HAB-0178",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0061"
+      ],
+      "resource_edges": [
+        "RES-071"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0359",
+      "habitat_id": "HAB-0172",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 10,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0062"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0360",
+      "habitat_id": "HAB-0069",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:mountain"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0150",
+        "CEN-0151"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0150",
+        "CEN-0151"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 8,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-076",
+        "RES-077"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0361",
+      "habitat_id": "HAB-0067",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0362",
+      "habitat_id": "HAB-0103",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "plane:elysium"
+          ],
+          "media": [
+            "plane:elysium"
+          ]
+        }
+      ],
+      "context_status": "historical_explicit_context",
+      "plane_context": {
+        "native": [],
+        "prime": "secluded Prime lairs or Elysium residence",
+        "basis": "printed p289; Travel abilities broader than residence.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 289,
+        "resident_contexts": [
+          "Elysium",
+          "Prime Material"
+        ],
+        "native_origin_status": "not established by inspected passage"
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 3,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0363",
+      "habitat_id": "HAB-0048",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0152"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0152"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 18,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0364",
+      "habitat_id": "HAB-0178",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0365",
+      "habitat_id": "HAB-0238",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:hill"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 2,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0366",
+      "habitat_id": "HAB-0061",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 20,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0367",
+      "habitat_id": "HAB-0025",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 2,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0368",
+      "habitat_id": "HAB-0025",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0369",
+      "habitat_id": "HAB-0236",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 10,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0370",
+      "habitat_id": "HAB-0180",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0250",
+        "CEN-0268"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0250",
+        "CEN-0268"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0371",
+      "habitat_id": "HAB-0180",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0251"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0251"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "converted hosts per maximum-flowered creeper",
+        "basis": "conditional capacity; not independent census"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-016"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0372",
+      "habitat_id": "HAB-0188",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0373",
+      "habitat_id": "HAB-0194",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0374",
+      "habitat_id": "HAB-0061",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-043",
+        "RES-044"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0375",
+      "habitat_id": "HAB-0020",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "condition:oak_present",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0221"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0221"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-045"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0376",
+      "habitat_id": "HAB-0167",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:swamp"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "condition:wet",
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 3,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0377",
+      "habitat_id": "HAB-0164",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0378",
+      "habitat_id": "HAB-0192",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0379",
+      "habitat_id": "HAB-0279",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:warm",
+            "condition:wet",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:warm",
+            "condition:wet",
+            "terrain:cave"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 20,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0380",
+      "habitat_id": "HAB-0155",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 8,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0381",
+      "habitat_id": "HAB-0059",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-046"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0382",
+      "habitat_id": "HAB-0078",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:arctic",
+            "terrain:plain"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-047",
+        "RES-048"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0383",
+      "habitat_id": "HAB-0082",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "condition:arid",
+            "terrain:desert"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-049"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0384",
+      "habitat_id": "HAB-0030",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:marsh"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-050"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0385",
+      "habitat_id": "HAB-0158",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:cave",
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 24,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0386",
+      "habitat_id": "HAB-0246",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:jungle"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:swamp"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:jungle"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:swamp"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0065"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0387",
+      "habitat_id": "HAB-0246",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:jungle"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:swamp"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:jungle"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:swamp"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "historical_explicit_context",
+      "plane_context": {
+        "native": [
+          "Outer Planes (unspecified for maharajah only)"
+        ],
+        "prime": "rank-specific allocation unresolved",
+        "basis": "V92 source-linked caste and island claim"
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0063"
+      ],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [
+        "CEN-0063"
+      ],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0063",
+        "VAR-0064"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V7A011",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "unresolved_no_clause",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0066",
+        "VAR-0067",
+        "VAR-0068"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V7A012",
+      "habitat_id": "HAB-0155",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 24,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0388",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "unresolved_no_clause",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0389",
+      "habitat_id": "HAB-0166",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:mountain"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 2,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0390",
+      "habitat_id": "HAB-0155",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 3,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0069"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0391",
+      "habitat_id": "HAB-0155",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 2,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-029"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0392",
+      "habitat_id": "HAB-0216",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0017",
+        "CEN-0018",
+        "CEN-0153",
+        "CEN-0154",
+        "CEN-0184",
+        "CEN-0185",
+        "CEN-0186",
+        "CEN-0187",
+        "CEN-0188",
+        "CEN-0189",
+        "CEN-0190",
+        "CEN-0264",
+        "CEN-0265",
+        "CEN-0266",
+        "CEN-0267",
+        "CEN-0269"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0017",
+        "CEN-0018",
+        "CEN-0153",
+        "CEN-0154",
+        "CEN-0184",
+        "CEN-0185",
+        "CEN-0186",
+        "CEN-0187",
+        "CEN-0188",
+        "CEN-0189",
+        "CEN-0190",
+        "CEN-0264",
+        "CEN-0265",
+        "CEN-0266",
+        "CEN-0267",
+        "CEN-0269"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 80,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0030",
+        "VAR-0070"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0393",
+      "habitat_id": "HAB-0201",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 8,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0394",
+      "habitat_id": "HAB-0179",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0395",
+      "habitat_id": "HAB-0088",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:coast",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine",
+            "shore_or_interface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V7A007",
+      "habitat_id": "HAB-0090",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "condition:cold_to_subarctic",
+            "terrain:aquatic"
+          ],
+          "media": [
+            "water_unspecified"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0071",
+        "VAR-0072",
+        "VAR-0073"
+      ],
+      "resource_edges": [
+        "RES-051",
+        "RES-052"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0396",
+      "habitat_id": "HAB-0043",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:ruin"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:chamber",
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 20,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0397",
+      "habitat_id": "HAB-0004",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:open_region"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0081"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0081"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 8,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0398",
+      "habitat_id": "HAB-0004",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:open_region"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 2,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0399",
+      "habitat_id": "HAB-0193",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:marine",
+            "terrain:wilderness"
+          ],
+          "media": [
+            "marine",
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:freshwater",
+            "terrain:wilderness"
+          ],
+          "media": [
+            "freshwater",
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:marine",
+            "terrain:wilderness"
+          ],
+          "media": [
+            "marine",
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:freshwater",
+            "terrain:wilderness"
+          ],
+          "media": [
+            "freshwater",
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0400",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "unresolved_no_clause",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 30,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0401",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "unresolved_no_clause",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 20,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0402",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "unresolved_no_clause",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0403",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "unresolved_no_clause",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 8,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V7A008",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "unresolved_no_clause",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0404",
+      "habitat_id": "HAB-0125",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "plane:limbo"
+          ],
+          "media": [
+            "plane:limbo"
+          ]
+        }
+      ],
+      "context_status": "historical_explicit_context",
+      "plane_context": {
+        "native": [
+          "Limbo"
+        ],
+        "prime": "Prime occurrence unresolved; Lower Plane travel common",
+        "basis": "printed p318; Caste hierarchy; no independent species count inferred.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 318
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 18,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0074",
+        "VAR-0075",
+        "VAR-0076"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0405",
+      "habitat_id": "HAB-0125",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "plane:limbo"
+          ],
+          "media": [
+            "plane:limbo"
+          ]
+        }
+      ],
+      "context_status": "historical_explicit_context",
+      "plane_context": {
+        "native": [
+          "Limbo"
+        ],
+        "prime": "Prime occurrence unresolved; Lower Plane travel common",
+        "basis": "printed p318; Caste hierarchy; no independent species count inferred.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 318
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0074",
+        "VAR-0075",
+        "VAR-0076"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0406",
+      "habitat_id": "HAB-0157",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "condition:wet",
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0407",
+      "habitat_id": "HAB-0053",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate"
+          ],
+          "media": [
+            "no_positive_medium"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 3,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0408",
+      "habitat_id": "HAB-0057",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical"
+          ],
+          "media": [
+            "no_positive_medium"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 3,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0409",
+      "habitat_id": "HAB-0060",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:warm"
+          ],
+          "media": [
+            "no_positive_medium"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 2,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0410",
+      "habitat_id": "HAB-0060",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:warm"
+          ],
+          "media": [
+            "no_positive_medium"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 2,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0411",
+      "habitat_id": "HAB-0096",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:desert",
+            "terrain:oasis"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 2,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0412",
+      "habitat_id": "HAB-0025",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0413",
+      "habitat_id": "HAB-0025",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0078"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0414",
+      "habitat_id": "HAB-0243",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0180"
+      ],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [
+        "CEN-0180"
+      ],
+      "fallback": {
+        "target": 8,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0415",
+      "habitat_id": "HAB-0242",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0416",
+      "habitat_id": "HAB-0260",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 8,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-015",
+        "RES-084",
+        "RES-085",
+        "RES-086"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0417",
+      "habitat_id": "HAB-0100",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "condition:desolate",
+            "terrain:dungeon"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        },
+        {
+          "literals": [
+            "condition:desolate",
+            "terrain:ruin"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0418",
+      "habitat_id": "HAB-0273",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "REL-0076"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0419",
+      "habitat_id": "HAB-0278",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "REL-0077"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0420",
+      "habitat_id": "HAB-0273",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "REL-0076",
+        "REL-0077",
+        "REL-0078"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0421",
+      "habitat_id": "HAB-0272",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:hill"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "REL-0078"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0422",
+      "habitat_id": "HAB-0036",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "!climate:arctic",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 20,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0423",
+      "habitat_id": "HAB-0036",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "!climate:arctic",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 20,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0424",
+      "habitat_id": "HAB-0036",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "!climate:arctic",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0080"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0425",
+      "habitat_id": "HAB-0036",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "!climate:arctic",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 8,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0081",
+        "VAR-0082",
+        "VAR-0083",
+        "VAR-0084"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0426",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "unresolved_no_clause",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0427",
+      "habitat_id": "HAB-0005",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "unresolved_no_clause",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0428",
+      "habitat_id": "HAB-0036",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "!climate:arctic",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0085",
+        "VAR-0086"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0429",
+      "habitat_id": "HAB-0127",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:meadow"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 100,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0430",
+      "habitat_id": "HAB-0235",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:reef"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0155",
+        "CEN-0217"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0155",
+        "CEN-0217"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 40,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0431",
+      "habitat_id": "HAB-0181",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 20,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0432",
+      "habitat_id": "HAB-0183",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:lake"
+          ],
+          "media": [
+            "freshwater"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0156",
+        "CEN-0157",
+        "CEN-0218",
+        "CEN-0219"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0156",
+        "CEN-0157",
+        "CEN-0218",
+        "CEN-0219"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 80,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0433",
+      "habitat_id": "HAB-0181",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0158"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0158"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 120,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0434",
+      "habitat_id": "HAB-0181",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0435",
+      "habitat_id": "HAB-0014",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "condition:deep",
+            "terrain:aquatic"
+          ],
+          "media": [
+            "water_unspecified"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0436",
+      "habitat_id": "HAB-0269",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "condition:very_deep",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V10A001",
+      "habitat_id": "HAB-0111",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 30,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0087"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0438",
+      "habitat_id": "HAB-0092",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "condition:dark",
+            "terrain:wilderness"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "condition:dark",
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0159"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0159"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0439",
+      "habitat_id": "HAB-0207",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:wetland"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "REL-0067",
+        "REL-0081"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0440",
+      "habitat_id": "HAB-0244",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:mountain"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "REL-0081"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0441",
+      "habitat_id": "HAB-0247",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:jungle"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:jungle"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0074",
+        "CEN-0075",
+        "CEN-0076"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0074",
+        "CEN-0075",
+        "CEN-0076"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 8,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "REL-0079",
+        "VAR-0088",
+        "VAR-0089"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0442",
+      "habitat_id": "HAB-0247",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:jungle"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:jungle"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "REL-0079"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0443",
+      "habitat_id": "HAB-0256",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0077",
+        "CEN-0079",
+        "CEN-0080"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0077",
+        "CEN-0079",
+        "CEN-0080"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "REL-0080",
+        "VAR-0090"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0444",
+      "habitat_id": "HAB-0256",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subtropical",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0078",
+        "CEN-0079",
+        "CEN-0080"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0078",
+        "CEN-0079",
+        "CEN-0080"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 2,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "REL-0080",
+        "VAR-0090"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0445",
+      "habitat_id": "HAB-0222",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "plane:abyss"
+          ],
+          "media": [
+            "plane:abyss"
+          ]
+        }
+      ],
+      "context_status": "historical_explicit_context",
+      "plane_context": {
+        "native": [
+          "Abyss"
+        ],
+        "prime": "Balor pacts with mortals; marilith Prime occurrence unresolved",
+        "basis": "printed p337; True/greater tanar'ri roam Astral and Ethereal, not necessarily permanent residents.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 337
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0031"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0031"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0091",
+        "VAR-0114",
+        "VAR-0115",
+        "VAR-0116",
+        "VAR-0117",
+        "VAR-0118",
+        "VAR-0119",
+        "VAR-0120",
+        "VAR-0121",
+        "VAR-0122",
+        "VAR-0123",
+        "VAR-0124",
+        "VAR-0125",
+        "VAR-0126",
+        "VAR-0127",
+        "VAR-0128"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0446",
+      "habitat_id": "HAB-0222",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "plane:abyss"
+          ],
+          "media": [
+            "plane:abyss"
+          ]
+        }
+      ],
+      "context_status": "historical_explicit_context",
+      "plane_context": {
+        "native": [
+          "Abyss"
+        ],
+        "prime": "Balor pacts with mortals; marilith Prime occurrence unresolved",
+        "basis": "printed p337; True/greater tanar'ri roam Astral and Ethereal, not necessarily permanent residents.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 337
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 2,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0091",
+        "VAR-0114",
+        "VAR-0115",
+        "VAR-0116",
+        "VAR-0117",
+        "VAR-0118",
+        "VAR-0119",
+        "VAR-0120",
+        "VAR-0121",
+        "VAR-0122",
+        "VAR-0123",
+        "VAR-0124",
+        "VAR-0125",
+        "VAR-0126",
+        "VAR-0127",
+        "VAR-0128"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0447",
+      "habitat_id": "HAB-0025",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 1,
+      "claim_ids": [
+        "CEN-0019"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0019"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0448",
+      "habitat_id": "HAB-0262",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:jungle"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0244",
+        "CEN-0245"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0244",
+        "CEN-0245"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 100,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0449",
+      "habitat_id": "HAB-0105",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "plane:ethereal"
+          ],
+          "media": [
+            "plane:ethereal"
+          ]
+        }
+      ],
+      "context_status": "historical_explicit_context",
+      "plane_context": {
+        "native": [
+          "Border Ethereal"
+        ],
+        "prime": "no living Prime residence; transplanar psionic feeding",
+        "basis": "printed p341; Prime manifestation is fatal; must model resource linkage, not resident surface stock.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 341
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 3,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-030",
+        "RES-031",
+        "RES-080",
+        "RES-081",
+        "RES-082",
+        "RES-083"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V7A019",
+      "habitat_id": "HAB-0191",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "condition:arid",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "condition:arid",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 24,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0092",
+        "VAR-0093"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0450",
+      "habitat_id": "HAB-0134",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "plane:olympus"
+          ],
+          "media": [
+            "plane:olympus"
+          ]
+        }
+      ],
+      "context_status": "historical_explicit_context",
+      "plane_context": {
+        "native": [
+          "Olympus"
+        ],
+        "prime": "Prime residency not established by extracted prose",
+        "basis": "printed p343; Home Olympus; named individuals preserve identities.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 343
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 10,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0094",
+        "VAR-0095",
+        "VAR-0096",
+        "VAR-0097",
+        "VAR-0098",
+        "VAR-0099",
+        "VAR-0112",
+        "VAR-0113"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0451",
+      "habitat_id": "HAB-0129",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "!climate:arctic"
+          ],
+          "media": [
+            "no_positive_medium"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0452",
+      "habitat_id": "HAB-0129",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "!climate:arctic"
+          ],
+          "media": [
+            "no_positive_medium"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0453",
+      "habitat_id": "HAB-0080",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:arctic",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:arctic",
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subarctic",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:subarctic",
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0454",
+      "habitat_id": "HAB-0129",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "!climate:arctic"
+          ],
+          "media": [
+            "no_positive_medium"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 8,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0455",
+      "habitat_id": "HAB-0019",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0222"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0222"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 20,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-008",
+        "RES-009",
+        "RES-010"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0456",
+      "habitat_id": "HAB-0046",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0160",
+        "CEN-0161"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0160",
+        "CEN-0161"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 60,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0457",
+      "habitat_id": "HAB-0156",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:mountain"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 1,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 100,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0458",
+      "habitat_id": "HAB-0025",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 1,
+      "claim_ids": [
+        "CEN-0162"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0162"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0100"
+      ],
+      "resource_edges": [
+        "RES-072"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0459",
+      "habitat_id": "HAB-0025",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 3,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0460",
+      "habitat_id": "HAB-0123",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:lake"
+          ],
+          "media": [
+            "freshwater"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:river"
+          ],
+          "media": [
+            "freshwater"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0461",
+      "habitat_id": "HAB-0011",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:coast"
+          ],
+          "media": [
+            "shore_or_interface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0163"
+      ],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [
+        "CEN-0163"
+      ],
+      "fallback": {
+        "target": 8,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0462",
+      "habitat_id": "HAB-0015",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:desert"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0463",
+      "habitat_id": "HAB-0019",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0464",
+      "habitat_id": "HAB-0025",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0205",
+        "CEN-0206"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0205",
+        "CEN-0206"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0465",
+      "habitat_id": "HAB-0075",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:arctic"
+          ],
+          "media": [
+            "no_positive_medium"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0164",
+        "CEN-0207"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0164",
+        "CEN-0207"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0466",
+      "habitat_id": "HAB-0155",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0467",
+      "habitat_id": "HAB-0115",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:freshwater"
+          ],
+          "media": [
+            "freshwater"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 3,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0101"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0468",
+      "habitat_id": "HAB-0201",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V7A013",
+      "habitat_id": "HAB-0137",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:sea_bed"
+          ],
+          "media": [
+            "marine"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:coast"
+          ],
+          "media": [
+            "shore_or_interface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 1,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V7A014",
+      "habitat_id": "HAB-0137",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:sea_bed"
+          ],
+          "media": [
+            "marine"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:coast"
+          ],
+          "media": [
+            "shore_or_interface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 1,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V7A015",
+      "habitat_id": "HAB-0137",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:sea_bed"
+          ],
+          "media": [
+            "marine"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:coast"
+          ],
+          "media": [
+            "shore_or_interface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 1,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V7A016",
+      "habitat_id": "HAB-0137",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:sea_bed"
+          ],
+          "media": [
+            "marine"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:coast"
+          ],
+          "media": [
+            "shore_or_interface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 1,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 2,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V7A017",
+      "habitat_id": "HAB-0137",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:sea_bed"
+          ],
+          "media": [
+            "marine"
+          ]
+        },
+        {
+          "literals": [
+            "terrain:coast"
+          ],
+          "media": [
+            "shore_or_interface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 1,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 3,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V7A018",
+      "habitat_id": "HAB-0055",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "condition:temperate_to_tropical",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 1,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 2,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0469",
+      "habitat_id": "HAB-0025",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0102"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0470",
+      "habitat_id": "HAB-0198",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:plain"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0025",
+        "CEN-0026",
+        "CEN-0027"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0025",
+        "CEN-0026",
+        "CEN-0027"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 16,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0471",
+      "habitat_id": "HAB-0133",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 8,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0103",
+        "VAR-0129",
+        "VAR-0130",
+        "VAR-0131"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0472",
+      "habitat_id": "HAB-0133",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0246"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0246"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 2,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0473",
+      "habitat_id": "HAB-0133",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0247",
+        "CEN-0248",
+        "CEN-0249"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0247",
+        "CEN-0248",
+        "CEN-0249"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0474",
+      "habitat_id": "HAB-0133",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 40,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0475",
+      "habitat_id": "HAB-0133",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0476",
+      "habitat_id": "HAB-0025",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 16,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0477",
+      "habitat_id": "HAB-0050",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:swamp"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0220"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0220"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0478",
+      "habitat_id": "HAB-0132",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "!climate:tropical"
+          ],
+          "media": [
+            "no_positive_medium"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0479",
+      "habitat_id": "HAB-0019",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0480",
+      "habitat_id": "HAB-0019",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V17A001",
+      "habitat_id": "HAB-0075",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:arctic"
+          ],
+          "media": [
+            "no_positive_medium"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 8,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0481",
+      "habitat_id": "HAB-0019",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:forest"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 3,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0482",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "unresolved_no_clause",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 12,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-006"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0483",
+      "habitat_id": "HAB-0185",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:forest",
+            "terrain:mountain"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:temperate",
+            "terrain:jungle",
+            "terrain:mountain"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-078",
+        "RES-087"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0484",
+      "habitat_id": "HAB-0155",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-011",
+        "RES-012"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0485",
+      "habitat_id": "HAB-0155",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-013",
+        "RES-014"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0486",
+      "habitat_id": "HAB-0076",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:arctic",
+            "terrain:hill"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:arctic",
+            "terrain:mountain"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0166"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0166"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0487",
+      "habitat_id": "HAB-0241",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:jungle"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "REL-0083",
+        "VAR-0106",
+        "VAR-0107",
+        "VAR-0108"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0488",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "historical_explicit_context",
+      "plane_context": {
+        "native": [],
+        "prime": "summoned and bound to protected object",
+        "basis": "printed p371; Native plane unspecified in entry; don't invent one from general lore.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 371
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0489",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "historical_explicit_context",
+      "plane_context": {
+        "native": [],
+        "prime": "summoned and bound to protected object",
+        "basis": "printed p371; Native plane unspecified in entry; don't invent one from general lore.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 371
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0490",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "historical_explicit_context",
+      "plane_context": {
+        "native": [],
+        "prime": "summoned and bound to protected object",
+        "basis": "printed p371; Native plane unspecified in entry; don't invent one from general lore.",
+        "verification": "fresh extracted primary prose; no new visual check",
+        "printed_page": 371
+      },
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V7A009",
+      "habitat_id": "HAB-0261",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:freshwater"
+          ],
+          "media": [
+            "freshwater"
+          ]
+        },
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:marine"
+          ],
+          "media": [
+            "marine"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0491",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "unresolved_no_clause",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 24,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-062"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0492",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "unresolved_no_clause",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0493",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "unresolved_no_clause",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-063"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0494",
+      "habitat_id": "HAB-0003",
+      "habitat_status": "broad_unresolved",
+      "branches": [],
+      "context_status": "unresolved_no_clause",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "S0495",
+      "habitat_id": "HAB-0141",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "condition:shallow",
+            "terrain:aquatic"
+          ],
+          "media": [
+            "water_unspecified"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 24,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V49A001",
+      "habitat_id": "HAB-0078",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:arctic",
+            "terrain:plain"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V49A002",
+      "habitat_id": "HAB-0277",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:wilderness"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 6,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V49A003",
+      "habitat_id": "HAB-0277",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:wilderness"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V49A004",
+      "habitat_id": "HAB-0277",
+      "habitat_status": "partial_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:wilderness"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        },
+        {
+          "literals": [
+            "climate:warm",
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V49A005",
+      "habitat_id": "HAB-0155",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:underground"
+          ],
+          "media": [
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [
+        "CEN-0165"
+      ],
+      "claims_with_numeric_reference": [
+        "CEN-0165"
+      ],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "VAR-0104",
+        "VAR-0105"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V49A006",
+      "habitat_id": "HAB-0160",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "terrain:pool",
+            "terrain:underground"
+          ],
+          "media": [
+            "freshwater",
+            "subsurface"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 4,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V49A007",
+      "habitat_id": "HAB-0026",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "condition:books_present",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 1,
+        "unit": "presence",
+        "basis": "provisional_presence_only_no_resolved_maximum"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [
+        "RES-032"
+      ],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V49A008",
+      "habitat_id": "HAB-0027",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "condition:refuse_present",
+            "terrain:land"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 20,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    },
+    {
+      "profile_id": "V49A009",
+      "habitat_id": "HAB-0241",
+      "habitat_status": "interpreted_table_clause",
+      "branches": [
+        {
+          "literals": [
+            "climate:tropical",
+            "terrain:jungle"
+          ],
+          "media": [
+            "terrestrial_feature"
+          ]
+        }
+      ],
+      "context_status": "table_clause_only",
+      "plane_context": null,
+      "plane_overlay": null,
+      "stage_overlay": null,
+      "source_habitat_overlay_count": 0,
+      "claim_ids": [],
+      "claims_with_numeric_reference": [],
+      "claims_without_numeric_reference": [],
+      "fallback": {
+        "target": 20,
+        "unit": "individuals",
+        "basis": "encounter_upper_as_world_design_fallback"
+      },
+      "dragon_conditional_upper": null,
+      "dragon_scope": null,
+      "relationship_ids": [
+        "REL-0082",
+        "REL-0083"
+      ],
+      "resource_edges": [],
+      "assignment": null,
+      "independent_population": null,
+      "area": null
+    }
+  ]
+}
