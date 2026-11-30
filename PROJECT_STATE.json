@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V98",
-  "phase": "source-checked conditional spatial subset and settlement scenarios",
+  "baseline": "V99",
+  "phase": "source-checked spatial constraints, dragon family scope, and conditional resource sensitivity",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -152,7 +152,38 @@
       161,
       306,
       307
-    ]
+    ],
+    "v99_original_image_printed_pages": [
+      63,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      206,
+      251,
+      353,
+      359
+    ],
+    "v99_scope": "Targeted original source images (including 23 dragon table headers and general dragon prose), extracted spatial prose; not complete page-by-page re-audit."
   },
   "confirmed_missing_profiles": [],
   "resolved_missing_profiles": [
@@ -1170,6 +1201,59 @@
       "prime_area": null,
       "scope": "Source-linked overlay only; conditional geometry witness for five profiles, settlement alternatives for three, no physical or ecological feasibility claim. JS assertions executed in connector isolate; standalone Node and Python catalogue validator not run. Canonical CSVs unchanged.",
       "artifact": "research/reconciliation/v98_conditional_habitat.mjs"
+    },
+    "v99": {
+      "spatial_evidence_groups": 248,
+      "new_source_linked_spatial_reviews": 34,
+      "blocked_pairs_reassessed": 9,
+      "dragon_habitat_contexts": 23,
+      "dragon_encounter_tables_image_checked": 23,
+      "dragon_conditional_upper_five": 21,
+      "original_image_printed_pages": [
+        63,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        206,
+        251,
+        353,
+        359
+      ],
+      "assertions_passed": 21,
+      "additional_dragon_structural_checks": {
+        "profiles": 23,
+        "five_max": 21,
+        "unique_ids": 23,
+        "prior_raw_preserved": true
+      },
+      "global_census": null,
+      "prime_area": null,
+      "scope": "Source-linked overlay and conditional geometry/resource arithmetic only. Nine previously blocked spatial pairings reassessed, not all resolved. Historical triage is not source re-adjudication. JS assertions executed; standalone Node and Python catalogue validator not run. No canonical CSV changes.",
+      "artifacts": [
+        "research/reconciliation/v99_spatial_resource_constraints.json",
+        "research/reconciliation/v99_dragon_family_scopes.json",
+        "scripts/validate_v99_spatial_resource.mjs"
+      ]
     }
   },
   "objective": {
