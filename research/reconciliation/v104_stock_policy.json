@@ -1,0 +1,1027 @@
+{
+  "version": "V104",
+  "illithid": {
+    "decision": "User accepts deferring demographic resolution; retain initial illithid city and captives, no requirement to solve persistence before initial-world construction.",
+    "initial_reference": {
+      "illithids": 2000,
+      "captives_minimum": 4000,
+      "elder_brain_composite": 1
+    },
+    "persistence": "unresolved expected decline under literal source reproduction; do not invent stabilizing mechanism",
+    "story_option": "Possible in-world demographic stabilization project as motivation, not established plot, success, or source fact.",
+    "scope": "Generic Gygaxian Ecology only; not Twin Peaks campaign canon."
+  },
+  "source": {
+    "id": "MM2E_1994",
+    "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "checksum_matched": true,
+    "fresh_extracted_pages": [
+      126,
+      127,
+      128,
+      154,
+      251,
+      306,
+      307,
+      358,
+      359
+    ],
+    "note": "Fresh targeted prose review; other references inherited from V97–V103, not fresh verification. No new table-image transcription."
+  },
+  "groups": [
+    [
+      "abrood",
+      [
+        2
+      ],
+      "One parent plus three offspring, one brood; no independent extra adult.",
+      "resident"
+    ],
+    [
+      "kobold_stage",
+      [
+        11,
+        33,
+        34
+      ],
+      "400 base males reference gives 200 females and 40 young; 300 eggs separate, not additional live young; role-expanded alternative remains.",
+      "stage"
+    ],
+    [
+      "githyanki_castle",
+      [
+        28
+      ],
+      "Astral castle: 1 leader, 80 knights, up to 1000 other residents, conditional rank disjointness; total 1081.",
+      "resident"
+    ],
+    [
+      "svirfneblin_city",
+      [
+        29
+      ],
+      "Reported underground city endpoint, not verified existence; mining/patrol roles nested.",
+      "resident"
+    ],
+    [
+      "sea_elf_community",
+      [
+        30,
+        225
+      ],
+      "400 ordinary community members and 20 associated dolphins conditional; dolphins are a different stock, may be shared with dolphin obligations if compatible.",
+      "resident"
+    ],
+    [
+      "balor_known",
+      [
+        31
+      ],
+      "At least 24 known across Abyss, not a single lair or finite maximum.",
+      "resident"
+    ],
+    [
+      "locathah_large_clan",
+      [
+        36,
+        37
+      ],
+      "13 leadership/guard roles inside a clan greater than 120, 16 conditional moray eels separate; clan maximum unresolved.",
+      "role"
+    ],
+    [
+      "merfolk_guards",
+      [
+        42
+      ],
+      "18 trained barracudas conditional, separate species; may be reused from compatible barracuda stock.",
+      "associated"
+    ],
+    [
+      "goblin_captives",
+      [
+        47
+      ],
+      "512 captive slots at base 1280; alternative expanded tribe requires recomputation; captive race membership unresolved.",
+      "associated"
+    ],
+    [
+      "goblin_mounted_event",
+      [
+        48
+      ],
+      "40 additional unmounted worgs at mounted-force event, not total mounted stock.",
+      "event"
+    ],
+    [
+      "goblin_lair_guards",
+      [
+        49,
+        50
+      ],
+      "30 worgs and 12 bugbears conditional lair guard stocks; co-occurrence and overlap with mounted event unresolved.",
+      "associated"
+    ],
+    [
+      "hobgoblin_base",
+      [
+        53,
+        54
+      ],
+      "Base 200 males, 300 females, 600 children =1100; before officer additions; separate alternative composition.",
+      "resident"
+    ],
+    [
+      "hobgoblin_ape_guards",
+      [
+        56
+      ],
+      "12 apes conditional subterranean guard event.",
+      "associated"
+    ],
+    [
+      "bee_hive_encounter",
+      [
+        57
+      ],
+      "200 worker bees at hive encounter, not full colony.",
+      "event"
+    ],
+    [
+      "kobold_boars",
+      [
+        67
+      ],
+      "Five wild boars conditional alternative; not same event as weasels.",
+      "alternative"
+    ],
+    [
+      "kobold_weasels",
+      [
+        68
+      ],
+      "Four giant weasels conditional alternative; not same event as boars.",
+      "alternative"
+    ],
+    [
+      "broken_ones",
+      [
+        69,
+        70
+      ],
+      "60 ordinary and six greater leaders at conditional endpoint; separate role/form stocks, no automatic assumption that greater leaders also ordinary members.",
+      "resident"
+    ],
+    [
+      "centaur_lair",
+      [
+        72,
+        73
+      ],
+      "Six additional males and 30 young in lair; family count has open upper; no full resident total.",
+      "stage"
+    ],
+    [
+      "shedu_herd",
+      [
+        81
+      ],
+      "At least six lesser shedu in greater-led herd, leader not extra lesser.",
+      "associated"
+    ],
+    [
+      "night_hunter_lair",
+      [
+        82
+      ],
+      "30 soft lair reference, not maximum; conflicting wording retained.",
+      "resident"
+    ],
+    [
+      "hive_mother_beholders",
+      [
+        83
+      ],
+      "10 ordinary controlled beholders at one alternative event.",
+      "alternative"
+    ],
+    [
+      "hive_mother_kin",
+      [
+        84
+      ],
+      "20 controlled abomination kin at alternative event, allocation among kin unresolved.",
+      "alternative"
+    ],
+    [
+      "giant_eagle_nests",
+      [
+        85,
+        86
+      ],
+      "20 mated pair nests and 40 adults, nests not living stock.",
+      "resident"
+    ],
+    [
+      "eblis_huts",
+      [
+        87
+      ],
+      "Eight huts are structures; occupancy unknown.",
+      "structure"
+    ],
+    [
+      "cat_cubs_a",
+      [
+        90
+      ],
+      "Three conditional lair cubs; no annual recruitment assumed.",
+      "stage"
+    ],
+    [
+      "lion_pride",
+      [
+        91,
+        92
+      ],
+      "23 conditional total = 3 males + 10 females + 10 cubs; cubs included.",
+      "resident"
+    ],
+    [
+      "tiger_cubs",
+      [
+        93
+      ],
+      "Three conditional cubs per female; denominator female, not whole population.",
+      "stage"
+    ],
+    [
+      "dolphin_swordfish",
+      [
+        94
+      ],
+      "Five associated swordfish at alternative guard event.",
+      "alternative"
+    ],
+    [
+      "dolphin_narwhals",
+      [
+        95
+      ],
+      "Three associated narwhals at alternative guard event.",
+      "alternative"
+    ],
+    [
+      "derro_captives",
+      [
+        98
+      ],
+      "40 associated human captives, separate from 50 derro, potential shared human identity only if same location/time.",
+      "associated"
+    ],
+    [
+      "dao_mazework",
+      [
+        99,
+        100
+      ],
+      "40 dao and 80 captives on Earth plane; leadership membership unresolved; not Great Dismal Delve or Prime caves.",
+      "resident"
+    ],
+    [
+      "jann_tribe",
+      [
+        104
+      ],
+      "30 tribe reference inherited historical number; Prime primary residence; no new image verification.",
+      "resident"
+    ],
+    [
+      "cyclopskin_tribe",
+      [
+        108
+      ],
+      "Approx 80 fighting members; dependents unknown.",
+      "role"
+    ],
+    [
+      "firbolg_clan",
+      [
+        109
+      ],
+      "16 clan members, shaman inclusion unresolved.",
+      "resident"
+    ],
+    [
+      "fire_giant_lair",
+      [
+        110
+      ],
+      "20 lair members, 10 immature at endpoint.",
+      "resident"
+    ],
+    [
+      "frost_giant_lair",
+      [
+        111
+      ],
+      "16 usual lair members, 8 immature.",
+      "resident"
+    ],
+    [
+      "hill_giant_lair",
+      [
+        112
+      ],
+      "16 includes 8 males, 4 females, 4 immature.",
+      "resident"
+    ],
+    [
+      "verbeeg_lair",
+      [
+        116
+      ],
+      "72 base residents =30 males+30 females+12 young.",
+      "resident"
+    ],
+    [
+      "rock_gnome_lair",
+      [
+        117
+      ],
+      "400 members including 100 children; guards separate.",
+      "resident"
+    ],
+    [
+      "forest_gnome_village",
+      [
+        119
+      ],
+      "99 typical upper integer from less than 100; not species cap.",
+      "resident"
+    ],
+    [
+      "gorgon_group",
+      [
+        120
+      ],
+      "One male and three females, conditional group.",
+      "resident"
+    ],
+    [
+      "mite_lair",
+      [
+        121,
+        122
+      ],
+      "24 females and 24 children, adult male count unresolved; no full total.",
+      "stage"
+    ],
+    [
+      "family_clan",
+      [
+        123
+      ],
+      "16 families; members per family unknown.",
+      "structure"
+    ],
+    [
+      "grippli_village",
+      [
+        124,
+        175
+      ],
+      "66 base residents, three mother mates as role subset if compatible; leader and mates inclusion uncertain.",
+      "resident"
+    ],
+    [
+      "halfling_village",
+      [
+        125
+      ],
+      "300 generic village residents; no automatic separate village per subrace.",
+      "resident"
+    ],
+    [
+      "harpy_lair",
+      [
+        126
+      ],
+      "Approx six typical lair inhabitants, soft reference.",
+      "resident"
+    ],
+    [
+      "hell_hound_pack",
+      [
+        127
+      ],
+      "40 native fiery-plane pack, specific plane unresolved; Prime stock not same context.",
+      "resident"
+    ],
+    [
+      "hippocampus_herd",
+      [
+        128
+      ],
+      "Eight herd members, stallion and mares included, other members young.",
+      "resident"
+    ],
+    [
+      "leprechaun_clan",
+      [
+        133
+      ],
+      "20 family clan members; composition denominator unresolved.",
+      "resident"
+    ],
+    [
+      "ixitxachitl_community",
+      [
+        134,
+        191
+      ],
+      "100 typical community members plus 200 associated captives; captive count historical, no new verification; not all one biological population.",
+      "resident"
+    ],
+    [
+      "werebat_lair",
+      [
+        135,
+        136,
+        137
+      ],
+      "Six werebats (two parents four young), 200 ordinary bats and ten giant bats; separate stocks, not summed as werebats.",
+      "resident"
+    ],
+    [
+      "wereraven_lair",
+      [
+        138,
+        139
+      ],
+      "24 family scenario (eight adults and 16 young) plus 100 associated ordinary ravens, separate form/stock.",
+      "resident"
+    ],
+    [
+      "werewolf_family",
+      [
+        140
+      ],
+      "Eight family members, two adults and six cubs.",
+      "resident"
+    ],
+    [
+      "minotaur_community",
+      [
+        141
+      ],
+      "Eight community members.",
+      "resident"
+    ],
+    [
+      "thorny_packs",
+      [
+        142
+      ],
+      "Four packs, members per pack unresolved.",
+      "structure"
+    ],
+    [
+      "muckdweller_lair",
+      [
+        143
+      ],
+      "20 lair residents; community range separate.",
+      "resident"
+    ],
+    [
+      "dark_naga_family",
+      [
+        144
+      ],
+      "Three stable family members.",
+      "resident"
+    ],
+    [
+      "ogre_tribe",
+      [
+        145,
+        146
+      ],
+      "40 base members =20 males+12 females+8 young, eight conditional captives distinct; roles unresolved.",
+      "resident"
+    ],
+    [
+      "ogre_mage_demography",
+      [
+        147,
+        148
+      ],
+      "Five females and three children; males not quantified by tribe clause.",
+      "stage"
+    ],
+    [
+      "peryton_nest",
+      [
+        150,
+        151
+      ],
+      "Eight live nest residents, four conditional eggs separate.",
+      "stage"
+    ],
+    [
+      "piercer_colony",
+      [
+        152
+      ],
+      "About ten typical colony members, soft reference.",
+      "resident"
+    ],
+    [
+      "aquatic_families",
+      [
+        155
+      ],
+      "Five families, members per family unknown.",
+      "structure"
+    ],
+    [
+      "atomie_village",
+      [
+        158
+      ],
+      "144 =120 adults+24 children.",
+      "resident"
+    ],
+    [
+      "su_monster_family",
+      [
+        159
+      ],
+      "Four =two adults+two young.",
+      "resident"
+    ],
+    [
+      "triton_lair",
+      [
+        160,
+        161
+      ],
+      "60 additional males and 12 conditional sea lions; female/young and exceptional offices not resolved in total.",
+      "stage"
+    ],
+    [
+      "troll_pack",
+      [
+        162
+      ],
+      "12 pack members, dominant female assumed nested.",
+      "resident"
+    ],
+    [
+      "ice_troll_group",
+      [
+        164,
+        207
+      ],
+      "12 group members, 20 conditional human/demihuman captives distinct.",
+      "resident"
+    ],
+    [
+      "thunderherder_herd",
+      [
+        165
+      ],
+      "100 desert variant herd members; no independent species assumption.",
+      "resident"
+    ],
+    [
+      "yeti_family",
+      [
+        166
+      ],
+      "Ten joint maximum =1 male+3 females+6 young.",
+      "resident"
+    ],
+    [
+      "lizardfolk_tribe",
+      [
+        167
+      ],
+      "150 soft tribal reference, not finite maximum.",
+      "resident"
+    ],
+    [
+      "djinn_landhold",
+      [
+        169,
+        170,
+        171
+      ],
+      "30 djinn, ten jann, ten elemental creatures; different stock categories, jann transient duration/Prime requirement separately constrain.",
+      "resident"
+    ],
+    [
+      "pech_lair",
+      [
+        172
+      ],
+      "40 members, sex/young inclusion unresolved.",
+      "resident"
+    ],
+    [
+      "elf_band",
+      [
+        174
+      ],
+      "200 soft independent band reference; do not add male camp demographics automatically.",
+      "resident"
+    ],
+    [
+      "lammasu_meeting",
+      [
+        181,
+        182
+      ],
+      "36 lesser and eight greater at monthly event; may be drawn from resident prides, not extra residents.",
+      "event"
+    ],
+    [
+      "mixed_settlement",
+      [
+        183
+      ],
+      "200 total mixed residents, not 200 half-ogres.",
+      "resident"
+    ],
+    [
+      "sahuagin_nobles",
+      [
+        185,
+        266
+      ],
+      "270 noble role slots across nine provinces, king and nine princes four-armed; roles/mutations nested in live residents, simultaneous role feasibility conditional.",
+      "role"
+    ],
+    [
+      "sahuagin_ordinary_extra",
+      [
+        153
+      ],
+      "170 =baron+9 guards+120 females+40 hatchlings, additional to ordinary band, priestesses separate.",
+      "stage"
+    ],
+    [
+      "cave_fisher_lair",
+      [
+        192
+      ],
+      "Four lair members; linear corridor, not surface density.",
+      "resident"
+    ],
+    [
+      "dolphin_school",
+      [
+        194
+      ],
+      "20 at one school; not necessarily whole community.",
+      "event"
+    ],
+    [
+      "piranha_school",
+      [
+        195
+      ],
+      "50 in school; no salinity or density inferred.",
+      "event"
+    ],
+    [
+      "wild_eagle_feeding",
+      [
+        196
+      ],
+      "12 at rich feeding aggregation; not independent resident group.",
+      "event"
+    ],
+    [
+      "hag_covey",
+      [
+        197,
+        198,
+        199,
+        237
+      ],
+      "Three mixed hags, eight ogres/four evil giants and two captive slots under conditional guard/captive events; co-occurrence not established.",
+      "associated"
+    ],
+    [
+      "bumblebee_nest",
+      [
+        200
+      ],
+      "13 including queen, conditional nest encounter not full colony.",
+      "event"
+    ],
+    [
+      "urd_shamans",
+      [
+        201
+      ],
+      "Six shaman roles, subset status unresolved.",
+      "role"
+    ],
+    [
+      "termite_chamber",
+      [
+        202,
+        203
+      ],
+      "120 workers and 36 soldiers in reproductive chamber; separate castes, not entire colony.",
+      "stage"
+    ],
+    [
+      "gopher_colony",
+      [
+        204
+      ],
+      "220 conditional joint encounter/hidden maximum; not density.",
+      "resident"
+    ],
+    [
+      "giant_troll_group",
+      [
+        205,
+        206
+      ],
+      "12 giant trolls and 12 ordinary troll servants; separate forms/stock, no additional ordinary trolls if compatible same stock.",
+      "resident"
+    ],
+    [
+      "frost_giant_large_band",
+      [
+        208,
+        209
+      ],
+      "64 conditional 4× usual lair reference; six winter wolves conditional; not extra 16 lair unless distinct sites.",
+      "resident"
+    ],
+    [
+      "stone_giant_guards",
+      [
+        210
+      ],
+      "Eight conditional cave bears.",
+      "associated"
+    ],
+    [
+      "storm_roc_guard",
+      [
+        211
+      ],
+      "Two rocs at cloud/mountain site; alternative to griffons.",
+      "alternative"
+    ],
+    [
+      "storm_griffon_guard",
+      [
+        212
+      ],
+      "Four griffons at cloud/mountain site; alternative to rocs.",
+      "alternative"
+    ],
+    [
+      "storm_sea_lion_guard",
+      [
+        213
+      ],
+      "Eight at underwater castle, not cloud-site stock.",
+      "alternative"
+    ],
+    [
+      "gnoll_troll_guard",
+      [
+        214
+      ],
+      "Three subterranean trolls conditional.",
+      "associated"
+    ],
+    [
+      "gnoll_hyena_guard",
+      [
+        215
+      ],
+      "16 surface hyenas conditional alternative.",
+      "alternative"
+    ],
+    [
+      "gnoll_hyaenodon_guard",
+      [
+        216
+      ],
+      "12 surface hyaenodons conditional alternative.",
+      "alternative"
+    ],
+    [
+      "fish_guard",
+      [
+        217
+      ],
+      "Six large carnivorous fish; species allocation unresolved.",
+      "associated"
+    ],
+    [
+      "nixie_gar_guard",
+      [
+        218
+      ],
+      "Two gar at one guard event.",
+      "alternative"
+    ],
+    [
+      "nixie_pike_guard",
+      [
+        219
+      ],
+      "Five pike at alternative event.",
+      "alternative"
+    ],
+    [
+      "wisp_hunt",
+      [
+        220
+      ],
+      "Three cooperative hunters in conditional event, not breeding population.",
+      "event"
+    ],
+    [
+      "oak_control",
+      [
+        221
+      ],
+      "Eight ordinary tree stocks controlled within one mile, no extra creature identity.",
+      "structure"
+    ],
+    [
+      "treant_animation",
+      [
+        222
+      ],
+      "Two ordinary trees temporarily animated, capacity not permanent treant residents.",
+      "structure"
+    ],
+    [
+      "crypt_thing",
+      [
+        223
+      ],
+      "One manufactured guardian per tomb, corpse input separate.",
+      "production"
+    ],
+    [
+      "dolphin_neighbor_sites",
+      [
+        224
+      ],
+      "Four neighboring communities in addition to focal one, no community census inferred; five-mile distance conditional.",
+      "structure"
+    ],
+    [
+      "efreet_jann_visit",
+      [
+        226
+      ],
+      "Four jann temporary visitors, not native Fire stock; Prime return constraints.",
+      "alternative"
+    ],
+    [
+      "efreet_dao_visit",
+      [
+        227
+      ],
+      "Four dao temporary visitors, alternative to jann.",
+      "alternative"
+    ],
+    [
+      "efreet_outpost",
+      [
+        228
+      ],
+      "40 resident efreet at native outpost, distinct from named City of Brass; leader membership unresolved.",
+      "resident"
+    ],
+    [
+      "marid_household",
+      [
+        229
+      ],
+      "20 marids at native household, no empire total.",
+      "resident"
+    ],
+    [
+      "giant_dragonfly_association",
+      [
+        230
+      ],
+      "Six associated dragonflies conditional; not separate from compatible population.",
+      "associated"
+    ],
+    [
+      "githzerai_expedition",
+      [
+        231
+      ],
+      "60 warriors in three-month travelling expedition; not additional to capital/native resident pool if same people at different time.",
+      "event"
+    ],
+    [
+      "gnome_badger_guard",
+      [
+        232
+      ],
+      "30 badgers at one burrowing ally alternative.",
+      "alternative"
+    ],
+    [
+      "gnome_giant_badger_guard",
+      [
+        233
+      ],
+      "12 giant badgers at alternative event.",
+      "alternative"
+    ],
+    [
+      "gnome_wolverine_guard",
+      [
+        234
+      ],
+      "Eight wolverines at alternative event.",
+      "alternative"
+    ],
+    [
+      "illithid_association",
+      [
+        235
+      ],
+      "Two associated illithids conditional; can belong to existing resident population with travel/identity constraints.",
+      "associated"
+    ],
+    [
+      "grell_patriarch",
+      [
+        236
+      ],
+      "One patriarch per hive; worker/philosopher roles separate, no total hive count.",
+      "role"
+    ],
+    [
+      "human_tribal_captives",
+      [
+        238
+      ],
+      "50 captive slots conditional; humans shared with other role profiles, not new species.",
+      "associated"
+    ],
+    [
+      "jackal_companions",
+      [
+        239
+      ],
+      "Six ordinary jackals conditional, separate from jackalwere.",
+      "associated"
+    ],
+    [
+      "lammasu_pride",
+      [
+        240,
+        241
+      ],
+      "Two greater and at least six lesser in resident pride, meeting attendance may reuse members.",
+      "resident"
+    ],
+    [
+      "orc_ogre_guards",
+      [
+        243
+      ],
+      "Five ogres per 200 orcs at conditional underground lair; cannot scale to city by default.",
+      "associated"
+    ],
+    [
+      "spider_wasp_trainers",
+      [
+        244,
+        245
+      ],
+      "Six giant spiders/eight giant wasps, independent conditional events, co-occurrence unresolved.",
+      "associated"
+    ],
+    [
+      "efreet_pashas",
+      [
+        258
+      ],
+      "Six great pasha role holders, nested in native society not added to city population.",
+      "role"
+    ]
+  ]
+}
