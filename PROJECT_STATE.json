@@ -2163,6 +2163,27 @@
         "research/reconciliation/v113_profile_ledger_4.json",
         "scripts/compile_unified_obligations_v113.mjs"
       ]
+    },
+    "v114": {
+      "conditional_allocation_cases": 40,
+      "distinct_allocation_groups": 36,
+      "scope_components_with_complete_local_claim_witness": 7,
+      "scope_components_total": 33,
+      "declared_only_prior": 36,
+      "declared_only_allocated": 31,
+      "declared_only_held": 5,
+      "fallback_profiles_with_local_witness": 29,
+      "claim_references_in_allocations": 58,
+      "alternative_case_groups": 4,
+      "assertions": 2295,
+      "scope": "Conditional local disjoint pools and interval membership/phase/site constraints, separate plane stock, shared caste and named-site alternatives. Local fixed counts only, no global census or final physical sites. Human subset only; captive/host identities separate. Fresh extracted primary prose selected pages, inherited encounter maxima, no fresh image verification. Connector compiler executed; standalone validators not run.",
+      "global_census": null,
+      "prime_area": null,
+      "artifacts": [
+        "research/reconciliation/v114_joint_allocation_policy.json",
+        "research/reconciliation/v114_joint_allocations.json",
+        "scripts/compile_joint_allocations_v114.mjs"
+      ]
     }
   },
   "objective": {
