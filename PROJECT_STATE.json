@@ -1945,6 +1945,39 @@
         "research/reconciliation/v107_site_phase_constraints.json",
         "scripts/compile_site_phase_v107.mjs"
       ]
+    },
+    "v108": {
+      "scenario_count": 288,
+      "alternative_sets": 48,
+      "site_candidates_covered": 29,
+      "engineering_bundles": 3,
+      "kuo_policies": 2,
+      "land_area_range": [
+        2705.159849535111,
+        8718.556869554444
+      ],
+      "marine_area_range": [
+        2705.15984953511,
+        8718.556869554446
+      ],
+      "total_area_range": [
+        5410.319699070221,
+        17437.113739108892
+      ],
+      "subsurface_volume_ft3_range": [
+        16727040.000003148,
+        815880000.0000048
+      ],
+      "assertions": 107142,
+      "prior_integrated_cases": 192,
+      "scope": "Constructive rectangle and floor/volume subset witnesses for all 29 V107 candidate sites across alternative choices; separate from V105 192 witnesses, no world area. Fresh extracted primary p132,214,357 review; no visual verification. Kobold lair corrected to dark damp subterranean under conditional one-clan envelope; wemic prey reservation and seasonal deficits hypothetical; no actual ecological carrying capacity. Goblin captives joined conditionally, kuo-toa alternatives preserved. No canonical tables changed. Connector compiler executed; standalone validators not run.",
+      "global_census": null,
+      "prime_area": null,
+      "artifacts": [
+        "research/reconciliation/v108_geography_policy.json",
+        "research/reconciliation/v108_geography_witnesses.json",
+        "scripts/compile_geography_v108.mjs"
+      ]
     }
   },
   "objective": {

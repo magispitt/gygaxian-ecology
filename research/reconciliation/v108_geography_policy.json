@@ -1,0 +1,120 @@
+{
+  "version": "V108",
+  "source_review": [
+    {
+      "page": 214,
+      "pdf_page": 217,
+      "profile": "S0277",
+      "basis": "Extracted primary text: dark damp underground places and overgrown forests; clan usually controls ten-mile radius from lair; clan up to ten families; tribe/lair/clan equivalence conditional. No visual verification."
+    },
+    {
+      "page": 357,
+      "pdf_page": 360,
+      "profile": "S0470",
+      "basis": "Extracted primary text: carnivores; temperate plains; pride maxima 16 males, 24 females, 12 cubs; up to 30 prides per tribe and eight tribes per nation. No intake or prey yield stated. No visual verification."
+    },
+    {
+      "page": 132,
+      "pdf_page": 135,
+      "profile": "S0172",
+      "basis": "Extracted primary text: primarily cloud-covered temperate/subtropical mountain peaks, crude castles; enchanted cloud minority; giant fruit gardens and trade/raids on other communities, guardian alternatives. No castle spacing or food quantity. No visual verification."
+    }
+  ],
+  "alternatives": {
+    "gnoll": [
+      "gnoll_surface_hyenas",
+      "gnoll_surface_hyaenodons",
+      "gnoll_subterranean"
+    ],
+    "kobold": [
+      "kobold_boar",
+      "kobold_weasel"
+    ],
+    "goblin": [
+      "goblin_nested_worg_guards",
+      "goblin_disjoint_worg_guards"
+    ],
+    "myconid": [
+      "myconid_king_nested",
+      "myconid_king_additional"
+    ],
+    "orc": [
+      "orc_city_only",
+      "orc_distinct_settlements"
+    ]
+  },
+  "fixed": [
+    "hobgoblin_base_and_offices",
+    "merfolk_community",
+    "kuo_toa_base_subsets",
+    "wemic_nested_hierarchy",
+    "tako_tribe",
+    "tabaxi_clan",
+    "cloud_giant_clans",
+    "giant_eagle_nests"
+  ],
+  "assumptions": {
+    "band_width_mi": 20,
+    "kobold_radius_mi": 10,
+    "castle_plot_mi": 1,
+    "minimum_site_plot_mi": 0.1,
+    "land_floor_ft2_per_occupant": [
+      100,
+      500,
+      2000
+    ],
+    "cavern_floor_ft2_per_occupant": [
+      100,
+      500,
+      2000
+    ],
+    "cavern_clear_height_ft": [
+      10,
+      20,
+      40
+    ],
+    "cavern_roof_depth_ft": 100,
+    "pool_water_depth_ft": [
+      20,
+      50,
+      100
+    ],
+    "marine_depth_ft": [
+      100,
+      300,
+      600
+    ],
+    "marine_ft3_per_occupant": [
+      1000,
+      10000,
+      100000
+    ],
+    "wemic_adult_kg_day": [
+      1,
+      2,
+      4
+    ],
+    "wemic_cub_fraction": 0.5,
+    "wemic_net_prey_kg_per_sq_mi_year": [
+      500,
+      2000,
+      8000
+    ],
+    "wemic_seasonal_supply_shares": [
+      0.1,
+      0.3,
+      0.35,
+      0.25
+    ],
+    "days_per_year": 365
+  },
+  "notes": [
+    "Three bundled engineering/food demand scenarios are illustrative, not source-derived or real-world carrying capacity estimates; area includes rectangular unused space; no optimization claim.",
+    "Each site receives a distinct floor plot or water-column reservation; floor allowances exclude eggs, captive species-specific requirements and associated animals' differences in size; no ecological accommodation proof.",
+    "Surface parcels arranged in a temperate-to-warm-to-tropical transect; mountain plots reserved but altitude, actual climate, soil, hydrology and prey production not validated.",
+    "Kobold one-clan 10-mile envelope applied to tribe scenario only conditionally; dark damp underground lair beneath center; control not exclusive in source; chosen exclusive reservation avoids immediate conflict.",
+    "Goblin captives 512 added from V105 same-site base 1280 scenario, not duplicated; other missing roles/stock remain excluded. Kuo-toa ordinary 874+291 captives vs special 1015+338 tested separately, not summed; source rounding assumptions inherited.",
+    "Wemic resource reservation uses adult-equivalent prey intake and annual net accessible meat production assumptions; no additional predators draw from that reservation in this witness; prey species and renewable seasonal stock not proven.",
+    "All routes topological only; no travel time, passage clearance, trade quantities or ecological feasibility proven. Existing V105 geometric witnesses remain separate; no addition to world area."
+  ]
+}
