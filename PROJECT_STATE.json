@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V97",
-  "phase": "effective constraint compilation and conditional geography",
+  "baseline": "V98",
+  "phase": "source-checked conditional spatial subset and settlement scenarios",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -139,6 +139,19 @@
       204,
       214,
       251
+    ],
+    "v98_original_image_printed_pages": [
+      5,
+      20,
+      284,
+      353,
+      366
+    ],
+    "v98_extracted_prose_printed_pages": [
+      156,
+      161,
+      306,
+      307
     ]
   },
   "confirmed_missing_profiles": [],
@@ -1130,6 +1143,33 @@
       "scope": "Deterministic compilation of historical data, with explicit provisional scope links and reference geometry. No new source checks, no full placement or census allocation.",
       "component_files": 12,
       "component_reconstruction_check": "passed on deterministic compiler output in connector JS; committed combined blob present, full connector read unavailable"
+    },
+    "v98": {
+      "spatial_profiles_reviewed": 5,
+      "settlement_profiles_reviewed": 3,
+      "source_image_printed_pages": [
+        5,
+        20,
+        284,
+        353,
+        366
+      ],
+      "source_extracted_prose_printed_pages": [
+        156,
+        161,
+        306,
+        307
+      ],
+      "source_hash_matched": true,
+      "conditional_geometry_profiles": 5,
+      "rectangles": 10,
+      "geometry_reference_area_sq_miles": 10000,
+      "nonenvelope_reference_area_sq_miles": 3877,
+      "assertions_passed": 13,
+      "global_census": null,
+      "prime_area": null,
+      "scope": "Source-linked overlay only; conditional geometry witness for five profiles, settlement alternatives for three, no physical or ecological feasibility claim. JS assertions executed in connector isolate; standalone Node and Python catalogue validator not run. Canonical CSVs unchanged.",
+      "artifact": "research/reconciliation/v98_conditional_habitat.mjs"
     }
   },
   "objective": {
