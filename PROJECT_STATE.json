@@ -2084,6 +2084,85 @@
         "research/reconciliation/v112_effective_claim_overlay.json",
         "scripts/compile_remaining_claims_v112.mjs"
       ]
+    },
+    "v113": {
+      "profiles": 693,
+      "effective_claims": 271,
+      "matched_reference_count": 255,
+      "declared_only_claims": 36,
+      "conditional_slot_or_membership_claims": 219,
+      "unmatched_dispositions": 16,
+      "claim_treatments": {
+        "applicable_endpoint_candidate": 133,
+        "qualified_report_reference": 16,
+        "conditional_scenario_reference": 99,
+        "open_lower_reference": 7,
+        "unquantified": 14,
+        "conflict_unresolved": 1,
+        "ratio_not_stock": 1
+      },
+      "claim_semantics": {
+        "own_group": 58,
+        "own_settlement": 48,
+        "own_demographic_subset": 27,
+        "life_stage": 20,
+        "associated_individuals": 59,
+        "egg_stock": 4,
+        "social_or_site_unit": 10,
+        "unique_entity": 1,
+        "event_stock": 14,
+        "role_membership": 20,
+        "composite_entity": 1,
+        "physical_object_or_structure": 3,
+        "manufactured_guardian_capacity": 1,
+        "host_conversion_capacity": 2,
+        "manufacture_batch_cap": 1,
+        "incidence_ratio": 1,
+        "unknown_area": 1
+      },
+      "scoped_reference_groups": 255,
+      "multi_claim_exact_scope_groups": 0,
+      "scope_relations": 37,
+      "alternative_groups": 8,
+      "linked_scope_components": 33,
+      "identity_relationships": 220,
+      "variant_obligations": 137,
+      "profiles_with_own_claims": 127,
+      "profiles_with_own_or_shared_stock_reference": 93,
+      "fallback_actions": {
+        "retain_fallback_check_equivalence_to_scoped_stock": 93,
+        "encounter_reference_requires_identity_and_site": 522,
+        "presence_only_not_numeric_census": 71,
+        "no_fallback_reference_template_or_unresolved": 3,
+        "special_fallback_unit_or_open_reference": 4
+      },
+      "context_partition": {
+        "table_signature_candidate": 422,
+        "missing_clause": 220,
+        "separate_context": 51
+      },
+      "gap_overlays": 24,
+      "gap_without_fresh_overlay": 196,
+      "context_source_status": {
+        "inherited_context": 472,
+        "no_candidate": 141,
+        "inherited_candidate_only": 55,
+        "fresh_overlay_available": 25
+      },
+      "audit_aliases": 2,
+      "assertions": 3495,
+      "scope": "Unified ledger of 693 profiles and 271 effective claim references; V107 repaired legacy slots preferred, 255 matched references distinguished from declared-only witnesses, 16 unresolved/nonstock dispositions. Explicit scope/alternative/identity links, per-profile fallback policy and effective context register. Original source PDF checksum and page count verified, night hunter pp15–16 visually confirmed contradictory. Two misleading V112 certificate labels given effective aliases without historical ID change. No global census, floor allocation or new geometry. Connector compiler executed; standalone validators not run.",
+      "global_census": null,
+      "prime_area": null,
+      "artifacts": [
+        "research/reconciliation/v113_unified_obligation_policy.json",
+        "research/reconciliation/v113_unified_claim_ledger.json",
+        "research/reconciliation/v113_profile_ledger_1.json",
+        "research/reconciliation/v113_profile_ledger_2.json",
+        "research/reconciliation/v113_profile_ledger_3.json",
+        "research/reconciliation/v113_profile_ledger_4.json",
+        "scripts/compile_unified_obligations_v113.mjs"
+      ]
     }
   },
   "objective": {

@@ -1,0 +1,63 @@
+{
+  "version": "V113",
+  "method": "Unified effective ledger from V97 plus V112 overlay, V105–V112 certificates and V111/V112 habitat overlays. Baseline unchanged. Fresh source image check only for Night Hunter pp15–16; local source SHA256 verified 3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977, 391 pages. No other fresh visual verification.",
+  "night_hunter": {
+    "profile_id": "S0019",
+    "claim_id": "CEN-0082",
+    "table_printed_page": 15,
+    "prose_printed_page": 16,
+    "pdf_pages": [
+      18,
+      19
+    ],
+    "table_encounter_range": [
+      1,
+      12
+    ],
+    "table_lair_range": [
+      1,
+      30
+    ],
+    "prose_typical_lair_minimum_candidate": 31,
+    "prose_typical_lair_upper": null,
+    "decision": "Both contradictory readings visually confirmed. Retain conflict, no hard lair floor, 12 separate encounter fallback candidate only. 31 is integer interpretation of usually >30, not minimum for all lairs."
+  },
+  "rules": {
+    "scope": "Largest comparable endpoint only within identical profile, plane, scope, unit, semantic category and applicability; no cross-scope maximum or automatic sum. Preserve all source IDs, relations and alternatives. A finite maximum may support an applicable design floor, not a source census requirement.",
+    "phase": "Distinct simultaneous sites or planes require disjoint individual assignments; different times permit reuse only with explicit eligible transition and travel. Eggs, converted hosts, composite entities, structures and temporary manifestations use separate units; no cross-unit totals.",
+    "fallback": "If a profile has no linked stock-compatible claim, retain encounter fallback or presence-only reference separately. Linked role/association/structure claim does not automatically satisfy own-profile presence; even a stock-compatible claim does not prove encounter equivalence. Never add fallback to claim stock by default.",
+    "context": "Abstract template match is not placement, fresh prose is not exact climate coverage. Preserve source contexts and candidates separately; no new site, capacity, or plane assignment.",
+    "certificate": "Match flags are arithmetic/scope candidates, not a unified assignment. V107 repaired legacy evaluations take precedence. V112 typed local references are declarations without allocated stock, not independent population certificates."
+  },
+  "audit_notes": [
+    {
+      "certificate": "svirf_related_captives_partial",
+      "effective_label": "centaur_lair_dependents_partial",
+      "claim_ids": [
+        "CEN-0072",
+        "CEN-0073"
+      ],
+      "note": "V112 internal label misleading: V97 identifies S0058 as Centaur. These are additional adult males and young, neither svirfneblin nor captive stock. Stable historical ID retained; effective display alias only."
+    },
+    {
+      "certificate": "derro_existing_city_subset",
+      "effective_label": "derro_existing_lair_subset",
+      "claim_ids": [
+        "CEN-0096"
+      ],
+      "note": "V97 scope lair, existing V105 captive network stock; no extra derro population."
+    }
+  ],
+  "new_scope_relation": {
+    "id": "OVL-037",
+    "type": "distinct_plane_context",
+    "parents": [
+      "CEN-0028"
+    ],
+    "children": [
+      "CEN-0271"
+    ],
+    "note": "Astral stronghold vs Prime underground lair. Distinct simultaneous residents; transfer at different times conditional.",
+    "authority": "V112 supplemental scope, V113 ledger overlay; not solved allocation"
+  }
+}
