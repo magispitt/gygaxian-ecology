@@ -114,7 +114,7 @@ export const constraints = {
         "CEN-0168"
       ],
       "page": 161,
-      "decision": "named capital and other colonies are explicitly distinct in prose; preserve literal Krynn site vs generic analogue as unresolved policy",
+      "decision": "named largest settlement and other colonies are explicitly distinct in prose; preserve literal Krynn site vs generic analogue as unresolved policy",
       "scenarios": [
         {
           "id": "named_only",
@@ -207,7 +207,7 @@ export const constraints = {
       "Flat 100-by-100-mile abstract land patch, temperate mountainous mosaic; designated forest cores have appropriate vegetation and caves/dells where required.",
       "Approximate hunting/territorial values treated as design references, not source hard lower bounds.",
       "Aarakocra hunting envelope may span other species' ranges; nesting and actual hunt paths unspecified; owl defense and trophic conflict remain unsolved.",
-      "Three unicorn adult pairs in separate forests and three wyvern adult pairs are scenario compositions, not claims of published age/sex distribution.",
+      "Three unicorn adult pairs in separately assigned woodland territories (distinct forest cores, or a sufficiently large forest) and three wyvern adult pairs are scenario compositions, not claims of published age/sex distribution.",
       "All eight owlbears are one mated pair with six young in a conditional lair scenario; eggs alternative is not added.",
       "All territorial rectangles apart from encompassing hunting range disjoint; no dragon placed in the behir zones; unknown dragon geography remains unresolved.",
       "No physical planet shape, relief, usable area, prey productivity, demographic persistence or full catalogue placement asserted."
