@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V102",
-  "phase": "scoped stock scenarios, expanded geographical reservations, seasonal renewal and persistence conflict",
+  "baseline": "V103",
+  "phase": "conditional subset optimization, claim-level numerical-reference evaluation and persistence thresholds",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -311,6 +311,36 @@
       251,
       307,
       318,
+      359,
+      366
+    ],
+    "v103_scope": "Verified local source PDF SHA-256, freshly extracted prose targeted to V103 optimizer reviews and additional population scenarios; no fresh statistical image transcription. Historical claims used with their existing qualifications.",
+    "v103_source_pages": [
+      5,
+      13,
+      20,
+      88,
+      129,
+      132,
+      146,
+      156,
+      158,
+      161,
+      216,
+      248,
+      251,
+      253,
+      265,
+      268,
+      273,
+      284,
+      306,
+      307,
+      322,
+      329,
+      341,
+      353,
+      357,
       359,
       366
     ]
@@ -1592,6 +1622,93 @@
         "research/reconciliation/v102_aquatic_source_review.json",
         "scripts/compile_stock_ledger_v102.mjs",
         "scripts/compile_region_resource_v102.mjs"
+      ]
+    },
+    "v103": {
+      "seasonal_area_scenarios": 24,
+      "temperate_land_cases": 144,
+      "abstract_area_lower_range": [
+        10000,
+        41776.501190008945
+      ],
+      "strip_geometry_witness_range": [
+        10000,
+        42976.50120000895
+      ],
+      "abstract_binding_counts": {
+        "resource_and_farm": 92,
+        "hunting": 52
+      },
+      "claim_status_counts": {
+        "conditional_numeric_reference_met": 100,
+        "no_scenario": 139,
+        "linked_not_evaluated": 16,
+        "unresolved_numeric": 14,
+        "evaluated_not_met_or_conflict": 1
+      },
+      "numeric_reference_evaluations": 131,
+      "additional_stock_scenarios": 8,
+      "prior_stock_scenarios": 35,
+      "habitat_signature_templates": 24,
+      "profile_screen_counts": {
+        "candidate_match_only": 329,
+        "no_table_clause": 220,
+        "separate_context_review": 51,
+        "partial_clause_match_only": 70,
+        "no_template_match": 23
+      },
+      "profiles_screened": 693,
+      "maedar_threshold_expected_births": 400,
+      "maedar_independent_95pct_births": 1197,
+      "neogi_conversion_times_later_survival_threshold": [
+        0.16666666666666666,
+        0.3333333333333333
+      ],
+      "illithid_closed_replacement_conflict": true,
+      "source_checksum_matched": true,
+      "source_pages": [
+        5,
+        13,
+        20,
+        88,
+        129,
+        132,
+        146,
+        156,
+        158,
+        161,
+        216,
+        248,
+        251,
+        253,
+        265,
+        268,
+        273,
+        284,
+        306,
+        307,
+        322,
+        329,
+        341,
+        353,
+        357,
+        359,
+        366
+      ],
+      "optimizer_assertions_passed": 18,
+      "coverage_assertions_passed": 18,
+      "committed_output_checks_passed": 11,
+      "global_census": null,
+      "prime_area": null,
+      "scope": "Exact area-budget expressions and constructive strip-packing witnesses for a selected temperate-land subset under explicit assumptions, not a complete world or ecological feasibility. Seasonal minimum estimated by numerical bisection with tolerances; assumed live prey renewal, capacity and retention. Marine/freshwater/fort areas only proxy budgets, not proven geometry or area bounds. 100 claims have conditional numeric-reference matches, not complete claim satisfaction; 131 evaluations include diagnostic and scope-qualified cases. 24 hypothetical local signatures screen source clauses without assignment. New persistence thresholds for maedar and neogi, with illithid conflict retained. No new statistical image verification; local PDF text reviewed. Connector JS compiler functions and output checks executed, standalone repo Node/Python validators not run. Canonical tables unchanged.",
+      "artifacts": [
+        "research/reconciliation/v103_optimization_policy.json",
+        "research/reconciliation/v103_subset_optimizer.json",
+        "research/reconciliation/v103_coverage_policy.json",
+        "research/reconciliation/v103_claim_coverage.json",
+        "research/reconciliation/v103_region_signature_screen.json",
+        "scripts/optimize_subset_v103.mjs",
+        "scripts/compile_coverage_v103.mjs"
       ]
     }
   },
