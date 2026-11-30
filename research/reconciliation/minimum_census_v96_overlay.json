@@ -49,7 +49,8 @@
       343,
       344,
       371,
-      372
+      372,
+      283
     ]
   },
   "claims": [
@@ -4377,6 +4378,16 @@
       "scope_status": "host_conversion_survival",
       "note": "Host/service/infection duration or mortality pertains to conversion and persistence, not independent reproducing species.",
       "verification": "historical normalized evidence individually scope-reviewed; original passage not freshly checked",
+      "numeric_census_target": null,
+      "source_review_pending": true
+    },
+    {
+      "group_id": "OBS-00674",
+      "subject": "Otyugh and neo-otyugh",
+      "measure": "Maturation",
+      "scope_status": "stage_development_or_transition",
+      "note": "Newborn matures in four months; shared gulguthra life history; one offspring per annual one-month mating season is distinct from maturation and survival.",
+      "verification": "fresh extracted primary prose p283, registered PDF checksum matched; not fresh image check",
       "numeric_census_target": null,
       "source_review_pending": true
     }
@@ -8994,9 +9005,9 @@
     {
       "group_id": "OBS-00674",
       "priority": "other_evidence_not_excluded",
-      "disposition": "v95_routed_pending_individual_adjudication",
-      "previous_disposition": "pending_individual_adjudication",
-      "scope_status": "life_history_duration_candidate"
+      "disposition": "v96_historical_scope_review_source_pending",
+      "previous_disposition": "v95_routed_pending_individual_adjudication",
+      "scope_status": "stage_development_or_transition"
     },
     {
       "group_id": "OBS-00675",
@@ -11838,16 +11849,18 @@
         "shadow"
       ],
       "explicit_context": {
-        "native": [
-          "Plane of Shadow",
-          "Prime Material"
-        ],
+        "native": [],
         "prime": "explicit Prime lairs and Shadow lairs; native origin unspecified",
         "basis": "printed p85; Both residence contexts described; no separate census count assigned.",
         "verification": "fresh extracted primary prose; no new visual check",
-        "printed_page": 85
+        "printed_page": 85,
+        "resident_contexts": [
+          "Plane of Shadow",
+          "Prime Material"
+        ],
+        "native_origin_status": "not established by inspected passage"
       },
-      "status": "provisional_source_context",
+      "status": "explicit_context_native_unresolved",
       "native_population_final": null,
       "prime_population_final": null
     },
@@ -15641,16 +15654,18 @@
         "elysium"
       ],
       "explicit_context": {
-        "native": [
-          "Elysium",
-          "Prime Material"
-        ],
+        "native": [],
         "prime": "secluded Prime lairs or Elysium residence",
         "basis": "printed p289; Travel abilities broader than residence.",
         "verification": "fresh extracted primary prose; no new visual check",
-        "printed_page": 289
+        "printed_page": 289,
+        "resident_contexts": [
+          "Elysium",
+          "Prime Material"
+        ],
+        "native_origin_status": "not established by inspected passage"
       },
-      "status": "provisional_source_context",
+      "status": "explicit_context_native_unresolved",
       "native_population_final": null,
       "prime_population_final": null
     },
@@ -17215,14 +17230,16 @@
       "profile_id": "S0112",
       "previous_status": "lexical_plane_review_required",
       "context": {
-        "native": [
-          "Plane of Shadow",
-          "Prime Material"
-        ],
+        "native": [],
         "prime": "explicit Prime lairs and Shadow lairs; native origin unspecified",
         "basis": "printed p85; Both residence contexts described; no separate census count assigned.",
         "verification": "fresh extracted primary prose; no new visual check",
-        "printed_page": 85
+        "printed_page": 85,
+        "resident_contexts": [
+          "Plane of Shadow",
+          "Prime Material"
+        ],
+        "native_origin_status": "not established by inspected passage"
       }
     },
     {
@@ -17472,14 +17489,16 @@
       "profile_id": "S0362",
       "previous_status": "lexical_plane_review_required",
       "context": {
-        "native": [
-          "Elysium",
-          "Prime Material"
-        ],
+        "native": [],
         "prime": "secluded Prime lairs or Elysium residence",
         "basis": "printed p289; Travel abilities broader than residence.",
         "verification": "fresh extracted primary prose; no new visual check",
-        "printed_page": 289
+        "printed_page": 289,
+        "resident_contexts": [
+          "Elysium",
+          "Prime Material"
+        ],
+        "native_origin_status": "not established by inspected passage"
       }
     },
     {
@@ -17998,5 +18017,11 @@
       "construct_production_rows": 13,
       "dragon_age_stages": 12
     }
-  }
+  },
+  "followup_checks": [
+    "all 368 formerly automated routes received scope review",
+    "884 evidence IDs retained",
+    "693 plane records retained",
+    "shadow dragon and phoenix native origins withheld while both resident contexts retained"
+  ]
 }

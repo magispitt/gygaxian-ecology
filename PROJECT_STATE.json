@@ -1056,13 +1056,13 @@
       "claim_patches": 22,
       "canonical_corrections": 1,
       "composition_scenarios": 8,
-      "historical_scope_reviews": 367,
-      "previously_routed_still_unreviewed": 1,
+      "historical_scope_reviews": 368,
+      "previously_routed_still_unreviewed": 0,
       "scope_review_counts": {
         "longevity_context_not_mortality_distribution": 66,
         "incubation_or_hatching": 15,
         "gestation_or_reproductive_delay": 11,
-        "stage_development_or_transition": 77,
+        "stage_development_or_transition": 78,
         "persistence_activity_or_service": 16,
         "resource_or_feeding_constraint": 36,
         "production_binding_or_magical_persistence": 14,
@@ -1072,14 +1072,13 @@
         "host_conversion_survival": 5
       },
       "queue_dispositions": {
-        "v96_historical_scope_review_source_pending": 367,
+        "v96_historical_scope_review_source_pending": 368,
         "v94_scope_review": 235,
         "v93_count_scope_review": 115,
         "v92_scoped_or_identity_review_not_exhaustive": 28,
         "v95_explicit_scope_review": 113,
         "linked_to_v91_scoped_claim_not_exhaustively_adjudicated": 13,
-        "linked_to_v90_draft_claim": 12,
-        "v95_routed_pending_individual_adjudication": 1
+        "linked_to_v90_draft_claim": 12
       },
       "plane_context_updates": 36,
       "plane_context_rows": 693,
@@ -1091,7 +1090,8 @@
       "catalogue_mirror_assertions_passed": 22,
       "global_census": null,
       "prime_area": null,
-      "scope": "Historical normalized records scope-reviewed (not fully primary-verified); 10 original images and targeted source prose. Canonical correction. JS catalogue validator mirror executed on actual CSVs; standalone Python not run."
+      "scope": "Historical normalized records scope-reviewed (not fully primary-verified); 10 original images and targeted source prose. Canonical correction. JS catalogue validator mirror executed on actual CSVs; standalone Python not run.",
+      "followup": "Otyugh maturation p283 extracted prose checked; shadow dragon and phoenix residence contexts distinguished from unknown native origins."
     }
   },
   "objective": {
