@@ -1,0 +1,131 @@
+{
+  "version": "V107",
+  "source_review": {
+    "printed_page": 154,
+    "pdf_page": 157,
+    "method": "direct supplied PDF extracted text; no visual check claimed",
+    "profile_id": "S0191",
+    "candidate_roles": {
+      "leader": 1,
+      "captains": 2,
+      "knight": 1,
+      "warlocks": 2,
+      "sergeants": 3,
+      "gish": 2,
+      "lower_ranks": 50
+    },
+    "lower_roster": 31,
+    "target": 61,
+    "canonical_claim_id": null,
+    "note": "Separate Prime underground lair from CEN-0028 Astral stronghold; two red dragon steeds refer to outside-lair encounter, not permanent lair stock. Pending canonical evidence reconciliation."
+  },
+  "site_rules": [
+    [
+      "gnoll_surface",
+      "S0195",
+      "temperate_plains",
+      "land"
+    ],
+    [
+      "gnoll_subterranean",
+      "S0195",
+      "underground",
+      "subsurface"
+    ],
+    [
+      "kobold",
+      "S0277",
+      "temperate_plains",
+      "land"
+    ],
+    [
+      "goblin",
+      "S0202",
+      "underground",
+      "subsurface"
+    ],
+    [
+      "hobgoblin",
+      "S0244",
+      "underground",
+      "subsurface"
+    ],
+    [
+      "merfolk",
+      "S0317",
+      "temperate_marine",
+      "marine"
+    ],
+    [
+      "kuo_toa",
+      "S0279",
+      "underground_pool",
+      "subsurface_aquatic"
+    ],
+    [
+      "myconid",
+      "S0330",
+      "dark_moist_underground",
+      "subsurface"
+    ],
+    [
+      "wemic",
+      "S0470",
+      "temperate_plains",
+      "land"
+    ],
+    [
+      "orc",
+      "S0354",
+      "temperate_settlement",
+      "land"
+    ],
+    [
+      "tako",
+      "S0443",
+      "warm_marine",
+      "marine"
+    ],
+    [
+      "tabaxi",
+      "S0441",
+      "tropical_forest",
+      "land"
+    ],
+    [
+      "cloud_giant",
+      "S0172",
+      "temperate_mountains",
+      "land"
+    ],
+    [
+      "giant_eagle",
+      "C0004",
+      "temperate_mountains",
+      "land"
+    ]
+  ],
+  "density": {
+    "land": [
+      100,
+      1000,
+      10000
+    ],
+    "marine": [
+      100,
+      1000,
+      10000
+    ],
+    "subsurface": [
+      1000,
+      10000,
+      100000
+    ],
+    "subsurface_aquatic": [
+      1000,
+      10000,
+      100000
+    ]
+  },
+  "density_note": "Hypothetical occupants per square mile of surface or floor footprint, excluding eggs, unknown stock, foraging, travel, depth and volume; not ecological capacity or verified accommodation. No global addition. Mountains avoid magical cloud islands; giant eagle nesting site is candidate only; kuo-toa salinity unknown; jungle vs forest not automatically equivalent."
+}

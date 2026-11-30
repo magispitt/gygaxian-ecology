@@ -1920,6 +1920,31 @@
         "research/reconciliation/v106_population_certificates.json",
         "scripts/compile_population_certificates_v106.mjs"
       ]
+    },
+    "v107": {
+      "repaired_numeric_evaluations": 9,
+      "legacy_evaluations_recomputed": 232,
+      "legacy_phase_gaps_accounted": 32,
+      "legacy_phase_gaps_with_unresolved_fate": 2,
+      "conditional_carry_forward_records": 26,
+      "site_candidates": 29,
+      "site_certificate_count": 19,
+      "footprint_scenarios": 87,
+      "symbolic_region_groups": 34,
+      "clause_profiles": 422,
+      "gap_candidates": 75,
+      "separate_context_profiles": 51,
+      "direct_source_overlays": 50,
+      "denominator_cases": 6,
+      "assertions": 911,
+      "scope": "V105 numerical subset repair; conditional phase accounting with explicit alternate-branch unknowns. V106 site candidates and hypothetical footprint sensitivities, not capacity or coordinates. Distinguish 51 excluded context profiles from 50 direct source overlays; no new gap resolution. Githyanki p154 extracted-text review, no visual check; candidate not canonical. No canonical table changes; connector compiler executed; standalone validators not run.",
+      "global_census": null,
+      "prime_area": null,
+      "artifacts": [
+        "research/reconciliation/v107_site_phase_policy.json",
+        "research/reconciliation/v107_site_phase_constraints.json",
+        "scripts/compile_site_phase_v107.mjs"
+      ]
     }
   },
   "objective": {
