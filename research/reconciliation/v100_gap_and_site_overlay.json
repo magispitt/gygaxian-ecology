@@ -1,0 +1,620 @@
+{
+  "version": "V100",
+  "source_id": "MM2E_1994",
+  "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "scope": "Source gap follow-up, all 28 uncovered symbolic-cover candidates explicitly reviewed. Not automatic additions to the syntactic cover; original ASTs remain unchanged, some terrain still unresolved.",
+  "gap_reviews": [
+    {
+      "profile_ids": [
+        "V5001"
+      ],
+      "printed_pages": [
+        21,
+        22
+      ],
+      "status": "context_candidate",
+      "note": "Deep subterranean and interstellar void communities reported under hive mothers; keep wildspace separate from planetary surface. Specific native origin unknown.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "V5002"
+      ],
+      "printed_pages": [
+        22
+      ],
+      "status": "context_candidate",
+      "note": "Caverns or ruins; blood resource, prefers people and horses; no independent territorial size.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "V5004"
+      ],
+      "printed_pages": [
+        23
+      ],
+      "status": "medium_unresolved",
+      "note": "Wilderness encounters and avoidance of other gauth; magical objects preferred but meat possible. No specific medium added.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "V5005"
+      ],
+      "printed_pages": [
+        23,
+        24
+      ],
+      "status": "planar_task_context",
+      "note": "Summoned from Nirvana for treasure guard duty and returns on release or loss of charge. Native breeding/residence not established from summoning origin alone; add Nirvana service endpoint.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "V5006"
+      ],
+      "printed_pages": [
+        24
+      ],
+      "status": "dependent_site_context",
+      "note": "Death tyrant produced from dying beholder; chamber or trap guarding examples. No independent habitat or species census.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "S0032"
+      ],
+      "printed_pages": [
+        25
+      ],
+      "status": "community_context",
+      "note": "Nesting hive mother can organize beholder/kin community; generic lairs not habitat-specific; kin origin unresolved.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "S0033",
+        "S0034",
+        "S0035",
+        "S0036",
+        "S0037"
+      ],
+      "printed_pages": [
+        25,
+        26
+      ],
+      "status": "community_context",
+      "note": "Remote-area table remains; kin roles and associations suggest community contexts, no specific shared terrain established for each. Director mount separate associated stock; do not infer identical medium for all.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "V6A032"
+      ],
+      "printed_pages": [
+        31
+      ],
+      "status": "context_candidate",
+      "note": "Temperate rural pastoral areas, burrows and abandoned buildings; farms and optional human households; gleaned fruit and grain.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "V6A033"
+      ],
+      "printed_pages": [
+        31
+      ],
+      "status": "host_site_context",
+      "note": "Symbiosis with humans where food handled, dwelling under floors, within walls or crawlspaces.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "S0053"
+      ],
+      "printed_pages": [
+        38
+      ],
+      "status": "host_site_context",
+      "note": "Settled regions and human/other keeper homes; managed and commensal context, not isolated habitat.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "S0147"
+      ],
+      "printed_pages": [
+        116
+      ],
+      "status": "production_context",
+      "note": "Urban settlement with strong collective emotions; common form dies in daylight, not independent stable breeding group.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "S0233"
+      ],
+      "printed_pages": [
+        183
+      ],
+      "status": "context_candidate",
+      "note": "General halfling preference for temperate pastoral countryside, village residence; retain hairfoot distinction.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "S0243"
+      ],
+      "printed_pages": [
+        190
+      ],
+      "status": "context_candidate",
+      "note": "Temperate/tropical desolate rolling hills preferred; protected nest; 10–40 square mile group grazing/hunting area.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "S0247",
+        "S0248",
+        "S0249",
+        "S0250",
+        "S0251",
+        "S0253",
+        "S0254"
+      ],
+      "printed_pages": [
+        194,
+        195
+      ],
+      "status": "managed_context",
+      "note": "Domestic horses can be found wherever people live including high mountains with good roads; pony/mule difficult-terrain uses differ. Preserve table nonmountain wording, record qualified prose exception and no automatic wild breeding requirement.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "S0252"
+      ],
+      "printed_pages": [
+        194,
+        195
+      ],
+      "status": "context_candidate",
+      "note": "Modern horse origin temperate plains and grasslands; wild horse placement candidate, not categorical restriction; retain table nonmountain.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "S0270"
+      ],
+      "printed_pages": [
+        207
+      ],
+      "status": "stage_dependency",
+      "note": "Larval dark moist context; shared adult subterranean/dismal wilderness habitat; fungal symbiosis and transition by consuming psionic brain. No new independent species.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "S0346"
+      ],
+      "printed_pages": [
+        276
+      ],
+      "status": "host_site_context",
+      "note": "Converted slime creature in populated subterranean areas or damp forests/swamps/fens; linked to parent patch within 200 miles on same plane; not independent breeding population.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    },
+    {
+      "profile_ids": [
+        "S0478"
+      ],
+      "printed_pages": [
+        362
+      ],
+      "status": "context_candidate",
+      "note": "Non-tropical table retained; remote areas away from other large predators, den with varied terrain; avoids human settlement. Seasonal resource demand: usual one large quarry per pack per week in cold-season hunting, summer single wolf may consume >30 mice/day; no uniform annual rate.",
+      "verification": "fresh extracted primary prose; not new image verification",
+      "allocation_authorized": false
+    }
+  ],
+  "site_and_geometry_v98": {
+    "source_path": "research/reconciliation/v98_conditional_habitat.mjs",
+    "spatial_reviews": [
+      {
+        "profile": "S0001",
+        "refs": [
+          "CEN-0001",
+          "OBS-00079",
+          "OBS-00080"
+        ],
+        "page": 5
+      },
+      {
+        "profile": "S0031",
+        "refs": [
+          "OBS-00046",
+          "OBS-00047",
+          "OBS-00048",
+          "OBS-00049"
+        ],
+        "page": 20
+      },
+      {
+        "profile": "S0358",
+        "refs": [
+          "OBS-00675",
+          "OBS-00676",
+          "OBS-00677",
+          "P011"
+        ],
+        "page": 284
+      },
+      {
+        "profile": "S0468",
+        "refs": [
+          "OBS-00836",
+          "OBS-00837",
+          "OBS-00838",
+          "P012"
+        ],
+        "page": 353
+      },
+      {
+        "profile": "S0483",
+        "refs": [
+          "OBS-00867",
+          "OBS-00868"
+        ],
+        "page": 366
+      }
+    ],
+    "site_reviews": [
+      {
+        "profile": "S0199",
+        "refs": [
+          "CEN-0118",
+          "CEN-0168"
+        ],
+        "page": 161,
+        "decision": "named largest settlement and other colonies are explicitly distinct in prose; preserve literal Krynn site vs generic analogue as unresolved policy",
+        "scenarios": [
+          {
+            "id": "named_only",
+            "count": 59000,
+            "qualifier": "approximate reported named population; ordinary-colony obligation not met independently"
+          },
+          {
+            "id": "named_plus_other",
+            "count": 59400,
+            "qualifier": "59000 plus separate illustrative 400-member ordinary colony; 400 is a soft seldom-exceeded reference not hard maximum"
+          }
+        ],
+        "habitat": "secluded mountain tunnel networks",
+        "plane": "Prime context; no independent native origin inference"
+      },
+      {
+        "profile": "S0192",
+        "refs": [
+          "CEN-0003",
+          "CEN-0004",
+          "CEN-0005",
+          "CEN-0032",
+          "CEN-0231",
+          "CEN-0270"
+        ],
+        "page": 156,
+        "decision": "capital is an example of a Limbo city, so generic city reference need not be added; native fortress distinction unresolved; Prime fortress necessarily separate from Limbo population; mobile expedition membership not an additional population",
+        "scenarios": [
+          {
+            "id": "capital_city_shared",
+            "limbo": 2000000,
+            "prime": 500,
+            "qualifier": "reported approximate figures; separate typical native fortress not imposed"
+          },
+          {
+            "id": "separate_native_fortress",
+            "limbo": 2003000,
+            "prime": 500,
+            "qualifier": "conditional distinct native fortress at approximate 3000; one Prime fortress only, prose plural remains unsatisfied if literal multiple sites required"
+          }
+        ],
+        "habitat": "Prime fortress on dusty plains; biological wasteland many miles around, no radius supplied",
+        "plane": "Limbo residence and Prime outposts separately"
+      },
+      {
+        "profile": "S0392",
+        "refs": [
+          "CEN-0017",
+          "CEN-0018",
+          "CEN-0184",
+          "CEN-0185",
+          "CEN-0186",
+          "CEN-0187",
+          "CEN-0188",
+          "CEN-0189",
+          "CEN-0190",
+          "CEN-0264",
+          "CEN-0265",
+          "CEN-0266",
+          "CEN-0267",
+          "CEN-0269"
+        ],
+        "pages": [
+          306,
+          307
+        ],
+        "decision": "reported capital 5000 excluding >=1000 retinue; nine distinct administrative provinces, one prince each; role memberships not independent residents; maximal prince-lair sex/stage roster not guaranteed at all nine sites simultaneously",
+        "habitat": "temperate salt water table; warm coastal waters prose; depth 100–1500 ft; most lairs 22–40 miles offshore, range up to 50 miles; deep canyon capital reported near depth limit; freshwater incompatible; no ocean area derived from range",
+        "scenarios": [
+          {
+            "id": "capital_reference",
+            "count": 6000,
+            "qualifier": "reported lower reference not finite maximum; excludes separately allocated sites"
+          },
+          {
+            "id": "nine_maximal_prince_rosters",
+            "sites": 9,
+            "normal_males_per_site": 160,
+            "females_per_site": 240,
+            "hatchlings_per_site": 80,
+            "eggs_per_site": 160,
+            "sharks_per_site": 24,
+            "qualifier": "assume 80 normal band members are males for this scenario and apply explicit doubling; exclude/add office holders only after membership allocation; all nine sites assumed distinct and maximal; not published simultaneous census"
+          }
+        ]
+      }
+    ],
+    "model_reference": {
+      "footprint_sq_mi": 10000,
+      "rectangles": [
+        {
+          "id": "A",
+          "profile": "S0001",
+          "box": [
+            0,
+            0,
+            100,
+            100
+          ],
+          "individuals": 30,
+          "habitat": [
+            "temperate",
+            "mountain"
+          ],
+          "role": "hunting_envelope"
+        },
+        {
+          "id": "B0",
+          "profile": "S0031",
+          "box": [
+            0,
+            30,
+            20,
+            50
+          ],
+          "individuals": 1,
+          "habitat": [
+            "temperate",
+            "land",
+            "cliff_cave"
+          ],
+          "role": "territory"
+        },
+        {
+          "id": "B1",
+          "profile": "S0031",
+          "box": [
+            20,
+            30,
+            40,
+            50
+          ],
+          "individuals": 1,
+          "habitat": [
+            "temperate",
+            "land",
+            "cliff_cave"
+          ],
+          "role": "territory"
+        },
+        {
+          "id": "U0",
+          "profile": "S0468",
+          "box": [
+            0,
+            0,
+            20,
+            20
+          ],
+          "individuals": 2,
+          "habitat": [
+            "temperate",
+            "forest",
+            "dell",
+            "remote"
+          ],
+          "role": "family_territory"
+        },
+        {
+          "id": "U1",
+          "profile": "S0468",
+          "box": [
+            20,
+            0,
+            40,
+            20
+          ],
+          "individuals": 2,
+          "habitat": [
+            "temperate",
+            "forest",
+            "dell",
+            "remote"
+          ],
+          "role": "family_territory"
+        },
+        {
+          "id": "U2",
+          "profile": "S0468",
+          "box": [
+            40,
+            0,
+            60,
+            20
+          ],
+          "individuals": 2,
+          "habitat": [
+            "temperate",
+            "forest",
+            "dell",
+            "remote"
+          ],
+          "role": "family_territory"
+        },
+        {
+          "id": "W0",
+          "profile": "S0483",
+          "box": [
+            0,
+            60,
+            25,
+            85
+          ],
+          "individuals": 2,
+          "habitat": [
+            "temperate",
+            "mountain",
+            "forest",
+            "cave"
+          ],
+          "role": "hypothetical_square_territory"
+        },
+        {
+          "id": "W1",
+          "profile": "S0483",
+          "box": [
+            25,
+            60,
+            50,
+            85
+          ],
+          "individuals": 2,
+          "habitat": [
+            "temperate",
+            "mountain",
+            "forest",
+            "cave"
+          ],
+          "role": "hypothetical_square_territory"
+        },
+        {
+          "id": "W2",
+          "profile": "S0483",
+          "box": [
+            50,
+            60,
+            75,
+            85
+          ],
+          "individuals": 2,
+          "habitat": [
+            "temperate",
+            "mountain",
+            "forest",
+            "cave"
+          ],
+          "role": "hypothetical_square_territory"
+        },
+        {
+          "id": "O",
+          "profile": "S0358",
+          "box": [
+            60,
+            0,
+            62,
+            1
+          ],
+          "individuals": 8,
+          "habitat": [
+            "temperate",
+            "forest",
+            "cave_or_stump"
+          ],
+          "role": "pair_core"
+        }
+      ],
+      "assumptions": [
+        "Flat 100-by-100-mile abstract land patch, temperate mountainous mosaic; designated forest cores have appropriate vegetation and caves/dells where required.",
+        "Approximate hunting/territorial values treated as design references, not source hard lower bounds.",
+        "Aarakocra hunting envelope may span other species' ranges; nesting and actual hunt paths unspecified; owl defense and trophic conflict remain unsolved.",
+        "Three unicorn adult pairs in separately assigned woodland territories (distinct forest cores, or a sufficiently large forest) and three wyvern adult pairs are scenario compositions, not claims of published age/sex distribution.",
+        "All eight owlbears are one mated pair with six young in a conditional lair scenario; eggs alternative is not added.",
+        "All territorial rectangles apart from encompassing hunting range disjoint; no dragon placed in the behir zones; unknown dragon geography remains unresolved.",
+        "No physical planet shape, relief, usable area, prey productivity, demographic persistence or full catalogue placement asserted."
+      ],
+      "qualification": "equal bounds for abstract rectangular geometry only under stated habitat-envelope overlap assumptions; not physically feasible or source-mandated global bound"
+    }
+  },
+  "additional_connection": {
+    "profile_id": "V5005",
+    "from": "Nirvana (printed name)",
+    "to": "guarded site (plane not specified by passage)",
+    "mechanism": "summoning and return; not direct permanent portal; not native population proof",
+    "printed_pages": [
+      23,
+      24
+    ]
+  },
+  "resource_supplements": [
+    {
+      "profile_id": "S0478",
+      "page": 362,
+      "unit": "large quarry per pack per week",
+      "typical_reference": 1,
+      "phase": "cold-season pack hunting",
+      "note": "Not necessarily kills every week; not per wolf; no conversion to mass or annual rate"
+    },
+    {
+      "profile_id": "S0478",
+      "page": 362,
+      "unit": "mice per individual per day",
+      "reference": 30,
+      "qualifier": "can exceed, summer; not typical minimum or exact rate"
+    },
+    {
+      "profile_id": "V5002",
+      "page": 22,
+      "unit": "charge per two turns while moving",
+      "reference": 1,
+      "note": "Blood hit point converts to one charge; motor use and healing distinct; no mass or prey count conversion"
+    }
+  ],
+  "checks": {
+    "uncovered_exact_coverage": true,
+    "all_profiles_valid": true,
+    "v98_profile_refs_valid": true,
+    "v98_site_claim_refs_valid": true,
+    "no_allocation": true
+  },
+  "global_census": null,
+  "prime_area": null
+}
