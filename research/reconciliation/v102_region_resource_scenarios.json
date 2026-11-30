@@ -1,0 +1,1509 @@
+{
+  "version": "V102",
+  "scope": "Conditional geometric reservation and scoped resource sensitivity, not feasible world or global bound. No complete habitat compatibility, physical climate, actual bathymetry or demographic persistence proof.",
+  "regions": [
+    {
+      "id": "LAND",
+      "medium": "land",
+      "box": [
+        0,
+        0,
+        100,
+        100
+      ],
+      "design": "inherited reservation"
+    },
+    {
+      "id": "LAKE",
+      "medium": "freshwater",
+      "box": [
+        100,
+        0,
+        130,
+        30
+      ],
+      "design": "inherited reservation"
+    },
+    {
+      "id": "SEA",
+      "medium": "marine",
+      "box": [
+        0,
+        100,
+        100,
+        140
+      ],
+      "design": "inherited reservation"
+    },
+    {
+      "id": "BLIGHT",
+      "medium": "land",
+      "box": [
+        100,
+        30,
+        110,
+        40
+      ],
+      "design": "inherited reservation"
+    },
+    {
+      "id": "DESERT",
+      "medium": "land",
+      "box": [
+        -110,
+        0,
+        0,
+        100
+      ],
+      "design": "illustrative arid rain-shadow region; jann qualitative large range may exceed this"
+    },
+    {
+      "id": "SEA2",
+      "medium": "marine",
+      "box": [
+        -110,
+        100,
+        -10,
+        140
+      ],
+      "design": "second basin context; no demonstrated ocean capacity"
+    },
+    {
+      "id": "STRAIT",
+      "medium": "marine",
+      "box": [
+        -10,
+        130,
+        0,
+        140
+      ],
+      "design": "chosen connecting navigable channel; depth and passage capacity assumed"
+    },
+    {
+      "id": "ARCTIC_SEA",
+      "medium": "marine",
+      "box": [
+        0,
+        140,
+        100,
+        180
+      ],
+      "design": "cold gathering region; not a climate simulation"
+    },
+    {
+      "id": "ARCTIC_LAND",
+      "medium": "land",
+      "box": [
+        0,
+        180,
+        100,
+        200
+      ],
+      "design": "polar land strip; caves and cold habitat candidates"
+    },
+    {
+      "id": "TROPICAL",
+      "medium": "land",
+      "box": [
+        0,
+        -50,
+        100,
+        0
+      ],
+      "design": "warm land reservation; actual latitude/planet climate untested"
+    }
+  ],
+  "edges": [
+    {
+      "from": "LAND",
+      "to": "LAKE",
+      "shared_edge_miles": 30,
+      "same_medium": false
+    },
+    {
+      "from": "LAND",
+      "to": "SEA",
+      "shared_edge_miles": 100,
+      "same_medium": false
+    },
+    {
+      "from": "LAND",
+      "to": "BLIGHT",
+      "shared_edge_miles": 10,
+      "same_medium": true
+    },
+    {
+      "from": "LAND",
+      "to": "DESERT",
+      "shared_edge_miles": 100,
+      "same_medium": true
+    },
+    {
+      "from": "LAND",
+      "to": "TROPICAL",
+      "shared_edge_miles": 100,
+      "same_medium": true
+    },
+    {
+      "from": "LAKE",
+      "to": "BLIGHT",
+      "shared_edge_miles": 10,
+      "same_medium": false
+    },
+    {
+      "from": "SEA",
+      "to": "STRAIT",
+      "shared_edge_miles": 10,
+      "same_medium": true
+    },
+    {
+      "from": "SEA",
+      "to": "ARCTIC_SEA",
+      "shared_edge_miles": 100,
+      "same_medium": true
+    },
+    {
+      "from": "DESERT",
+      "to": "SEA2",
+      "shared_edge_miles": 100,
+      "same_medium": false
+    },
+    {
+      "from": "SEA2",
+      "to": "STRAIT",
+      "shared_edge_miles": 10,
+      "same_medium": true
+    },
+    {
+      "from": "ARCTIC_SEA",
+      "to": "ARCTIC_LAND",
+      "shared_edge_miles": 100,
+      "same_medium": false
+    }
+  ],
+  "footprint_sq_mi": 41100,
+  "medium_area_sq_mi": {
+    "land": 28100,
+    "freshwater": 900,
+    "marine": 12100
+  },
+  "sites": [
+    {
+      "id": "BROWN",
+      "profile": "S0107",
+      "region": "DESERT",
+      "point": [
+        -35,
+        50
+      ],
+      "depth_ft": 1000,
+      "stock": null,
+      "note": "approximate source depth; chamber volume unresolved"
+    },
+    {
+      "id": "BLUE",
+      "profile": "S0095",
+      "region": "DESERT",
+      "point": [
+        -10,
+        70
+      ],
+      "stock": null,
+      "note": "separate candidate lair from brown dragon; actual territories unknown"
+    },
+    {
+      "id": "JANN_OASIS_A",
+      "profile": "S0167",
+      "region": "DESERT",
+      "point": [
+        -55,
+        10
+      ],
+      "stock": null,
+      "note": "same mobile tribe may visit both oases; not independent counts"
+    },
+    {
+      "id": "JANN_OASIS_B",
+      "profile": "S0167",
+      "region": "DESERT",
+      "point": [
+        -55,
+        90
+      ],
+      "stock": null,
+      "note": "same tribe; 80-mile route, not proof sufficient range"
+    },
+    {
+      "id": "GITH_FORT_A",
+      "profile": "S0192",
+      "region": "DESERT",
+      "point": [
+        -90,
+        20
+      ],
+      "stock": 500,
+      "exclusion_radius_mi": 10,
+      "note": "chosen radius only; source many miles, not quantified"
+    },
+    {
+      "id": "GITH_FORT_B",
+      "profile": "S0192",
+      "region": "DESERT",
+      "point": [
+        -90,
+        80
+      ],
+      "stock": 500,
+      "exclusion_radius_mi": 10,
+      "note": "two sites conditional plural coverage; not exact source count"
+    },
+    {
+      "id": "TINKER_NAMED",
+      "profile": "S0199",
+      "region": "LAND",
+      "point": [
+        90,
+        10
+      ],
+      "depth_ft": null,
+      "stock": 59000,
+      "note": "literal named-site vs generic analogue undecided; point not capacity"
+    },
+    {
+      "id": "TINKER_OTHER",
+      "profile": "S0199",
+      "region": "LAND",
+      "point": [
+        90,
+        30
+      ],
+      "depth_ft": null,
+      "stock": 400,
+      "note": "separate illustrative colony; not hard upper"
+    },
+    {
+      "id": "DEEPSPAWN_A",
+      "profile": "V7A001",
+      "region": "LAND",
+      "point": [
+        65,
+        45
+      ],
+      "depth_ft": 1000,
+      "level": "U1",
+      "stock": 1,
+      "note": "chosen level and lair; second site conditional"
+    },
+    {
+      "id": "DEEPSPAWN_B",
+      "profile": "V7A001",
+      "region": "LAND",
+      "point": [
+        70,
+        45
+      ],
+      "depth_ft": 3000,
+      "level": "U2",
+      "stock": 1,
+      "note": "different levels can permit nearer lairs; exact separation not guaranteed"
+    },
+    {
+      "id": "STORM_CLOUD",
+      "profile": "V7A005",
+      "region": "LAND",
+      "point": [
+        85,
+        90
+      ],
+      "altitude_ft": 5000,
+      "platform_box": [
+        84,
+        89,
+        86,
+        91
+      ],
+      "stock": null,
+      "alternative": "storm_castle",
+      "note": "solid magical support and altitude assumed; not extra planetary surface"
+    },
+    {
+      "id": "STORM_MOUNTAIN",
+      "profile": "V7A005",
+      "region": "LAND",
+      "point": [
+        90,
+        90
+      ],
+      "stock": null,
+      "alternative": "storm_castle",
+      "note": "alternative mountain castle; site not simultaneously mandatory"
+    },
+    {
+      "id": "STORM_WATER",
+      "profile": "V7A005",
+      "region": "SEA2",
+      "point": [
+        -60,
+        120
+      ],
+      "depth_ft": 100,
+      "stock": null,
+      "alternative": "storm_castle",
+      "note": "underwater alternative, depth assumed"
+    },
+    {
+      "id": "LEVIATHAN_A",
+      "profile": "S0473",
+      "region": "SEA",
+      "point": [
+        50,
+        120
+      ],
+      "stock": 1,
+      "note": "ordinary basin residence, not additive with gathering"
+    },
+    {
+      "id": "LEVIATHAN_B",
+      "profile": "S0473",
+      "region": "SEA2",
+      "point": [
+        -60,
+        120
+      ],
+      "stock": 1,
+      "note": "ordinary basin residence, not additive with gathering"
+    },
+    {
+      "id": "LEVIATHAN_GATHER",
+      "profile": "S0473",
+      "region": "ARCTIC_SEA",
+      "point": [
+        50,
+        160
+      ],
+      "stock": 2,
+      "note": "same two whales seasonally gather; no third/fourth stock; attendants unresolved spatial capacity"
+    },
+    {
+      "id": "WHITE_DRAGON",
+      "profile": "V32A001",
+      "region": "ARCTIC_LAND",
+      "point": [
+        50,
+        190
+      ],
+      "stock": null,
+      "note": "cold candidate; family size/lair geometry unresolved"
+    },
+    {
+      "id": "MERROW_LAIR",
+      "profile": "S0342",
+      "region": "LAKE",
+      "point": [
+        105,
+        15
+      ],
+      "depth_ft": 100,
+      "stock": 64,
+      "note": "mixed range centered at shoreline [100,15], lair point offset 5 mi; 100 ft is chosen within source reference"
+    },
+    {
+      "id": "NIXIE_LAIR",
+      "profile": "S0432",
+      "region": "LAKE",
+      "point": [
+        120,
+        15
+      ],
+      "stock": 80,
+      "note": "5-mile circular reference envelope; chosen center, compatibility untested"
+    }
+  ],
+  "placement_boxes": [
+    {
+      "id": "A",
+      "profile": "S0001",
+      "box": [
+        0,
+        0,
+        100,
+        100
+      ],
+      "individuals": 30,
+      "habitat": [
+        "temperate",
+        "mountain"
+      ],
+      "role": "hunting_envelope",
+      "region": "LAND",
+      "status": "inherited V98 scenario",
+      "scope": "inherited V101 candidate"
+    },
+    {
+      "id": "B0",
+      "profile": "S0031",
+      "box": [
+        0,
+        30,
+        20,
+        50
+      ],
+      "individuals": 1,
+      "habitat": [
+        "temperate",
+        "land",
+        "cliff_cave"
+      ],
+      "role": "territory",
+      "region": "LAND",
+      "status": "inherited V98 scenario",
+      "scope": "inherited V101 candidate"
+    },
+    {
+      "id": "B1",
+      "profile": "S0031",
+      "box": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "individuals": 1,
+      "habitat": [
+        "temperate",
+        "land",
+        "cliff_cave"
+      ],
+      "role": "territory",
+      "region": "LAND",
+      "status": "inherited V98 scenario",
+      "scope": "inherited V101 candidate"
+    },
+    {
+      "id": "U0",
+      "profile": "S0468",
+      "box": [
+        0,
+        0,
+        20,
+        20
+      ],
+      "individuals": 2,
+      "habitat": [
+        "temperate",
+        "forest",
+        "dell",
+        "remote"
+      ],
+      "role": "family_territory",
+      "region": "LAND",
+      "status": "inherited V98 scenario",
+      "scope": "inherited V101 candidate"
+    },
+    {
+      "id": "U1",
+      "profile": "S0468",
+      "box": [
+        20,
+        0,
+        40,
+        20
+      ],
+      "individuals": 2,
+      "habitat": [
+        "temperate",
+        "forest",
+        "dell",
+        "remote"
+      ],
+      "role": "family_territory",
+      "region": "LAND",
+      "status": "inherited V98 scenario",
+      "scope": "inherited V101 candidate"
+    },
+    {
+      "id": "U2",
+      "profile": "S0468",
+      "box": [
+        40,
+        0,
+        60,
+        20
+      ],
+      "individuals": 2,
+      "habitat": [
+        "temperate",
+        "forest",
+        "dell",
+        "remote"
+      ],
+      "role": "family_territory",
+      "region": "LAND",
+      "status": "inherited V98 scenario",
+      "scope": "inherited V101 candidate"
+    },
+    {
+      "id": "W0",
+      "profile": "S0483",
+      "box": [
+        0,
+        60,
+        25,
+        85
+      ],
+      "individuals": 2,
+      "habitat": [
+        "temperate",
+        "mountain",
+        "forest",
+        "cave"
+      ],
+      "role": "hypothetical_square_territory",
+      "region": "LAND",
+      "status": "inherited V98 scenario",
+      "scope": "inherited V101 candidate"
+    },
+    {
+      "id": "W1",
+      "profile": "S0483",
+      "box": [
+        25,
+        60,
+        50,
+        85
+      ],
+      "individuals": 2,
+      "habitat": [
+        "temperate",
+        "mountain",
+        "forest",
+        "cave"
+      ],
+      "role": "hypothetical_square_territory",
+      "region": "LAND",
+      "status": "inherited V98 scenario",
+      "scope": "inherited V101 candidate"
+    },
+    {
+      "id": "W2",
+      "profile": "S0483",
+      "box": [
+        50,
+        60,
+        75,
+        85
+      ],
+      "individuals": 2,
+      "habitat": [
+        "temperate",
+        "mountain",
+        "forest",
+        "cave"
+      ],
+      "role": "hypothetical_square_territory",
+      "region": "LAND",
+      "status": "inherited V98 scenario",
+      "scope": "inherited V101 candidate"
+    },
+    {
+      "id": "O",
+      "profile": "S0358",
+      "box": [
+        60,
+        0,
+        62,
+        1
+      ],
+      "individuals": 8,
+      "habitat": [
+        "temperate",
+        "forest",
+        "cave_or_stump"
+      ],
+      "role": "pair_core",
+      "region": "LAND",
+      "status": "inherited V98 scenario",
+      "scope": "inherited V101 candidate"
+    },
+    {
+      "id": "TURTLE",
+      "profile": "S0115",
+      "box": [
+        0,
+        100,
+        10,
+        105
+      ],
+      "individuals": 1,
+      "region": "SEA",
+      "status": "chosen 50 mi² upper extent, not minimum",
+      "scope": "inherited V101 candidate"
+    },
+    {
+      "id": "BANSHEE",
+      "profile": "S0011",
+      "box": [
+        100,
+        30,
+        110,
+        40
+      ],
+      "individuals": 1,
+      "region": "BLIGHT",
+      "status": "5-mile circular blight enclosed; separate productive land assumption",
+      "scope": "inherited V101 candidate"
+    },
+    {
+      "id": "SAHUAGIN",
+      "profile": "S0392",
+      "point": [
+        50,
+        130
+      ],
+      "depth_ft": 1500,
+      "individuals": 6000,
+      "region": "SEA",
+      "status": "illustrative capital point, 30 miles offshore chosen from ordinary lair reference, not capital-specific requirement",
+      "scope": "inherited V101 candidate"
+    },
+    {
+      "id": "WEED",
+      "profile": "C0026",
+      "point": [
+        105,
+        5
+      ],
+      "depth_ft": 30,
+      "individuals": null,
+      "region": "LAKE",
+      "status": "25–40 ft source range; no colony dimensions beyond prior evidence assumed",
+      "scope": "inherited V101 candidate"
+    },
+    {
+      "id": "ILLITHID",
+      "profile": "S0320",
+      "point": [
+        80,
+        50
+      ],
+      "depth_ft": null,
+      "individuals": 2000,
+      "captives": 4000,
+      "region": "LAND",
+      "status": "subsurface projection only; occupied volume unresolved",
+      "scope": "inherited V101 candidate"
+    }
+  ],
+  "mixed_range": {
+    "profile": "S0342",
+    "center": [
+      100,
+      15
+    ],
+    "radius_mi": 15,
+    "bounding_box": [
+      85,
+      0,
+      115,
+      30
+    ],
+    "regions": [
+      "LAND",
+      "LAKE"
+    ],
+    "idealized_land_half_sq_mi": 353.4291735288517,
+    "idealized_water_half_sq_mi": 353.4291735288517,
+    "authority": "chosen circular envelope bisected by straight shoreline; not density, exclusive habitat or source required area"
+  },
+  "ocean_route": {
+    "regions": [
+      "SEA2",
+      "STRAIT",
+      "SEA",
+      "ARCTIC_SEA"
+    ],
+    "chosen_channel_min_depth_ft": 200,
+    "chosen_channel_width_mi": 10,
+    "source_whale_length_ft": [
+      500,
+      1000
+    ],
+    "qualification": "Connectivity/topology only. Depth, clearance, food, turning and actual ocean ecology not proved."
+  },
+  "underground": {
+    "levels": [
+      {
+        "id": "U1",
+        "depth_ft": 1000
+      },
+      {
+        "id": "U2",
+        "depth_ft": 3000
+      }
+    ],
+    "connections": [
+      {
+        "from": "LAND",
+        "to": "U1",
+        "type": "assumed access shaft"
+      },
+      {
+        "from": "U1",
+        "to": "U2",
+        "type": "assumed tunnel"
+      }
+    ],
+    "depths_not_source_required": true,
+    "volume_cu_mi": null
+  },
+  "named_extraplanar": [
+    {
+      "site": "Shra'kt'lor",
+      "plane": "Limbo",
+      "reference_population": 2000000
+    },
+    {
+      "site": "Native githzerai fortress",
+      "plane": "Limbo",
+      "reference_population": 3000
+    },
+    {
+      "site": "Great Dismal Delve",
+      "plane": "Elemental Plane of Earth",
+      "reference_population": null
+    },
+    {
+      "site": "City of Brass",
+      "plane": "Elemental Plane of Fire",
+      "reference_population": null,
+      "reported_support_diameter_mi": 40
+    }
+  ],
+  "fort_radius_sensitivity": [
+    {
+      "radius_mi": 5,
+      "two_disjoint_circles_sq_mi": 157.07963267948966,
+      "centers_distance_mi": 60,
+      "fits_current_rectangles": true,
+      "source_radius": null
+    },
+    {
+      "radius_mi": 10,
+      "two_disjoint_circles_sq_mi": 628.3185307179587,
+      "centers_distance_mi": 60,
+      "fits_current_rectangles": true,
+      "source_radius": null
+    },
+    {
+      "radius_mi": 15,
+      "two_disjoint_circles_sq_mi": 1413.7166941154069,
+      "centers_distance_mi": 60,
+      "fits_current_rectangles": true,
+      "source_radius": null
+    },
+    {
+      "radius_mi": 20,
+      "two_disjoint_circles_sq_mi": 2513.2741228718346,
+      "centers_distance_mi": 60,
+      "fits_current_rectangles": true,
+      "source_radius": null
+    },
+    {
+      "radius_mi": 30,
+      "two_disjoint_circles_sq_mi": 5654.8667764616275,
+      "centers_distance_mi": 60,
+      "fits_current_rectangles": false,
+      "source_radius": null
+    }
+  ],
+  "jann_extent_sensitivity": [
+    {
+      "assumed_radius_mi": 100,
+      "circular_envelope_sq_mi": 31415.926535897932,
+      "source_minimum": false,
+      "not_additive_to_world": true
+    },
+    {
+      "assumed_radius_mi": 200,
+      "circular_envelope_sq_mi": 125663.70614359173,
+      "source_minimum": false,
+      "not_additive_to_world": true
+    },
+    {
+      "assumed_radius_mi": 300,
+      "circular_envelope_sq_mi": 282743.3388230814,
+      "source_minimum": false,
+      "not_additive_to_world": true
+    }
+  ],
+  "resources": {
+    "source_wyvern_adults": 6,
+    "annual_demand": 2190,
+    "supply": [
+      200,
+      800,
+      850,
+      650
+    ],
+    "assumptions": "Four equal accounting periods; accessible net renewable prey production chosen, not published. Competitor demand uniform and from same compatible prey pool, retention applied to nonconsumed live reserve each quarter, capacity cap, no carrion assumption. Conditional repeatable means one-year closing stock >= opening under identical annual cycle.",
+    "cases": [
+      {
+        "competition_per_year": 0,
+        "retention_per_quarter": 1,
+        "reserve_capacity": 300,
+        "annual_net": 310,
+        "status": "infeasible_with_capacity",
+        "opening": null
+      },
+      {
+        "competition_per_year": 0,
+        "retention_per_quarter": 1,
+        "reserve_capacity": 500,
+        "annual_net": 310,
+        "status": "conditional_repeatable",
+        "opening": 347.49999999999994,
+        "closing": 500,
+        "trajectory": [
+          {
+            "after_demand": 0,
+            "closing": 0
+          },
+          {
+            "after_demand": 252.5,
+            "closing": 252.5
+          },
+          {
+            "after_demand": 555,
+            "closing": 500
+          },
+          {
+            "after_demand": 602.5,
+            "closing": 500
+          }
+        ]
+      },
+      {
+        "competition_per_year": 0,
+        "retention_per_quarter": 1,
+        "reserve_capacity": 1000,
+        "annual_net": 310,
+        "status": "conditional_repeatable",
+        "opening": 347.49999999999994,
+        "closing": 657.5,
+        "trajectory": [
+          {
+            "after_demand": 0,
+            "closing": 0
+          },
+          {
+            "after_demand": 252.5,
+            "closing": 252.5
+          },
+          {
+            "after_demand": 555,
+            "closing": 555
+          },
+          {
+            "after_demand": 657.5,
+            "closing": 657.5
+          }
+        ]
+      },
+      {
+        "competition_per_year": 0,
+        "retention_per_quarter": 0.95,
+        "reserve_capacity": 300,
+        "annual_net": 310,
+        "status": "infeasible_with_capacity",
+        "opening": null
+      },
+      {
+        "competition_per_year": 0,
+        "retention_per_quarter": 0.95,
+        "reserve_capacity": 500,
+        "annual_net": 310,
+        "status": "conditional_repeatable",
+        "opening": 347.49999999999994,
+        "closing": 500,
+        "trajectory": [
+          {
+            "after_demand": 0,
+            "closing": 0
+          },
+          {
+            "after_demand": 252.5,
+            "closing": 239.875
+          },
+          {
+            "after_demand": 542.375,
+            "closing": 500
+          },
+          {
+            "after_demand": 602.5,
+            "closing": 500
+          }
+        ]
+      },
+      {
+        "competition_per_year": 0,
+        "retention_per_quarter": 0.95,
+        "reserve_capacity": 1000,
+        "annual_net": 310,
+        "status": "conditional_repeatable",
+        "opening": 347.49999999999994,
+        "closing": 586.8684374999999,
+        "trajectory": [
+          {
+            "after_demand": 0,
+            "closing": 0
+          },
+          {
+            "after_demand": 252.5,
+            "closing": 239.875
+          },
+          {
+            "after_demand": 542.375,
+            "closing": 515.25625
+          },
+          {
+            "after_demand": 617.7562499999999,
+            "closing": 586.8684374999999
+          }
+        ]
+      },
+      {
+        "competition_per_year": 0,
+        "retention_per_quarter": 0.9,
+        "reserve_capacity": 300,
+        "annual_net": 310,
+        "status": "infeasible_with_capacity",
+        "opening": null
+      },
+      {
+        "competition_per_year": 0,
+        "retention_per_quarter": 0.9,
+        "reserve_capacity": 500,
+        "annual_net": 310,
+        "status": "conditional_repeatable",
+        "opening": 347.49999999999994,
+        "closing": 500,
+        "trajectory": [
+          {
+            "after_demand": 0,
+            "closing": 0
+          },
+          {
+            "after_demand": 252.5,
+            "closing": 227.25
+          },
+          {
+            "after_demand": 529.75,
+            "closing": 476.77500000000003
+          },
+          {
+            "after_demand": 579.2750000000001,
+            "closing": 500
+          }
+        ]
+      },
+      {
+        "competition_per_year": 0,
+        "retention_per_quarter": 0.9,
+        "reserve_capacity": 1000,
+        "annual_net": 310,
+        "status": "conditional_repeatable",
+        "opening": 347.49999999999994,
+        "closing": 521.3475000000001,
+        "trajectory": [
+          {
+            "after_demand": 0,
+            "closing": 0
+          },
+          {
+            "after_demand": 252.5,
+            "closing": 227.25
+          },
+          {
+            "after_demand": 529.75,
+            "closing": 476.77500000000003
+          },
+          {
+            "after_demand": 579.2750000000001,
+            "closing": 521.3475000000001
+          }
+        ]
+      },
+      {
+        "competition_per_year": 100,
+        "retention_per_quarter": 1,
+        "reserve_capacity": 300,
+        "annual_net": 210,
+        "status": "infeasible_with_capacity",
+        "opening": null
+      },
+      {
+        "competition_per_year": 100,
+        "retention_per_quarter": 1,
+        "reserve_capacity": 500,
+        "annual_net": 210,
+        "status": "conditional_repeatable",
+        "opening": 372.49999999999994,
+        "closing": 500,
+        "trajectory": [
+          {
+            "after_demand": 0,
+            "closing": 0
+          },
+          {
+            "after_demand": 227.5,
+            "closing": 227.5
+          },
+          {
+            "after_demand": 505,
+            "closing": 500
+          },
+          {
+            "after_demand": 577.5,
+            "closing": 500
+          }
+        ]
+      },
+      {
+        "competition_per_year": 100,
+        "retention_per_quarter": 1,
+        "reserve_capacity": 1000,
+        "annual_net": 210,
+        "status": "conditional_repeatable",
+        "opening": 372.49999999999994,
+        "closing": 582.5,
+        "trajectory": [
+          {
+            "after_demand": 0,
+            "closing": 0
+          },
+          {
+            "after_demand": 227.5,
+            "closing": 227.5
+          },
+          {
+            "after_demand": 505,
+            "closing": 505
+          },
+          {
+            "after_demand": 582.5,
+            "closing": 582.5
+          }
+        ]
+      },
+      {
+        "competition_per_year": 100,
+        "retention_per_quarter": 0.95,
+        "reserve_capacity": 300,
+        "annual_net": 210,
+        "status": "infeasible_with_capacity",
+        "opening": null
+      },
+      {
+        "competition_per_year": 100,
+        "retention_per_quarter": 0.95,
+        "reserve_capacity": 500,
+        "annual_net": 210,
+        "status": "conditional_repeatable",
+        "opening": 372.49999999999994,
+        "closing": 500,
+        "trajectory": [
+          {
+            "after_demand": 0,
+            "closing": 0
+          },
+          {
+            "after_demand": 227.5,
+            "closing": 216.125
+          },
+          {
+            "after_demand": 493.625,
+            "closing": 468.94374999999997
+          },
+          {
+            "after_demand": 546.4437499999999,
+            "closing": 500
+          }
+        ]
+      },
+      {
+        "competition_per_year": 100,
+        "retention_per_quarter": 0.95,
+        "reserve_capacity": 1000,
+        "annual_net": 210,
+        "status": "conditional_repeatable",
+        "opening": 372.49999999999994,
+        "closing": 519.1215624999999,
+        "trajectory": [
+          {
+            "after_demand": 0,
+            "closing": 0
+          },
+          {
+            "after_demand": 227.5,
+            "closing": 216.125
+          },
+          {
+            "after_demand": 493.625,
+            "closing": 468.94374999999997
+          },
+          {
+            "after_demand": 546.4437499999999,
+            "closing": 519.1215624999999
+          }
+        ]
+      },
+      {
+        "competition_per_year": 100,
+        "retention_per_quarter": 0.9,
+        "reserve_capacity": 300,
+        "annual_net": 210,
+        "status": "infeasible_with_capacity",
+        "opening": null
+      },
+      {
+        "competition_per_year": 100,
+        "retention_per_quarter": 0.9,
+        "reserve_capacity": 500,
+        "annual_net": 210,
+        "status": "conditional_repeatable",
+        "opening": 372.49999999999994,
+        "closing": 460.3725000000001,
+        "trajectory": [
+          {
+            "after_demand": 0,
+            "closing": 0
+          },
+          {
+            "after_demand": 227.5,
+            "closing": 204.75
+          },
+          {
+            "after_demand": 482.25,
+            "closing": 434.02500000000003
+          },
+          {
+            "after_demand": 511.5250000000001,
+            "closing": 460.3725000000001
+          }
+        ]
+      },
+      {
+        "competition_per_year": 100,
+        "retention_per_quarter": 0.9,
+        "reserve_capacity": 1000,
+        "annual_net": 210,
+        "status": "conditional_repeatable",
+        "opening": 372.49999999999994,
+        "closing": 460.3725000000001,
+        "trajectory": [
+          {
+            "after_demand": 0,
+            "closing": 0
+          },
+          {
+            "after_demand": 227.5,
+            "closing": 204.75
+          },
+          {
+            "after_demand": 482.25,
+            "closing": 434.02500000000003
+          },
+          {
+            "after_demand": 511.5250000000001,
+            "closing": 460.3725000000001
+          }
+        ]
+      },
+      {
+        "competition_per_year": 310,
+        "retention_per_quarter": 1,
+        "reserve_capacity": 300,
+        "annual_net": 0,
+        "status": "infeasible_with_capacity",
+        "opening": null
+      },
+      {
+        "competition_per_year": 310,
+        "retention_per_quarter": 1,
+        "reserve_capacity": 500,
+        "annual_net": 0,
+        "status": "conditional_repeatable",
+        "opening": 424.99999999999994,
+        "closing": 425,
+        "trajectory": [
+          {
+            "after_demand": 0,
+            "closing": 0
+          },
+          {
+            "after_demand": 175,
+            "closing": 175
+          },
+          {
+            "after_demand": 400,
+            "closing": 400
+          },
+          {
+            "after_demand": 425,
+            "closing": 425
+          }
+        ]
+      },
+      {
+        "competition_per_year": 310,
+        "retention_per_quarter": 1,
+        "reserve_capacity": 1000,
+        "annual_net": 0,
+        "status": "conditional_repeatable",
+        "opening": 424.99999999999994,
+        "closing": 425,
+        "trajectory": [
+          {
+            "after_demand": 0,
+            "closing": 0
+          },
+          {
+            "after_demand": 175,
+            "closing": 175
+          },
+          {
+            "after_demand": 400,
+            "closing": 400
+          },
+          {
+            "after_demand": 425,
+            "closing": 425
+          }
+        ]
+      },
+      {
+        "competition_per_year": 310,
+        "retention_per_quarter": 0.95,
+        "reserve_capacity": 300,
+        "annual_net": 0,
+        "status": "infeasible_with_capacity",
+        "opening": null
+      },
+      {
+        "competition_per_year": 310,
+        "retention_per_quarter": 0.95,
+        "reserve_capacity": 500,
+        "annual_net": 0,
+        "status": "no_repeatable_cycle",
+        "opening": null,
+        "minimum_one_year_opening": 424.99999999999994,
+        "closing": 376.853125
+      },
+      {
+        "competition_per_year": 310,
+        "retention_per_quarter": 0.95,
+        "reserve_capacity": 1000,
+        "annual_net": 0,
+        "status": "no_repeatable_cycle",
+        "opening": null,
+        "minimum_one_year_opening": 424.99999999999994,
+        "closing": 376.853125
+      },
+      {
+        "competition_per_year": 310,
+        "retention_per_quarter": 0.9,
+        "reserve_capacity": 300,
+        "annual_net": 0,
+        "status": "infeasible_with_capacity",
+        "opening": null
+      },
+      {
+        "competition_per_year": 310,
+        "retention_per_quarter": 0.9,
+        "reserve_capacity": 500,
+        "annual_net": 0,
+        "status": "no_repeatable_cycle",
+        "opening": null,
+        "minimum_one_year_opening": 424.99999999999994,
+        "closing": 332.325
+      },
+      {
+        "competition_per_year": 310,
+        "retention_per_quarter": 0.9,
+        "reserve_capacity": 1000,
+        "annual_net": 0,
+        "status": "no_repeatable_cycle",
+        "opening": null,
+        "minimum_one_year_opening": 424.99999999999994,
+        "closing": 332.325
+      },
+      {
+        "competition_per_year": 400,
+        "retention_per_quarter": 1,
+        "reserve_capacity": 300,
+        "annual_net": -90,
+        "status": "infeasible_with_capacity",
+        "opening": null
+      },
+      {
+        "competition_per_year": 400,
+        "retention_per_quarter": 1,
+        "reserve_capacity": 500,
+        "annual_net": -90,
+        "status": "no_repeatable_cycle",
+        "opening": null,
+        "minimum_one_year_opening": 447.49999999999994,
+        "closing": 357.5
+      },
+      {
+        "competition_per_year": 400,
+        "retention_per_quarter": 1,
+        "reserve_capacity": 1000,
+        "annual_net": -90,
+        "status": "no_repeatable_cycle",
+        "opening": null,
+        "minimum_one_year_opening": 447.49999999999994,
+        "closing": 357.5
+      },
+      {
+        "competition_per_year": 400,
+        "retention_per_quarter": 0.95,
+        "reserve_capacity": 300,
+        "annual_net": -90,
+        "status": "infeasible_with_capacity",
+        "opening": null
+      },
+      {
+        "competition_per_year": 400,
+        "retention_per_quarter": 0.95,
+        "reserve_capacity": 500,
+        "annual_net": -90,
+        "status": "no_repeatable_cycle",
+        "opening": null,
+        "minimum_one_year_opening": 447.49999999999994,
+        "closing": 315.8809374999999
+      },
+      {
+        "competition_per_year": 400,
+        "retention_per_quarter": 0.95,
+        "reserve_capacity": 1000,
+        "annual_net": -90,
+        "status": "no_repeatable_cycle",
+        "opening": null,
+        "minimum_one_year_opening": 447.49999999999994,
+        "closing": 315.8809374999999
+      },
+      {
+        "competition_per_year": 400,
+        "retention_per_quarter": 0.9,
+        "reserve_capacity": 300,
+        "annual_net": -90,
+        "status": "infeasible_with_capacity",
+        "opening": null
+      },
+      {
+        "competition_per_year": 400,
+        "retention_per_quarter": 0.9,
+        "reserve_capacity": 500,
+        "annual_net": -90,
+        "status": "no_repeatable_cycle",
+        "opening": null,
+        "minimum_one_year_opening": 447.49999999999994,
+        "closing": 277.4475000000001
+      },
+      {
+        "competition_per_year": 400,
+        "retention_per_quarter": 0.9,
+        "reserve_capacity": 1000,
+        "annual_net": -90,
+        "status": "no_repeatable_cycle",
+        "opening": null,
+        "minimum_one_year_opening": 447.49999999999994,
+        "closing": 277.4475000000001
+      }
+    ],
+    "illithid_replacement": {
+      "assumptions": "Closed lineage, maximum two lifetime offspring/adult, survival to reproductive adult assumed equal to tadpole survival (optimistic; further mortality can only lower replacement). Most tadpoles die implies survival <0.5. Generation arithmetic, not time projection or strict proof of extinction for every finite stochastic realization.",
+      "cases": [
+        {
+          "assumed_tadpole_survival": 0.1,
+          "lifetime_births": 2,
+          "expected_adult_replacements": 0.2,
+          "closed_replacement_met": false,
+          "compatible_with_most_die": true,
+          "expected_adults_next_generation_from_2000": 400,
+          "minimum_external_adult_replacements_per_generation_at_2000": 1600
+        },
+        {
+          "assumed_tadpole_survival": 0.25,
+          "lifetime_births": 2,
+          "expected_adult_replacements": 0.5,
+          "closed_replacement_met": false,
+          "compatible_with_most_die": true,
+          "expected_adults_next_generation_from_2000": 1000,
+          "minimum_external_adult_replacements_per_generation_at_2000": 1000
+        },
+        {
+          "assumed_tadpole_survival": 0.4,
+          "lifetime_births": 2,
+          "expected_adult_replacements": 0.8,
+          "closed_replacement_met": false,
+          "compatible_with_most_die": true,
+          "expected_adults_next_generation_from_2000": 1600,
+          "minimum_external_adult_replacements_per_generation_at_2000": 400
+        },
+        {
+          "assumed_tadpole_survival": 0.49,
+          "lifetime_births": 2,
+          "expected_adult_replacements": 0.98,
+          "closed_replacement_met": false,
+          "compatible_with_most_die": true,
+          "expected_adults_next_generation_from_2000": 1960,
+          "minimum_external_adult_replacements_per_generation_at_2000": 40
+        },
+        {
+          "assumed_tadpole_survival": 0.5,
+          "lifetime_births": 2,
+          "expected_adult_replacements": 1,
+          "closed_replacement_met": true,
+          "compatible_with_most_die": false,
+          "expected_adults_next_generation_from_2000": 2000,
+          "minimum_external_adult_replacements_per_generation_at_2000": 0
+        },
+        {
+          "assumed_tadpole_survival": 0.6,
+          "lifetime_births": 2,
+          "expected_adult_replacements": 1.2,
+          "closed_replacement_met": true,
+          "compatible_with_most_die": false,
+          "expected_adults_next_generation_from_2000": 2400,
+          "minimum_external_adult_replacements_per_generation_at_2000": 0
+        }
+      ]
+    }
+  },
+  "checks": {
+    "region_unique": true,
+    "nonoverlap": true,
+    "area": true,
+    "area_by_medium": true,
+    "all_sites_in_region": true,
+    "all_boxes_in_region": true,
+    "all_profiles": true,
+    "ocean_path": true,
+    "fort_circles_disjoint": true,
+    "fort_within_desert": true,
+    "other_desert_sites_clear": true,
+    "merrow_bisected": true,
+    "storm_alternatives": true,
+    "leviathan_seasonal_nonadditive": true,
+    "source_null_radius": true,
+    "winter_capacity_reject": true,
+    "winter_reserve": true,
+    "annual_deficit_reject": true,
+    "illithid_conflict": true,
+    "no_global": true
+  },
+  "global_census": null,
+  "prime_area": null
+}
