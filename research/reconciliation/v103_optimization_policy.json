@@ -1,0 +1,291 @@
+{
+  "version": "V103",
+  "source": {
+    "id": "MM2E_1994",
+    "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "verification": "Local PDF checksum matched; freshly inspected extracted prose; no fresh table image transcription."
+  },
+  "review": [
+    {
+      "pages": [
+        5,
+        20,
+        284,
+        353,
+        366
+      ],
+      "profiles": [
+        "S0001",
+        "S0031",
+        "S0358",
+        "S0468",
+        "S0483"
+      ],
+      "note": "Approximate 10000 mi² tribal hunting territory, 400 mi² behir range and unicorn family territory, 25-mile-across wyvern territory, owl pair with alternative eggs/young. V98 chosen square shapes, disjoint family core footprints and adult compositions remain design assumptions. Behir excludes dragonkind locally; do not infer all species disjoint."
+    },
+    {
+      "pages": [
+        13,
+        156
+      ],
+      "profiles": [
+        "S0011",
+        "S0192"
+      ],
+      "note": "Banshee blight is progressive and hardy plants remain; githzerai fortresses have no plant or animal life within many miles, radius unspecified. Reserve nonproductive zones only under chosen policy; no precise gith radius inferred."
+    },
+    {
+      "pages": [
+        129,
+        146,
+        161
+      ],
+      "profiles": [
+        "S0167",
+        "V7A005",
+        "S0199"
+      ],
+      "note": "Jann possible territory hundreds of miles in any direction (not minimum); storm giant cloud, mountain and underwater alternatives total 90%; tinker named settlement approx 59000 plus other colonies seldom exceeding 200–400. Do not treat all as hard area bounds."
+    },
+    {
+      "pages": [
+        273,
+        306,
+        307,
+        329,
+        359,
+        88
+      ],
+      "profiles": [
+        "S0342",
+        "S0392",
+        "S0432",
+        "S0473",
+        "S0115"
+      ],
+      "note": "Merrow mixed land/water, 10–15-mile range; sahuagin warm saltwater, depths 100–1500 ft, ordinary lairs 22–40 mi offshore; table temperature conflict preserved; nixie 3–5-mile tribal radius; leviathan ordinary basin and Arctic aggregation; dragon turtle up to 50 mi² open water, not minimum."
+    },
+    {
+      "pages": [
+        251
+      ],
+      "profiles": [
+        "S0320"
+      ],
+      "note": "Two lifetime tadpoles maximum, most die before adulthood. Closed expected replacement <1 if mortality statement holds for the lineage; no external sources stated here. Allow initial presence and report persistence conflict; local immigration not a global solution."
+    },
+    {
+      "pages": [
+        248
+      ],
+      "profiles": [
+        "S0315"
+      ],
+      "note": "Medusa–human cross yields 2–6 eggs producing medusae. Medusa–maedar cross offspring 25% male and 1% of males maedar; conditional probability 0.0025 per offspring. Clutch size for maedar cross and lifetime number of clutches not explicitly specified; do not transfer 2–6 silently. Glyptar transfer is a distinct later state."
+    },
+    {
+      "pages": [
+        268
+      ],
+      "profiles": [
+        "S0335",
+        "S0336"
+      ],
+      "note": "Older neogi may be poisoned into Great Old Master; after two months of feeding, 20–40 emerge, about 3–6 survive early cannibalism. Premature defenders subtracted from future brood; each ordinary neogi has personal umber hulk slave. Long-term conversion rate and post-brood survival unknown."
+    },
+    {
+      "pages": [
+        322,
+        253,
+        341,
+        366
+      ],
+      "profiles": [
+        "S0416",
+        "S0322",
+        "S0449",
+        "S0483"
+      ],
+      "note": "Winged serpent approx 10 body masses fruit/day; crimson death usually one victim/week; thought eater 3 PSP/hour, reserve 101–200 PSP, Prime fatal; wyvern daily prey equivalent, carrion only when desperate. Different units cannot be combined."
+    },
+    {
+      "pages": [
+        357
+      ],
+      "profiles": [
+        "S0470"
+      ],
+      "note": "Wemic temperate plains carnivore, 4d4 male, 2d12 female, 1d12 cubs; up to 3d10 prides then 2d4 tribes. Separate prey requirements not known; cannot feed with assumed tinker crop yield."
+    }
+  ],
+  "assumptions": {
+    "scope": "Subset optimization only. Exact continuous area-budget lower bound and explicit strip packing upper witness under these assumptions, not ecological feasibility, not planet-wide bound. Geographic areas continuous; stock counts integer; seasonal prey equivalents continuous accounting.",
+    "temperate": {
+      "width_mi": 100,
+      "aarakocra_envelope": 10000,
+      "forest_core_area": 3077,
+      "rock_core_area": 800,
+      "forest_strip_area": 4500,
+      "rock_strip_area": 2000,
+      "forest_rectangles": [
+        {
+          "id": "U1",
+          "box": [
+            0,
+            0,
+            20,
+            20
+          ]
+        },
+        {
+          "id": "U2",
+          "box": [
+            20,
+            0,
+            40,
+            20
+          ]
+        },
+        {
+          "id": "U3",
+          "box": [
+            40,
+            0,
+            60,
+            20
+          ]
+        },
+        {
+          "id": "OWL",
+          "box": [
+            60,
+            0,
+            62,
+            1
+          ]
+        },
+        {
+          "id": "W1",
+          "box": [
+            0,
+            20,
+            25,
+            45
+          ]
+        },
+        {
+          "id": "W2",
+          "box": [
+            25,
+            20,
+            50,
+            45
+          ]
+        },
+        {
+          "id": "W3",
+          "box": [
+            50,
+            20,
+            75,
+            45
+          ]
+        }
+      ],
+      "rock_rectangles": [
+        {
+          "id": "B1",
+          "box": [
+            0,
+            45,
+            20,
+            65
+          ]
+        },
+        {
+          "id": "B2",
+          "box": [
+            20,
+            45,
+            40,
+            65
+          ]
+        }
+      ],
+      "note": "Forest cores assumed nonoverlapping, all can support prey; behir rocky reservation and agricultural strips excluded from modeled live prey yield. No dragon placed in behir range. Aarakocra envelope may overlap these cores; agricultural land can lie inside hunting envelope but yields not double counted."
+    },
+    "resource": {
+      "wyvern_adults": 6,
+      "days": 365,
+      "quarter_fractions": [
+        0.08,
+        0.32,
+        0.34,
+        0.26
+      ],
+      "retention": [
+        1,
+        0.95,
+        0.9
+      ],
+      "prey_yield": [
+        0.1,
+        0.25,
+        0.5,
+        1
+      ],
+      "competition": [
+        0,
+        310
+      ],
+      "reserve_cap_per_mi2": 0.05,
+      "food_per_tinker_kg_year": 250,
+      "tinker_yield_kg_mi2_year": [
+        1000,
+        10000,
+        100000
+      ],
+      "tinker_populations": [
+        59000,
+        59400
+      ],
+      "winged_serpent_count": 8,
+      "winged_mass_kg": [
+        0.5,
+        1,
+        2
+      ],
+      "fruit_yield_kg_mi2_year": [
+        1000,
+        10000
+      ],
+      "note": "All yield, cap, mass and competition values are hypothetical. 8 winged serpents is encounter fallback only; seasonal supply of fruit not yet modeled. Agricultural kg not prey equivalents; tropical orchard separate from temperate crop/predation. Tinker consumption illustrative."
+    },
+    "spatial": {
+      "lake_merrow_radius_mi": 15,
+      "nixie_radius_mi": 5,
+      "merrow_water_fraction": 0.5,
+      "marine_coast_width_mi": [
+        10,
+        25,
+        50
+      ],
+      "offshore_distance_mi": 40,
+      "dragon_turtle_reservation": 50,
+      "second_basin_reference_area": 100,
+      "arctic_reference_area": 100,
+      "channel_reference_area": 100,
+      "blight_radius_mi": 5,
+      "fort_count": [
+        1,
+        2
+      ],
+      "fort_radius_mi": [
+        5,
+        10,
+        20
+      ],
+      "note": "Chosen idealized freshwater half-circle, marine strip width and basin/channel area values, blight/fort disjoint reservation assumptions; no climate, whale space, depth or coastline sufficiency established. Do not add as overall lower bound."
+    }
+  }
+}
