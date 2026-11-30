@@ -1,0 +1,155 @@
+{
+  "version": "V102",
+  "source_id": "MM2E_1994",
+  "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "scope": "Individual source recheck of 17 V101 water-unspecified profiles, no invented real-world analogues. All retain unassigned full-profile salinity.",
+  "rows": [
+    {
+      "profile_id": "C0020",
+      "printed_page": 117,
+      "status": "unresolved",
+      "note": "Giant carp attack described, no salinity.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0021",
+      "printed_page": 117,
+      "status": "unresolved",
+      "note": "Giant catfish bite and feeler attacks; no salinity.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0022",
+      "printed_page": 117,
+      "status": "unresolved",
+      "note": "Dragonfish spines may penetrate boats; no salinity or depth.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0023",
+      "printed_page": 117,
+      "status": "unresolved",
+      "note": "Electric eel discharge and recharge; no salinity.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0024",
+      "printed_page": 117,
+      "status": "unresolved",
+      "note": "Giant eel bite; no salinity.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0028",
+      "printed_page": 118,
+      "status": "marine_subset_supported",
+      "note": "Sea lampreys explicitly distinguished in general lamprey prose; marine occurrence supported for that subset, no marine-only rule or universal allocation.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0029",
+      "printed_page": 118,
+      "status": "unresolved",
+      "note": "Giant lamprey statistics separate; no specific salinity in prose. Do not automatically inherit sea-lamprey subset.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0031",
+      "printed_page": 118,
+      "status": "unresolved",
+      "note": "Manta ray swallowing and tail attack; no salinity.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0033",
+      "printed_page": 118,
+      "status": "unresolved",
+      "note": "Ordinary piranha schooling and surface hunting; quipper separately called freshwater piranha, not proof all listed piranha are freshwater.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0034",
+      "printed_page": 118,
+      "status": "unresolved",
+      "note": "Giant piranha similar behavior, surface leap; no salinity.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0035",
+      "printed_page": 118,
+      "status": "unresolved",
+      "note": "Pungi ray stepping hazard, bottom context; no salinity.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0037",
+      "printed_page": 118,
+      "status": "unresolved",
+      "note": "Giant sea horse heading suggests marine lexical candidate, aquatic steed prose does not establish exclusivity.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0038",
+      "printed_page": 118,
+      "status": "unresolved",
+      "note": "Shark blood detection and frenzy; no explicit salinity in entry.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0039",
+      "printed_page": 118,
+      "status": "unresolved",
+      "note": "Giant shark named megalodon, attack behavior; no explicit salinity.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0040",
+      "printed_page": 118,
+      "status": "unresolved",
+      "note": "Sting ray spine attack; no salinity.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0116",
+      "printed_page": 244,
+      "status": "unresolved",
+      "note": "Otters swim/run, defend young; no salinity. Sea otter separate label.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    },
+    {
+      "profile_id": "C0118",
+      "printed_page": 244,
+      "status": "unresolved",
+      "note": "Giant otter described as larger version, no salinity specified.",
+      "verification": "fresh extracted primary prose; no new visual table check",
+      "final_assignment": null
+    }
+  ],
+  "additional_review": {
+    "profile_id": "V7A001",
+    "printed_page": 53,
+    "note": "Deepspawn native to Deeps; rarely within 30 miles, different underground levels allow closer lairs. Chosen V102 5-mile horizontal spacing and depths are not source-guaranteed; source confirms Deepspawn can reproduce spawn of consumed native Prime creatures except undead or other dual-dimensional beings. Spawn and parent stocks must remain separately typed; no assumed rate."
+  },
+  "checks": {
+    "all_prior_water_gaps": true,
+    "unique": true,
+    "only_one_supported_subset": true,
+    "no_final_assignment": true
+  }
+}
