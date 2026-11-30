@@ -1,0 +1,224 @@
+{
+  "version": "V100",
+  "source": {
+    "id": "MM2E_1994",
+    "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "checksum_matched": true,
+    "verification": "V100 local PDF extracted prose, not fresh image-based statistical transcription"
+  },
+  "adjudications": [
+    {
+      "id": "CEN-0035",
+      "printed_page": 228,
+      "status": "open_vague_upper",
+      "note": "Tribe 20 to several hundred; 20 lower endpoint; 200 encounter fallback not a cap.",
+      "verification": "fresh extracted primary prose; checksum matched; no original page image check in V100",
+      "target": null,
+      "executable": false
+    },
+    {
+      "id": "CEN-0063",
+      "printed_page": 299,
+      "status": "open_vague_upper",
+      "note": "Maharajah rules outer-plane island communities of hundreds; no named plane, no finite maximum.",
+      "verification": "fresh extracted primary prose; checksum matched; no original page image check in V100",
+      "target": null,
+      "executable": false
+    },
+    {
+      "id": "CEN-0071",
+      "printed_page": 41,
+      "status": "open_vague_upper",
+      "note": "Tribe ranges from 3–4 to upwards of 20 families; family counts not individuals; pastoral forest glade with running water.",
+      "verification": "fresh extracted primary prose; checksum matched; no original page image check in V100",
+      "target": null,
+      "executable": false
+    },
+    {
+      "id": "CEN-0101",
+      "printed_page": 127,
+      "status": "unknown_population",
+      "note": "Great Dismal Delve explicitly unknown dao and slave counts; comparative continent size not a measurement.",
+      "verification": "fresh extracted primary prose; checksum matched; no original page image check in V100",
+      "target": null,
+      "executable": false
+    },
+    {
+      "id": "CEN-0102",
+      "printed_page": 127,
+      "status": "unknown_population",
+      "note": "Prime deep caves, caverns or cysts explicit; native elemental mazework 4d10 dao and 8d10 slaves not automatically transferable to Prime.",
+      "verification": "fresh extracted primary prose; checksum matched; no original page image check in V100",
+      "target": null,
+      "executable": false
+    },
+    {
+      "id": "CEN-0103",
+      "printed_page": 128,
+      "status": "unknown_comparative_population",
+      "note": "City of Brass majority of efreet, exceeding great Prime cities; 40-mile support diameter separate from population.",
+      "verification": "fresh extracted primary prose; checksum matched; no original page image check in V100",
+      "target": null,
+      "executable": false
+    },
+    {
+      "id": "CEN-0115",
+      "printed_page": 145,
+      "status": "conditional_composition_not_standalone_count",
+      "note": "For >=8 lair members: quarter female, quarter male, remaining offspring. Exact integer ratio at 8; at 10 fractional adults, no rounding rule.",
+      "verification": "fresh extracted primary prose; checksum matched; no original page image check in V100",
+      "target": null,
+      "executable": false
+    },
+    {
+      "id": "CEN-0131",
+      "printed_page": 216,
+      "status": "conditional_inclusive_ratio",
+      "note": "Young equal 20% of total kuo-toa, females 20% of male population; algebraic inclusive reading Y=(M+F)/4. Separate slaves 50% of total males. Extra religious-area clergy denominator/sex and rounding need assumption.",
+      "verification": "fresh extracted primary prose; checksum matched; no original page image check in V100",
+      "target": null,
+      "executable": false
+    },
+    {
+      "id": "CEN-0163",
+      "printed_page": 350,
+      "status": "open_vague_upper",
+      "note": "Marine scrags usually hunt 4–6; occasionally several dozen attack a large ship. Not a census.",
+      "verification": "fresh extracted primary prose; checksum matched; no original page image check in V100",
+      "target": null,
+      "executable": false
+    },
+    {
+      "id": "CEN-0173",
+      "printed_page": 102,
+      "status": "open_vague_upper",
+      "note": "Adult sandling territory may swarm with thousands of young; no finite maximum; mineral food; no Prime-native inference.",
+      "verification": "fresh extracted primary prose; checksum matched; no original page image check in V100",
+      "target": null,
+      "executable": false
+    },
+    {
+      "id": "CEN-0180",
+      "printed_page": 321,
+      "status": "open_vague_upper",
+      "note": "Hundreds or thousands of giant sea snakes occasionally gather; dimensions not individual count; purpose uncertain.",
+      "verification": "fresh extracted primary prose; checksum matched; no original page image check in V100",
+      "target": null,
+      "executable": false
+    },
+    {
+      "id": "CEN-0193",
+      "printed_page": 15,
+      "status": "open_vague_upper",
+      "note": "Ordinary bats may number thousands in large isolated caverns; no upper endpoint. Freshly checked formerly historical-only evidence.",
+      "verification": "fresh extracted primary prose; checksum matched; no original page image check in V100",
+      "target": null,
+      "executable": false
+    },
+    {
+      "id": "CEN-0252",
+      "printed_page": 48,
+      "status": "parameterized_batch_cap",
+      "note": "Maximum created simultaneously equals mage/priest creator level; one hand/paw per claw; source does not give creator-level cap. Freshly checked formerly historical-only evidence.",
+      "verification": "fresh extracted primary prose; checksum matched; no original page image check in V100",
+      "target": null,
+      "executable": false
+    },
+    {
+      "id": "CEN-0270",
+      "printed_page": 156,
+      "status": "qualitative_exclusion_not_count",
+      "note": "Prime githzerai fortress causes wasteland without plants or animals for many miles; no radius, unknown cause. Separate habitat exclusion, not a population.",
+      "verification": "fresh extracted primary prose; checksum matched; no original page image check in V100",
+      "target": null,
+      "executable": false
+    }
+  ],
+  "plane_overlays": [
+    {
+      "profile_id": "S0167",
+      "printed_page": 129,
+      "source": "fresh extracted primary prose",
+      "residence": "Prime Material primary time requirement; elemental environments up to 48 hours, must return to Prime; at least two days on Prime before another planar journey without damage",
+      "native_origin": "not explicitly stated; operational primary residence on Prime established",
+      "connections": [
+        "Elemental Plane of Air",
+        "Elemental Plane of Earth",
+        "Elemental Plane of Fire",
+        "Elemental Plane of Water"
+      ],
+      "note": "Do not conflate temporary travel or 48-hour tolerance with native residency."
+    },
+    {
+      "profile_id": "S0240",
+      "printed_page": 187,
+      "source": "fresh extracted primary prose",
+      "residence": "native hot fiery extradimensional planes; summoned Prime servants often escape; Prime reproduction difficult",
+      "native_origin": "specific native plane unspecified",
+      "connections": [
+        "hot fiery extradimensional planes (unspecified)"
+      ],
+      "note": "No default Nine Hells or Fire assignment."
+    }
+  ],
+  "stage_overlays": [
+    {
+      "profile_id": "S0279",
+      "page": 216,
+      "contexts": [
+        "spawning pools",
+        "aquatic fingerlings until amphibious development at about one year",
+        "sex/fitness-segregated pens",
+        "adult lair and raiding contexts"
+      ]
+    },
+    {
+      "profile_id": "S0326",
+      "page": 259,
+      "contexts": [
+        "aquatic larvae",
+        "muddy shoreline adults",
+        "community hunting envelope"
+      ],
+      "note": "lair count and community range distinct"
+    }
+  ],
+  "pair_rechecks": [
+    {
+      "id": "PAIR-005",
+      "page": 187,
+      "status": "blocked_plane_scope",
+      "note": "Native fiery planes distinct from summoned/escaped Prime packs; ecological range general, explicit overlap."
+    },
+    {
+      "id": "PAIR-007",
+      "page": 273,
+      "status": "conditional_social_scope_geometry_blocked",
+      "note": "64 joint upper roster, 10–15-mile territory usually; 50–250 ft freshwater caves, land forays; no uniform aquatic density."
+    },
+    {
+      "id": "PAIR-008",
+      "page": 329,
+      "status": "conditional_social_scope_conflict",
+      "note": "20–80 tribes, 10–15 families of 4–8, 3–5 mile territory; 120 family endpoint conflicts; cannot impose joint maxima."
+    },
+    {
+      "id": "PAIR-010",
+      "page": 129,
+      "status": "qualitative_only",
+      "note": "Can extend hundreds of miles; not minimum or fixed radius."
+    },
+    {
+      "id": "PAIR-011",
+      "page": 368,
+      "status": "conditional_family_range",
+      "note": "Usual 15 miles in all directions, 1 male +1–3 females + conditional 1–6 young; no regional density."
+    },
+    {
+      "id": "PAIR-012",
+      "page": 251,
+      "status": "corrected_scope_geometry_blocked",
+      "note": "Elder brain range does determine claimed and defended territory, raids extend beyond. Not occupied volume or surface density."
+    }
+  ]
+}
