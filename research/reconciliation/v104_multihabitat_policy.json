@@ -1,0 +1,105 @@
+{
+  "version": "V104",
+  "source_id": "MM2E_1994",
+  "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "fresh_extracted_pages": [
+    88,
+    118,
+    273,
+    306,
+    307,
+    329,
+    358,
+    359
+  ],
+  "scope": "Conditional subproblem geometry and resource budgets; no actual complete planet or ecology. All additional rates, biomass quantities, geometric shapes, climate labels and selected separation policies are assumptions, not published facts.",
+  "land": {
+    "reuse_unused_rock_strip": true,
+    "qualification": "Only two actual 20×20 behir squares excluded from prey production; unused strip can be productive under new explicit habitat mosaic assumption. Farm remains full-width above y=65; core footprints unchanged. No new assumption of dragon/beh ir co-occupancy."
+  },
+  "freshwater": {
+    "merrow_radius": 15,
+    "nixie_radius": 5,
+    "shore_center": [
+      0,
+      0
+    ],
+    "merrow_lair": [
+      5,
+      0
+    ],
+    "merrow_lair_depth_ft": 100,
+    "weed_eel_point": [
+      3,
+      3
+    ],
+    "weed_eel_depth_ft": 30,
+    "weed_central_cave_ft": [
+      30,
+      20,
+      20
+    ],
+    "separate_nixie_center": [
+      25,
+      0
+    ],
+    "nested_nixie_center": [
+      8,
+      0
+    ],
+    "qualifications": "Merrow radius usually 10–15 miles, fresh caves 50–250 ft, land forays about two hours. Nixie usually 3–5 mile radius, prefers lakes. Chosen half-disk freshwater and half-disk terrestrial envelope; neither source says territories are homogeneous circles. Nested scenario compatibility unknown; separate lake alternative, no connectivity required for these residents. Weed eel cave dimensions from p118; radiating tunnels and actual colony volume unknown."
+  },
+  "marine": {
+    "widths": [
+      10,
+      25,
+      50
+    ],
+    "offshore_reference_mi": 40,
+    "channel_width_mi": 2,
+    "channel_length_mi": 10,
+    "depth_ft": {
+      "warm_shelf": 200,
+      "capital_canyon": 1500,
+      "arctic": 1000,
+      "channel": 200
+    },
+    "canyon_area_sq_mi": 1,
+    "dragon_turtle_area": 50,
+    "minimum_basin_proxy": 100,
+    "minimum_arctic_proxy": 100,
+    "resource": {
+      "sahuagin_populations": [
+        6000,
+        10320
+      ],
+      "assumed_edible_kg_per_sahuagin_year": 250,
+      "attendant_pools": [
+        {
+          "id": "nested",
+          "giant": 40,
+          "common": 320,
+          "extra": 0
+        },
+        {
+          "id": "disjoint",
+          "giant": 40,
+          "common": 320,
+          "extra": 200
+        }
+      ],
+      "assumed_giant_kg_per_year": 100000,
+      "assumed_common_kg_per_year": 10000,
+      "assumed_extra_kg_per_year": 10000,
+      "assumed_plankton_fraction_common": 0.75,
+      "yields": [
+        1000,
+        10000,
+        100000
+      ],
+      "arctic_year_fraction": 0.5,
+      "normal_year_fraction": 0.5
+    },
+    "qualifications": "Sahuagin capital and province scenario only, live reference not eggs/sharks or other residents. Whale diets differ, common whales include plankton feeders and carnivores; giant whales are sperm-whale-like, diet quantities unstated. Assume edible resource mass pools separately: general prey vs plankton, no production double-counting. 75% of common whales modeled plankton-fed; extra unspecified species provisioned from general prey as assumption. Leviathan food unknown, excluded; no sustainable whale biomass estimate, transport/migration/whale pregnancy capacity, or fish trophic validation. Six-month Arctic gathering per century; annual budget models gathering year. Half-year yield available at each active whale habitat (assumed uniform), other six months split between basins; sahuagin year-round. Two marine basins topology only; minimum proxies not source minima. Warm coastal prose and temperate table both retained."
+  }
+}
