@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V96",
-  "phase": "census composition reconciliation and source-grounded placement constraints",
+  "baseline": "V97",
+  "phase": "effective constraint compilation and conditional geography",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -1092,6 +1092,42 @@
       "prime_area": null,
       "scope": "Historical normalized records scope-reviewed (not fully primary-verified); 10 original images and targeted source prose. Canonical correction. JS catalogue validator mirror executed on actual CSVs; standalone Python not run.",
       "followup": "Otyugh maturation p283 extracted prose checked; shadow dragon and phoenix residence contexts distinguished from unknown native origins."
+    },
+    "v97": {
+      "effective_claims": 270,
+      "applied_patches": 37,
+      "scope_relationships": 36,
+      "alternative_groups": 8,
+      "profile_constraints": 693,
+      "evidence_constraints": 884,
+      "variant_obligations": 137,
+      "typed_relationship_obligations": 220,
+      "spatial_evidence_groups": 248,
+      "spatial_pairs": 12,
+      "claim_types": {
+        "local_group_or_presence": 58,
+        "settlement_or_resident_stock": 47,
+        "demographic_or_subgroup": 27,
+        "life_stage_stock": 24,
+        "associated_stock": 59,
+        "social_or_site_unit": 10,
+        "unique_entity": 1,
+        "temporary_or_encounter_stock": 14,
+        "role_or_caste_membership": 20,
+        "composite_entity": 1,
+        "capacity_structure_or_ratio": 9
+      },
+      "placement_status": {
+        "table_habitat_candidate_native_unresolved": 423,
+        "habitat_or_plane_unresolved": 220,
+        "provisional_explicit_context": 50
+      },
+      "unresolved_numeric_claims": 14,
+      "area_reference_scenarios": 3,
+      "assertions_passed": 24,
+      "global_census": null,
+      "prime_area": null,
+      "scope": "Deterministic compilation of historical data, with explicit provisional scope links and reference geometry. No new source checks, no full placement or census allocation."
     }
   },
   "objective": {
