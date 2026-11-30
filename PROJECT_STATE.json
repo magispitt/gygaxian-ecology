@@ -2005,6 +2005,35 @@
         "research/reconciliation/v109_compact_integration.json",
         "scripts/compile_compact_integration_v109.mjs"
       ]
+    },
+    "v110": {
+      "resource_edges": 40,
+      "resource_edges_with_authorized_rate": 0,
+      "geography_cases": 64,
+      "new_certificates_with_candidate_geometry": 9,
+      "representative_base_geometries": 2,
+      "additional_area_range": [
+        13,
+        58
+      ],
+      "subset_reservation_range": [
+        14166.960742915904,
+        54670.768789327034
+      ],
+      "host_scenarios": 12,
+      "captive_sites": 5,
+      "captive_scenarios": 135,
+      "captive_infeasible_removal_scenarios": 9,
+      "conditional_reference_union": 126,
+      "assertions": 5467,
+      "scope": "Source-backed qualitative resource/host graph from fresh extracted prose pp97,209,216,251,306–307,358–359 and inherited pp140,145,292,329, not image verification. 64 geometric arrangements for two V109 representatives and all nine V109 certificates, not all 55,296 prior geometries; no proof of ecology, climate, hydrology, access or shared production. Hypothetical host replacement and independent captive balances; no authorized rates or actual species assignment except human derro slots. Illithid persistence deferred. No canonical edits or new population reference count. Connector compiler executed; standalone validators not run.",
+      "global_census": null,
+      "prime_area": null,
+      "artifacts": [
+        "research/reconciliation/v110_resource_site_policy.json",
+        "research/reconciliation/v110_resource_site_constraints.json",
+        "scripts/compile_resource_sites_v110.mjs"
+      ]
     }
   },
   "objective": {

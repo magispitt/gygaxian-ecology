@@ -1,0 +1,388 @@
+{
+  "version": "V110",
+  "review_method": "Fresh extracted text from supplied primary PDF, not visual statistical transcription; p = PDF page minus 3. Prior V109 source review inherited for pp140,145,291,329. No new checksum check.",
+  "resources": [
+    [
+      "derro",
+      "human",
+      "captive_labour",
+      "required_local_stock",
+      97,
+      "5d6+10 human captives; separate from food; human breeding use also stated."
+    ],
+    [
+      "derro",
+      "underground_fungi",
+      "food_alternative",
+      "available_not_preferred",
+      97,
+      "Can subsist on fungi; prefer other food."
+    ],
+    [
+      "derro",
+      "large_underground_prey",
+      "food",
+      "preferred",
+      97,
+      "Large dangerous prey; species and rate unspecified."
+    ],
+    [
+      "derro",
+      "other_races",
+      "food",
+      "raid_source",
+      97,
+      "Raid other peoples for food."
+    ],
+    [
+      "illithid",
+      "charm_eligible_captives",
+      "captive_labour",
+      "required_local_stock",
+      251,
+      "At least two slaves per illithid; charm person or monster. Not automatically consumed."
+    ],
+    [
+      "illithid",
+      "thinking_creature_brain",
+      "food",
+      "preferred",
+      251,
+      "Brain consumption kills victim; no intake rate."
+    ],
+    [
+      "illithid_tadpole",
+      "brain",
+      "food",
+      "irregular",
+      251,
+      "Adults feed brains intermittently; no quantity or frequency."
+    ],
+    [
+      "illithid",
+      "briny_elder_brain_pool",
+      "recruitment_habitat",
+      "required",
+      251,
+      "Ten-year tadpole stage; most die. Persistence deferred."
+    ],
+    [
+      "ixitxachitl",
+      "humanoid_captives",
+      "captive_labour",
+      "required_local_stock",
+      209,
+      "20–200 humanoid slaves carve coral passages; aquatic access requirements unresolved."
+    ],
+    [
+      "ixitxachitl",
+      "coral_reef",
+      "habitat",
+      "required_typical",
+      209,
+      "Typical shallow marine reef corridors; occasional river encounters."
+    ],
+    [
+      "kuo_toa",
+      "flesh",
+      "food",
+      "preferred",
+      216,
+      "Flesh preferred; no quantity or source species specified."
+    ],
+    [
+      "kuo_toa",
+      "kelp",
+      "food",
+      "supplement",
+      216,
+      "Cultivated fields."
+    ],
+    [
+      "kuo_toa",
+      "fungi",
+      "food",
+      "supplement",
+      216,
+      "Cultivated fields; phosphorescent fungi light fields."
+    ],
+    [
+      "kuo_toa",
+      "captive_stock",
+      "captive_labour",
+      "required_local_stock",
+      216,
+      "Slaves tend fields; 50% of male population."
+    ],
+    [
+      "kuo_toa",
+      "captive_stock",
+      "food",
+      "destructive_use",
+      216,
+      "Slaves also used as food or sacrifices, so labour floor must be restored."
+    ],
+    [
+      "kuo_toa_fingerlings",
+      "water_pool",
+      "recruitment_habitat",
+      "required",
+      216,
+      "Aquatic first year; air breathing develops later."
+    ],
+    [
+      "sahuagin",
+      "coastal_communities",
+      "food",
+      "raid_source",
+      307,
+      "Raid coastal communities and eat many prisoners; no rate."
+    ],
+    [
+      "sahuagin",
+      "sharks",
+      "association",
+      "conditional",
+      307,
+      "Friendly association, not automatic food stock."
+    ],
+    [
+      "whale_common",
+      "plankton",
+      "food",
+      "alternative_diet",
+      358,
+      "Some common whales filter-feed; common profile also includes carnivores."
+    ],
+    [
+      "whale_common",
+      "shrimp",
+      "food",
+      "alternative_diet",
+      358,
+      "Small prey for filter-feeding whales."
+    ],
+    [
+      "whale_common",
+      "small_fish",
+      "food",
+      "alternative_diet",
+      358,
+      "Small prey for filter-feeding whales."
+    ],
+    [
+      "whale_sperm_type",
+      "larger_fish",
+      "food",
+      "alternative_diet",
+      358,
+      "Larger fish, octopuses, giant squid; no ration."
+    ],
+    [
+      "whale_sperm_type",
+      "octopus",
+      "food",
+      "alternative_diet",
+      358,
+      "Source names octopuses."
+    ],
+    [
+      "whale_sperm_type",
+      "giant_squid",
+      "food",
+      "preferred",
+      358,
+      "Particularly giant squid."
+    ],
+    [
+      "whale_giant",
+      "whale_sperm_type_diet",
+      "food",
+      "analogue_candidate",
+      359,
+      "Giant whales described as immense sperm whales; diet extrapolation conditional."
+    ],
+    [
+      "orca",
+      "fish",
+      "food",
+      "alternative_diet",
+      359,
+      "Fish and warm-blooded animals."
+    ],
+    [
+      "orca",
+      "warm_blooded_animals",
+      "food",
+      "alternative_diet",
+      359,
+      "Includes other whales in source prose."
+    ],
+    [
+      "narwhal",
+      "fish",
+      "food",
+      "source_table_inherited",
+      358,
+      "No new visual transcription; inherited diet reference."
+    ],
+    [
+      "frost_giant",
+      "meat",
+      "food",
+      "preferred",
+      140,
+      "Mostly meat; hunts and raids."
+    ],
+    [
+      "stone_giant",
+      "fresh_food",
+      "food",
+      "required_quality",
+      145,
+      "Fresh food only; cannot credit preserved stock as source-compatible."
+    ],
+    [
+      "stone_giant",
+      "giant_goat",
+      "food_production",
+      "conditional",
+      145,
+      "Kept for dairy; traded herd animals used for food."
+    ],
+    [
+      "nixie",
+      "trout",
+      "food_production",
+      "herded",
+      329,
+      "Herded fish; no yield or stock size."
+    ],
+    [
+      "nixie",
+      "bass",
+      "food_production",
+      "herded",
+      329,
+      "Herded fish; no yield or stock size."
+    ],
+    [
+      "nixie",
+      "catfish",
+      "food_production",
+      "herded",
+      329,
+      "Herded fish; no yield or stock size."
+    ],
+    [
+      "nixie",
+      "gar",
+      "guard",
+      "alternative",
+      329,
+      "One or two, alternative to pike."
+    ],
+    [
+      "nixie",
+      "pike",
+      "guard",
+      "alternative",
+      329,
+      "Two to five, alternative to gar."
+    ],
+    [
+      "nixie",
+      "human_captive",
+      "temporary_labour",
+      "conditional",
+      329,
+      "One-year service, then release; daily water breathing magic while held. Not obligatory permanent stock."
+    ],
+    [
+      "yellow_musk_creeper",
+      "man_sized_living_humanoid",
+      "host_conversion",
+      "required_for_zombie_stock",
+      292,
+      "Same identity through conversion; deaths possible during conversion."
+    ],
+    [
+      "yellow_musk_zombie",
+      "parent_creeper",
+      "association",
+      "required_initial",
+      292,
+      "One controlled host per two flowers, maximum 100 ft from parent; leaves after roughly two months."
+    ],
+    [
+      "yellow_musk_seedling",
+      "departed_host",
+      "recruitment",
+      "conditional",
+      292,
+      "Host leaves at least 200 ft before dying; seedling grows; no survival rate or guaranteed persistent plant stock."
+    ]
+  ],
+  "geom": {
+    "stone_plot_side_mi": [
+      1,
+      2
+    ],
+    "frost_plot_side_mi": [
+      2,
+      5
+    ],
+    "forest_plot_side_mi": 1,
+    "stone_cave_height_ft": [
+      25,
+      50
+    ],
+    "stone_floor_ft2_per_occupant": [
+      1000,
+      4000
+    ],
+    "nixie_depth_ft": [
+      30,
+      100
+    ],
+    "nixie_water_ft3_per_occupant": [
+      10000,
+      100000
+    ],
+    "notes": "Only two V109 representative geometries expanded, not all 55296. New stone plots are disjoint along east edge of wemic range; no prey production credit. Arctic land island attached to Arctic sea northern edge, not joined to temperate land; overwater access unproved. Forest host patch on west edge of wemic range. Nixie stock occupies inherited lake reservation without extra area, but merrow conflict and fish capacity remain unresolved. Geometric assumptions, not ecological minima."
+  },
+  "host": {
+    "initial_slots": 6,
+    "service_months": [
+      1,
+      2,
+      3
+    ],
+    "successful_fraction": [
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "months_per_year": 12,
+    "note": "Two months source approximate, one and three sensitivity only. Constant six-slot service means replacement cohorts by end of each interval (including boundary at year end). Success fraction hypothetical; attempts are deterministic budget at assumed exact realized fraction, not a probabilistic guarantee. Each successful departure is a dead host and potential seedling, not automatic mature plant. Unsuccessful host outcomes unknown."
+  },
+  "captive": {
+    "recruit": [
+      0,
+      0.02,
+      0.05
+    ],
+    "loss": [
+      0,
+      0.01,
+      0.03
+    ],
+    "removals": [
+      0,
+      10,
+      50
+    ],
+    "note": "Hypothetical independent site annual stocks, no mixing. Ceiling natural loss, floor recruitment. Minimum external replacement to restore opening floor; no external supplier feasibility. Illithid demographic deferral unaffected."
+  }
+}
