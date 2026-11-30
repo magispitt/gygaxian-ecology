@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V101",
-  "phase": "grouped habitat gap review, typed geographical context graph, conditional spatial and seasonal resource scenarios",
+  "baseline": "V102",
+  "phase": "scoped stock scenarios, expanded geographical reservations, seasonal renewal and persistence conflict",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -296,6 +296,23 @@
       365,
       373,
       374
+    ],
+    "v102_scope": "Local primary PDF SHA-256 matched; fresh extracted text only; no new visual statistical transcription.",
+    "v102_extracted_printed_pages": [
+      53,
+      80,
+      117,
+      118,
+      129,
+      146,
+      156,
+      161,
+      244,
+      251,
+      307,
+      318,
+      359,
+      366
     ]
   },
   "confirmed_missing_profiles": [],
@@ -1517,6 +1534,64 @@
         "research/reconciliation/v101_context_profiles_2.json",
         "research/reconciliation/v101_context_profiles_3.json",
         "research/reconciliation/v101_context_profiles_4.json"
+      ]
+    },
+    "v102": {
+      "claims_typed": 270,
+      "unresolved_numeric_claims": 14,
+      "scope_relationships": 36,
+      "local_alternatives": 8,
+      "conditional_stock_scenarios": 35,
+      "role_test_fixtures": 3,
+      "geographic_regions": 10,
+      "geographic_adjacencies": 11,
+      "geographic_reservation_sq_mi": 41100,
+      "medium_area_sq_mi": {
+        "land": 28100,
+        "freshwater": 900,
+        "marine": 12100
+      },
+      "site_candidates": 19,
+      "retained_placement_records": 15,
+      "seasonal_resource_scenarios": 36,
+      "seasonal_resource_status_counts": {
+        "infeasible_with_capacity": 12,
+        "conditional_repeatable": 14,
+        "no_repeatable_cycle": 10
+      },
+      "illithid_replacement_scenarios": 6,
+      "aquatic_individual_rechecks": 17,
+      "source_checksum_matched": true,
+      "source_pages": [
+        53,
+        80,
+        117,
+        118,
+        129,
+        146,
+        156,
+        161,
+        244,
+        251,
+        307,
+        318,
+        359,
+        366
+      ],
+      "stock_assertions_passed": 17,
+      "region_assertions_passed": 20,
+      "water_assertions_passed": 4,
+      "committed_output_checks_passed": 10,
+      "global_census": null,
+      "prime_area": null,
+      "scope": "All 270 claims typed without global allocation; 35 conditional stock scenarios, 36 scope relationships and eight local alternatives preserved. Expanded 41100 sq mi nonoverlapping schematic reservations with adjacency checks and chosen desert/Arctic/second basin/tropical contexts, not physical or ecological feasibility and not global bound. No inferred salinity from real-world animals. Illithid lifetime replacement conflict under closed lineage and literal most die condition; expected replacement <1, not exact extinction time. Seasonal prey reserve models accessible living prey, not ordinary carrion. JS compiler functions and checks executed in connector; committed outputs refetched; standalone Node/Python validators not run. Canonical tables unchanged.",
+      "artifacts": [
+        "research/reconciliation/v102_source_policy.json",
+        "research/reconciliation/v102_scoped_stock_ledger.json",
+        "research/reconciliation/v102_region_resource_scenarios.json",
+        "research/reconciliation/v102_aquatic_source_review.json",
+        "scripts/compile_stock_ledger_v102.mjs",
+        "scripts/compile_region_resource_v102.mjs"
       ]
     }
   },
