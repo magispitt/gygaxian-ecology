@@ -2034,6 +2034,29 @@
         "research/reconciliation/v110_resource_site_constraints.json",
         "scripts/compile_resource_sites_v110.mjs"
       ]
+    },
+    "v111": {
+      "new_certificates": 41,
+      "new_claims": 63,
+      "conditional_reference_union": 189,
+      "canonical_claims": 270,
+      "remaining_claims": 81,
+      "remaining_finite_claims": 67,
+      "remaining_unquantified_claims": 14,
+      "source_context_overlays": 9,
+      "missing_clause_context_overlays": 8,
+      "separate_context_overlays": 1,
+      "resource_profile_links": 9,
+      "supplemental_claims": 1,
+      "assertions": 778,
+      "scope": "Expanded conditional stock/group/role certificates with interval checks and inherited source provenance, fresh extracted review of selected primary pages (no visual check), eight missing-clause context overlays and one separate plane context. Githyanki distinct supplemental Prime claim reconciled against all V97 evidence, not migrated to canonical denominator. Specific resource profile candidates, no authorized rates or new physical geography. Canonical tables unchanged; connector compiler executed; standalone validators not run.",
+      "global_census": null,
+      "prime_area": null,
+      "artifacts": [
+        "research/reconciliation/v111_population_context_policy.json",
+        "research/reconciliation/v111_population_context_certificates.json",
+        "scripts/compile_population_context_v111.mjs"
+      ]
     }
   },
   "objective": {

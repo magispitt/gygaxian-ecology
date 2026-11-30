@@ -1,0 +1,2242 @@
+{
+  "version": "V111",
+  "fresh_printed_pages": [
+    59,
+    111,
+    117,
+    118,
+    137,
+    141,
+    154,
+    159,
+    187,
+    196,
+    228,
+    245,
+    273,
+    347
+  ],
+  "method": "Fresh primary extracted prose review for listed pages; no visual statistical recheck or checksum verification. Other certificates use inherited V97 claim and evidence IDs, not a new source check. All site labels proposals; no aggregate census.",
+  "specs": [
+    {
+      "id": "aarakocra_tribe",
+      "site": "temperate mountain candidate",
+      "note": "Inherited p5; one tribe and hunting envelope already present in prior geometry.",
+      "pools": [
+        {
+          "id": "tribe",
+          "n": 30,
+          "unit": "living_individual",
+          "profile": "S0001"
+        }
+      ],
+      "refs": [
+        {
+          "claim": 1,
+          "pools": [
+            [
+              "tribe",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aboleth_brood",
+      "site": "subterranean aquatic candidate",
+      "note": "Inherited p6; parent and offspring distinct; no maturity assumption.",
+      "pools": [
+        {
+          "id": "parent",
+          "n": 1,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "offspring",
+          "n": 3,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 2,
+          "pools": [
+            [
+              "parent",
+              0,
+              null
+            ],
+            [
+              "offspring",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "svirfneblin_reported_city",
+      "site": "underground city",
+      "note": "Inherited p160; reported existence uncertain; patrols not added.",
+      "pools": [
+        {
+          "id": "residents",
+          "n": 1000,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 29,
+          "pools": [
+            [
+              "residents",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatic_elf_normal_community",
+      "site": "sheltered temperate marine weed beds",
+      "note": "Fresh p111; normal inhabitants only, dolphins conditional; officers not resolved.",
+      "pools": [
+        {
+          "id": "normal",
+          "n": 400,
+          "unit": "living_individual",
+          "profile": "S0142"
+        },
+        {
+          "id": "dolphins",
+          "n": 20,
+          "unit": "living_individual",
+          "profile": "S0091"
+        }
+      ],
+      "refs": [
+        {
+          "claim": 30,
+          "pools": [
+            [
+              "normal",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 225,
+          "pools": [
+            [
+              "dolphins",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquatic_elf_school_overlap",
+      "site": "same aquatic elf community",
+      "note": "Conditional alternative: the twenty associated dolphins also constitute a school; no additional school stock.",
+      "pools": [
+        {
+          "id": "normal",
+          "n": 400,
+          "unit": "living_individual",
+          "profile": "S0142"
+        },
+        {
+          "id": "dolphins",
+          "n": 20,
+          "unit": "living_individual",
+          "profile": "S0091"
+        }
+      ],
+      "refs": [
+        {
+          "claim": 30,
+          "pools": [
+            [
+              "normal",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 225,
+          "pools": [
+            [
+              "dolphins",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 194,
+          "pools": [
+            [
+              "dolphins",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dolphin_guard_swordfish",
+      "site": "marine dolphin community network",
+      "note": "Fresh p59; focal community plus four nearby communities, members unknown; guards alternative. School reference not automatically focal community.",
+      "pools": [
+        {
+          "id": "communities",
+          "n": 5,
+          "unit": "community_unit",
+          "profile": null
+        },
+        {
+          "id": "swordfish",
+          "n": 5,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 224,
+          "pools": [
+            [
+              "communities",
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "claim": 94,
+          "pools": [
+            [
+              "swordfish",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dolphin_guard_narwhal",
+      "site": "marine dolphin community network",
+      "note": "Fresh p59; focal community plus four nearby communities, members unknown; guards alternative. School reference not automatically focal community.",
+      "pools": [
+        {
+          "id": "communities",
+          "n": 5,
+          "unit": "community_unit",
+          "profile": null
+        },
+        {
+          "id": "narwhal",
+          "n": 3,
+          "unit": "living_individual",
+          "profile": "S0475"
+        }
+      ],
+      "refs": [
+        {
+          "claim": 224,
+          "pools": [
+            [
+              "communities",
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "claim": 95,
+          "pools": [
+            [
+              "narwhal",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "locathah_large_clan_partial",
+      "site": "warm coastal underwater stronghold",
+      "note": "Fresh p228; choose 121 as minimal integer witness for >120, NOT tribe max; 13 leadership roles nested, remaining 108 residents unspecified; mounts and nurseries unquantified.",
+      "pools": [
+        {
+          "id": "chief",
+          "n": 1,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "guards",
+          "n": 12,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "other",
+          "n": 108,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "morays",
+          "n": 16,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 36,
+          "pools": [
+            [
+              "chief",
+              0,
+              null
+            ],
+            [
+              "guards",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 37,
+          "pools": [
+            [
+              "morays",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manscorpion_city_nested_command",
+      "site": "subsurface desert city",
+      "note": "Fresh p245; 54 command formation and 3 royal/clerical roles nested within city of 400, two swarms with 3 squads each; no simultaneous patrol location imposed.",
+      "pools": [
+        {
+          "id": "squad0",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "squad1",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "squad2",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "squad3",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "squad4",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "squad5",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "swarm_offices0",
+          "n": 2,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "swarm_offices1",
+          "n": 2,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "command",
+          "n": 2,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "royal",
+          "n": 3,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "remaining",
+          "n": 343,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 58,
+          "pools": [
+            [
+              "squad0",
+              0,
+              null
+            ],
+            [
+              "squad1",
+              0,
+              null
+            ],
+            [
+              "squad2",
+              0,
+              null
+            ],
+            [
+              "squad3",
+              0,
+              null
+            ],
+            [
+              "squad4",
+              0,
+              null
+            ],
+            [
+              "squad5",
+              0,
+              null
+            ],
+            [
+              "swarm_offices0",
+              0,
+              null
+            ],
+            [
+              "swarm_offices1",
+              0,
+              null
+            ],
+            [
+              "command",
+              0,
+              null
+            ],
+            [
+              "royal",
+              0,
+              null
+            ],
+            [
+              "remaining",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 59,
+          "pools": [
+            [
+              "squad0",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 60,
+          "pools": [
+            [
+              "squad0",
+              0,
+              null
+            ],
+            [
+              "squad1",
+              0,
+              null
+            ],
+            [
+              "squad2",
+              0,
+              null
+            ],
+            [
+              "swarm_offices0",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 61,
+          "pools": [
+            [
+              "squad0",
+              0,
+              null
+            ],
+            [
+              "squad1",
+              0,
+              null
+            ],
+            [
+              "squad2",
+              0,
+              null
+            ],
+            [
+              "squad3",
+              0,
+              null
+            ],
+            [
+              "squad4",
+              0,
+              null
+            ],
+            [
+              "squad5",
+              0,
+              null
+            ],
+            [
+              "swarm_offices0",
+              0,
+              null
+            ],
+            [
+              "swarm_offices1",
+              0,
+              null
+            ],
+            [
+              "command",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 62,
+          "pools": [
+            [
+              "royal",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "broken_ones_tribe",
+      "site": "local lair candidate",
+      "note": "Inherited p30; sixty ordinary plus six greater leaders using ordinary denominator; no alternate total denominator imposed.",
+      "pools": [
+        {
+          "id": "ordinary",
+          "n": 60,
+          "unit": "living_individual",
+          "profile": "S25A001"
+        },
+        {
+          "id": "greater",
+          "n": 6,
+          "unit": "living_individual",
+          "profile": "S0039"
+        }
+      ],
+      "refs": [
+        {
+          "claim": 69,
+          "pools": [
+            [
+              "ordinary",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 70,
+          "pools": [
+            [
+              "greater",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brain_mole_town",
+      "site": "underground town candidate",
+      "note": "Inherited p29; eighteen families with two adults and six offspring, reported joint maximum conditional.",
+      "pools": [
+        {
+          "id": "family0",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family1",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family2",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family3",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family4",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family5",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family6",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family7",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family8",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family9",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family10",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family11",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family12",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family13",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family14",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family15",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family16",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "family17",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 88,
+          "pools": [
+            [
+              "family0",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 89,
+          "pools": [
+            [
+              "family0",
+              0,
+              null
+            ],
+            [
+              "family1",
+              0,
+              null
+            ],
+            [
+              "family2",
+              0,
+              null
+            ],
+            [
+              "family3",
+              0,
+              null
+            ],
+            [
+              "family4",
+              0,
+              null
+            ],
+            [
+              "family5",
+              0,
+              null
+            ],
+            [
+              "family6",
+              0,
+              null
+            ],
+            [
+              "family7",
+              0,
+              null
+            ],
+            [
+              "family8",
+              0,
+              null
+            ],
+            [
+              "family9",
+              0,
+              null
+            ],
+            [
+              "family10",
+              0,
+              null
+            ],
+            [
+              "family11",
+              0,
+              null
+            ],
+            [
+              "family12",
+              0,
+              null
+            ],
+            [
+              "family13",
+              0,
+              null
+            ],
+            [
+              "family14",
+              0,
+              null
+            ],
+            [
+              "family15",
+              0,
+              null
+            ],
+            [
+              "family16",
+              0,
+              null
+            ],
+            [
+              "family17",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lion_pride",
+      "site": "land pride candidate",
+      "note": "Inherited p37; conditional joint max adults and cubs; not annual reproduction.",
+      "pools": [
+        {
+          "id": "male",
+          "n": 3,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "female",
+          "n": 10,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "cubs",
+          "n": 10,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 91,
+          "pools": [
+            [
+              "cubs",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 92,
+          "pools": [
+            [
+              "male",
+              0,
+              null
+            ],
+            [
+              "female",
+              0,
+              null
+            ],
+            [
+              "cubs",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cyclopskin_fighters",
+      "site": "tribe candidate",
+      "note": "Inherited p133; fighters only, dependents unknown.",
+      "pools": [
+        {
+          "id": "fighters",
+          "n": 80,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 108,
+          "pools": [
+            [
+              "fighters",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "firbolg_clan",
+      "site": "clan candidate",
+      "note": "Inherited p136; sixteen clan members, no additional shaman assumed.",
+      "pools": [
+        {
+          "id": "clan",
+          "n": 16,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 109,
+          "pools": [
+            [
+              "clan",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fire_giant_lair",
+      "site": "volcanic or hot spring cavern",
+      "note": "Fresh p137; half immature; guard alternatives separate from this witness.",
+      "pools": [
+        {
+          "id": "adults",
+          "n": 10,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "immature",
+          "n": 10,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 110,
+          "pools": [
+            [
+              "adults",
+              0,
+              null
+            ],
+            [
+              "immature",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hill_giant_lair",
+      "site": "hilly or mountainous land",
+      "note": "Fresh p141; exact upper integer sex/age composition.",
+      "pools": [
+        {
+          "id": "male",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "female",
+          "n": 4,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "immature",
+          "n": 4,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 112,
+          "pools": [
+            [
+              "male",
+              0,
+              null
+            ],
+            [
+              "female",
+              0,
+              null
+            ],
+            [
+              "immature",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbeeg_lair",
+      "site": "lair candidate",
+      "note": "Inherited p147; adult and young subtotal, guard animals not included.",
+      "pools": [
+        {
+          "id": "male",
+          "n": 30,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "female",
+          "n": 30,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "young",
+          "n": 12,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 116,
+          "pools": [
+            [
+              "male",
+              0,
+              null
+            ],
+            [
+              "female",
+              0,
+              null
+            ],
+            [
+              "young",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rock_gnome_badgers",
+      "site": "wooded hills with underground burrows",
+      "note": "Fresh p159; 400 includes 100 children; allies are alternatives, not servants. Leader inclusion unresolved.",
+      "pools": [
+        {
+          "id": "adults",
+          "n": 300,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "children",
+          "n": 100,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "badgers",
+          "n": 30,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 117,
+          "pools": [
+            [
+              "adults",
+              0,
+              null
+            ],
+            [
+              "children",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 232,
+          "pools": [
+            [
+              "badgers",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rock_gnome_giant_badgers",
+      "site": "wooded hills with underground burrows",
+      "note": "Fresh p159; 400 includes 100 children; allies are alternatives, not servants. Leader inclusion unresolved.",
+      "pools": [
+        {
+          "id": "adults",
+          "n": 300,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "children",
+          "n": 100,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "giant_badgers",
+          "n": 12,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 117,
+          "pools": [
+            [
+              "adults",
+              0,
+              null
+            ],
+            [
+              "children",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 233,
+          "pools": [
+            [
+              "giant_badgers",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rock_gnome_wolverines",
+      "site": "wooded hills with underground burrows",
+      "note": "Fresh p159; 400 includes 100 children; allies are alternatives, not servants. Leader inclusion unresolved.",
+      "pools": [
+        {
+          "id": "adults",
+          "n": 300,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "children",
+          "n": 100,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "wolverines",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 117,
+          "pools": [
+            [
+              "adults",
+              0,
+              null
+            ],
+            [
+              "children",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 234,
+          "pools": [
+            [
+              "wolverines",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gorgon_group",
+      "site": "local group candidate",
+      "note": "Inherited p172; one male and up to three females.",
+      "pools": [
+        {
+          "id": "male",
+          "n": 1,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "female",
+          "n": 3,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 120,
+          "pools": [
+            [
+              "male",
+              0,
+              null
+            ],
+            [
+              "female",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mite_lair_partial",
+      "site": "lair candidate",
+      "note": "Inherited p175; only females and children counted; other residents unknown.",
+      "pools": [
+        {
+          "id": "female",
+          "n": 24,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "children",
+          "n": 24,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 121,
+          "pools": [
+            [
+              "female",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 122,
+          "pools": [
+            [
+              "children",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halfling_shared_village",
+      "site": "village candidate",
+      "note": "Inherited p183; generic halfling population, not separate villages per subrace.",
+      "pools": [
+        {
+          "id": "residents",
+          "n": 300,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 125,
+          "pools": [
+            [
+              "residents",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hell_hound_native_pack",
+      "site": "hot fiery extraplanar landscape, specific plane unresolved",
+      "note": "Fresh p187; native 2d20 pack; Prime summoned and escaped animals separate context, not additive by default.",
+      "pools": [
+        {
+          "id": "native_pack",
+          "n": 40,
+          "unit": "living_individual",
+          "profile": "S0240"
+        }
+      ],
+      "refs": [
+        {
+          "claim": 127,
+          "pools": [
+            [
+              "native_pack",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hippocampus_herd",
+      "site": "aquatic herd candidate",
+      "note": "Inherited p189; herd of eight including stallion/mares, number of offspring unresolved.",
+      "pools": [
+        {
+          "id": "herd",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 128,
+          "pools": [
+            [
+              "herd",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "werebat_family",
+      "site": "family lair candidate",
+      "note": "Inherited p233; ordinary and giant bats separate from werebat individuals.",
+      "pools": [
+        {
+          "id": "parents",
+          "n": 2,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "young",
+          "n": 4,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "ordinary_bats",
+          "n": 200,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "giant_bats",
+          "n": 10,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 135,
+          "pools": [
+            [
+              "parents",
+              0,
+              null
+            ],
+            [
+              "young",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 136,
+          "pools": [
+            [
+              "ordinary_bats",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 137,
+          "pools": [
+            [
+              "giant_bats",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wereraven_family",
+      "site": "family lair candidate",
+      "note": "Inherited p238; eight adults and sixteen young under joint maxima; ordinary ravens separate.",
+      "pools": [
+        {
+          "id": "adults",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "young",
+          "n": 16,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "ravens",
+          "n": 100,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 138,
+          "pools": [
+            [
+              "adults",
+              0,
+              null
+            ],
+            [
+              "young",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 139,
+          "pools": [
+            [
+              "ravens",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "werewolf_family",
+      "site": "family pack candidate",
+      "note": "Inherited p240; wider pack encounters separate.",
+      "pools": [
+        {
+          "id": "adults",
+          "n": 2,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "cubs",
+          "n": 6,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 140,
+          "pools": [
+            [
+              "adults",
+              0,
+              null
+            ],
+            [
+              "cubs",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ogre_tribe",
+      "site": "local lair candidate",
+      "note": "Inherited p272; captives separate and conditional; officer roles unresolved.",
+      "pools": [
+        {
+          "id": "male",
+          "n": 20,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "female",
+          "n": 12,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "young",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "captives",
+          "n": 8,
+          "unit": "captive_entity",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 145,
+          "pools": [
+            [
+              "male",
+              0,
+              null
+            ],
+            [
+              "female",
+              0,
+              null
+            ],
+            [
+              "young",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 146,
+          "pools": [
+            [
+              "captives",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ogre_magi_dependents",
+      "site": "fortified dwelling or cave",
+      "note": "Fresh p273; male count not inferred from dependent figures.",
+      "pools": [
+        {
+          "id": "female",
+          "n": 5,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "children",
+          "n": 3,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 147,
+          "pools": [
+            [
+              "female",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 148,
+          "pools": [
+            [
+              "children",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "merrow_tribe",
+      "site": "freshwater cave, prior spatial envelope candidate",
+      "note": "Fresh p273; six distinct categories, no double count of leaders; prior lake compatibility unresolved.",
+      "pools": [
+        {
+          "id": "chief",
+          "n": 1,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "patrol_leaders",
+          "n": 2,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "ordinary",
+          "n": 24,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "females",
+          "n": 24,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "young",
+          "n": 12,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "shaman",
+          "n": 1,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 149,
+          "pools": [
+            [
+              "chief",
+              0,
+              null
+            ],
+            [
+              "patrol_leaders",
+              0,
+              null
+            ],
+            [
+              "ordinary",
+              0,
+              null
+            ],
+            [
+              "females",
+              0,
+              null
+            ],
+            [
+              "young",
+              0,
+              null
+            ],
+            [
+              "shaman",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peryton_nest",
+      "site": "nest candidate",
+      "note": "Inherited p286; eggs distinct from living stock.",
+      "pools": [
+        {
+          "id": "residents",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "eggs",
+          "n": 4,
+          "unit": "egg",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 150,
+          "pools": [
+            [
+              "residents",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 151,
+          "pools": [
+            [
+              "eggs",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atomie_village",
+      "site": "village candidate",
+      "note": "Inherited p330; adults and children distinct.",
+      "pools": [
+        {
+          "id": "adults",
+          "n": 120,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "children",
+          "n": 24,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 158,
+          "pools": [
+            [
+              "adults",
+              0,
+              null
+            ],
+            [
+              "children",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "triton_lair_partial",
+      "site": "undersea castle or cavern",
+      "note": "Fresh p347; sixty additional males plus related exceptional officers; females and young each equal male count, base-only scenario excludes unquantified roles and encountered group. Twelve guards conditional.",
+      "pools": [
+        {
+          "id": "additional_males",
+          "n": 60,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "base_females",
+          "n": 60,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "base_young",
+          "n": 60,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "sea_lions",
+          "n": 12,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 160,
+          "pools": [
+            [
+              "additional_males",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 161,
+          "pools": [
+            [
+              "sea_lions",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troll_pack",
+      "site": "pack candidate",
+      "note": "Inherited p349; leader included by conditional policy.",
+      "pools": [
+        {
+          "id": "pack",
+          "n": 12,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 162,
+          "pools": [
+            [
+              "pack",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yeti_family",
+      "site": "family candidate",
+      "note": "Inherited p368; conditional joint maxima.",
+      "pools": [
+        {
+          "id": "male",
+          "n": 1,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "female",
+          "n": 3,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "young",
+          "n": 6,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 166,
+          "pools": [
+            [
+              "male",
+              0,
+              null
+            ],
+            [
+              "female",
+              0,
+              null
+            ],
+            [
+              "young",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "giant_troll_lair",
+      "site": "local lair candidate",
+      "note": "Inherited claim evidence; ordinary troll servants distinct; do not add to ordinary troll pack automatically.",
+      "pools": [
+        {
+          "id": "giant_trolls",
+          "n": 12,
+          "unit": "living_individual",
+          "profile": "S0464"
+        },
+        {
+          "id": "ordinary_trolls",
+          "n": 12,
+          "unit": "living_individual",
+          "profile": "S0458"
+        }
+      ],
+      "refs": [
+        {
+          "claim": 205,
+          "pools": [
+            [
+              "giant_trolls",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 206,
+          "pools": [
+            [
+              "ordinary_trolls",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ice_troll_lair",
+      "site": "cold local lair candidate",
+      "note": "Inherited claim evidence; human or demihuman captive stock conditional.",
+      "pools": [
+        {
+          "id": "trolls",
+          "n": 12,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "captives",
+          "n": 20,
+          "unit": "captive_entity",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 164,
+          "pools": [
+            [
+              "trolls",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 207,
+          "pools": [
+            [
+              "captives",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea_sprite_families",
+      "site": "reef cave or wreck candidate",
+      "note": "Inherited p329 and V109 extract; family size unknown; fish guards conditional; family units not persons.",
+      "pools": [
+        {
+          "id": "families",
+          "n": 5,
+          "unit": "family_unit",
+          "profile": null
+        },
+        {
+          "id": "guard_fish",
+          "n": 6,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 155,
+          "pools": [
+            [
+              "families",
+              0,
+              null
+            ]
+          ]
+        },
+        {
+          "claim": 217,
+          "pools": [
+            [
+              "guard_fish",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crypt_thing_per_tomb",
+      "site": "tomb candidate",
+      "note": "Inherited evidence; one manufactured guardian per tomb, not breeding population; creator availability unresolved.",
+      "pools": [
+        {
+          "id": "guardian",
+          "n": 1,
+          "unit": "manufactured_individual",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 223,
+          "pools": [
+            [
+              "guardian",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "human_tribesman_captives",
+      "site": "human tribal role candidate",
+      "note": "Inherited evidence; fifty captive slots conditional. No separate human species or entire tribe number derived.",
+      "pools": [
+        {
+          "id": "captives",
+          "n": 50,
+          "unit": "captive_entity",
+          "profile": null
+        }
+      ],
+      "refs": [
+        {
+          "claim": 238,
+          "pools": [
+            [
+              "captives",
+              0,
+              null
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "habitat_overlays": [
+    [
+      "C0019",
+      117,
+      "warm salt water",
+      "marine",
+      "warm_marine",
+      "Direct explicit prose; climate warm, not necessarily exact subtropical."
+    ],
+    [
+      "C0026",
+      118,
+      "fresh or salt water at 25–40 ft; cave colony",
+      "fresh_or_marine",
+      "temperate_freshwater",
+      "Alternatives; temperature not specified, candidate only."
+    ],
+    [
+      "C0027",
+      118,
+      "deep freshwater lakes and rivers",
+      "freshwater",
+      "temperate_freshwater_deep",
+      "Temperature unspecified."
+    ],
+    [
+      "C0032",
+      118,
+      "deep freshwater lakes",
+      "freshwater",
+      "temperate_freshwater_deep",
+      "Temperature unspecified."
+    ],
+    [
+      "C0036",
+      118,
+      "cold freshwater",
+      "freshwater",
+      "temperate_freshwater_deep",
+      "Cold water not necessarily cold ambient climate."
+    ],
+    [
+      "C0033",
+      118,
+      "aquatic schools, salinity unspecified in reviewed passage",
+      "water_unspecified",
+      null,
+      "No unsupported freshwater assignment."
+    ],
+    [
+      "V6A008",
+      196,
+      "otherwise uninhabited regions; caves or forest groves for lairs",
+      "land",
+      null,
+      "Human role, not independent species."
+    ],
+    [
+      "V6A009",
+      196,
+      "mobile adventuring groups",
+      "route",
+      null,
+      "Role context, not resident placement."
+    ],
+    [
+      "S0240",
+      187,
+      "fiery extraplanar landscapes; summoned Prime service and escaped wild stock",
+      "planar_and_prime",
+      null,
+      "Specific plane unspecified; do not equate with Nine Hells or Elemental Fire automatically."
+    ]
+  ],
+  "resource_links": [
+    [
+      "nixie",
+      "gar",
+      "C0027",
+      "direct guard match; giant gar source explicit"
+    ],
+    [
+      "nixie",
+      "pike",
+      "C0032",
+      "direct guard match; giant pike source explicit"
+    ],
+    [
+      "whale_sperm_type",
+      "giant_squid",
+      "S0435",
+      "direct named prey, habitat and size compatibility not yet quantified"
+    ],
+    [
+      "whale_sperm_type",
+      "octopus",
+      "S0339",
+      "giant octopus candidate, source does not specify giant octopus"
+    ],
+    [
+      "aquatic_elf",
+      "dolphin",
+      "S0091",
+      "direct associated stock, not food"
+    ],
+    [
+      "dolphin",
+      "narwhal",
+      "S0475",
+      "direct conditional guard"
+    ],
+    [
+      "merfolk",
+      "barracuda",
+      "C0019",
+      "inherited guard association; warm water conflict with temperate merfolk unresolved"
+    ],
+    [
+      "fire_giant",
+      "hell_hound",
+      "S0240",
+      "direct conditional guard; native-plane and Prime slots distinct"
+    ],
+    [
+      "nixie",
+      "catfish",
+      "C0021",
+      "ordinary herded catfish not established identical to giant catfish; rejected exact match"
+    ]
+  ],
+  "githyanki": {
+    "candidate_id": "SUP-001",
+    "profile_id": "S0191",
+    "printed_page": 154,
+    "roles": {
+      "leader": 1,
+      "captains": 2,
+      "knight": 1,
+      "warlocks": 2,
+      "sergeants": 3,
+      "gish": 2,
+      "lower_ranks": 50
+    },
+    "minimum": 31,
+    "maximum": 61,
+    "existing_claim": "CEN-0028",
+    "status": "source-supported supplemental claim, not canonical V97 denominator; migration pending",
+    "note": "Distinct Prime underground lair; Astral stronghold 1081; 2 dragons relate to outside-lair group, not lair stock. At simultaneous snapshot different site residents; temporal transfer possible."
+  }
+}
