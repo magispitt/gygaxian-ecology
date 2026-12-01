@@ -1,0 +1,104 @@
+{
+  "version": "V115a",
+  "scope": "partial V115 held declaration source review and conditional witnesses; not complete joint allocation",
+  "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "verification": "fresh extracted local PDF prose; no new visual checks",
+  "records": [
+    {
+      "id": "CEN-0087",
+      "page": 27,
+      "unit": "hut",
+      "count": 8,
+      "site": "marsh community",
+      "stock": null,
+      "condition": "16 encounter individuals may share site only as an explicit scenario; no occupancy ratio",
+      "resource": [
+        "marsh vegetation for structures",
+        "prey"
+      ],
+      "status": "structure_witness_only"
+    },
+    {
+      "id": "CEN-0123",
+      "page": 177,
+      "unit": "family",
+      "count": 16,
+      "site": "subterranean clan",
+      "stock": null,
+      "condition": "48 encounter members cannot establish complete family membership; distinct maternal family groups, chief drawn from elders",
+      "resource": [
+        "small chambers",
+        "food",
+        "optional rat association"
+      ],
+      "status": "family_witness_only"
+    },
+    {
+      "id": "CEN-0142",
+      "page": 256,
+      "additional_pages": [
+        292,
+        295
+      ],
+      "unit": "pack",
+      "count": 4,
+      "site": "warm underground or dark forest mold man settlement",
+      "stock": 80,
+      "condition": "four disjoint packs of 20 each, assuming encounter maximum can instantiate pack size; not a source resident pack census",
+      "resource": [
+        "animal prey",
+        "seed-growing substrate"
+      ],
+      "status": "conditional_stock_witness",
+      "packs": [
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "CEN-0201",
+      "page": 214,
+      "unit": "shaman role",
+      "count": 6,
+      "site": "urd lair",
+      "stock": null,
+      "condition": "six distinct members; nesting in 300 encounter stock conditional on co-residence and role compatibility; chief/subchief overlap not resolved",
+      "resource": [
+        "nocturnal hunting",
+        "bat communication does not establish bat stock requirement"
+      ],
+      "status": "role_witness_only"
+    },
+    {
+      "id": "CEN-0235",
+      "page": 179,
+      "unit": "illithid associate",
+      "count": 2,
+      "site": "grimlock wandering group",
+      "stock": null,
+      "condition": "2% encounter branch, not simultaneous extra city residents; two distinct illithids from 2000 city stock only if compatible route and phase, otherwise separate stock",
+      "resource": [
+        "humanoid flesh",
+        "conditional access to illithid discarded bodies"
+      ],
+      "status": "association_witness_only",
+      "alternatives": [
+        {
+          "mode": "city_reuse",
+          "additional": 0,
+          "condition": "route and phase compatibility; city census measured before departure or includes absent residents"
+        },
+        {
+          "mode": "separate",
+          "additional": 2,
+          "condition": "simultaneous city floor and independent wandering group"
+        }
+      ]
+    }
+  ],
+  "assertions": 29,
+  "global_census": null,
+  "prime_area": null
+}
