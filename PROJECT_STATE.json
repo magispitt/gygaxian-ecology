@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V105",
-  "phase": "conditional integer population certificates, exact context signature cover, integrated subset geography and renewal sensitivities",
+  "baseline": "V115a",
+  "phase": "partial V115 held declaration source review; joint allocations and habitat mapping remain unfinished",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2184,6 +2184,22 @@
         "research/reconciliation/v114_joint_allocations.json",
         "scripts/compile_joint_allocations_v114.mjs"
       ]
+    },
+    "v115a": {
+      "held_declarations_reviewed": 5,
+      "conditional_thorny_stock_alternatives": [
+        20,
+        26,
+        80
+      ],
+      "unconditional_stock_choices": 0,
+      "assertions": 36,
+      "scope": "Fresh extracted local primary PDF with matching SHA-256, no visual transcription checks; all five held declarations retained with explicit conditional or nonstock treatment. No complete scope component added, no global census or area. Connector structural/arithmetic checks only; standalone validators not executed.",
+      "artifacts": [
+        "research/reconciliation/v115a_held_declaration_review.json"
+      ],
+      "global_census": null,
+      "prime_area": null
     }
   },
   "objective": {
