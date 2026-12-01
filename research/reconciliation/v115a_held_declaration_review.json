@@ -16,7 +16,8 @@
         "marsh vegetation for structures",
         "prey"
       ],
-      "status": "structure_witness_only"
+      "status": "structure_witness_only",
+      "pdf_page": 30
     },
     {
       "id": "CEN-0123",
@@ -25,36 +26,80 @@
       "count": 16,
       "site": "subterranean clan",
       "stock": null,
-      "condition": "48 encounter members cannot establish complete family membership; distinct maternal family groups, chief drawn from elders",
+      "condition": "48 encounter members cannot establish complete family membership; distinct maternal family groups, chief drawn from elders; published reproductive output one or two offspring per birth, 75% male births, approximately balanced adult sex ratio; no birth interval",
       "resource": [
-        "small chambers",
-        "food",
+        "small subterranean chambers",
+        "insects",
+        "meat and carrion (especially lizards)",
+        "fungi and molds",
         "optional rat association"
       ],
-      "status": "family_witness_only"
+      "status": "family_witness_only",
+      "pdf_page": 180,
+      "additional_pdf_pages": [
+        179
+      ],
+      "additional_pages": [
+        176
+      ]
     },
     {
       "id": "CEN-0142",
       "page": 256,
       "additional_pages": [
-        292,
+        293,
         295
       ],
       "unit": "pack",
       "count": 4,
       "site": "warm underground or dark forest mold man settlement",
-      "stock": 80,
-      "condition": "four disjoint packs of 20 each, assuming encounter maximum can instantiate pack size; not a source resident pack census",
+      "stock": null,
+      "condition": "No chosen stock; three explicit scenarios, none is a proven minimum or a published resident census.",
       "resource": [
         "animal prey",
         "seed-growing substrate"
       ],
-      "status": "conditional_stock_witness",
-      "packs": [
-        20,
-        20,
-        20,
-        20
+      "status": "conditional_alternative_stock_witnesses",
+      "pdf_page": 259,
+      "additional_pdf_pages": [
+        296,
+        298
+      ],
+      "source_page_note": "Prior ledger p257 differs from extracted physical PDF page 259 (nominal printed p256); physical PDF page retained to avoid ambiguity.",
+      "alternatives": [
+        {
+          "mode": "one_encounter_maximum_across_four_packs",
+          "pack_sizes": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "stock": 20,
+          "condition": "Assumed equal disjoint packs; encounter fallback satisfied only if all four can be encountered together, not established"
+        },
+        {
+          "mode": "one_maximum_pack_plus_three_small_packs",
+          "pack_sizes": [
+            20,
+            2,
+            2,
+            2
+          ],
+          "stock": 26,
+          "condition": "Each pack treated as a possible encounter; other three use encounter lower endpoint, assumption"
+        },
+        {
+          "mode": "four_maximum_packs",
+          "pack_sizes": [
+            20,
+            20,
+            20,
+            20
+          ],
+          "stock": 80,
+          "condition": "All four packs individually use encounter maximum; conservative scenario, not minimum"
+        }
       ]
     },
     {
@@ -69,7 +114,8 @@
         "nocturnal hunting",
         "bat communication does not establish bat stock requirement"
       ],
-      "status": "role_witness_only"
+      "status": "role_witness_only",
+      "pdf_page": 217
     },
     {
       "id": "CEN-0235",
@@ -95,10 +141,12 @@
           "additional": 2,
           "condition": "simultaneous city floor and independent wandering group"
         }
-      ]
+      ],
+      "pdf_page": 182
     }
   ],
-  "assertions": 29,
+  "assertions": 36,
   "global_census": null,
-  "prime_area": null
+  "prime_area": null,
+  "assertion_scope": "Connector JS structural and arithmetic checks only; no ecological feasibility certification"
 }
