@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V118a",
-  "phase": "dependent stock routes and conditional standard construct production schedules",
+  "baseline": "V118b1",
+  "phase": "partial conditional phase constraints and creator eligibility",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2458,6 +2458,21 @@
       "artifacts": [
         "scripts/compile_dependent_stocks_v118a.mjs",
         "research/reconciliation/v118a_dependent_stocks.json"
+      ],
+      "global_census": null,
+      "prime_area": null
+    },
+    "v118b1": {
+      "routes": 112,
+      "cases": 4,
+      "case_profiles": 7,
+      "construct_profiles": 13,
+      "held": 92,
+      "assertions": 61,
+      "scope": "Partial V118b, local phase witnesses and creator eligibility screen; not a selected physical stock ledger. Fresh extracted primary prose for four cases, inherited targets and creation schedule; no new image verification or source hash check. Connector compiler executed; standalone validators not run. No canonical CSV changes. No qualified human occupational pool verified.",
+      "artifacts": [
+        "scripts/compile_dependent_phases_v118b1.mjs",
+        "research/reconciliation/v118b1_dependent_phases.json"
       ],
       "global_census": null,
       "prime_area": null
