@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V118b1",
-  "phase": "partial conditional phase constraints and creator eligibility",
+  "baseline": "V118b2",
+  "phase": "conditional maturation, host and replacement phase constraints",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2473,6 +2473,22 @@
       "artifacts": [
         "scripts/compile_dependent_phases_v118b1.mjs",
         "research/reconciliation/v118b1_dependent_phases.json"
+      ],
+      "global_census": null,
+      "prime_area": null
+    },
+    "v118b2": {
+      "new_cases": 9,
+      "new_dependent_profiles": 11,
+      "cumulative_case_profiles": 18,
+      "construct_profiles": 13,
+      "held": 81,
+      "assertions": 150,
+      "rejection_tests": 18,
+      "scope": "Local phase witnesses, no global allocation or selected alternatives; carry V118b1 cases by reference, not duplicated. Fresh extracted primary prose, existing population_units reviewed, no new image or PDF checksum verification; demographic register path not resolved. Connector JS compiler executed, standalone validators not run. Phycomid inherited target discrepancy flagged, no canonical changes.",
+      "artifacts": [
+        "scripts/compile_dependent_phases_v118b2.mjs",
+        "research/reconciliation/v118b2_dependent_phases.json"
       ],
       "global_census": null,
       "prime_area": null
