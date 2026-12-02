@@ -591,12 +591,14 @@
           ],
           "numeric_reference_at_least_target": true,
           "eligibility_verified": false,
-          "reasons": [],
-          "conditional_subset_candidate": true,
+          "reasons": [
+            "mixed_or_generic_group_composition_not_resolved"
+          ],
+          "conditional_subset_candidate": false,
           "site_phase_condition": "same eligible encounter group at a compatible source site; not proven"
         }
       ],
-      "any_conditional_subset": true,
+      "any_conditional_subset": false,
       "selected": null
     },
     {
@@ -615,7 +617,8 @@
           "numeric_reference_at_least_target": true,
           "eligibility_verified": false,
           "reasons": [
-            "shared_or_other_profile"
+            "shared_or_other_profile",
+            "mixed_or_generic_group_composition_not_resolved"
           ],
           "conditional_subset_candidate": false,
           "site_phase_condition": "same eligible encounter group at a compatible source site; not proven"
@@ -640,7 +643,8 @@
           "numeric_reference_at_least_target": true,
           "eligibility_verified": false,
           "reasons": [
-            "shared_or_other_profile"
+            "shared_or_other_profile",
+            "mixed_or_generic_group_composition_not_resolved"
           ],
           "conditional_subset_candidate": false,
           "site_phase_condition": "same eligible encounter group at a compatible source site; not proven"
@@ -664,12 +668,14 @@
           ],
           "numeric_reference_at_least_target": true,
           "eligibility_verified": false,
-          "reasons": [],
-          "conditional_subset_candidate": true,
+          "reasons": [
+            "mixed_or_generic_group_composition_not_resolved"
+          ],
+          "conditional_subset_candidate": false,
           "site_phase_condition": "same eligible encounter group at a compatible source site; not proven"
         }
       ],
-      "any_conditional_subset": true,
+      "any_conditional_subset": false,
       "selected": null
     },
     {
@@ -688,7 +694,8 @@
           "numeric_reference_at_least_target": true,
           "eligibility_verified": false,
           "reasons": [
-            "shared_or_other_profile"
+            "shared_or_other_profile",
+            "mixed_or_generic_group_composition_not_resolved"
           ],
           "conditional_subset_candidate": false,
           "site_phase_condition": "same eligible encounter group at a compatible source site; not proven"
@@ -713,7 +720,8 @@
           "numeric_reference_at_least_target": true,
           "eligibility_verified": false,
           "reasons": [
-            "shared_or_other_profile"
+            "shared_or_other_profile",
+            "mixed_or_generic_group_composition_not_resolved"
           ],
           "conditional_subset_candidate": false,
           "site_phase_condition": "same eligible encounter group at a compatible source site; not proven"
