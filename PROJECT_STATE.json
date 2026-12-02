@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V118b3",
-  "phase": "conditional elemental transfers and historical undead inputs",
+  "baseline": "V119a",
+  "phase": "whole-catalogue numerical reservation screen; area-first sensitivity refinement",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -36,11 +36,10 @@
     "description": "Source-grounded fantasy ecology, demographic reconstruction, and persistent hexcrawl world generation."
   },
   "open_priorities": [
-    "Resolve minimum world census and distinct variants/identity scopes; largest named settlements and swarm sizes first.",
-    "Assign habitat/plane requirements and minimum necessary connections; separate Prime area and extraplanar contexts.",
-    "Derive spatial and resource constraints; identify assumptions and compute lower/feasible upper area bounds.",
-    "Optimize overlapping habitats, territories and resources, generate world and initial populations.",
-    "Reuse V64–V89 simulator for persistence and sensitivity after world constraints defined."
+    "Build a single provisional complete global stock and habitat model; use explicit assumptions for unresolved items and separate extraplanar environments.",
+    "Rank material area drivers and quantify sensitivity; prioritize resolving them over low-impact identity refinements.",
+    "Validate simultaneous occupancy, resource capacity and source territory constraints; tighten feasible bounds and optimize area.",
+    "Test persistence once the initial world is numerically and geographically integrated."
   ],
   "latest_source_verification": {
     "source_id": "MM2E_1994",
@@ -2505,6 +2504,221 @@
       "artifacts": [
         "scripts/compile_dependent_phases_v118b3.mjs",
         "research/reconciliation/v118b3_dependent_phases.json"
+      ],
+      "global_census": null,
+      "prime_area": null
+    },
+    "v119a": {
+      "profiles": 693,
+      "included_profiles": 690,
+      "reference_only": 3,
+      "claim_dispositions": {
+        "separate_reservation": 202,
+        "separate_nonindividual_requirement": 19,
+        "provisionally_nested": 34,
+        "unquantified_or_conflict": 16
+      },
+      "provisional_encounter_reuse": 73,
+      "presence_placeholders": 77,
+      "profile_region_counts": {
+        "temperate_land": 212,
+        "mountain": 77,
+        "forest": 26,
+        "wetland": 112,
+        "warm_land": 41,
+        "cold_land": 55,
+        "desert": 25,
+        "freshwater": 41,
+        "ocean": 30,
+        "cold_ocean": 2,
+        "underground": 34,
+        "planar": 33,
+        "wildspace": 2
+      },
+      "budget_slots_by_region": {
+        "temperate_land": {
+          "slots": 3118975,
+          "food_counts": {
+            "mixed": 1438,
+            "prey": 12708,
+            "unknown": 3973,
+            "large_prey": 647,
+            "plant": 89,
+            "nonfood_or_special": 118,
+            "swarm": 3100002
+          },
+          "records": 234
+        },
+        "mountain": {
+          "slots": 9508,
+          "food_counts": {
+            "mixed": 5546,
+            "unknown": 667,
+            "prey": 3021,
+            "large_prey": 6,
+            "nonfood_or_special": 15,
+            "plant": 253
+          },
+          "records": 87
+        },
+        "forest": {
+          "slots": 845,
+          "food_counts": {
+            "mixed": 254,
+            "prey": 17,
+            "large_plant": 10,
+            "plant": 187,
+            "unknown": 361,
+            "large_prey": 16
+          },
+          "records": 30
+        },
+        "wetland": {
+          "slots": 29360,
+          "food_counts": {
+            "prey": 25063,
+            "mixed": 2840,
+            "unknown": 431,
+            "large_plant": 43,
+            "large_prey": 84,
+            "nonfood_or_special": 46,
+            "plant": 353,
+            "swarm": 500
+          },
+          "records": 148
+        },
+        "warm_land": {
+          "slots": 689,
+          "food_counts": {
+            "plant": 14,
+            "unknown": 66,
+            "mixed": 395,
+            "large_prey": 19,
+            "prey": 195
+          },
+          "records": 47
+        },
+        "cold_land": {
+          "slots": 60383,
+          "food_counts": {
+            "mixed": 59282,
+            "prey": 216,
+            "plant": 36,
+            "unknown": 717,
+            "nonfood_or_special": 2,
+            "large_prey": 130
+          },
+          "records": 64
+        },
+        "desert": {
+          "slots": 208,
+          "food_counts": {
+            "unknown": 136,
+            "large_prey": 38,
+            "plant": 12,
+            "prey": 14,
+            "mixed": 8
+          },
+          "records": 26
+        },
+        "freshwater": {
+          "slots": 1569,
+          "food_counts": {
+            "mixed": 221,
+            "unknown": 221,
+            "prey": 875,
+            "large_prey": 240,
+            "nonfood_or_special": 4,
+            "plant": 8
+          },
+          "records": 46
+        },
+        "ocean": {
+          "slots": 9899,
+          "food_counts": {
+            "large_prey": 14,
+            "unknown": 113,
+            "nonfood_or_special": 25,
+            "prey": 7061,
+            "mixed": 2501,
+            "marine_giant": 185
+          },
+          "records": 51
+        },
+        "cold_ocean": {
+          "slots": 2,
+          "food_counts": {
+            "mixed": 2
+          },
+          "records": 2
+        },
+        "underground": {
+          "slots": 469,
+          "food_counts": {
+            "nonfood_or_special": 78,
+            "unknown": 158,
+            "large_prey": 7,
+            "mixed": 129,
+            "prey": 96,
+            "marine_giant": 1
+          },
+          "records": 38
+        },
+        "planar": {
+          "slots": 2004530,
+          "food_counts": {
+            "prey": 94,
+            "unknown": 64,
+            "mixed": 2004372
+          },
+          "records": 44
+        },
+        "wildspace": {
+          "slots": 2,
+          "food_counts": {
+            "mixed": 1,
+            "prey": 1
+          },
+          "records": 2
+        }
+      },
+      "prime_reservation_slots": 3231907,
+      "extraplanar_reservation_slots": 2004530,
+      "wildspace_slots": 2,
+      "verified_physically_accommodated": 0,
+      "assertions": 1099,
+      "scenario_areas": [
+        {
+          "name": "optimistic",
+          "total_sq_mi": 16606.84057885757,
+          "land_sq_mi": 14360.172713782575,
+          "marine_sq_mi": 1817.7665248794767,
+          "freshwater_sq_mi": 428.9013401955184,
+          "radius_mi": 36.352859359782514
+        },
+        {
+          "name": "reference",
+          "total_sq_mi": 33874.11146691591,
+          "land_sq_mi": 28114.86317475758,
+          "marine_sq_mi": 4948.986118629477,
+          "freshwater_sq_mi": 810.2621735288517,
+          "radius_mi": 51.919323391226506
+        },
+        {
+          "name": "resource_constrained",
+          "total_sq_mi": 173008.8325349159,
+          "land_sq_mi": 138052.33049275758,
+          "marine_sq_mi": 30034.742868629477,
+          "freshwater_sq_mi": 4921.7591735288515,
+          "radius_mi": 117.33543986470966
+        }
+      ],
+      "scope": "First whole-catalogue numerical reservation screen, not physical placement or feasible upper/lower bound. All profiles and claims routed, nonindividual and unresolved requirements explicitly retained. Separate budget slots can overcount overlapping roles, populations and historical/temporary events; not census. Base geometry plus dedicated incremental demand for all routed stock intentionally gives no credit for food already included in subset geometry. Generic food/yield assumptions not source-calibrated; resource exceptions, local habitat/plane requirements, true predator biomass and climate physics not validated. Inherited evidence only; connector compiler executed; standalone validators not run. No canonical edits.",
+      "artifacts": [
+        "scripts/compile_world_screen_v119a.mjs",
+        "research/reconciliation/v119a_world_screen_summary.json",
+        "research/reconciliation/v119a_world_roster.json",
+        "research/reconciliation/v119a_claim_dispositions.json"
       ],
       "global_census": null,
       "prime_area": null
