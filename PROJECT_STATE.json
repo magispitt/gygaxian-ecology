@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V116c",
-  "phase": "typed encounter slot witnesses across full roster; identity and physical allocation unresolved",
+  "baseline": "V117a",
+  "phase": "conditional local initial stock and symbolic habitat site options; reuse eligibility refinement",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2331,6 +2331,31 @@
         "research/reconciliation/v116c_encounter_witnesses_2.json",
         "research/reconciliation/v116c_encounter_witnesses_3.json",
         "research/reconciliation/v116c_encounter_witnesses_4.json"
+      ],
+      "global_census": null,
+      "prime_area": null
+    },
+    "v117a": {
+      "local_candidates": 160,
+      "site_status_counts": {
+        "table_clause_symbolic_site": 111,
+        "missing_context": 31,
+        "inherited_context_only": 15,
+        "prose_context_symbolic_site": 3
+      },
+      "symbolic_site_options": 161,
+      "conditional_initial_allocations": 104,
+      "identity_holds": 13,
+      "claim_routes_reviewed": 45,
+      "claim_conditional_subset_candidates": 16,
+      "membership_routes_reviewed": 87,
+      "membership_conditional_subset_candidates": 30,
+      "assertions": 1056,
+      "scope": "160 local candidates reviewed, 104 conditional initial allocations with alternative symbolic site choices; 161 site options satisfy inherited propositional habitat clauses or retain prose context. 46 refined conditional reuse candidates; no verified physical equivalence. Thirteen manually flagged identity holds, not exhaustive taxonomy. Inherited evidence only; no new primary checks, canonical edits, selected site, carrying capacity or persistence proof. Connector JS executed; container unavailable, standalone validators not run.",
+      "artifacts": [
+        "scripts/compile_site_allocations_v117a.mjs",
+        "research/reconciliation/v117a_site_allocations.json",
+        "research/reconciliation/v117a_reuse_checks.json"
       ],
       "global_census": null,
       "prime_area": null
