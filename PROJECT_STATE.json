@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V118b2",
-  "phase": "conditional maturation, host and replacement phase constraints",
+  "baseline": "V118b3",
+  "phase": "conditional elemental transfers and historical undead inputs",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2489,6 +2489,22 @@
       "artifacts": [
         "scripts/compile_dependent_phases_v118b2.mjs",
         "research/reconciliation/v118b2_dependent_phases.json"
+      ],
+      "global_census": null,
+      "prime_area": null
+    },
+    "v118b3": {
+      "new_cases": 17,
+      "new_dependent_profiles": 17,
+      "cumulative_case_profiles": 35,
+      "construct_profiles": 13,
+      "held": 64,
+      "assertions": 254,
+      "rejection_tests": 34,
+      "scope": "Conditional local phase witnesses only; no cross-case physical allocation. Historical remains and identities not global additive. V118b1/b2 retained. Mixed fresh and inherited verification identified per case. Phycomid p120 original image confirms 1-4; no canonical change. Demographic evidence path resolved. Connector JS compiler executed; standalone validators and PDF checksum not run. Ravenloft feasibility and undead follower eligibility held.",
+      "artifacts": [
+        "scripts/compile_dependent_phases_v118b3.mjs",
+        "research/reconciliation/v118b3_dependent_phases.json"
       ],
       "global_census": null,
       "prime_area": null
