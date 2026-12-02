@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V117b",
-  "phase": "fresh primary prose habitat review and inherited conditional reuse revalidation",
+  "baseline": "V117c",
+  "phase": "refined population reuse witnesses completed and qualitative habitat resource routes",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2379,6 +2379,31 @@
       "artifacts": [
         "research/reconciliation/v117b_habitat_review.json",
         "research/reconciliation/v117b_reuse_witnesses.json"
+      ],
+      "global_census": null,
+      "prime_area": null
+    },
+    "v117c": {
+      "routes_reviewed": 27,
+      "conditional_routes": 20,
+      "held_routes": 7,
+      "claim_conditional_routes": 12,
+      "membership_conditional_routes": 8,
+      "conditional_witnesses": 27,
+      "assertions": 386,
+      "resources": {
+        "profiles_with_dependencies": 36,
+        "edges": 59,
+        "catalogue_linked_edges": 4,
+        "assertions": 5
+      },
+      "cumulative_refined_reuse_routes": 46,
+      "cumulative_conditional_reuse_routes": 39,
+      "scope": "27 remaining refined reuse routes individually disposed: 20 conditional, seven held. 27 new alternative interval witnesses; no verified physical site, eligibility or phase. 59 qualitative resource routes from V117b with four candidate catalogue links. Inherited evidence only; no new PDF source review. Connector assertions executed; standalone repository validators not run. Identity holds and wider dependent habitat routes outstanding.",
+      "artifacts": [
+        "scripts/compile_reuse_witnesses_v117c.mjs",
+        "research/reconciliation/v117c_reuse_witnesses.json",
+        "research/reconciliation/v117c_resource_routes.json"
       ],
       "global_census": null,
       "prime_area": null
