@@ -1,0 +1,2632 @@
+{
+  "version": "V115b",
+  "scope": "Conditional local allocation witnesses and revalidated legacy reference imports; no global census or spatial feasibility.",
+  "cases": [
+    {
+      "component": "SCOPE-COMP-010",
+      "id": "merman_community",
+      "pools": [
+        {
+          "id": "male",
+          "n": 600,
+          "unit": "living_individual"
+        },
+        {
+          "id": "female",
+          "n": 600,
+          "unit": "living_individual"
+        },
+        {
+          "id": "young",
+          "n": 600,
+          "unit": "living_individual"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0038",
+          "value": 600,
+          "slots": [
+            [
+              "male",
+              0,
+              600
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0039",
+          "value": 600,
+          "slots": [
+            [
+              "female",
+              0,
+              600
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0040",
+          "value": 600,
+          "slots": [
+            [
+              "young",
+              0,
+              600
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0041",
+          "value": 1800,
+          "slots": [
+            [
+              "male",
+              0,
+              600
+            ],
+            [
+              "female",
+              0,
+              600
+            ],
+            [
+              "young",
+              0,
+              600
+            ]
+          ]
+        }
+      ],
+      "complete_local_reference": true,
+      "note": "One community; other leadership not resolved.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-015",
+      "id": "tabaxi_clan",
+      "pools": [
+        {
+          "id": "hunters",
+          "n": 56,
+          "unit": "living_individual"
+        },
+        {
+          "id": "young",
+          "n": 12,
+          "unit": "living_individual"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0074",
+          "value": 56,
+          "slots": [
+            [
+              "hunters",
+              0,
+              56
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0075",
+          "value": 12,
+          "slots": [
+            [
+              "young",
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0076",
+          "value": 68,
+          "slots": [
+            [
+              "hunters",
+              0,
+              56
+            ],
+            [
+              "young",
+              0,
+              12
+            ]
+          ]
+        }
+      ],
+      "complete_local_reference": true,
+      "note": "Seven hunts of eight, leadership eligibility unresolved.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-018",
+      "id": "brain_mole_town",
+      "pools": [
+        {
+          "id": "family0",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family1",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family2",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family3",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family4",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family5",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family6",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family7",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family8",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family9",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family10",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family11",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family12",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family13",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family14",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family15",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family16",
+          "n": 8,
+          "unit": "living_individual"
+        },
+        {
+          "id": "family17",
+          "n": 8,
+          "unit": "living_individual"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0088",
+          "value": 8,
+          "slots": [
+            [
+              "family0",
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0089",
+          "value": 144,
+          "slots": [
+            [
+              "family0",
+              0,
+              8
+            ],
+            [
+              "family1",
+              0,
+              8
+            ],
+            [
+              "family2",
+              0,
+              8
+            ],
+            [
+              "family3",
+              0,
+              8
+            ],
+            [
+              "family4",
+              0,
+              8
+            ],
+            [
+              "family5",
+              0,
+              8
+            ],
+            [
+              "family6",
+              0,
+              8
+            ],
+            [
+              "family7",
+              0,
+              8
+            ],
+            [
+              "family8",
+              0,
+              8
+            ],
+            [
+              "family9",
+              0,
+              8
+            ],
+            [
+              "family10",
+              0,
+              8
+            ],
+            [
+              "family11",
+              0,
+              8
+            ],
+            [
+              "family12",
+              0,
+              8
+            ],
+            [
+              "family13",
+              0,
+              8
+            ],
+            [
+              "family14",
+              0,
+              8
+            ],
+            [
+              "family15",
+              0,
+              8
+            ],
+            [
+              "family16",
+              0,
+              8
+            ],
+            [
+              "family17",
+              0,
+              8
+            ]
+          ]
+        }
+      ],
+      "complete_local_reference": true,
+      "note": "Conditional reported town; each family two adults and six young.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-021",
+      "id": "stone_giant_network",
+      "pools": [
+        {
+          "id": "clan0",
+          "n": 10,
+          "unit": "living_individual"
+        },
+        {
+          "id": "clan1",
+          "n": 10,
+          "unit": "living_individual"
+        },
+        {
+          "id": "clan2",
+          "n": 10,
+          "unit": "living_individual"
+        },
+        {
+          "id": "clan3",
+          "n": 10,
+          "unit": "living_individual"
+        },
+        {
+          "id": "clan4",
+          "n": 10,
+          "unit": "living_individual"
+        },
+        {
+          "id": "clan5",
+          "n": 10,
+          "unit": "living_individual"
+        },
+        {
+          "id": "clan6",
+          "n": 10,
+          "unit": "living_individual"
+        },
+        {
+          "id": "clan7",
+          "n": 10,
+          "unit": "living_individual"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0113",
+          "value": 10,
+          "slots": [
+            [
+              "clan0",
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0114",
+          "value": 80,
+          "slots": [
+            [
+              "clan0",
+              0,
+              10
+            ],
+            [
+              "clan1",
+              0,
+              10
+            ],
+            [
+              "clan2",
+              0,
+              10
+            ],
+            [
+              "clan3",
+              0,
+              10
+            ],
+            [
+              "clan4",
+              0,
+              10
+            ],
+            [
+              "clan5",
+              0,
+              10
+            ],
+            [
+              "clan6",
+              0,
+              10
+            ],
+            [
+              "clan7",
+              0,
+              10
+            ]
+          ]
+        }
+      ],
+      "complete_local_reference": true,
+      "note": "Typical approximate clan size; eight separate clans in one mountain range.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-020",
+      "id": "derro_lair",
+      "pools": [
+        {
+          "id": "ordinary",
+          "n": 42,
+          "unit": "living_individual"
+        },
+        {
+          "id": "savants",
+          "n": 3,
+          "unit": "living_individual"
+        },
+        {
+          "id": "students",
+          "n": 5,
+          "unit": "living_individual"
+        },
+        {
+          "id": "captives",
+          "n": 40,
+          "unit": "human_captive"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0096",
+          "value": 42,
+          "slots": [
+            [
+              "ordinary",
+              0,
+              42
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0097",
+          "value": 50,
+          "slots": [
+            [
+              "ordinary",
+              0,
+              42
+            ],
+            [
+              "savants",
+              0,
+              3
+            ],
+            [
+              "students",
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0098",
+          "value": 40,
+          "slots": [
+            [
+              "captives",
+              0,
+              40
+            ]
+          ]
+        }
+      ],
+      "complete_local_reference": true,
+      "note": "Same site as V107 captive network, not additional; captive identity integration unresolved.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-006",
+      "id": "illithid_city",
+      "pools": [
+        {
+          "id": "residents",
+          "n": 2000,
+          "unit": "living_individual"
+        },
+        {
+          "id": "captives",
+          "n": 4000,
+          "unit": "unresolved_captive"
+        },
+        {
+          "id": "elderbrain",
+          "n": 1,
+          "unit": "composite_entity"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0020",
+          "value": 2000,
+          "slots": [
+            [
+              "residents",
+              0,
+              2000
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0021",
+          "value": 4000,
+          "slots": [
+            [
+              "captives",
+              0,
+              4000
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0064",
+          "value": 1,
+          "slots": [
+            [
+              "elderbrain",
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "complete_local_reference": true,
+      "note": "Same city as V107; separate composite and living stocks; captive floor, not cap.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-033",
+      "id": "yellow_musk_capacity",
+      "pools": [
+        {
+          "id": "flowers",
+          "n": 12,
+          "unit": "plant_structure"
+        },
+        {
+          "id": "hosts",
+          "n": 6,
+          "unit": "converted_host"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0250",
+          "value": 12,
+          "slots": [
+            [
+              "flowers",
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0251",
+          "value": 6,
+          "slots": [
+            [
+              "hosts",
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0268",
+          "value": 6,
+          "slots": [
+            [
+              "hosts",
+              0,
+              6
+            ]
+          ]
+        }
+      ],
+      "complete_local_reference": true,
+      "note": "Same six hosts satisfy both capacities; one producer conditional; host origin and replacement unresolved.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-004",
+      "id": "orc_distinct_sites",
+      "pools": [
+        {
+          "id": "fort",
+          "n": 400,
+          "unit": "living_individual"
+        },
+        {
+          "id": "mine",
+          "n": 2000,
+          "unit": "living_individual"
+        },
+        {
+          "id": "city",
+          "n": 20000,
+          "unit": "living_individual"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0014",
+          "value": 400,
+          "slots": [
+            [
+              "fort",
+              0,
+              400
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0015",
+          "value": 2000,
+          "slots": [
+            [
+              "mine",
+              0,
+              2000
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0016",
+          "value": 20000,
+          "slots": [
+            [
+              "city",
+              0,
+              20000
+            ]
+          ]
+        }
+      ],
+      "complete_local_reference": true,
+      "note": "Distinct site branch; city-only branch retained in V106; composition unresolved.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-004",
+      "id": "orc_city_only",
+      "pools": [
+        {
+          "id": "city",
+          "n": 20000,
+          "unit": "living_individual"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0016",
+          "value": 20000,
+          "slots": [
+            [
+              "city",
+              0,
+              20000
+            ]
+          ]
+        }
+      ],
+      "complete_local_reference": false,
+      "note": "Largest city only; does not satisfy distinct fort and mining site references.",
+      "global_additive": false
+    }
+  ],
+  "legacyImports": [
+    {
+      "component": "SCOPE-COMP-005",
+      "certificate": "sahuagin_nested_offices",
+      "source": "V107",
+      "evaluations": [
+        {
+          "claim": "CEN-0017",
+          "value": 5000,
+          "slot_ids": [
+            "capital"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0018",
+          "value": 1000,
+          "slot_ids": [
+            "retinue"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0269",
+          "value": 19,
+          "slot_ids": [
+            "royal_guards",
+            "royal_clergy"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0185",
+          "value": 270,
+          "slot_ids": [
+            "province1_nobles",
+            "province2_nobles",
+            "province3_nobles",
+            "province4_nobles",
+            "province5_nobles",
+            "province6_nobles",
+            "province7_nobles",
+            "province8_nobles",
+            "province9_nobles"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0266",
+          "value": 10,
+          "slot_ids": [
+            "king",
+            "province1_prince",
+            "province2_prince",
+            "province3_prince",
+            "province4_prince",
+            "province5_prince",
+            "province6_prince",
+            "province7_prince",
+            "province8_prince",
+            "province9_prince"
+          ],
+          "result": "equals_reference"
+        }
+      ],
+      "complete_local_reference": true,
+      "phase_ledger": [
+        {
+          "phase": "initial",
+          "pool": "capital",
+          "explicit": 5000,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "retinue",
+          "explicit": 1000,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province1_male",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province1_female",
+          "explicit": 240,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province1_hatchling",
+          "explicit": 80,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province1_egg",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province1_shark",
+          "explicit": 24,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province2_male",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province2_female",
+          "explicit": 240,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province2_hatchling",
+          "explicit": 80,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province2_egg",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province2_shark",
+          "explicit": 24,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province3_male",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province3_female",
+          "explicit": 240,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province3_hatchling",
+          "explicit": 80,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province3_egg",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province3_shark",
+          "explicit": 24,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province4_male",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province4_female",
+          "explicit": 240,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province4_hatchling",
+          "explicit": 80,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province4_egg",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province4_shark",
+          "explicit": 24,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province5_male",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province5_female",
+          "explicit": 240,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province5_hatchling",
+          "explicit": 80,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province5_egg",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province5_shark",
+          "explicit": 24,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province6_male",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province6_female",
+          "explicit": 240,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province6_hatchling",
+          "explicit": 80,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province6_egg",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province6_shark",
+          "explicit": 24,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province7_male",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province7_female",
+          "explicit": 240,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province7_hatchling",
+          "explicit": 80,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province7_egg",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province7_shark",
+          "explicit": 24,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province8_male",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province8_female",
+          "explicit": 240,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province8_hatchling",
+          "explicit": 80,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province8_egg",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province8_shark",
+          "explicit": 24,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province9_male",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province9_female",
+          "explicit": 240,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province9_hatchling",
+          "explicit": 80,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province9_egg",
+          "explicit": 160,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "province9_shark",
+          "explicit": 24,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        }
+      ],
+      "global_additive": false,
+      "note": "Reference import, not a new physical stock. Retain original phase and site identities."
+    },
+    {
+      "component": "SCOPE-COMP-026",
+      "certificate": "neogi_cohort",
+      "source": "V107",
+      "evaluations": [
+        {
+          "claim": "CEN-0176",
+          "value": 40,
+          "slot_ids": [
+            "brood_emerged"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0177",
+          "value": 6,
+          "slot_ids": [
+            "brood_surviving"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0178",
+          "value": 8,
+          "slot_ids": [
+            "premature"
+          ],
+          "result": "equals_reference"
+        }
+      ],
+      "complete_local_reference": true,
+      "phase_ledger": [
+        {
+          "phase": "initial",
+          "pool": "ordinary",
+          "explicit": 8,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "master",
+          "explicit": 1,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "brood",
+          "explicit": 0,
+          "carry": 0,
+          "future": 40,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "future cohort"
+        },
+        {
+          "phase": "initial",
+          "pool": "hulks",
+          "explicit": 8,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "emergence",
+          "pool": "ordinary",
+          "explicit": 0,
+          "carry": 8,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "emergence",
+          "pool": "master",
+          "explicit": 0,
+          "carry": 0,
+          "future": 0,
+          "dead": 1,
+          "unresolved": 0,
+          "reason": "terminal parent consumed"
+        },
+        {
+          "phase": "emergence",
+          "pool": "brood",
+          "explicit": 40,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "emergence",
+          "pool": "hulks",
+          "explicit": 0,
+          "carry": 8,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "post_cannibalism",
+          "pool": "ordinary",
+          "explicit": 0,
+          "carry": 8,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "post_cannibalism",
+          "pool": "master",
+          "explicit": 0,
+          "carry": 0,
+          "future": 0,
+          "dead": 1,
+          "unresolved": 0,
+          "reason": "terminal parent consumed"
+        },
+        {
+          "phase": "post_cannibalism",
+          "pool": "brood",
+          "explicit": 6,
+          "carry": 0,
+          "future": 0,
+          "dead": 34,
+          "unresolved": 0,
+          "reason": "conditional maximum emergence then six survivors"
+        },
+        {
+          "phase": "post_cannibalism",
+          "pool": "hulks",
+          "explicit": 0,
+          "carry": 8,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "alternative_defense",
+          "pool": "ordinary",
+          "explicit": 0,
+          "carry": 8,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "alternative_defense",
+          "pool": "master",
+          "explicit": 0,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 1,
+          "reason": "alternate defense parent fate unknown"
+        },
+        {
+          "phase": "alternative_defense",
+          "pool": "brood",
+          "explicit": 8,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 32,
+          "reason": "unreleased brood alternate branch unknown"
+        },
+        {
+          "phase": "alternative_defense",
+          "pool": "hulks",
+          "explicit": 0,
+          "carry": 8,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        }
+      ],
+      "global_additive": false,
+      "note": "Reference import, not a new physical stock. Retain original phase and site identities."
+    },
+    {
+      "component": "SCOPE-COMP-030",
+      "certificate": "genie_visitors",
+      "source": "V107",
+      "evaluations": [
+        {
+          "claim": "CEN-0226",
+          "value": 4,
+          "slot_ids": [
+            "jann_fire"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0227",
+          "value": 4,
+          "slot_ids": [
+            "dao_visit"
+          ],
+          "result": "equals_reference"
+        }
+      ],
+      "complete_local_reference": true,
+      "phase_ledger": [
+        {
+          "phase": "initial",
+          "pool": "djinn",
+          "explicit": 30,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "elementals",
+          "explicit": 10,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "jann",
+          "explicit": 30,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "dao",
+          "explicit": 40,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "dao_captives",
+          "explicit": 80,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "efreet",
+          "explicit": 40,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "pashas",
+          "explicit": 6,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "initial",
+          "pool": "marids",
+          "explicit": 20,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "visit_A",
+          "pool": "djinn",
+          "explicit": 0,
+          "carry": 30,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "visit_A",
+          "pool": "elementals",
+          "explicit": 0,
+          "carry": 10,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "visit_A",
+          "pool": "jann",
+          "explicit": 30,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "visit_A",
+          "pool": "dao",
+          "explicit": 0,
+          "carry": 40,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "visit_A",
+          "pool": "dao_captives",
+          "explicit": 0,
+          "carry": 80,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "visit_A",
+          "pool": "efreet",
+          "explicit": 0,
+          "carry": 40,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "visit_A",
+          "pool": "pashas",
+          "explicit": 0,
+          "carry": 6,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "visit_A",
+          "pool": "marids",
+          "explicit": 0,
+          "carry": 20,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "visit_B",
+          "pool": "djinn",
+          "explicit": 0,
+          "carry": 30,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "visit_B",
+          "pool": "elementals",
+          "explicit": 0,
+          "carry": 10,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "visit_B",
+          "pool": "jann",
+          "explicit": 30,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "visit_B",
+          "pool": "dao",
+          "explicit": 40,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "visit_B",
+          "pool": "dao_captives",
+          "explicit": 0,
+          "carry": 80,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "visit_B",
+          "pool": "efreet",
+          "explicit": 0,
+          "carry": 40,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "visit_B",
+          "pool": "pashas",
+          "explicit": 0,
+          "carry": 6,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        },
+        {
+          "phase": "visit_B",
+          "pool": "marids",
+          "explicit": 0,
+          "carry": 20,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "conditional unchanged home stock"
+        }
+      ],
+      "global_additive": false,
+      "note": "Reference import, not a new physical stock. Retain original phase and site identities."
+    },
+    {
+      "component": "SCOPE-COMP-032",
+      "certificate": "whales_nested",
+      "source": "V107",
+      "evaluations": [
+        {
+          "claim": "CEN-0248",
+          "value": 20,
+          "slot_ids": [
+            "giant_g0"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0249",
+          "value": 100,
+          "slot_ids": [
+            "other_g0"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0248",
+          "value": 20,
+          "slot_ids": [
+            "giant_g1"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0249",
+          "value": 100,
+          "slot_ids": [
+            "other_g1"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g0"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g1"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g2"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g3"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g4"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g5"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g6"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g7"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g8"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g9"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g10"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g11"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g12"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g13"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g14"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g15"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g16"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g17"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g18"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g19"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g20"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g21"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g22"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g23"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g24"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g25"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g26"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g27"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g28"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g29"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g30"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g31"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g32"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g33"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g34"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g35"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g36"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g37"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g38"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g39"
+          ],
+          "result": "equals_reference"
+        }
+      ],
+      "complete_local_reference": true,
+      "phase_ledger": [
+        {
+          "phase": "ordinary",
+          "pool": "lev",
+          "explicit": 2,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "ordinary",
+          "pool": "giant",
+          "explicit": 40,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "ordinary",
+          "pool": "common",
+          "explicit": 320,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "gathering",
+          "pool": "lev",
+          "explicit": 2,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "gathering",
+          "pool": "giant",
+          "explicit": 40,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "gathering",
+          "pool": "common",
+          "explicit": 320,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        }
+      ],
+      "global_additive": false,
+      "note": "Reference import, not a new physical stock. Retain original phase and site identities."
+    },
+    {
+      "component": "SCOPE-COMP-032",
+      "certificate": "whales_disjoint",
+      "source": "V107",
+      "evaluations": [
+        {
+          "claim": "CEN-0248",
+          "value": 20,
+          "slot_ids": [
+            "giant_g0"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0249",
+          "value": 100,
+          "slot_ids": [
+            "other_g0"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0248",
+          "value": 20,
+          "slot_ids": [
+            "giant_g1"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0249",
+          "value": 100,
+          "slot_ids": [
+            "other_g1"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g0"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g1"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g2"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g3"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g4"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g5"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g6"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g7"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g8"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g9"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g10"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g11"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g12"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g13"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g14"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g15"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g16"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g17"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g18"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g19"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g20"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g21"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g22"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g23"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g24"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g25"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g26"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g27"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g28"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g29"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g30"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g31"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g32"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g33"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g34"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g35"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g36"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g37"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g38"
+          ],
+          "result": "equals_reference"
+        },
+        {
+          "claim": "CEN-0246",
+          "value": 8,
+          "slot_ids": [
+            "common_g39"
+          ],
+          "result": "equals_reference"
+        }
+      ],
+      "complete_local_reference": true,
+      "phase_ledger": [
+        {
+          "phase": "ordinary",
+          "pool": "lev",
+          "explicit": 2,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "ordinary",
+          "pool": "giant",
+          "explicit": 40,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "ordinary",
+          "pool": "common",
+          "explicit": 320,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "ordinary",
+          "pool": "other",
+          "explicit": 200,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "gathering",
+          "pool": "lev",
+          "explicit": 2,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "gathering",
+          "pool": "giant",
+          "explicit": 40,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "gathering",
+          "pool": "common",
+          "explicit": 320,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        },
+        {
+          "phase": "gathering",
+          "pool": "other",
+          "explicit": 200,
+          "carry": 0,
+          "future": 0,
+          "dead": 0,
+          "unresolved": 0,
+          "reason": "explicit"
+        }
+      ],
+      "global_additive": false,
+      "note": "Reference import, not a new physical stock. Retain original phase and site identities."
+    }
+  ],
+  "summary": {
+    "new_cases": 9,
+    "new_complete_components": [
+      "SCOPE-COMP-010",
+      "SCOPE-COMP-015",
+      "SCOPE-COMP-018",
+      "SCOPE-COMP-021",
+      "SCOPE-COMP-020",
+      "SCOPE-COMP-006",
+      "SCOPE-COMP-033",
+      "SCOPE-COMP-004"
+    ],
+    "imported_complete_components": [
+      "SCOPE-COMP-005",
+      "SCOPE-COMP-026",
+      "SCOPE-COMP-030",
+      "SCOPE-COMP-032"
+    ],
+    "prior_complete_components": 7,
+    "combined_local_reference_coverage": 19,
+    "assertions": 493
+  },
+  "global_census": null,
+  "prime_area": null
+}
