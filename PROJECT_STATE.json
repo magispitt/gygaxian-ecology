@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V117a",
-  "phase": "conditional local initial stock and symbolic habitat site options; reuse eligibility refinement",
+  "baseline": "V117b",
+  "phase": "fresh primary prose habitat review and inherited conditional reuse revalidation",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2356,6 +2356,29 @@
         "scripts/compile_site_allocations_v117a.mjs",
         "research/reconciliation/v117a_site_allocations.json",
         "research/reconciliation/v117a_reuse_checks.json"
+      ],
+      "global_census": null,
+      "prime_area": null
+    },
+    "v117b": {
+      "gap_profiles_reviewed": 46,
+      "specific_context_candidates": 15,
+      "partial_context_candidates": 20,
+      "dependency_only_or_no_specific_habitat": 11,
+      "new_conditional_stock_candidates": 12,
+      "assertions": 139,
+      "reuse": {
+        "membership_routes_reviewed": 30,
+        "profiles_with_prior_slot_witness": 19,
+        "profiles_without_prior_slot_witness": 11,
+        "prior_slot_witnesses": 22,
+        "assertions": 44
+      },
+      "conditional_initial_allocations_cumulative": 116,
+      "scope": "Reviewed all 46 V117a missing or inherited-only local habitat contexts using extracted primary PDF prose, verified checksum. No fresh statistical image checks. Fifteen specific and twenty partial contexts, eleven with no specific habitat established; twelve new conditional initial stock candidates. Revalidated 22 V114 fallback witnesses for 19 of 30 membership routes; eleven membership and sixteen claim routes still need witness construction. No physical placement or canonical changes. Connector assertions executed; standalone repository validators not run.",
+      "artifacts": [
+        "research/reconciliation/v117b_habitat_review.json",
+        "research/reconciliation/v117b_reuse_witnesses.json"
       ],
       "global_census": null,
       "prime_area": null
