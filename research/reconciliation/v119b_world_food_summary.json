@@ -1,0 +1,2339 @@
+{
+  "version": "V119b",
+  "scope": "Evidence-anchored annual resource reservation screen; not validated ecological carrying capacity or a feasible minimum. V119a stock and prior geometry unchanged; no credit for overlap, including earlier food areas. Body masses, fantasy metabolism, allocatable yields, livestock share, energy densities and animal brain victim rates are explicit modelling assumptions, not direct observations. Human harvest used as a proxy for allocated wild prey; no proof of prey standing stock/turnover, intelligent prey, seasonal supply, climate, exact sites or persistence. Crop and forage dry mass, meat/fish/plankton wet mass. Managed yield includes assumed feed/pasture land; no credit for overlap with catalogue animal stock. Allometric extrapolation of reptiles to fantastical creatures especially uncertain. Aquatic captive food sourced on land; food supply region not habitat assignment. Special resources unpriced.",
+  "summary": {
+    "profiles": 693,
+    "claims": 271,
+    "budget_rows": 819,
+    "group_counts": {
+      "allometric": 563,
+      "special": 54,
+      "humanoid": 135,
+      "elephant": 3,
+      "velvet_ant": 2,
+      "locust": 3,
+      "kraken": 1,
+      "common": 3,
+      "giant": 2,
+      "killer": 1,
+      "narwhal": 1,
+      "illithid": 1,
+      "wemic": 1,
+      "associated": 48,
+      "leviathan": 1
+    },
+    "prior_base": {
+      "version": "V109",
+      "id": "Y0.5-C0-R0.95-N59400-F10000-W25-N10320-nested-Y100000-nested-K1-D3000",
+      "extension": "gnoll_subterranean+kobold_boar+goblin_nested_worg_guards+myconid_king_nested+orc_city_only|bundle2|ordinary",
+      "total_sq_mi": 14153.960742915904,
+      "land_sq_mi": 12429.510700757575,
+      "marine_sq_mi": 1371.0208686294766,
+      "freshwater_sq_mi": 353.4291735288517,
+      "subsurface_extension_ft3": 615800000.0000004
+    },
+    "prime_planning_slots": 3231907,
+    "extraplanar_planning_slots": 2004530,
+    "physically_verified": 0,
+    "assertions": 8965
+  },
+  "sources": [
+    [
+      "metabolism",
+      "https://pubmed.ncbi.nlm.nih.gov/10448524/",
+      "Nagy et al. field metabolic rates of wild vertebrates; scaling and uncertainty."
+    ],
+    [
+      "equations",
+      "https://pubs.acs.org/doi/10.1021/acs.est.2c09115",
+      "Mammal 4.82 mass_g^0.734 and bird 10.5 mass_g^0.681 kJ/day."
+    ],
+    [
+      "ectotherm",
+      "https://pubmed.ncbi.nlm.nih.gov/15855393/",
+      "Same-sized reptiles much lower field metabolic rate than mammals; 0.1 multiplier is approximate."
+    ],
+    [
+      "humans",
+      "https://www.fao.org/4/y5686e/y5686e08.htm",
+      "Adult energy requirements depend on weight/activity; example 9.4–11.7 MJ/day."
+    ],
+    [
+      "lion",
+      "https://doi.org/10.1111/j.1365-2656.2007.01314.x",
+      "Lion adult female equivalent ~5.8 kg/day; wemic extrapolated."
+    ],
+    [
+      "elephant",
+      "https://nationalzoo.si.edu/animals/asian-elephant",
+      "74–150 kg fresh vegetation daily; assumed dry fraction 25%."
+    ],
+    [
+      "locust",
+      "https://www.fao.org/locusts/faqs/en/",
+      "Adult locust ~2 g fresh vegetation/day."
+    ],
+    [
+      "locust_dry",
+      "https://doi.org/10.1016/j.animal.2025.101558",
+      "Fresh/dry diet distinction; model uses assumed 20% dry fraction."
+    ],
+    [
+      "crops",
+      "https://www.tandfonline.com/doi/full/10.1080/03044181.2023.2250952",
+      "Medieval net grain yields highly variable; discount cultivated yields for rotation and loss."
+    ],
+    [
+      "fallow",
+      "https://doi.org/10.1093/9780191988905.003.0004",
+      "Three-field rotation included one-third fallow; not universal."
+    ],
+    [
+      "wild",
+      "https://pubmed.ncbi.nlm.nih.gov/19765039/",
+      "Amazon sustainable human harvest 22–39 kg/km²/year, not total available predator prey production."
+    ],
+    [
+      "wild_recent",
+      "https://doi.org/10.1038/s41586-025-09743-z",
+      "2025 wild meat study; forest condition affects available harvest; modern cattle not historical."
+    ],
+    [
+      "managed",
+      "https://www.fao.org/4/x6101e/x6101e16.htm",
+      "FAO regional livestock survey ruminant meat per agricultural ha examples 6.47–36.03 kg; preindustrial discounted scenario values assumed."
+    ],
+    [
+      "forage",
+      "https://doi.org/10.1029/2021JG006472",
+      "Grassland aboveground net primary productivity varies by biome; edible fraction assumed."
+    ],
+    [
+      "biomes",
+      "https://www.nature.com/scitable/knowledge/library/terrestrial-primary-production-fuel-for-life-17567411/",
+      "Desert/tundra low productivity."
+    ],
+    [
+      "marine",
+      "https://www.fao.org/4/t0019e/t0019e03.htm",
+      "Shelf fishery harvest 0.4–0.5 t/km²/year for Caribbean examples, much higher for particular Indo-Pacific areas; exploitation and mapping biases."
+    ],
+    [
+      "marine_prod",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2602712/",
+      "Modelled marine fish production ~2460 kg/km²/year; not all available to focal predators."
+    ],
+    [
+      "fresh",
+      "https://www.fao.org/4/y2785e/y2785e02.htm",
+      "Deep reservoir yields 10–50 kg/ha/year, shallow managed 30–150; not gross natural production."
+    ],
+    [
+      "baleen",
+      "https://doi.org/10.1038/s41586-021-03991-5",
+      "Tag and prey density estimates; seasonal feeding, annual consumption."
+    ],
+    [
+      "krill",
+      "https://academic.oup.com/icesjms/article/80/5/1472/7161638",
+      "South Orkney standing krill biomass 23–130 t/km² across years; annual available yield not equal to standing biomass."
+    ],
+    [
+      "odontocete",
+      "https://academic.oup.com/icesjms/article/79/5/1583/6594656",
+      "Killer whale 93.1 kg/day, narwhal 37.3 kg/day estimates, wide variation."
+    ],
+    [
+      "MM_wemic",
+      "MM 1994 pp.357–358",
+      "Fresh extracted prose: carnivore, temperate plains, lion body with human torso; cubs part of tribe. No quantified intake."
+    ],
+    [
+      "MM_whale",
+      "MM 1994 p.358",
+      "Fresh extracted prose/table: common includes plankton and carnivorous species; giant/leviathan omnivore, killer carnivore, narwhal fish. No fresh image transcription."
+    ],
+    [
+      "MM_illithid",
+      "MM 1994 p.251",
+      "Fresh extracted prose: eats brains, prefers thinking beings; no frequency stated; slaves separate from food."
+    ]
+  ],
+  "energy_density_MJ_kg": {
+    "crop": 14,
+    "forage": 7,
+    "meat": 6,
+    "fish": 5
+  },
+  "yields_kg_km2_year": {
+    "temperate_land": {
+      "crop": [
+        40000,
+        20000,
+        10000
+      ],
+      "forage": [
+        100000,
+        40000,
+        15000
+      ],
+      "wild": [
+        400,
+        200,
+        75
+      ],
+      "managed": [
+        1800,
+        800,
+        300
+      ]
+    },
+    "mountain": {
+      "crop": [
+        15000,
+        7000,
+        3000
+      ],
+      "forage": [
+        50000,
+        20000,
+        7000
+      ],
+      "wild": [
+        200,
+        80,
+        25
+      ],
+      "managed": [
+        800,
+        350,
+        100
+      ]
+    },
+    "forest": {
+      "crop": [
+        20000,
+        10000,
+        4000
+      ],
+      "forage": [
+        40000,
+        15000,
+        5000
+      ],
+      "wild": [
+        100,
+        40,
+        20
+      ],
+      "managed": [
+        800,
+        300,
+        100
+      ]
+    },
+    "wetland": {
+      "crop": [
+        40000,
+        15000,
+        5000
+      ],
+      "forage": [
+        120000,
+        50000,
+        15000
+      ],
+      "wild": [
+        400,
+        150,
+        50
+      ],
+      "managed": [
+        1200,
+        500,
+        150
+      ]
+    },
+    "warm_land": {
+      "crop": [
+        50000,
+        25000,
+        10000
+      ],
+      "forage": [
+        150000,
+        60000,
+        20000
+      ],
+      "wild": [
+        500,
+        200,
+        50
+      ],
+      "managed": [
+        2000,
+        800,
+        250
+      ]
+    },
+    "cold_land": {
+      "crop": [
+        10000,
+        4000,
+        1000
+      ],
+      "forage": [
+        30000,
+        10000,
+        3000
+      ],
+      "wild": [
+        100,
+        40,
+        10
+      ],
+      "managed": [
+        500,
+        200,
+        50
+      ]
+    },
+    "desert": {
+      "crop": [
+        3000,
+        1000,
+        300
+      ],
+      "forage": [
+        12000,
+        4000,
+        1000
+      ],
+      "wild": [
+        60,
+        20,
+        5
+      ],
+      "managed": [
+        200,
+        80,
+        20
+      ]
+    },
+    "freshwater": {
+      "fish": [
+        10000,
+        3000,
+        1000
+      ]
+    },
+    "ocean": {
+      "fish": [
+        4000,
+        1000,
+        300
+      ],
+      "plankton": [
+        12000,
+        5000,
+        1000
+      ]
+    },
+    "cold_ocean": {
+      "fish": [
+        2000,
+        700,
+        200
+      ],
+      "plankton": [
+        12000,
+        5000,
+        1000
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "name": "productive",
+      "policy": {
+        "name": "productive",
+        "mass": 0.7,
+        "energy": 0.8,
+        "wemic": 5.8,
+        "locustDays": 120,
+        "brainDays": 28,
+        "brainBody": 20,
+        "managed": 0.9,
+        "common": [
+          1000,
+          120
+        ],
+        "giant": [
+          3000,
+          120
+        ],
+        "leviathan": [
+          6000,
+          120
+        ],
+        "killer": 60,
+        "narwhal": 20,
+        "kraken": 150,
+        "elephant": 75,
+        "patch": 1
+      },
+      "land_sq_mi": 46420.53165155709,
+      "marine_sq_mi": 2758.6362331188493,
+      "freshwater_sq_mi": 371.0489855606334,
+      "total_sq_mi": 49550.216870236574,
+      "radius_mi": 62.79395650129706,
+      "change_vs_v119a_reference_pct": 46.27753976257405,
+      "area_by_resource": {
+        "forage": 14.936536290762266,
+        "wild": 31145.31294293009,
+        "fish": 745.8615069989966,
+        "crop": 59.594810870185604,
+        "managed": 2764.1766607084624,
+        "plankton": 656.373669522158
+      },
+      "regions": {
+        "forest": {
+          "area": 218.34968203964786,
+          "demand": {
+            "crop": 36998.10771795139,
+            "forage": 99816.2820588141,
+            "wild": 53939.14801395698,
+            "managed": 17429.030241117016,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 0.9634820490147433,
+            "wild": 208.26021478129272,
+            "crop": 0.7142524625943479,
+            "managed": 8.411732746746058
+          },
+          "patch": 1
+        },
+        "temperate_land": {
+          "area": 29998.03493607224,
+          "demand": {
+            "crop": 5066418.09936681,
+            "forage": 450885.34176398866,
+            "wild": 28394154.07221091,
+            "managed": 11840398.796595449,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 26071.428571428572
+          },
+          "resource_area": {
+            "forage": 1.7408780371022443,
+            "wild": 27407.610443168534,
+            "crop": 48.90387410610104,
+            "managed": 2539.7797407604894
+          },
+          "patch": 1
+        },
+        "wetland": {
+          "area": 617.4051315362416,
+          "demand": {
+            "crop": 299975.7566069264,
+            "forage": 680907.6110686334,
+            "wild": 454192.4163275222,
+            "managed": 540500.7421356984,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "wild": 438.4116808441637,
+            "forage": 2.190832486679829,
+            "crop": 2.895532178408441,
+            "managed": 173.90708602698933
+          },
+          "patch": 1
+        },
+        "mountain": {
+          "area": 1325.7671174153052,
+          "demand": {
+            "crop": 53253.70748091693,
+            "forage": 289807.4113864136,
+            "wild": 675724.0930700159,
+            "managed": 36603.36834949152,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 2.237905341957855,
+            "wild": 1304.492654567349,
+            "crop": 1.3707580939180017,
+            "managed": 17.66579941207865
+          },
+          "patch": 1
+        },
+        "cold_land": {
+          "area": 797.2997465299756,
+          "demand": {
+            "crop": 120197.5386557137,
+            "forage": 240667.19850444284,
+            "wild": 198172.72987608964,
+            "managed": 31613.78565496364,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 3.0974041610976224,
+            "wild": 765.1491876940727,
+            "crop": 4.640852912646013,
+            "managed": 24.41230176215935
+          },
+          "patch": 1
+        },
+        "warm_land": {
+          "area": 127.13187204697512,
+          "demand": {
+            "crop": 414.27200029358403,
+            "forage": 70615.67799139273,
+            "wild": 164395.49020990406,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 0.18176577132943353,
+            "wild": 126.94690724937495,
+            "crop": 0.0031990262707409915
+          },
+          "patch": 1
+        },
+        "freshwater": {
+          "area": 16.61981203178168,
+          "demand": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 430451.1555833375,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "fish": 16.61981203178168
+          },
+          "patch": 1
+        },
+        "cold_ocean": {
+          "area": 0.3132485383424535,
+          "demand": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 1622.6199797741704,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "fish": 0.3132485383424535
+          },
+          "patch": 1
+        },
+        "desert": {
+          "area": 900.032465159124,
+          "demand": {
+            "crop": 8285.440005871682,
+            "forage": 140613.61772210387,
+            "wild": 138995.62613198394,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 4.524268443580552,
+            "wild": 894.4418546252964,
+            "crop": 1.0663420902469973
+          },
+          "patch": 1
+        },
+        "ocean": {
+          "area": 1385.3021159510301,
+          "demand": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 7551664.038145889,
+            "plankton": 20400000,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "fish": 728.9284464288725,
+            "plankton": 656.373669522158
+          },
+          "patch": 1
+        }
+      },
+      "top_drivers": [
+        {
+          "id": "CEN-0027",
+          "profile": "S0470",
+          "name": "Wemic",
+          "n": 12480,
+          "region": "temperate_land",
+          "group": "wemic",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 26420160,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 25502.202012591966,
+          "cost": {
+            "wild": 25502.202012591966
+          }
+        },
+        {
+          "id": "CEN-0016",
+          "profile": "S0354",
+          "name": "Orc",
+          "n": 20000,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 749140.9857225935,
+            "managed": 6742268.871503343,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 2169.3371373008176,
+          "cost": {
+            "wild": 723.1123791002725,
+            "managed": 1446.224758200545
+          }
+        },
+        {
+          "id": "CEN-0168",
+          "profile": "S0199",
+          "name": "Gnome, Tinker",
+          "n": 59000,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 4027157.818947739,
+            "forage": 0,
+            "wild": 313223.3859181574,
+            "managed": 2819010.4732634174,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 945.8940487344762,
+          "cost": {
+            "crop": 38.87235816717026,
+            "wild": 302.34056352243533,
+            "managed": 604.6811270448707
+          }
+        },
+        {
+          "id": "CEN-0058",
+          "profile": "S0311",
+          "name": "Manscorpion",
+          "n": 400,
+          "region": "mountain",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 341878.0095647528,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 659.99918725573,
+          "cost": {
+            "wild": 659.99918725573
+          }
+        },
+        {
+          "id": "CEN-0165",
+          "profile": "V49A005",
+          "name": "Purple Worm",
+          "n": 100,
+          "region": "desert",
+          "group": "allometric",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 102515.04381232029,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 659.6879949835045,
+          "cost": {
+            "wild": 659.6879949835045
+          }
+        },
+        {
+          "id": "V6A001",
+          "profile": "V6A001",
+          "name": "Gibberling",
+          "n": 400,
+          "region": "mountain",
+          "group": "allometric",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 203088.14612323747,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 392.06385796282825,
+          "cost": {
+            "wild": 392.06385796282825
+          }
+        },
+        {
+          "id": "CEN-0249",
+          "profile": "S0473",
+          "name": "Whale, Leviathan",
+          "n": 100,
+          "region": "ocean",
+          "group": "common",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 12000000,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 386.10215854244586,
+          "cost": {
+            "plankton": 386.10215854244586
+          }
+        },
+        {
+          "id": "CEN-0248",
+          "profile": "S0473",
+          "name": "Whale, Leviathan",
+          "n": 20,
+          "region": "ocean",
+          "group": "giant",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 1800000,
+            "plankton": 5400000,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 347.4919426882013,
+          "cost": {
+            "fish": 173.74597134410064,
+            "plankton": 173.74597134410064
+          }
+        },
+        {
+          "id": "CEN-0017",
+          "profile": "S0392",
+          "name": "Sahuagin",
+          "n": 5000,
+          "region": "ocean",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 2247422.957167781,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 216.9337137300818,
+          "cost": {
+            "fish": 216.9337137300818
+          }
+        },
+        {
+          "id": "CEN-0015",
+          "profile": "S0354",
+          "name": "Orc",
+          "n": 2000,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 74914.09857225935,
+            "managed": 674226.8871503343,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 216.93371373008176,
+          "cost": {
+            "wild": 72.31123791002723,
+            "managed": 144.62247582005452
+          }
+        },
+        {
+          "id": "CEN-0257",
+          "profile": "S0279",
+          "name": "Kuo-Toa",
+          "n": 582,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 218000.02684527476,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 210.42570231817933,
+          "cost": {
+            "wild": 210.42570231817933
+          }
+        },
+        {
+          "id": "S0457",
+          "profile": "S0457",
+          "name": "Troglodyte",
+          "n": 100,
+          "region": "cold_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 37457.04928612968,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 144.62247582005452,
+          "cost": {
+            "wild": 144.62247582005452
+          }
+        },
+        {
+          "id": "CEN-0046",
+          "profile": "S0202",
+          "name": "Goblin",
+          "n": 1280,
+          "region": "wetland",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 36603.54206689758,
+            "managed": 329431.8786020783,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 141.32706602328378,
+          "cost": {
+            "wild": 35.331766505820944,
+            "managed": 105.99529951746284
+          }
+        },
+        {
+          "id": "CEN-0021",
+          "profile": "S0320",
+          "name": "Mind Flayer (Illithid)",
+          "n": 4000,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 481590.6336788102,
+            "forage": 0,
+            "wild": 37457.04928612967,
+            "managed": 337113.44357516716,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 113.1154364449712,
+          "cost": {
+            "crop": 4.648579579930323,
+            "wild": 36.155618955013615,
+            "managed": 72.31123791002726
+          }
+        },
+        {
+          "id": "CEN-0020",
+          "profile": "S0320",
+          "name": "Mind Flayer (Illithid)",
+          "n": 2000,
+          "region": "temperate_land",
+          "group": "illithid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 521428.5714285715,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 26071.428571428572
+          },
+          "area_sq_mi": 111.84705386348631,
+          "cost": {
+            "managed": 111.84705386348631
+          }
+        },
+        {
+          "id": "S0474",
+          "profile": "S0474",
+          "name": "Whale, Killer",
+          "n": 40,
+          "region": "ocean",
+          "group": "killer",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 876000,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 84.55637272079565,
+          "cost": {
+            "fish": 84.55637272079565
+          }
+        },
+        {
+          "id": "CEN-0208",
+          "profile": "S0181",
+          "name": "Giant, Frost",
+          "n": 64,
+          "region": "cold_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 26513.408018789378,
+            "forage": 0,
+            "wild": 20621.53957016952,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 80.64389781174626,
+          "cost": {
+            "crop": 1.0236884066371172,
+            "wild": 79.62020940510914
+          }
+        },
+        {
+          "id": "CEN-0041",
+          "profile": "S0317",
+          "name": "Merman",
+          "n": 1800,
+          "region": "ocean",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 809072.2645804011,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 78.09613694282943,
+          "cost": {
+            "fish": 78.09613694282943
+          }
+        },
+        {
+          "id": "S0278",
+          "profile": "S0278",
+          "name": "Urd",
+          "n": 300,
+          "region": "mountain",
+          "group": "allometric",
+          "annual": {
+            "crop": 0,
+            "forage": 97917.49902370379,
+            "wild": 38079.02739810703,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 74.26809652267289,
+          "cost": {
+            "forage": 0.7561231546425973,
+            "wild": 73.5119733680303
+          }
+        },
+        {
+          "id": "S0228",
+          "profile": "S0228",
+          "name": "Grimlock",
+          "n": 200,
+          "region": "cold_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 24079.531683940506,
+            "forage": 0,
+            "wild": 18728.52464306484,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 73.24095382601332,
+          "cost": {
+            "crop": 0.9297159159860646,
+            "wild": 72.31123791002726
+          }
+        }
+      ],
+      "brain_victim_events_per_year": 26071.428571428572,
+      "unpriced_extraplanar_rows": 46
+    },
+    {
+      "name": "reference",
+      "policy": {
+        "name": "reference",
+        "mass": 1,
+        "energy": 1,
+        "wemic": 7.5,
+        "locustDays": 180,
+        "brainDays": 7,
+        "brainBody": 40,
+        "managed": 0.5,
+        "common": [
+          6000,
+          120
+        ],
+        "giant": [
+          10000,
+          120
+        ],
+        "leviathan": [
+          20000,
+          120
+        ],
+        "killer": 93.1,
+        "narwhal": 37.3,
+        "kraken": 500,
+        "elephant": 110,
+        "patch": 10
+      },
+      "land_sq_mi": 125602.64843711146,
+      "marine_sq_mi": 15686.441203539327,
+      "freshwater_sq_mi": 453.3923680647628,
+      "total_sq_mi": 141742.48200871554,
+      "radius_mi": 106.20502967797975,
+      "change_vs_v119a_reference_pct": 318.43896672286826,
+      "area_by_resource": {
+        "forage": 64.31758944724483,
+        "wild": 105405.76890953093,
+        "fish": 6267.971748249378,
+        "crop": 202.52724147798287,
+        "managed": 7430.523995897752,
+        "plankton": 8117.4117811963815
+      },
+      "regions": {
+        "forest": {
+          "area": 993.7453248060101,
+          "demand": {
+            "crop": 60087.974424139946,
+            "forage": 162109.86381210687,
+            "wild": 100182.14404270565,
+            "managed": 15725.655955607243,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 4.17273122259176,
+            "wild": 967.0135515574722,
+            "crop": 2.3200096627603712,
+            "managed": 20.239032363186087
+          },
+          "patch": 10
+        },
+        "temperate_land": {
+          "area": 95019.57341143646,
+          "demand": {
+            "crop": 8228280.308212723,
+            "forage": 714176.260030491,
+            "wild": 45538016.14197385,
+            "managed": 14384173.00243076,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 104285.71428571429
+          },
+          "resource_area": {
+            "forage": 6.893624889438594,
+            "wild": 87911.63164078425,
+            "crop": 158.8478394046617,
+            "managed": 6942.200306358112
+          },
+          "patch": 10
+        },
+        "wetland": {
+          "area": 3300.4651412625853,
+          "demand": {
+            "crop": 487185.33737641305,
+            "forage": 1105710.6099388374,
+            "wild": 1127732.881691613,
+            "managed": 487676.51424028043,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "wild": 2902.8006658694976,
+            "forage": 8.538345064413388,
+            "crop": 12.54022069141752,
+            "managed": 376.5859096372563
+          },
+          "patch": 10
+        },
+        "mountain": {
+          "area": 5474.312571417584,
+          "demand": {
+            "crop": 86488.40739364026,
+            "forage": 470671.107183782,
+            "wild": 1123852.4235924361,
+            "managed": 33026.04731974899,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 9.086356522361047,
+            "wild": 5424.023082902484,
+            "crop": 4.7704801119404205,
+            "managed": 36.43265188080013
+          },
+          "patch": 10
+        },
+        "cold_land": {
+          "area": 3414.929590786182,
+          "demand": {
+            "crop": 195210.70330536913,
+            "forage": 365007.8247650886,
+            "wild": 344668.12185720255,
+            "managed": 28524.10660757496,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 14.093030902668358,
+            "wild": 3326.927645745917,
+            "crop": 18.842818479197998,
+            "managed": 55.066095658397685
+          },
+          "patch": 10
+        },
+        "warm_land": {
+          "area": 516.1789820228746,
+          "demand": {
+            "crop": 672.8118515693784,
+            "forage": 114685.6775875416,
+            "wild": 266991.81716214604,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 0.7380064611742138,
+            "wild": 515.4305845973732,
+            "crop": 0.010390964327355067
+          },
+          "patch": 10
+        },
+        "freshwater": {
+          "area": 89.9631945359111,
+          "demand": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 699010.8126475628,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "fish": 89.9631945359111
+          },
+          "patch": 10
+        },
+        "cold_ocean": {
+          "area": 1.4535469376519297,
+          "demand": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 2635.2685004336604,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "fish": 1.4535469376519297
+          },
+          "patch": 10
+        },
+        "desert": {
+          "area": 4383.932714622199,
+          "demand": {
+            "crop": 13456.237031387564,
+            "forage": 215440.33281866647,
+            "wild": 225740.34574296925,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 20.795494384597514,
+            "wild": 4357.941738073923,
+            "crop": 5.195482163677532
+          },
+          "patch": 10
+        },
+        "ocean": {
+          "area": 14293.966787972198,
+          "demand": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 15997204.030385654,
+            "plankton": 105120000,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "fish": 6176.555006775816,
+            "plankton": 8117.4117811963815
+          },
+          "patch": 10
+        }
+      },
+      "top_drivers": [
+        {
+          "id": "CEN-0027",
+          "profile": "S0470",
+          "name": "Wemic",
+          "n": 12480,
+          "region": "temperate_land",
+          "group": "wemic",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 34164000,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 65953.9707222206,
+          "cost": {
+            "wild": 65953.9707222206
+          }
+        },
+        {
+          "id": "CEN-0016",
+          "profile": "S0354",
+          "name": "Orc",
+          "n": 20000,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 6083333.333333333,
+            "managed": 6083333.333333333,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 14679.925819582577,
+          "cost": {
+            "wild": 11743.940655666062,
+            "managed": 2935.9851639165154
+          }
+        },
+        {
+          "id": "CEN-0168",
+          "profile": "S0199",
+          "name": "Gnome, Tinker",
+          "n": 59000,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 6540436.010177271,
+            "forage": 0,
+            "wild": 2543502.892846717,
+            "managed": 2543502.892846717,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 6264.088555486114,
+          "cost": {
+            "crop": 126.26382306690935,
+            "wild": 4910.259785935365,
+            "managed": 1227.5649464838411
+          }
+        },
+        {
+          "id": "CEN-0249",
+          "profile": "S0473",
+          "name": "Whale, Leviathan",
+          "n": 100,
+          "region": "ocean",
+          "group": "common",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 72000000,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 5559.87108301122,
+          "cost": {
+            "plankton": 5559.87108301122
+          }
+        },
+        {
+          "id": "CEN-0248",
+          "profile": "S0473",
+          "name": "Whale, Leviathan",
+          "n": 20,
+          "region": "ocean",
+          "group": "giant",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 6000000,
+            "plankton": 18000000,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 3706.5807220074803,
+          "cost": {
+            "fish": 2316.6129512546754,
+            "plankton": 1389.967770752805
+          }
+        },
+        {
+          "id": "CEN-0165",
+          "profile": "V49A005",
+          "name": "Purple Worm",
+          "n": 100,
+          "region": "desert",
+          "group": "allometric",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 166492.87519360098,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 3214.1629247093692,
+          "cost": {
+            "wild": 3214.1629247093692
+          }
+        },
+        {
+          "id": "CEN-0058",
+          "profile": "S0311",
+          "name": "Manscorpion",
+          "n": 400,
+          "region": "mountain",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 555238.0476187282,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 2679.732608631054,
+          "cost": {
+            "wild": 2679.732608631054
+          }
+        },
+        {
+          "id": "CEN-0020",
+          "profile": "S0320",
+          "name": "Mind Flayer (Illithid)",
+          "n": 2000,
+          "region": "temperate_land",
+          "group": "illithid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 4171428.571428572,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 104285.71428571429
+          },
+          "area_sq_mi": 2013.2469695427535,
+          "cost": {
+            "managed": 2013.2469695427535
+          }
+        },
+        {
+          "id": "V6A001",
+          "profile": "V6A001",
+          "name": "Gibberling",
+          "n": 400,
+          "region": "mountain",
+          "group": "allometric",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 329831.87743350846,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 1591.8599979148134,
+          "cost": {
+            "wild": 1591.8599979148134
+          }
+        },
+        {
+          "id": "CEN-0015",
+          "profile": "S0354",
+          "name": "Orc",
+          "n": 2000,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 608333.3333333334,
+            "managed": 608333.3333333334,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 1467.992581958258,
+          "cost": {
+            "wild": 1174.3940655666063,
+            "managed": 293.5985163916516
+          }
+        },
+        {
+          "id": "CEN-0017",
+          "profile": "S0392",
+          "name": "Sahuagin",
+          "n": 5000,
+          "region": "ocean",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 3650000,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 1409.2728786799273,
+          "cost": {
+            "fish": 1409.2728786799273
+          }
+        },
+        {
+          "id": "CEN-0046",
+          "profile": "S0202",
+          "name": "Goblin",
+          "n": 1280,
+          "region": "wetland",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 297235.83653462277,
+            "managed": 297235.83653462277,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 994.6161167122912,
+          "cost": {
+            "wild": 765.0893205479163,
+            "managed": 229.52679616437487
+          }
+        },
+        {
+          "id": "CEN-0021",
+          "profile": "S0320",
+          "name": "Mind Flayer (Illithid)",
+          "n": 4000,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 782142.8571428572,
+            "forage": 0,
+            "wild": 304166.6666666667,
+            "managed": 304166.6666666667,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 749.0956432506996,
+          "cost": {
+            "crop": 15.099352271570652,
+            "wild": 587.1970327833031,
+            "managed": 146.7992581958258
+          }
+        },
+        {
+          "id": "CEN-0257",
+          "profile": "S0279",
+          "name": "Kuo-Toa",
+          "n": 582,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 354050,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 683.4973461597648,
+          "cost": {
+            "wild": 683.4973461597648
+          }
+        },
+        {
+          "id": "S0457",
+          "profile": "S0457",
+          "name": "Troglodyte",
+          "n": 100,
+          "region": "cold_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 60833.333333333336,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 587.1970327833031,
+          "cost": {
+            "wild": 587.1970327833031
+          }
+        },
+        {
+          "id": "S0474",
+          "profile": "S0474",
+          "name": "Whale, Killer",
+          "n": 40,
+          "region": "ocean",
+          "group": "killer",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 1359260,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 524.813220020405,
+          "cost": {
+            "fish": 524.813220020405
+          }
+        },
+        {
+          "id": "CEN-0041",
+          "profile": "S0317",
+          "name": "Merman",
+          "n": 1800,
+          "region": "ocean",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 1314000,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 507.33823632477385,
+          "cost": {
+            "fish": 507.33823632477385
+          }
+        },
+        {
+          "id": "S0471",
+          "profile": "S0471",
+          "name": "Whale, Common",
+          "n": 8,
+          "region": "ocean",
+          "group": "common",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 5760000,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 444.7896866408976,
+          "cost": {
+            "plankton": 444.7896866408976
+          }
+        },
+        {
+          "id": "CEN-0246",
+          "profile": "S0472",
+          "name": "Whale, Giant",
+          "n": 8,
+          "region": "ocean",
+          "group": "common",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 5760000,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 444.7896866408976,
+          "cost": {
+            "plankton": 444.7896866408976
+          }
+        },
+        {
+          "id": "CEN-0008",
+          "profile": "S0195",
+          "name": "Gnoll",
+          "n": 600,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 182500,
+            "managed": 182500,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 440.3977745874773,
+          "cost": {
+            "wild": 352.31821966998183,
+            "managed": 88.07955491749546
+          }
+        }
+      ],
+      "brain_victim_events_per_year": 104285.71428571429,
+      "unpriced_extraplanar_rows": 46
+    },
+    {
+      "name": "conservative",
+      "policy": {
+        "name": "conservative",
+        "mass": 1.5,
+        "energy": 1.25,
+        "wemic": 10,
+        "locustDays": 365,
+        "brainDays": 2,
+        "brainBody": 60,
+        "managed": 0.1,
+        "common": [
+          12000,
+          150
+        ],
+        "giant": [
+          20000,
+          150
+        ],
+        "leviathan": [
+          40000,
+          150
+        ],
+        "killer": 183,
+        "narwhal": 60,
+        "kraken": 1000,
+        "elephant": 150,
+        "patch": 100
+      },
+      "land_sq_mi": 561271.7855512457,
+      "marine_sq_mi": 145832.20369304615,
+      "freshwater_sq_mi": 907.677774930352,
+      "total_sq_mi": 708011.6670192222,
+      "radius_mi": 237.3642312700486,
+      "change_vs_v119a_reference_pct": 1990.1261652596304,
+      "area_by_resource": {
+        "forage": 343.56786872004744,
+        "wild": 513845.43812343274,
+        "fish": 43247.784160863404,
+        "crop": 782.6712871645931,
+        "managed": 33170.59757117098,
+        "plankton": 101467.64726495478
+      },
+      "regions": {
+        "forest": {
+          "area": 3715.639752236625,
+          "demand": {
+            "crop": 101145.96478169676,
+            "forage": 272879.20308589604,
+            "wild": 189813.17039171548,
+            "managed": 5294.192918628064,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 21.071849866561383,
+            "wild": 3664.363740401322,
+            "crop": 9.763168832517833,
+            "managed": 20.44099313622427
+          },
+          "patch": 100
+        },
+        "temperate_land": {
+          "area": 437028.9399427595,
+          "demand": {
+            "crop": 13850647.458904171,
+            "forage": 1276146.2734184638,
+            "wild": 78447666.69358218,
+            "managed": 25338218.373783708,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 365000
+          },
+          "resource_area": {
+            "forage": 32.848188718851155,
+            "wild": 403850.8459068056,
+            "crop": 534.7764881093344,
+            "managed": 32610.469359125844
+          },
+          "patch": 100
+        },
+        "wetland": {
+          "area": 20263.133267646397,
+          "demand": {
+            "crop": 820078.0846531097,
+            "forage": 1860978.9289689304,
+            "wild": 2554932.676013731,
+            "managed": 164180.97633323265,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "wild": 19729.300422790566,
+            "forage": 47.90186543179421,
+            "crop": 63.326783731584065,
+            "managed": 422.6041956924491
+          },
+          "patch": 100
+        },
+        "mountain": {
+          "area": 30009.01889721421,
+          "demand": {
+            "crop": 145585.75974808942,
+            "forage": 792279.7146553079,
+            "wild": 1936252.63468741,
+            "managed": 11118.5356174695,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 43.70012971397248,
+            "wild": 29903.652869452275,
+            "crop": 18.736992030593086,
+            "managed": 42.92890601736041
+          },
+          "patch": 100
+        },
+        "cold_land": {
+          "area": 24154.115963679425,
+          "demand": {
+            "crop": 328597.77868635865,
+            "forage": 537410.4482739823,
+            "wild": 618590.8028495087,
+            "managed": 9602.914093905858,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 69.16511136728265,
+            "wild": 23883.924423469984,
+            "crop": 126.87231164305602,
+            "managed": 74.15411719909456
+          },
+          "patch": 100
+        },
+        "warm_land": {
+          "area": 3474.263588778655,
+          "demand": {
+            "crop": 1132.5428173562293,
+            "forage": 193050.16714915735,
+            "wild": 449426.78122354037,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 3.726854312163481,
+            "wild": 3470.4930067438504,
+            "crop": 0.043727722642298315
+          },
+          "patch": 100
+        },
+        "freshwater": {
+          "area": 454.24860140150037,
+          "demand": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 1176498.4767666429,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "fish": 454.24860140150037
+          },
+          "patch": 100
+        },
+        "cold_ocean": {
+          "area": 8.56363408329958,
+          "demand": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 4435.942091402809,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "fish": 8.56363408329958
+          },
+          "patch": 100
+        },
+        "desert": {
+          "area": 29497.163438173247,
+          "demand": {
+            "crop": 22650.856347124587,
+            "forage": 324147.0334739489,
+            "wild": 379988.2635277105,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "forage": 125.15386930942213,
+            "wild": 29342.85775376896,
+            "crop": 29.151815094865544
+          },
+          "patch": 100
+        },
+        "ocean": {
+          "area": 144252.61919033338,
+          "demand": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 33243770.576337036,
+            "plankton": 262800000,
+            "brain_victims": 0
+          },
+          "resource_area": {
+            "fish": 42784.97192537861,
+            "plankton": 101467.64726495478
+          },
+          "patch": 100
+        }
+      },
+      "top_drivers": [
+        {
+          "id": "CEN-0027",
+          "profile": "S0470",
+          "name": "Wemic",
+          "n": 12480,
+          "region": "temperate_land",
+          "group": "wemic",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 45552000,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 234503.00701233992,
+          "cost": {
+            "wild": 234503.00701233992
+          }
+        },
+        {
+          "id": "CEN-0016",
+          "profile": "S0354",
+          "name": "Orc",
+          "n": 20000,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 18432112.664370812,
+            "managed": 2048012.5182634236,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 97524.85332955985,
+          "cost": {
+            "wild": 94889.04648281499,
+            "managed": 2635.8068467448606
+          }
+        },
+        {
+          "id": "CEN-0249",
+          "profile": "S0473",
+          "name": "Whale, Leviathan",
+          "n": 100,
+          "region": "ocean",
+          "group": "common",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 180000000,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 69498.38853764026,
+          "cost": {
+            "plankton": 69498.38853764026
+          }
+        },
+        {
+          "id": "CEN-0168",
+          "profile": "S0199",
+          "name": "Gnome, Tinker",
+          "n": 59000,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 11009502.594858026,
+            "forage": 0,
+            "wild": 7706651.81640062,
+            "managed": 856294.6462667356,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 41201.20199517296,
+          "cost": {
+            "crop": 425.0792716353343,
+            "wild": 39674.06535263121,
+            "managed": 1102.0573709064224
+          }
+        },
+        {
+          "id": "CEN-0248",
+          "profile": "S0473",
+          "name": "Whale, Leviathan",
+          "n": 20,
+          "region": "ocean",
+          "group": "giant",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 15000000,
+            "plankton": 45000000,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 36679.70506153236,
+          "cost": {
+            "fish": 19305.107927122295,
+            "plankton": 17374.597134410065
+          }
+        },
+        {
+          "id": "CEN-0020",
+          "profile": "S0320",
+          "name": "Mind Flayer (Illithid)",
+          "n": 2000,
+          "region": "temperate_land",
+          "group": "illithid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 21900000,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 365000
+          },
+          "area_sq_mi": 28185.45757359855,
+          "cost": {
+            "managed": 28185.45757359855
+          }
+        },
+        {
+          "id": "CEN-0165",
+          "profile": "V49A005",
+          "name": "Purple Worm",
+          "n": 100,
+          "region": "desert",
+          "group": "allometric",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 280257.117203971,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 21641.57557986729,
+          "cost": {
+            "wild": 21641.57557986729
+          }
+        },
+        {
+          "id": "CEN-0058",
+          "profile": "S0311",
+          "name": "Manscorpion",
+          "n": 400,
+          "region": "mountain",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 934631.0729912043,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 14434.522988909852,
+          "cost": {
+            "wild": 14434.522988909852
+          }
+        },
+        {
+          "id": "CEN-0015",
+          "profile": "S0354",
+          "name": "Orc",
+          "n": 2000,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 1843211.2664370812,
+            "managed": 204801.25182634237,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 9752.485332955983,
+          "cost": {
+            "wild": 9488.904648281497,
+            "managed": 263.58068467448606
+          }
+        },
+        {
+          "id": "V6A001",
+          "profile": "V6A001",
+          "name": "Gibberling",
+          "n": 400,
+          "region": "mountain",
+          "group": "allometric",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 555205.3264982074,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 8574.638999808853,
+          "cost": {
+            "wild": 8574.638999808853
+          }
+        },
+        {
+          "id": "CEN-0017",
+          "profile": "S0392",
+          "name": "Sahuagin",
+          "n": 5000,
+          "region": "ocean",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 6144037.5547902705,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 7907.4205402345815,
+          "cost": {
+            "fish": 7907.4205402345815
+          }
+        },
+        {
+          "id": "CEN-0046",
+          "profile": "S0202",
+          "name": "Goblin",
+          "n": 1280,
+          "region": "wetland",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 900605.6592155627,
+            "managed": 100067.29546839587,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 7212.090438905774,
+          "cost": {
+            "wild": 6954.515780373425,
+            "managed": 257.5746585323491
+          }
+        },
+        {
+          "id": "S0471",
+          "profile": "S0471",
+          "name": "Whale, Common",
+          "n": 8,
+          "region": "ocean",
+          "group": "common",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 14400000,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 5559.87108301122,
+          "cost": {
+            "plankton": 5559.87108301122
+          }
+        },
+        {
+          "id": "CEN-0246",
+          "profile": "S0472",
+          "name": "Whale, Giant",
+          "n": 8,
+          "region": "ocean",
+          "group": "common",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 14400000,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 5559.87108301122,
+          "cost": {
+            "plankton": 5559.87108301122
+          }
+        },
+        {
+          "id": "CEN-0021",
+          "profile": "S0320",
+          "name": "Mind Flayer (Illithid)",
+          "n": 4000,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 1316579.4760264866,
+            "forage": 0,
+            "wild": 921605.6332185406,
+            "managed": 102400.62591317118,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 4927.076084236643,
+          "cost": {
+            "crop": 50.83341775865088,
+            "wild": 4744.452324140749,
+            "managed": 131.79034233724303
+          }
+        },
+        {
+          "id": "S0457",
+          "profile": "S0457",
+          "name": "Troglodyte",
+          "n": 100,
+          "region": "cold_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 102400.62591317117,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 3953.7102701172907,
+          "cost": {
+            "wild": 3953.7102701172907
+          }
+        },
+        {
+          "id": "S0472",
+          "profile": "S0472",
+          "name": "Whale, Giant",
+          "n": 2,
+          "region": "ocean",
+          "group": "giant",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 1500000,
+            "plankton": 4500000,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 3667.970506153236,
+          "cost": {
+            "fish": 1930.5107927122294,
+            "plankton": 1737.4597134410064
+          }
+        },
+        {
+          "id": "CEN-0247",
+          "profile": "S0473",
+          "name": "Whale, Leviathan",
+          "n": 1,
+          "region": "ocean",
+          "group": "leviathan",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 1500000,
+            "plankton": 4500000,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 3667.970506153236,
+          "cost": {
+            "fish": 1930.5107927122294,
+            "plankton": 1737.4597134410064
+          }
+        },
+        {
+          "id": "S0474",
+          "profile": "S0474",
+          "name": "Whale, Killer",
+          "n": 40,
+          "region": "ocean",
+          "group": "killer",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 0,
+            "managed": 0,
+            "fish": 2671800,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 3438.6258239790227,
+          "cost": {
+            "fish": 3438.6258239790227
+          }
+        },
+        {
+          "id": "CEN-0257",
+          "profile": "S0279",
+          "name": "Kuo-Toa",
+          "n": 582,
+          "region": "temperate_land",
+          "group": "humanoid",
+          "annual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 595971.6428146561,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "area_sq_mi": 3068.079169611017,
+          "cost": {
+            "wild": 3068.079169611017
+          }
+        }
+      ],
+      "brain_victim_events_per_year": 365000,
+      "unpriced_extraplanar_rows": 46
+    }
+  ],
+  "global_census": null,
+  "prime_area": null
+}
