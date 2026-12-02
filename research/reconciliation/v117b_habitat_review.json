@@ -1,0 +1,1426 @@
+{
+  "version": "V117b",
+  "scope": "Primary prose review of V117a unresolved local habitat routes; no new source table transcription; context candidates not actual placements.",
+  "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "summary": {
+    "gap_profiles_reviewed": 46,
+    "specific_context_candidates": 15,
+    "partial_context_candidates": 20,
+    "dependency_only_or_no_specific_habitat": 11,
+    "new_conditional_stock_candidates": 12,
+    "assertions": 139
+  },
+  "records": [
+    {
+      "profile": "C0001",
+      "name": "Bird, Blood Hawk",
+      "pages": [
+        27
+      ],
+      "pdf_pages": [
+        30
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "dependency_only_or_no_specific_habitat",
+      "options": [],
+      "resources": [
+        "humanoid prey",
+        "nest material including gems"
+      ],
+      "note": "No specific habitat established in reviewed prose.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0002",
+      "name": "Bird, Boobrie",
+      "pages": [
+        27
+      ],
+      "pdf_pages": [
+        30
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/C0002/site0",
+          "requirement": "marsh vegetation and wetland prey",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "giant catfish",
+        "other wetland prey",
+        "fallback reptiles and spiders"
+      ],
+      "note": "Source context retained, not proof of ecological capacity.",
+      "identity_hold": false,
+      "conditional_stock": {
+        "n": 2,
+        "unit": "profile_individual_slots",
+        "phase": "initial_design_scenario",
+        "site_selection": null,
+        "site_choices": [
+          "V117b/C0002/site0"
+        ],
+        "global_additive": false
+      },
+      "global_additive": false
+    },
+    {
+      "profile": "C0006",
+      "name": "Bird, Eblis",
+      "pages": [
+        27
+      ],
+      "pdf_pages": [
+        30
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/C0006/site0",
+          "requirement": "marsh with concealed straw and grass huts",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "marsh vegetation",
+        "traveler encounters"
+      ],
+      "note": "Source context retained, not proof of ecological capacity.",
+      "identity_hold": false,
+      "conditional_stock": {
+        "n": 16,
+        "unit": "profile_individual_slots",
+        "phase": "initial_design_scenario",
+        "site_selection": null,
+        "site_choices": [
+          "V117b/C0006/site0"
+        ],
+        "global_additive": false
+      },
+      "global_additive": false
+    },
+    {
+      "profile": "C0011",
+      "name": "Bird, Owl (Giant)",
+      "pages": [
+        28
+      ],
+      "pdf_pages": [
+        31
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/C0011/site0",
+          "requirement": "very wild area",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "rodents",
+        "game birds",
+        "rabbits"
+      ],
+      "note": "Source context retained, not proof of ecological capacity.",
+      "identity_hold": false,
+      "conditional_stock": {
+        "n": 5,
+        "unit": "profile_individual_slots",
+        "phase": "initial_design_scenario",
+        "site_selection": null,
+        "site_choices": [
+          "V117b/C0011/site0"
+        ],
+        "global_additive": false
+      },
+      "global_additive": false
+    },
+    {
+      "profile": "C0018",
+      "name": "Bird, Vulture (Giant)",
+      "pages": [
+        28
+      ],
+      "pdf_pages": [
+        31
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "dependency_only_or_no_specific_habitat",
+      "options": [],
+      "resources": [
+        "scavenging context",
+        "possible managed stock"
+      ],
+      "note": "No specific habitat established in reviewed prose.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "S0059",
+      "name": "Centipede, Giant",
+      "pages": [
+        42
+      ],
+      "pdf_pages": [
+        45
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/S0059/site0",
+          "requirement": "rocky terrain",
+          "placement": null,
+          "capacity": null
+        },
+        {
+          "id": "V117b/S0059/site1",
+          "requirement": "underground",
+          "placement": null,
+          "capacity": null
+        },
+        {
+          "id": "V117b/S0059/site2",
+          "requirement": "forest",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "small mammals",
+        "daily prey intake"
+      ],
+      "note": "Source context retained, not proof of ecological capacity.",
+      "identity_hold": false,
+      "conditional_stock": {
+        "n": 24,
+        "unit": "profile_individual_slots",
+        "phase": "initial_design_scenario",
+        "site_selection": null,
+        "site_choices": [
+          "V117b/S0059/site0",
+          "V117b/S0059/site1",
+          "V117b/S0059/site2"
+        ],
+        "global_additive": false
+      },
+      "global_additive": false
+    },
+    {
+      "profile": "S0060",
+      "name": "Centipede, Huge",
+      "pages": [
+        42
+      ],
+      "pdf_pages": [
+        45
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/S0060/site0",
+          "requirement": "rocky terrain",
+          "placement": null,
+          "capacity": null
+        },
+        {
+          "id": "V117b/S0060/site1",
+          "requirement": "underground",
+          "placement": null,
+          "capacity": null
+        },
+        {
+          "id": "V117b/S0060/site2",
+          "requirement": "forest",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "mice",
+        "large insects"
+      ],
+      "note": "Conditional inheritance: source says huge form otherwise identical to giant.",
+      "identity_hold": false,
+      "conditional_stock": {
+        "n": 30,
+        "unit": "profile_individual_slots",
+        "phase": "initial_design_scenario",
+        "site_selection": null,
+        "site_choices": [
+          "V117b/S0060/site0",
+          "V117b/S0060/site1",
+          "V117b/S0060/site2"
+        ],
+        "global_additive": false
+      },
+      "global_additive": false
+    },
+    {
+      "profile": "S0061",
+      "name": "Centipede, Megalo",
+      "pages": [
+        42
+      ],
+      "pdf_pages": [
+        45
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/S0061/site0",
+          "requirement": "wilderness",
+          "placement": null,
+          "capacity": null
+        },
+        {
+          "id": "V117b/S0061/site1",
+          "requirement": "underground",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "deer-sized prey outdoors",
+        "humanoid-sized or smaller prey underground"
+      ],
+      "note": "Source context retained, not proof of ecological capacity.",
+      "identity_hold": false,
+      "conditional_stock": {
+        "n": 4,
+        "unit": "profile_individual_slots",
+        "phase": "initial_design_scenario",
+        "site_selection": null,
+        "site_choices": [
+          "V117b/S0061/site0",
+          "V117b/S0061/site1"
+        ],
+        "global_additive": false
+      },
+      "global_additive": false
+    },
+    {
+      "profile": "V7A001",
+      "name": "Deepspawn",
+      "pages": [
+        53
+      ],
+      "pdf_pages": [
+        56
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/V7A001/site0",
+          "requirement": "cavern",
+          "placement": null,
+          "capacity": null
+        },
+        {
+          "id": "V117b/V7A001/site1",
+          "requirement": "dungeon",
+          "placement": null,
+          "capacity": null
+        },
+        {
+          "id": "V117b/V7A001/site2",
+          "requirement": "ruin",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "organic food",
+        "fresh meat",
+        "water or blood",
+        "spawn production"
+      ],
+      "note": "Usual lair separation 30 miles, with exception for vertical separation; identity hold remains.",
+      "identity_hold": true,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "S0081",
+      "name": "Dinosaur, Pteranodon",
+      "pages": [
+        55
+      ],
+      "pdf_pages": [
+        58
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/S0081/site0",
+          "requirement": "marine foraging access",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "marine prey"
+      ],
+      "note": "Nesting habitat unresolved.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "S0086",
+      "name": "Dog, Wild",
+      "pages": [
+        57
+      ],
+      "pdf_pages": [
+        60
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/S0086/site0",
+          "requirement": "broad roaming context",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "small game",
+        "deer or antelope",
+        "forage"
+      ],
+      "note": "Almost anywhere; spring pups; no fixed climate.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0020",
+      "name": "Fish, Carp (Giant)",
+      "pages": [
+        117
+      ],
+      "pdf_pages": [
+        120
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0020/site0",
+          "requirement": "aquatic; salinity unspecified",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "prey"
+      ],
+      "note": "Context incomplete; no stronger habitat inferred.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0021",
+      "name": "Fish, Catfish (Giant)",
+      "pages": [
+        117
+      ],
+      "pdf_pages": [
+        120
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0021/site0",
+          "requirement": "aquatic; salinity unspecified",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "prey"
+      ],
+      "note": "Context incomplete; no stronger habitat inferred.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0022",
+      "name": "Fish, Dragonfish",
+      "pages": [
+        117
+      ],
+      "pdf_pages": [
+        120
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0022/site0",
+          "requirement": "aquatic; salinity unspecified",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [],
+      "note": "Context incomplete; no stronger habitat inferred.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0023",
+      "name": "Fish, Eel (Electric)",
+      "pages": [
+        117
+      ],
+      "pdf_pages": [
+        120
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0023/site0",
+          "requirement": "aquatic; salinity unspecified",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [],
+      "note": "Context incomplete; no stronger habitat inferred.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0024",
+      "name": "Fish, Eel (Giant)",
+      "pages": [
+        117,
+        118
+      ],
+      "pdf_pages": [
+        120,
+        121
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0024/site0",
+          "requirement": "aquatic; salinity unspecified",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "prey"
+      ],
+      "note": "Context incomplete; no stronger habitat inferred.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0025",
+      "name": "Fish, Eel (Marine)",
+      "pages": [
+        118
+      ],
+      "pdf_pages": [
+        121
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/C0025/site0",
+          "requirement": "marine",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [],
+      "note": "Named marine form; depth/climate not stated.",
+      "identity_hold": false,
+      "conditional_stock": {
+        "n": 1,
+        "unit": "profile_individual_slots",
+        "phase": "initial_design_scenario",
+        "site_selection": null,
+        "site_choices": [
+          "V117b/C0025/site0"
+        ],
+        "global_additive": false
+      },
+      "global_additive": false
+    },
+    {
+      "profile": "C0028",
+      "name": "Fish, Lamprey",
+      "pages": [
+        118
+      ],
+      "pdf_pages": [
+        121
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0028/site0",
+          "requirement": "aquatic; marine form mentioned",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "blood-feeding host"
+      ],
+      "note": "Context incomplete; no stronger habitat inferred.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0029",
+      "name": "Fish, Lamprey (Giant)",
+      "pages": [
+        117,
+        118
+      ],
+      "pdf_pages": [
+        120,
+        121
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0029/site0",
+          "requirement": "aquatic; salinity unspecified",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "blood-feeding host"
+      ],
+      "note": "Generic lamprey feeding inherited conditionally.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0030",
+      "name": "Fish, Lamprey (Land)",
+      "pages": [
+        118
+      ],
+      "pdf_pages": [
+        121
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0030/site0",
+          "requirement": "terrestrial; biome unspecified",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "blood-feeding host"
+      ],
+      "note": "Context incomplete; no stronger habitat inferred.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0031",
+      "name": "Fish, Manta Ray",
+      "pages": [
+        118
+      ],
+      "pdf_pages": [
+        121
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0031/site0",
+          "requirement": "aquatic; salinity unspecified",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "prey"
+      ],
+      "note": "Context incomplete; no stronger habitat inferred.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0034",
+      "name": "Fish, Piranha (Giant)",
+      "pages": [
+        118
+      ],
+      "pdf_pages": [
+        121
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0034/site0",
+          "requirement": "aquatic; salinity unspecified",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "aquatic prey",
+        "low-flying waterfowl"
+      ],
+      "note": "Context incomplete; no stronger habitat inferred.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0035",
+      "name": "Fish, Pungi Ray",
+      "pages": [
+        118
+      ],
+      "pdf_pages": [
+        121
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0035/site0",
+          "requirement": "aquatic; accessible bottom encounter",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [],
+      "note": "Stepping encounter does not establish obligatory bottom residence.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0037",
+      "name": "Fish, Sea Horse (Giant)",
+      "pages": [
+        118
+      ],
+      "pdf_pages": [
+        121
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0037/site0",
+          "requirement": "aquatic; salinity unspecified",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [],
+      "note": "Steed context only; no stronger habitat assertion.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0038",
+      "name": "Fish, Shark",
+      "pages": [
+        118
+      ],
+      "pdf_pages": [
+        121
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0038/site0",
+          "requirement": "aquatic; salinity unspecified",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "animal prey"
+      ],
+      "note": "Context incomplete; no stronger habitat inferred.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0039",
+      "name": "Fish, Shark (Giant)",
+      "pages": [
+        118
+      ],
+      "pdf_pages": [
+        121
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0039/site0",
+          "requirement": "aquatic; salinity unspecified",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "large prey"
+      ],
+      "note": "Context incomplete; no stronger habitat inferred.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0040",
+      "name": "Fish, Sting Ray",
+      "pages": [
+        118
+      ],
+      "pdf_pages": [
+        121
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0040/site0",
+          "requirement": "aquatic; accessible bottom encounter",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [],
+      "note": "Context incomplete; no stronger habitat inferred.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0042",
+      "name": "Insect, Ant Lion (Giant)",
+      "pages": [
+        204
+      ],
+      "pdf_pages": [
+        207
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/C0042/site0",
+          "requirement": "loose sand suitable for pits",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "prey"
+      ],
+      "note": "Sand does not imply desert climate.",
+      "identity_hold": false,
+      "conditional_stock": {
+        "n": 1,
+        "unit": "profile_individual_slots",
+        "phase": "initial_design_scenario",
+        "site_selection": null,
+        "site_choices": [
+          "V117b/C0042/site0"
+        ],
+        "global_additive": false
+      },
+      "global_additive": false
+    },
+    {
+      "profile": "C0043",
+      "name": "Insect, Aratha",
+      "pages": [
+        204
+      ],
+      "pdf_pages": [
+        207
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "dependency_only_or_no_specific_habitat",
+      "options": [],
+      "resources": [
+        "animal prey"
+      ],
+      "note": "No specific habitat established in reviewed prose.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0059",
+      "name": "Insect, Horax",
+      "pages": [
+        205
+      ],
+      "pdf_pages": [
+        208
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "dependency_only_or_no_specific_habitat",
+      "options": [],
+      "resources": [
+        "prey"
+      ],
+      "note": "No specific habitat established in reviewed prose.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0060",
+      "name": "Insect, Hornet (Giant)",
+      "pages": [
+        205
+      ],
+      "pdf_pages": [
+        208
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "dependency_only_or_no_specific_habitat",
+      "options": [],
+      "resources": [
+        "prey"
+      ],
+      "note": "No specific habitat established in reviewed prose.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0061",
+      "name": "Insect, Pernicon",
+      "pages": [
+        205
+      ],
+      "pdf_pages": [
+        208
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "dependency_only_or_no_specific_habitat",
+      "options": [],
+      "resources": [
+        "animal prey"
+      ],
+      "note": "No specific habitat established in reviewed prose.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0062",
+      "name": "Insect, Praying Mantis",
+      "pages": [
+        205
+      ],
+      "pdf_pages": [
+        208
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "dependency_only_or_no_specific_habitat",
+      "options": [],
+      "resources": [
+        "animal prey"
+      ],
+      "note": "No specific habitat established in reviewed prose.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0067",
+      "name": "Insect, Tick (Giant)",
+      "pages": [
+        205
+      ],
+      "pdf_pages": [
+        208
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "dependency_only_or_no_specific_habitat",
+      "options": [],
+      "resources": [
+        "blood-feeding host"
+      ],
+      "note": "No specific habitat established in reviewed prose.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "S0305",
+      "name": "Lycanthrope, Wererat",
+      "pages": [
+        237
+      ],
+      "pdf_pages": [
+        240
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/S0305/site0",
+          "requirement": "subterranean city sewers or catacombs",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "human prey",
+        "urban infrastructure",
+        "human and ratling offspring"
+      ],
+      "note": "Lair preference not exclusive; identity hold retained.",
+      "identity_hold": true,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0073",
+      "name": "Mammal, Bhaergala",
+      "pages": [
+        241
+      ],
+      "pdf_pages": [
+        244
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "dependency_only_or_no_specific_habitat",
+      "options": [],
+      "resources": [
+        "prey",
+        "vertical ambush opportunity"
+      ],
+      "note": "No specific habitat established in reviewed prose.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0077",
+      "name": "Mammal, Dakon",
+      "pages": [
+        241
+      ],
+      "pdf_pages": [
+        244
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "dependency_only_or_no_specific_habitat",
+      "options": [],
+      "resources": [],
+      "note": "No specific habitat established in reviewed prose.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0081",
+      "name": "Mammal, Hsing-sing",
+      "pages": [
+        241
+      ],
+      "pdf_pages": [
+        244
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/C0081/site0",
+          "requirement": "territory with humanoid settlements at edge",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "seasonal raid access"
+      ],
+      "note": "Context incomplete; no stronger habitat inferred.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0088",
+      "name": "Mammal, Rothé",
+      "pages": [
+        242
+      ],
+      "pdf_pages": [
+        245
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/C0088/site0",
+          "requirement": "underground with lichen and moss access",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "lichen",
+        "moss"
+      ],
+      "note": "Source context retained, not proof of ecological capacity.",
+      "identity_hold": false,
+      "conditional_stock": {
+        "n": 20,
+        "unit": "profile_individual_slots",
+        "phase": "initial_design_scenario",
+        "site_selection": null,
+        "site_choices": [
+          "V117b/C0088/site0"
+        ],
+        "global_additive": false
+      },
+      "global_additive": false
+    },
+    {
+      "profile": "C0093",
+      "name": "Mammal, Taer",
+      "pages": [
+        242
+      ],
+      "pdf_pages": [
+        245
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/C0093/site0",
+          "requirement": "cold mountain caves",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [],
+      "note": "Source context retained, not proof of ecological capacity.",
+      "identity_hold": false,
+      "conditional_stock": {
+        "n": 40,
+        "unit": "profile_individual_slots",
+        "phase": "initial_design_scenario",
+        "site_selection": null,
+        "site_choices": [
+          "V117b/C0093/site0"
+        ],
+        "global_additive": false
+      },
+      "global_additive": false
+    },
+    {
+      "profile": "C0103",
+      "name": "Mammal Small, Beaver",
+      "pages": [
+        244
+      ],
+      "pdf_pages": [
+        247
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/C0103/site0",
+          "requirement": "pond with tree access",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "trees for construction"
+      ],
+      "note": "Source context retained, not proof of ecological capacity.",
+      "identity_hold": false,
+      "conditional_stock": {
+        "n": 40,
+        "unit": "profile_individual_slots",
+        "phase": "initial_design_scenario",
+        "site_selection": null,
+        "site_choices": [
+          "V117b/C0103/site0"
+        ],
+        "global_additive": false
+      },
+      "global_additive": false
+    },
+    {
+      "profile": "C0106",
+      "name": "Mammal Small, Ferret",
+      "pages": [
+        244
+      ],
+      "pdf_pages": [
+        247
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "missing_context",
+      "context_status": "dependency_only_or_no_specific_habitat",
+      "options": [],
+      "resources": [
+        "small burrowing prey in managed hunting context"
+      ],
+      "note": "No specific habitat established in reviewed prose.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "C0108",
+      "name": "Mammal Small, Gopher",
+      "pages": [
+        244
+      ],
+      "pdf_pages": [
+        247
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/C0108/site0",
+          "requirement": "plains with burrowable soil",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [],
+      "note": "Hidden colony stock not automatically added to encounter.",
+      "identity_hold": false,
+      "conditional_stock": {
+        "n": 20,
+        "unit": "profile_individual_slots",
+        "phase": "initial_design_scenario",
+        "site_selection": null,
+        "site_choices": [
+          "V117b/C0108/site0"
+        ],
+        "global_additive": false
+      },
+      "global_additive": false
+    },
+    {
+      "profile": "S0312",
+      "name": "Manticore",
+      "pages": [
+        246
+      ],
+      "pdf_pages": [
+        249
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/S0312/site0",
+          "requirement": "warm lands preferred",
+          "placement": null,
+          "capacity": null
+        },
+        {
+          "id": "V117b/S0312/site1",
+          "requirement": "other human-inhabited regions",
+          "placement": null,
+          "capacity": null
+        },
+        {
+          "id": "V117b/S0312/site2",
+          "requirement": "underground",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "animal prey"
+      ],
+      "note": "Warm preference not hard exclusion.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "S0325",
+      "name": "Mongrelman",
+      "pages": [
+        257
+      ],
+      "pdf_pages": [
+        260
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "specific_context_candidate",
+      "options": [
+        {
+          "id": "V117b/S0325/site0",
+          "requirement": "free settlement with crops and domestic game",
+          "placement": null,
+          "capacity": null
+        },
+        {
+          "id": "V117b/S0325/site1",
+          "requirement": "ruins",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [
+        "domestic game",
+        "fruit",
+        "vegetables",
+        "tools"
+      ],
+      "note": "Free and enslaved contexts distinct; identity hold retained.",
+      "identity_hold": true,
+      "conditional_stock": null,
+      "global_additive": false
+    },
+    {
+      "profile": "S0338",
+      "name": "Nymph",
+      "pages": [
+        270
+      ],
+      "pdf_pages": [
+        273
+      ],
+      "verification": "fresh extracted primary prose; no new image inspection",
+      "prior_status": "inherited_context_only",
+      "context_status": "partial_context",
+      "options": [
+        {
+          "id": "V117b/S0338/site0",
+          "requirement": "clear lake or stream in attractive wilderness",
+          "placement": null,
+          "capacity": null
+        },
+        {
+          "id": "V117b/S0338/site1",
+          "requirement": "glacier palace",
+          "placement": null,
+          "capacity": null
+        },
+        {
+          "id": "V117b/S0338/site2",
+          "requirement": "ocean grotto",
+          "placement": null,
+          "capacity": null
+        },
+        {
+          "id": "V117b/S0338/site3",
+          "requirement": "crystalline cavern",
+          "placement": null,
+          "capacity": null
+        }
+      ],
+      "resources": [],
+      "note": "Gatherings temporary; not evidence of persistent co-residence.",
+      "identity_hold": false,
+      "conditional_stock": null,
+      "global_additive": false
+    }
+  ],
+  "global_census": null,
+  "prime_area": null
+}
