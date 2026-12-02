@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V119b",
-  "phase": "empirically anchored food-resource sensitivity and recalculation",
+  "baseline": "V119c",
+  "phase": "explicit wemic prey renewal and area sensitivity",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2793,6 +2793,51 @@
       ],
       "global_census": null,
       "prime_area": null
+    },
+    "v119c": {
+      "profiles": 693,
+      "claims": 271,
+      "checks": 127,
+      "physical_placement_verified": 0,
+      "global_census": null,
+      "prime_area": null,
+      "scope": "Conditional two-stage prey balance for wemic food only. Fixed proportions and annual vital rates are illustrative assumptions, not fitted demography; prey maturation lumped into one year (not literal buffalo age of sexual maturity), density is target standing density not carrying-capacity measurement. Recruitment counted before focal and competing removals, non-harvest survival excludes these removals; no evidence that observed vital rates jointly hold, no density feedback, sex-specific mortality, seasonality or stochastic persistence. Other removals consume remaining stage surplus, without crediting other catalogue predator food budgets. Edible proportion includes all assumed losses. Source prey profiles are feasible habitat candidates, not source-confirmed wemic diets or exact prey identities. Prey stocks are additional conditional regional planning quantities, not deduplicated world census; fractional expected quantities, not literal headcounts. Forage budget tests annual mass only, excludes other grazers and winter access. V109 base and other V119b food budgets unchanged, overlap not deducted. Stress case fails to preserve target young stock. No proven world feasibility or lower/upper bound. Fresh extracted MM p357, inherited p243 canonical data and fresh scientific web references; no new image/checksum verification. Connector compiler executed; standalone validators not run.",
+      "scenario_areas": [
+        {
+          "name": "productive",
+          "total_sq_mi": 64121.661017071994,
+          "land_sq_mi": 60991.97579839251,
+          "marine_sq_mi": 2758.6362331188493,
+          "freshwater_sq_mi": 371.0489855606334,
+          "radius_mi": 71.43276317674508,
+          "prey_stock": 1245483.2050887458,
+          "wemic_area_sq_mi": 40073.646159427386
+        },
+        {
+          "name": "reference",
+          "total_sq_mi": 368141.08667524444,
+          "land_sq_mi": 352001.25310364034,
+          "marine_sq_mi": 15686.441203539327,
+          "freshwater_sq_mi": 453.3923680647628,
+          "radius_mi": 171.1599744385162,
+          "prey_stock": 4543138.1656978205,
+          "wemic_area_sq_mi": 292352.5753887495
+        },
+        {
+          "name": "conservative",
+          "total_sq_mi": 2193206.549819455,
+          "land_sq_mi": 2046466.6683514784,
+          "marine_sq_mi": 145832.20369304615,
+          "freshwater_sq_mi": 907.677774930352,
+          "radius_mi": 417.76767684042255,
+          "prey_stock": 13361991.263953414,
+          "wemic_area_sq_mi": 1719697.8898125726
+        }
+      ],
+      "artifacts": [
+        "scripts/compile_wemic_prey_v119c.mjs",
+        "research/reconciliation/v119c_wemic_prey.json"
+      ]
     }
   },
   "objective": {
