@@ -1,8 +1,8 @@
-# Next run — V116b
+# Next run — V116c
 
-Continue generic AD&D 2e minimum-world project, not Twin Peaks. Read AGENTS.md, PROJECT_STATE.json, methodology and minimum-world objective. V116a produced 79 unique allocation cases, 627 case-local pool records, 55 shared-claim join candidates, and 693 fallback routes. Seven repeat imports suppressed; no cross-case physical identities merged.
+Continue generic AD&D 2e minimum-world project, not Twin Peaks. Read AGENTS.md, PROJECT_STATE.json, methodology and minimum-world objective. V116b added 201 candidate links (585/627 pools assigned or linked), six conditional quantity-checked joins, and allocation routes for 693 profiles. No global census or area. Standalone validation remains outstanding.
 
-1. Resolve candidate physical identities and site/phase joins, prioritizing captive network, host conversions, same-site demographic subsets and alternative branches. Explicitly map unresolved pool species labels to catalogue IDs with evidence; do not infer associated creature identity from claim owner. Extend roster pool candidates using earlier certificates and encounter fallbacks; presence-only and templates remain nonnumeric. Reconcile kuo-toa young and five held routes.
-2. Join habitat and plane constraints, prioritizing missing clauses and resource/host dependencies. Distinguish inherited routing from verified habitat and actual placement.
-3. Develop conditional resource sensitivity without double credit; retain initial versus persistent stocks. No global census or area until physical constraints are established.
+1. Expand 483 encounter-group candidate routes into typed local stock witnesses where supported; apply identity relations before independent allocation. Review 45 existing-claim stock routes and 87 membership review routes. Distinguish group units, transformed states, templates, and nonbreeding entities. Use earlier source-grounded certificates before creating new ones. Reconcile remaining 42 unidentified pools and five held declaration routes where evidence permits; do not select unsupported identity or rounding policies.
+2. Build compatible habitat/plane constraint routing for these witnesses, including unresolved gaps, dependencies and associated stock. No template implies actual physical placement.
+3. Extend conditional identity joins across prior certificates and resource sensitivity, maintaining distinct initial and persistent stock. No global total before compatible physical scenarios are constructed.
 4. Run standalone Node/Python validators where available, update state, commit and verify SHA.
