@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V116a",
-  "phase": "case-local pool identity registry and full roster fallback routing; cross-case physical joins pending",
+  "baseline": "V116b",
+  "phase": "candidate pool identity links and full roster allocation routes; conditional joins pending selection",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2265,6 +2265,31 @@
         "scripts/compile_pool_registry_v116a.mjs",
         "research/reconciliation/v116a_pool_registry.json",
         "research/reconciliation/v116a_fallback_registry.json"
+      ],
+      "global_census": null,
+      "prime_area": null
+    },
+    "v116b": {
+      "prior_mapped": 384,
+      "new_candidate_links": 201,
+      "mapped_or_candidate": 585,
+      "unresolved_pools": 42,
+      "profiles_with_candidates": 92,
+      "conditional_joins": 6,
+      "route_counts": {
+        "seek_existing_claim_stock": 45,
+        "encounter_group_candidate": 483,
+        "presence_requirement": 71,
+        "pool_membership_review": 87,
+        "template_or_unresolved": 3,
+        "special_unit_review": 4
+      },
+      "assertions": 228,
+      "scope": "201 candidate links, six conditional identity joins checked for quantity, all 693 profiles routed. No fresh source checks, no unconditional stock merges, no canonical edits. Connector compiler executed; standalone validators not run. Five held declarations retained, not solved.",
+      "artifacts": [
+        "scripts/compile_pool_links_v116b.mjs",
+        "research/reconciliation/v116b_pool_links.json",
+        "research/reconciliation/v116b_roster_routes.json"
       ],
       "global_census": null,
       "prime_area": null
