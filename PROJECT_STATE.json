@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V115a",
-  "phase": "partial V115 held declaration source review; joint allocations and habitat mapping remain unfinished",
+  "baseline": "V115b",
+  "phase": "conditional local population allocation expansion and phase-aware legacy reference checks",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2197,6 +2197,35 @@
       "scope": "Fresh extracted local primary PDF with matching SHA-256, no visual transcription checks; all five held declarations retained with explicit conditional or nonstock treatment. No complete scope component added, no global census or area. Connector structural/arithmetic checks only; standalone validators not executed.",
       "artifacts": [
         "research/reconciliation/v115a_held_declaration_review.json"
+      ],
+      "global_census": null,
+      "prime_area": null
+    },
+    "v115b": {
+      "new_cases": 9,
+      "new_complete_components": [
+        "SCOPE-COMP-010",
+        "SCOPE-COMP-015",
+        "SCOPE-COMP-018",
+        "SCOPE-COMP-021",
+        "SCOPE-COMP-020",
+        "SCOPE-COMP-006",
+        "SCOPE-COMP-033",
+        "SCOPE-COMP-004"
+      ],
+      "imported_complete_components": [
+        "SCOPE-COMP-005",
+        "SCOPE-COMP-026",
+        "SCOPE-COMP-030",
+        "SCOPE-COMP-032"
+      ],
+      "prior_complete_components": 7,
+      "combined_local_reference_coverage": 19,
+      "assertions": 493,
+      "scope": "Nine new conditional local cases; eight complete local reference components; four additional components with revalidated legacy reference imports. Legacy imports preserve phase ledger and original slot references; not new common physical pools or global simultaneous solution. No fresh source review or canonical changes. Connector JS compiler executed; standalone Node and Python validators not run. V115a five declarations still require joint integration.",
+      "artifacts": [
+        "scripts/compile_joint_allocations_v115b.mjs",
+        "research/reconciliation/v115b_joint_allocations.json"
       ],
       "global_census": null,
       "prime_area": null
