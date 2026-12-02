@@ -1,0 +1,2541 @@
+{
+  "version": "V116b",
+  "scope": "Candidate catalogue links and conditional identity joins; no cross-case stock addition. Source inherited, no new primary checks.",
+  "summary": {
+    "prior_mapped": 384,
+    "new_candidate_links": 201,
+    "mapped_or_candidate": 585,
+    "unresolved_pools": 42,
+    "profiles_with_candidates": 92,
+    "conditional_joins": 6,
+    "route_counts": {
+      "seek_existing_claim_stock": 45,
+      "encounter_group_candidate": 483,
+      "presence_requirement": 71,
+      "pool_membership_review": 87,
+      "template_or_unresolved": 3,
+      "special_unit_review": 4
+    },
+    "assertions": 228
+  },
+  "matches": [
+    {
+      "pool": "V106/kobold_boar/males",
+      "profile": "S0277",
+      "profile_name": "Kobold",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/kobold_boar/females",
+      "profile": "S0277",
+      "profile_name": "Kobold",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/kobold_boar/young",
+      "profile": "S0277",
+      "profile_name": "Kobold",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/kobold_boar/eggs",
+      "profile": "S0277",
+      "profile_name": "Kobold",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/kobold_boar/guards",
+      "profile": "C0074",
+      "profile_name": "Mammal, Boar (Wild)",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "missing_clause",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/kobold_weasel/males",
+      "profile": "S0277",
+      "profile_name": "Kobold",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/kobold_weasel/females",
+      "profile": "S0277",
+      "profile_name": "Kobold",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/kobold_weasel/young",
+      "profile": "S0277",
+      "profile_name": "Kobold",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/kobold_weasel/eggs",
+      "profile": "S0277",
+      "profile_name": "Kobold",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/goblin_nested_worg_guards/males",
+      "profile": "S0202",
+      "profile_name": "Goblin",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/goblin_nested_worg_guards/females",
+      "profile": "S0202",
+      "profile_name": "Goblin",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/goblin_nested_worg_guards/children",
+      "profile": "S0202",
+      "profile_name": "Goblin",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/goblin_nested_worg_guards/worgs",
+      "profile": "S0479",
+      "profile_name": "Worg",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "subarctic_forest",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/goblin_nested_worg_guards/bugbears",
+      "profile": "S0040",
+      "profile_name": "Bugbear",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_mountains",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/goblin_disjoint_worg_guards/males",
+      "profile": "S0202",
+      "profile_name": "Goblin",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/goblin_disjoint_worg_guards/females",
+      "profile": "S0202",
+      "profile_name": "Goblin",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/goblin_disjoint_worg_guards/children",
+      "profile": "S0202",
+      "profile_name": "Goblin",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/goblin_disjoint_worg_guards/worgs",
+      "profile": "S0479",
+      "profile_name": "Worg",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "subarctic_forest",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/goblin_disjoint_worg_guards/bugbears",
+      "profile": "S0040",
+      "profile_name": "Bugbear",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_mountains",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/hobgoblin_base_and_offices/males",
+      "profile": "S0244",
+      "profile_name": "Hobgoblin",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/hobgoblin_base_and_offices/females",
+      "profile": "S0244",
+      "profile_name": "Hobgoblin",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/hobgoblin_base_and_offices/children",
+      "profile": "S0244",
+      "profile_name": "Hobgoblin",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/hobgoblin_base_and_offices/officers",
+      "profile": "S0244",
+      "profile_name": "Hobgoblin",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/hobgoblin_base_and_offices/chief_group",
+      "profile": "S0244",
+      "profile_name": "Hobgoblin",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/hobgoblin_base_and_offices/apes",
+      "profile": "C0069",
+      "profile_name": "Mammal, Ape (Carnivorous)",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "missing_clause",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/kuo_toa_base_subsets/base",
+      "profile": "S0279",
+      "profile_name": "Kuo-Toa",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_freshwater_deep",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/kuo_toa_base_subsets/tierA",
+      "profile": "S0279",
+      "profile_name": "Kuo-Toa",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_freshwater_deep",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/kuo_toa_base_subsets/tierB",
+      "profile": "S0279",
+      "profile_name": "Kuo-Toa",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_freshwater_deep",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/kuo_toa_base_subsets/offices",
+      "profile": "S0279",
+      "profile_name": "Kuo-Toa",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_freshwater_deep",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/kuo_toa_base_subsets/female_base",
+      "profile": "S0279",
+      "profile_name": "Kuo-Toa",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_freshwater_deep",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/gnoll_surface_hyenas/males",
+      "profile": "S0195",
+      "profile_name": "Gnoll",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/gnoll_surface_hyenas/females",
+      "profile": "S0195",
+      "profile_name": "Gnoll",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/gnoll_surface_hyenas/young",
+      "profile": "S0195",
+      "profile_name": "Gnoll",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/gnoll_surface_hyenas/guards",
+      "profile": "C0082",
+      "profile_name": "Mammal, Hyena",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "missing_clause",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/gnoll_surface_hyaenodons/males",
+      "profile": "S0195",
+      "profile_name": "Gnoll",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/gnoll_surface_hyaenodons/females",
+      "profile": "S0195",
+      "profile_name": "Gnoll",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V106/gnoll_surface_hyaenodons/young",
+      "profile": "S0195",
+      "profile_name": "Gnoll",
+      "basis": "explicit V106 species label matched to catalogue name",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_wetland",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V112/migratory_grasshopper/grasshoppers",
+      "profile": "S0268",
+      "profile_name": "Insect Swarm, Grasshoppers and Locusts",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "desert",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V112/migratory_locust/locusts",
+      "profile": "S0268",
+      "profile_name": "Insect Swarm, Grasshoppers and Locusts",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "desert",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V112/beholder_control_ordinary/ordinary",
+      "profile": "V5001",
+      "profile_name": "Beholder",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "subarctic_forest",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V112/storm_guard_rocs/rocs",
+      "profile": "S0389",
+      "profile_name": "Roc",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "extinct_volcano",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V112/storm_guard_griffons/griffons",
+      "profile": "S0227",
+      "profile_name": "Griffon",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V111/rock_gnome_badgers/adults",
+      "profile": "S0197",
+      "profile_name": "Gnome, Rock",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "dry_temperate_hills",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V111/rock_gnome_badgers/children",
+      "profile": "S0197",
+      "profile_name": "Gnome, Rock",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "dry_temperate_hills",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V111/rock_gnome_badgers/badgers",
+      "profile": "C0071",
+      "profile_name": "Mammal, Badger",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "missing_clause",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V111/rock_gnome_giant_badgers/adults",
+      "profile": "S0197",
+      "profile_name": "Gnome, Rock",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "dry_temperate_hills",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V111/rock_gnome_giant_badgers/children",
+      "profile": "S0197",
+      "profile_name": "Gnome, Rock",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "dry_temperate_hills",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V111/rock_gnome_wolverines/adults",
+      "profile": "S0197",
+      "profile_name": "Gnome, Rock",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "dry_temperate_hills",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V111/rock_gnome_wolverines/children",
+      "profile": "S0197",
+      "profile_name": "Gnome, Rock",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "dry_temperate_hills",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V111/rock_gnome_wolverines/wolverines",
+      "profile": "C0097",
+      "profile_name": "Mammal, Wolverine",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "missing_clause",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_gar/family0",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_gar/family1",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_gar/family2",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_gar/family3",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_gar/family4",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_gar/family5",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_gar/family6",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_gar/family7",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_gar/family8",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_gar/family9",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_gar/gar",
+      "profile": "C0027",
+      "profile_name": "Fish, Gar (Giant)",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "missing_clause",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_pike/family0",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_pike/family1",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_pike/family2",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_pike/family3",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_pike/family4",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_pike/family5",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_pike/family6",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_pike/family7",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_pike/family8",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_pike/family9",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_80_pike/pike",
+      "profile": "C0032",
+      "profile_name": "Fish, Pike (Giant)",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "missing_clause",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family0",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family1",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family2",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family3",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family4",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family5",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family6",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family7",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family8",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family9",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family10",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family11",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family12",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family13",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/family14",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_gar/gar",
+      "profile": "C0027",
+      "profile_name": "Fish, Gar (Giant)",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "missing_clause",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family0",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family1",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family2",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family3",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family4",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family5",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family6",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family7",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family8",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family9",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family10",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family11",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family12",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family13",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/family14",
+      "profile": "S0432",
+      "profile_name": "Nixie",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "mountain_lake",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V109/nixie_120_pike/pike",
+      "profile": "C0032",
+      "profile_name": "Fish, Pike (Giant)",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "missing_clause",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V112/ordinary_sahuagin_lair_distinct/band",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V112/ordinary_sahuagin_lair_distinct/band_officers",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V112/ordinary_sahuagin_lair_distinct/baron_guards",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V112/ordinary_sahuagin_lair_distinct/female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V112/ordinary_sahuagin_lair_distinct/hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V112/ordinary_sahuagin_lair_distinct/eggs",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/capital",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/retinue",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province1_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province1_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province1_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province1_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province2_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province2_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province2_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province2_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province3_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province3_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province3_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province3_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province4_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province4_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province4_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province4_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province5_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province5_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province5_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province5_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province6_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province6_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province6_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province6_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province7_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province7_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province7_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province7_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province8_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province8_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province8_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province8_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province9_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province9_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province9_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province9_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/neogi_cohort/ordinary",
+      "profile": "S0335",
+      "profile_name": "Neogi",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "missing_clause",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/neogi_cohort/master",
+      "profile": "S0336",
+      "profile_name": "Neogi, Great Old Master",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "missing_clause",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/neogi_cohort/hulks",
+      "profile": "S0466",
+      "profile_name": "Umber Hulk",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_mountains",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/genie_visitors/djinn",
+      "profile": "S0163",
+      "profile_name": "Genie, Djinni",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "separate_context",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/genie_visitors/jann",
+      "profile": "S0167",
+      "profile_name": "Genie, Jann",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "separate_context",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/genie_visitors/dao",
+      "profile": "S0164",
+      "profile_name": "Genie, Dao",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "separate_context",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/genie_visitors/efreet",
+      "profile": "S0165",
+      "profile_name": "Genie, Efreeti",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "separate_context",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/genie_visitors/pashas",
+      "profile": "S0165",
+      "profile_name": "Genie, Efreeti",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "separate_context",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/genie_visitors/marids",
+      "profile": "S0166",
+      "profile_name": "Genie, Marid",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "separate_context",
+      "habitat_template": null,
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/whales_nested/lev",
+      "profile": "S0473",
+      "profile_name": "Whale, Leviathan",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/whales_nested/giant",
+      "profile": "S0472",
+      "profile_name": "Whale, Giant",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/whales_nested/common",
+      "profile": "S0471",
+      "profile_name": "Whale, Common",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/whales_disjoint/lev",
+      "profile": "S0473",
+      "profile_name": "Whale, Leviathan",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/whales_disjoint/giant",
+      "profile": "S0472",
+      "profile_name": "Whale, Giant",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/whales_disjoint/common",
+      "profile": "S0471",
+      "profile_name": "Whale, Common",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/capital",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/retinue",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province1_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province1_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province1_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province1_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province2_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province2_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province2_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province2_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province3_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province3_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province3_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province3_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province4_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province4_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province4_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province4_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province5_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province5_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province5_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province5_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province6_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province6_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province6_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province6_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province7_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province7_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province7_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province7_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province8_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province8_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province8_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province8_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province9_male",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province9_female",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province9_hatchling",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province9_egg",
+      "profile": "S0392",
+      "profile_name": "Sahuagin",
+      "basis": "inherited certificate explicit pool role and source profile; candidate association only",
+      "habitat_partition": "table_signature_candidate",
+      "habitat_template": "temperate_shallow_sea",
+      "identity_equivalence": false,
+      "placement": null
+    }
+  ],
+  "unresolved": [
+    {
+      "pool": "V114/tako_shared/young",
+      "unit": "living_individual",
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V114/half_ogre_mixed/other_residents",
+      "unit": "living_individual",
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V114/tree_objects/oaks",
+      "unit": "ordinary_tree_object",
+      "species": null,
+      "reason": "noncreature object"
+    },
+    {
+      "pool": "V114/tree_objects/animated",
+      "unit": "ordinary_tree_object",
+      "species": null,
+      "reason": "noncreature object"
+    },
+    {
+      "pool": "V114/human_partial_roles_and_hosts/derro_captives",
+      "unit": "captive_entity",
+      "species": null,
+      "reason": "host/captive identity unresolved"
+    },
+    {
+      "pool": "V114/human_partial_roles_and_hosts/converted",
+      "unit": "converted_host",
+      "species": null,
+      "reason": "host/captive identity unresolved"
+    },
+    {
+      "pool": "V115b/derro_lair/captives",
+      "unit": "human_captive",
+      "species": null,
+      "reason": "host/captive identity unresolved"
+    },
+    {
+      "pool": "V115b/illithid_city/captives",
+      "unit": "unresolved_captive",
+      "species": null,
+      "reason": "host/captive identity unresolved"
+    },
+    {
+      "pool": "V115b/illithid_city/elderbrain",
+      "unit": "composite_entity",
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V106/kobold_weasel/guards",
+      "unit": "living_individual",
+      "species": "giant weasel",
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V106/kuo_toa_base_subsets/captive_base",
+      "unit": "unresolved_captive_entity",
+      "species": "eligible captives unspecified",
+      "reason": "host/captive identity unresolved"
+    },
+    {
+      "pool": "V106/gnoll_surface_hyenas/captives",
+      "unit": "unresolved_captive_entity",
+      "species": "eligible captives unspecified",
+      "reason": "host/captive identity unresolved"
+    },
+    {
+      "pool": "V106/gnoll_surface_hyaenodons/captives",
+      "unit": "unresolved_captive_entity",
+      "species": "eligible captives unspecified",
+      "reason": "host/captive identity unresolved"
+    },
+    {
+      "pool": "V106/gnoll_surface_hyaenodons/guards",
+      "unit": "living_individual",
+      "species": "hyaenodon",
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V112/beholder_control_kin/kin",
+      "unit": "living_individual",
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V111/dolphin_guard_swordfish/communities",
+      "unit": "community_unit",
+      "species": null,
+      "reason": "group unit not individuals"
+    },
+    {
+      "pool": "V111/dolphin_guard_swordfish/swordfish",
+      "unit": "living_individual",
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V111/dolphin_guard_narwhal/communities",
+      "unit": "community_unit",
+      "species": null,
+      "reason": "group unit not individuals"
+    },
+    {
+      "pool": "V111/rock_gnome_giant_badgers/giant_badgers",
+      "unit": "living_individual",
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V112/ordinary_sahuagin_lair_distinct/sharks",
+      "unit": "living_individual",
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province1_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province2_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province3_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province4_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province5_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province6_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province7_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province8_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_nested_offices/province9_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/neogi_cohort/brood",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/genie_visitors/elementals",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/genie_visitors/dao_captives",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/whales_disjoint/other",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province1_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province2_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province3_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province4_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province5_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province6_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province7_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province8_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    },
+    {
+      "pool": "V107/sahuagin_distinct_offices/province9_shark",
+      "unit": null,
+      "species": null,
+      "reason": "specific form or identity not proven"
+    }
+  ],
+  "joins": [
+    {
+      "id": "derro_captives",
+      "refs": [
+        "V114/human_partial_roles_and_hosts/derro_captives",
+        "V115b/derro_lair/captives",
+        "V107/captive_network_initial/derro_captives"
+      ],
+      "n": 40,
+      "kind": "conditional_equivalence",
+      "condition": "Same initial lair and human captives per CEN-0098; different source units normalized only under this branch.",
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "yellow_musk_hosts",
+      "refs": [
+        "V114/human_partial_roles_and_hosts/converted",
+        "V115b/yellow_musk_capacity/hosts"
+      ],
+      "n": 6,
+      "kind": "conditional_equivalence",
+      "condition": "Same active converted host phase and same creeper site; living host source not assigned.",
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "illithid_city",
+      "refs": [
+        "V115b/illithid_city/residents",
+        "V107/captive_network_initial/illithid"
+      ],
+      "n": 2000,
+      "kind": "conditional_equivalence",
+      "condition": "Same initial underground city under CEN-0020.",
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "illithid_captives",
+      "refs": [
+        "V115b/illithid_city/captives",
+        "V107/captive_network_initial/illithid_captives"
+      ],
+      "n": 4000,
+      "kind": "conditional_equivalence",
+      "condition": "Same captive stock, floor not cap; host species unspecified.",
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "elderbrain",
+      "refs": [
+        "V115b/illithid_city/elderbrain",
+        "V107/captive_network_initial/elderbrain"
+      ],
+      "n": 1,
+      "kind": "conditional_equivalence",
+      "condition": "Same composite at same city; not a living illithid.",
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "derro_residents",
+      "refs": [
+        "V115b/derro_lair/ordinary",
+        "V115b/derro_lair/savants",
+        "V115b/derro_lair/students",
+        "V107/captive_network_initial/derro"
+      ],
+      "n": 50,
+      "kind": "partition_equivalence",
+      "condition": "42+3+5 equals prior lair stock; no separate lair implied.",
+      "selected": false,
+      "global_additive": false
+    }
+  ],
+  "kuo_toa_rounding_sensitivity": [
+    {
+      "male": 550,
+      "female": 110,
+      "young": 165,
+      "captives": 275,
+      "total": 825,
+      "policy": "floor",
+      "young_fraction": 0.2,
+      "exact_female_ratio": true,
+      "exact_young_ratio": true,
+      "selected": false
+    },
+    {
+      "male": 550,
+      "female": 110,
+      "young": 165,
+      "captives": 275,
+      "total": 825,
+      "policy": "ceil",
+      "young_fraction": 0.2,
+      "exact_female_ratio": true,
+      "exact_young_ratio": true,
+      "selected": false
+    },
+    {
+      "male": 582,
+      "female": 116,
+      "young": 174,
+      "captives": 291,
+      "total": 872,
+      "policy": "floor",
+      "young_fraction": 0.19954128440366972,
+      "exact_female_ratio": false,
+      "exact_young_ratio": false,
+      "selected": false
+    },
+    {
+      "male": 582,
+      "female": 117,
+      "young": 175,
+      "captives": 291,
+      "total": 874,
+      "policy": "ceil",
+      "young_fraction": 0.20022883295194507,
+      "exact_female_ratio": false,
+      "exact_young_ratio": false,
+      "selected": false
+    }
+  ],
+  "held_routes": [
+    {
+      "claim": "CEN-0087",
+      "unit": "hut",
+      "count": 8,
+      "site": "marsh community",
+      "status": "structure_witness_only",
+      "stock_selected": null,
+      "alternatives": [],
+      "condition": "16 encounter individuals may share site only as an explicit scenario; no occupancy ratio",
+      "resource": [
+        "marsh vegetation for structures",
+        "prey"
+      ],
+      "global_additive": false
+    },
+    {
+      "claim": "CEN-0123",
+      "unit": "family",
+      "count": 16,
+      "site": "subterranean clan",
+      "status": "family_witness_only",
+      "stock_selected": null,
+      "alternatives": [],
+      "condition": "48 encounter members cannot establish complete family membership; distinct maternal family groups, chief drawn from elders; published reproductive output one or two offspring per birth, 75% male births, approximately balanced adult sex ratio; no birth interval",
+      "resource": [
+        "small subterranean chambers",
+        "insects",
+        "meat and carrion (especially lizards)",
+        "fungi and molds",
+        "optional rat association"
+      ],
+      "global_additive": false
+    },
+    {
+      "claim": "CEN-0142",
+      "unit": "pack",
+      "count": 4,
+      "site": "warm underground or dark forest mold man settlement",
+      "status": "conditional_alternative_stock_witnesses",
+      "stock_selected": null,
+      "alternatives": [
+        {
+          "mode": "one_encounter_maximum_across_four_packs",
+          "pack_sizes": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "stock": 20,
+          "condition": "Assumed equal disjoint packs; encounter fallback satisfied only if all four can be encountered together, not established"
+        },
+        {
+          "mode": "one_maximum_pack_plus_three_small_packs",
+          "pack_sizes": [
+            20,
+            2,
+            2,
+            2
+          ],
+          "stock": 26,
+          "condition": "Each pack treated as a possible encounter; other three use encounter lower endpoint, assumption"
+        },
+        {
+          "mode": "four_maximum_packs",
+          "pack_sizes": [
+            20,
+            20,
+            20,
+            20
+          ],
+          "stock": 80,
+          "condition": "All four packs individually use encounter maximum; conservative scenario, not minimum"
+        }
+      ],
+      "condition": "No chosen stock; three explicit scenarios, none is a proven minimum or a published resident census.",
+      "resource": [
+        "animal prey",
+        "seed-growing substrate"
+      ],
+      "global_additive": false
+    },
+    {
+      "claim": "CEN-0201",
+      "unit": "shaman role",
+      "count": 6,
+      "site": "urd lair",
+      "status": "role_witness_only",
+      "stock_selected": null,
+      "alternatives": [],
+      "condition": "six distinct members; nesting in 300 encounter stock conditional on co-residence and role compatibility; chief/subchief overlap not resolved",
+      "resource": [
+        "nocturnal hunting",
+        "bat communication does not establish bat stock requirement"
+      ],
+      "global_additive": false
+    },
+    {
+      "claim": "CEN-0235",
+      "unit": "illithid associate",
+      "count": 2,
+      "site": "grimlock wandering group",
+      "status": "association_witness_only",
+      "stock_selected": null,
+      "alternatives": [
+        {
+          "mode": "city_reuse",
+          "additional": 0,
+          "condition": "route and phase compatibility; city census measured before departure or includes absent residents"
+        },
+        {
+          "mode": "separate",
+          "additional": 2,
+          "condition": "simultaneous city floor and independent wandering group"
+        }
+      ],
+      "condition": "2% encounter branch, not simultaneous extra city residents; two distinct illithids from 2000 city stock only if compatible route and phase, otherwise separate stock",
+      "resource": [
+        "humanoid flesh",
+        "conditional access to illithid discarded bodies"
+      ],
+      "global_additive": false
+    }
+  ],
+  "global_census": null,
+  "prime_area": null
+}
