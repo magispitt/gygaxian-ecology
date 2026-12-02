@@ -1,0 +1,423 @@
+{
+  "version": "V119c",
+  "scope": "Conditional two-stage prey balance for wemic food only. Fixed proportions and annual vital rates are illustrative assumptions, not fitted demography; prey maturation lumped into one year (not literal buffalo age of sexual maturity), density is target standing density not carrying-capacity measurement. Recruitment counted before focal and competing removals, non-harvest survival excludes these removals; no evidence that observed vital rates jointly hold, no density feedback, sex-specific mortality, seasonality or stochastic persistence. Other removals consume remaining stage surplus, without crediting other catalogue predator food budgets. Edible proportion includes all assumed losses. Source prey profiles are feasible habitat candidates, not source-confirmed wemic diets or exact prey identities. Prey stocks are additional conditional regional planning quantities, not deduplicated world census; fractional expected quantities, not literal headcounts. Forage budget tests annual mass only, excludes other grazers and winter access. V109 base and other V119b food budgets unchanged, overlap not deducted. Stress case fails to preserve target young stock. No proven world feasibility or lower/upper bound.",
+  "sources": [
+    {
+      "id": "MM_wemic",
+      "source": "AD&D 2e Monstrous Manual 1994 p357 (PDF page 360)",
+      "evidence": "Fresh extracted page: temperate plains carnivore; 4d4 males, 2d12 females, 1d12 cubs/pride; 3d10 prides/tribe; 2d4 tribes/nation; maturity age 3. Hunting, fire and stone-age manufacture; no quantified intake or husbandry. No fresh image verification claimed."
+    },
+    {
+      "id": "MM_prey",
+      "source": "AD&D 2e Monstrous Manual 1994 p243 (PDF p246); inherited canonical compact profiles C0100/C0101",
+      "evidence": "Buffalo and antelope, tropical/temperate plains, herbivorous, 4–24 encounter sizes. Encounter maxima are not limits on resident stock; no independent fresh image check."
+    },
+    {
+      "id": "lion_food",
+      "url": "https://doi.org/10.1111/j.1365-2656.2007.01314.x",
+      "evidence": "African carnivore food-web study uses 5.8 kg/day per adult female-equivalent lion; accounts for carcass mass and edible fraction."
+    },
+    {
+      "id": "lion_capacity",
+      "url": "https://journals.co.za/doi/10.10520/EJC117162",
+      "evidence": "A small-reserve study estimated 6.7 lion feeding units/100 km² from prey maximum sustained yield in 500–700 mm rainfall savanna without other carnivores; biomass-only prediction substantially overestimated sustainability. Analogue check only."
+    },
+    {
+      "id": "preferred_prey",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0006320707002595",
+      "evidence": "Predator carrying-capacity analysis uses preferred prey biomass rather than all biomass; lion preferred weight range 190–550 kg reported in associated study."
+    },
+    {
+      "id": "density",
+      "url": "https://wildlife.onlinelibrary.wiley.com/doi/full/10.1002/jwmg.70015",
+      "evidence": "Elk Island northern section mean 3 bison and 3 elk per km² during 2020–21; nominal bison predation and periodic managed removals. Reference total density analogy, not a measurement of a wild buffalo-antelope mixture."
+    },
+    {
+      "id": "bison_growth",
+      "url": "https://www.nps.gov/yell/learn/management/bison.htm",
+      "evidence": "Yellowstone annual bison increase reported at 10–17%; this is context-specific realized increase, not a transferable birth or predation rate."
+    },
+    {
+      "id": "elk_recruitment",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6927647/",
+      "evidence": "Western Montana elk population model estimates mean per capita calf recruitment 0.25, district variation 0.09–0.43 and annual growth 0.83–1.20. Vital rates highly variable; exact chosen stage rates below are assumptions."
+    },
+    {
+      "id": "elk_survival",
+      "url": "https://www.usgs.gov/publications/survival-adult-female-elk-yellowstone-following-wolf-restoration",
+      "evidence": "Elk stability strongly depends on adult female survival; carnivore recovery and harvest can affect persistence. Do not use all survival as an independent focal-predation rate."
+    },
+    {
+      "id": "carcass",
+      "url": "https://doi.org/10.1111/j.1469-7998.2010.00780.x",
+      "evidence": "Wild lion feeding requirements and prey size/carcase utilization; consumption and total killed body mass differ."
+    }
+  ],
+  "wemic": {
+    "profile": "S0470",
+    "prides": 240,
+    "adultM": 3840,
+    "adultF": 5760,
+    "cubs": 2880,
+    "total": 12480,
+    "source": "MM printed p357; joint maxima; leadership overlap held"
+  },
+  "prey_assumptions": [
+    {
+      "profile": "C0100",
+      "name": "buffalo",
+      "share": 0.5,
+      "adultKg": 400,
+      "youngKg": 140
+    },
+    {
+      "profile": "C0101",
+      "name": "antelope",
+      "share": 0.5,
+      "adultKg": 80,
+      "youngKg": 30
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "productive",
+      "policy": {
+        "name": "productive",
+        "density": 12,
+        "youngFraction": 0.18,
+        "adultSurvival": 0.95,
+        "youngMaturationSurvival": 0.85,
+        "femaleFraction": 0.5,
+        "recruitsPerFemale": 0.6,
+        "wemicShare": 0.75,
+        "edibleFraction": 0.75,
+        "cubRation": 0.4,
+        "forageFractionBodyMassPerDay": 0.02
+      },
+      "adult_equivalents": 10752,
+      "wemic_food_kg_year": 22761984,
+      "prey_density_per_km2": 12,
+      "standing_biomass_kg_km2": 2545.2,
+      "annual_net_surplus_fraction_of_count": 0.17799999999999994,
+      "annual_live_surplus_kg_km2": 389.8799999999998,
+      "allocated_edible_yield_kg_km2": 219.3074999999999,
+      "annual_forage_demand_dry_kg_km2": 18579.96,
+      "assumed_forage_yield_dry_kg_km2": 100000,
+      "stage_balance_per_km2": {
+        "adult": 9.84,
+        "young": 2.16,
+        "mature": 11.184,
+        "recruits": 2.952,
+        "surplusA": 1.3439999999999994,
+        "surplusY": 0.7919999999999998,
+        "closingAdult": 9.84,
+        "closingYoung": 2.16
+      },
+      "stress": {
+        "half_recruitment_closing_young_per_km2": 0.6840000000000002,
+        "young_shortfall_per_km2": 1.476,
+        "young_shortfall_total": 153194.43422591576,
+        "recovery_verified": false
+      },
+      "prey_pools": [
+        {
+          "profile": "C0100",
+          "name": "buffalo",
+          "adult_stock": 510648.1140863858,
+          "young_stock": 112093.48845798714,
+          "annual_adult_offtake": 52310.2946137273,
+          "annual_young_offtake": 30825.709325946453,
+          "other_adult_removals": 17436.764871242434,
+          "other_young_removals": 10275.236441982152,
+          "edible_kg": 18929787.86334257,
+          "biomass_kg": 219952334.0186725
+        },
+        {
+          "profile": "C0101",
+          "name": "antelope",
+          "adult_stock": 510648.1140863858,
+          "young_stock": 112093.48845798714,
+          "annual_adult_offtake": 52310.2946137273,
+          "annual_young_offtake": 30825.709325946453,
+          "other_adult_removals": 17436.764871242434,
+          "other_young_removals": 10275.236441982152,
+          "edible_kg": 3832196.136657433,
+          "biomass_kg": 44214653.78065048
+        }
+      ],
+      "standing_prey_count": 1245483.2050887458,
+      "standing_biomass_kg": 264166987.799323,
+      "annual_wemic_kills": 166272.0078793475,
+      "annual_other_removals": 55424.002626449175,
+      "equivalent_lion_density_per_100km2": 10.359352857817662,
+      "prior_wemic_area_sq_mi": 25502.202012591966,
+      "wemic_area_sq_mi": 40073.646159427386,
+      "prior_world_area_sq_mi": 49550.216870236574,
+      "land_sq_mi": 60991.97579839251,
+      "marine_sq_mi": 2758.6362331188493,
+      "freshwater_sq_mi": 371.0489855606334,
+      "total_sq_mi": 64121.661017071994,
+      "radius_mi": 71.43276317674508,
+      "change_vs_v119b_pct": 29.407427590065872,
+      "wemic_share_world": 0.6249626962838349
+    },
+    {
+      "name": "reference",
+      "policy": {
+        "name": "reference",
+        "density": 6,
+        "youngFraction": 0.16,
+        "adultSurvival": 0.92,
+        "youngMaturationSurvival": 0.8,
+        "femaleFraction": 0.5,
+        "recruitsPerFemale": 0.45,
+        "wemicShare": 0.6,
+        "edibleFraction": 0.65,
+        "cubRation": 0.5,
+        "forageFractionBodyMassPerDay": 0.02
+      },
+      "adult_equivalents": 11040,
+      "wemic_food_kg_year": 30222000,
+      "prey_density_per_km2": 6,
+      "standing_biomass_kg_km2": 1291.1999999999998,
+      "annual_net_surplus_fraction_of_count": 0.08979999999999999,
+      "annual_live_surplus_kg_km2": 102.34199999999996,
+      "allocated_edible_yield_kg_km2": 39.91337999999998,
+      "annual_forage_demand_dry_kg_km2": 9425.759999999998,
+      "assumed_forage_yield_dry_kg_km2": 40000,
+      "stage_balance_per_km2": {
+        "adult": 5.04,
+        "young": 0.96,
+        "mature": 5.4048,
+        "recruits": 1.1340000000000001,
+        "surplusA": 0.3647999999999998,
+        "surplusY": 0.17400000000000015,
+        "closingAdult": 5.04,
+        "closingYoung": 0.96
+      },
+      "stress": {
+        "half_recruitment_closing_young_per_km2": 0.3929999999999999,
+        "young_shortfall_per_km2": 0.5670000000000001,
+        "young_shortfall_total": 429326.5566584441,
+        "recovery_verified": false
+      },
+      "prey_pools": [
+        {
+          "profile": "C0100",
+          "name": "buffalo",
+          "adult_stock": 1908118.0295930847,
+          "young_stock": 363451.05325582565,
+          "annual_adult_offtake": 82866.8401423282,
+          "annual_young_offtake": 39525.30204157107,
+          "other_adult_removals": 55244.56009488547,
+          "other_young_removals": 26350.201361047384,
+          "edible_kg": 25142180.922788296,
+          "biomass_kg": 814130359.2930496
+        },
+        {
+          "profile": "C0101",
+          "name": "antelope",
+          "adult_stock": 1908118.0295930847,
+          "young_stock": 363451.05325582565,
+          "annual_adult_offtake": 82866.8401423282,
+          "annual_young_offtake": 39525.30204157107,
+          "other_adult_removals": 55244.56009488547,
+          "other_young_removals": 26350.201361047384,
+          "edible_kg": 5079819.077211703,
+          "biomass_kg": 163552973.96512157
+        }
+      ],
+      "standing_prey_count": 4543138.1656978205,
+      "standing_biomass_kg": 977683333.258171,
+      "annual_wemic_kills": 244784.28436779854,
+      "annual_other_removals": 163189.52291186573,
+      "equivalent_lion_density_per_100km2": 1.8853745866792624,
+      "prior_wemic_area_sq_mi": 65953.9707222206,
+      "wemic_area_sq_mi": 292352.5753887495,
+      "prior_world_area_sq_mi": 141742.48200871554,
+      "land_sq_mi": 352001.25310364034,
+      "marine_sq_mi": 15686.441203539327,
+      "freshwater_sq_mi": 453.3923680647628,
+      "total_sq_mi": 368141.08667524444,
+      "radius_mi": 171.1599744385162,
+      "change_vs_v119b_pct": 159.7253000357423,
+      "wemic_share_world": 0.7941318857643516
+    },
+    {
+      "name": "conservative",
+      "policy": {
+        "name": "conservative",
+        "density": 3,
+        "youngFraction": 0.16,
+        "adultSurvival": 0.92,
+        "youngMaturationSurvival": 0.75,
+        "femaleFraction": 0.5,
+        "recruitsPerFemale": 0.43,
+        "wemicShare": 0.4,
+        "edibleFraction": 0.55,
+        "cubRation": 0.7,
+        "forageFractionBodyMassPerDay": 0.025
+      },
+      "adult_equivalents": 11616,
+      "wemic_food_kg_year": 42398400,
+      "prey_density_per_km2": 3,
+      "standing_biomass_kg_km2": 645.5999999999999,
+      "annual_net_surplus_fraction_of_count": 0.07339999999999995,
+      "annual_live_surplus_kg_km2": 43.26899999999997,
+      "allocated_edible_yield_kg_km2": 9.519179999999995,
+      "annual_forage_demand_dry_kg_km2": 5891.0999999999985,
+      "assumed_forage_yield_dry_kg_km2": 15000,
+      "stage_balance_per_km2": {
+        "adult": 2.52,
+        "young": 0.48,
+        "mature": 2.6784,
+        "recruits": 0.5418,
+        "surplusA": 0.15839999999999987,
+        "surplusY": 0.061799999999999966,
+        "closingAdult": 2.52,
+        "closingYoung": 0.48
+      },
+      "stress": {
+        "half_recruitment_closing_young_per_km2": 0.2091,
+        "young_shortfall_per_km2": 0.2709,
+        "young_shortfall_total": 1206587.8111349933,
+        "recovery_verified": false
+      },
+      "prey_pools": [
+        {
+          "profile": "C0100",
+          "name": "buffalo",
+          "adult_stock": 5612036.330860434,
+          "young_stock": 1068959.301116273,
+          "annual_adult_offtake": 141102.62774734796,
+          "annual_young_offtake": 55051.40400748804,
+          "other_adult_removals": 211653.94162102192,
+          "other_young_removals": 82577.10601123206,
+          "edible_kg": 35281536.21299313,
+          "biomass_kg": 2394468834.500452
+        },
+        {
+          "profile": "C0101",
+          "name": "antelope",
+          "adult_stock": 5612036.330860434,
+          "young_stock": 1068959.301116273,
+          "annual_adult_offtake": 141102.62774734796,
+          "annual_young_offtake": 55051.40400748804,
+          "other_adult_removals": 211653.94162102192,
+          "other_young_removals": 82577.10601123206,
+          "edible_kg": 7116863.787006862,
+          "biomass_kg": 481031685.5023229
+        }
+      ],
+      "standing_prey_count": 13361991.263953414,
+      "standing_biomass_kg": 2875500520.0027742,
+      "annual_wemic_kills": 392308.063509672,
+      "annual_other_removals": 588462.0952645079,
+      "equivalent_lion_density_per_100km2": 0.44965422768068,
+      "prior_wemic_area_sq_mi": 234503.00701233992,
+      "wemic_area_sq_mi": 1719697.8898125726,
+      "prior_world_area_sq_mi": 708011.6670192222,
+      "land_sq_mi": 2046466.6683514784,
+      "marine_sq_mi": 145832.20369304615,
+      "freshwater_sq_mi": 907.677774930352,
+      "total_sq_mi": 2193206.549819455,
+      "radius_mi": 417.76767684042255,
+      "change_vs_v119b_pct": 209.76983176746305,
+      "wemic_share_world": 0.7841021129332932
+    }
+  ],
+  "sensitivity": [
+    {
+      "density": 3,
+      "wemicShare": 0.4,
+      "allocated_yield": 13.304459999999995,
+      "wemic_area": 877057.7261662483,
+      "total": 952846.2374527432
+    },
+    {
+      "density": 3,
+      "wemicShare": 0.6,
+      "allocated_yield": 19.95668999999999,
+      "wemic_area": 584705.150777499,
+      "total": 660493.6620639939
+    },
+    {
+      "density": 3,
+      "wemicShare": 0.8,
+      "allocated_yield": 26.60891999999999,
+      "wemic_area": 438528.86308312416,
+      "total": 514317.3743696191
+    },
+    {
+      "density": 6,
+      "wemicShare": 0.4,
+      "allocated_yield": 26.60891999999999,
+      "wemic_area": 438528.86308312416,
+      "total": 514317.3743696191
+    },
+    {
+      "density": 6,
+      "wemicShare": 0.6,
+      "allocated_yield": 39.91337999999998,
+      "wemic_area": 292352.5753887495,
+      "total": 368141.08667524444
+    },
+    {
+      "density": 6,
+      "wemicShare": 0.8,
+      "allocated_yield": 53.21783999999998,
+      "wemic_area": 219264.43154156208,
+      "total": 295052.94282805704
+    },
+    {
+      "density": 9,
+      "wemicShare": 0.4,
+      "allocated_yield": 39.913379999999954,
+      "wemic_area": 292352.57538874965,
+      "total": 368141.0866752446
+    },
+    {
+      "density": 9,
+      "wemicShare": 0.6,
+      "allocated_yield": 59.87006999999993,
+      "wemic_area": 194901.7169258331,
+      "total": 270690.2282123281
+    },
+    {
+      "density": 9,
+      "wemicShare": 0.8,
+      "allocated_yield": 79.82675999999991,
+      "wemic_area": 146176.28769437483,
+      "total": 221964.79898086976
+    },
+    {
+      "density": 12,
+      "wemicShare": 0.4,
+      "allocated_yield": 53.21783999999998,
+      "wemic_area": 219264.43154156208,
+      "total": 295052.94282805704
+    },
+    {
+      "density": 12,
+      "wemicShare": 0.6,
+      "allocated_yield": 79.82675999999996,
+      "wemic_area": 146176.28769437474,
+      "total": 221964.79898086967
+    },
+    {
+      "density": 12,
+      "wemicShare": 0.8,
+      "allocated_yield": 106.43567999999996,
+      "wemic_area": 109632.21577078104,
+      "total": 185420.72705727597
+    }
+  ],
+  "summary": {
+    "profiles": 693,
+    "claims": 271,
+    "checks": 127,
+    "physical_placement_verified": 0,
+    "global_census": null,
+    "prime_area": null
+  }
+}
