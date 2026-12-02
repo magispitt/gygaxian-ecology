@@ -1,0 +1,632 @@
+{
+  "version": "V117b",
+  "scope": "Revalidate inherited V114 fallback interval unions; preserve existing phase/site and alternatives. No fresh proof of habitat or physical identity. No added stock.",
+  "summary": {
+    "membership_routes_reviewed": 30,
+    "profiles_with_prior_slot_witness": 19,
+    "profiles_without_prior_slot_witness": 11,
+    "prior_slot_witnesses": 22,
+    "assertions": 44
+  },
+  "records": [
+    {
+      "profile": "C0005",
+      "target": 12,
+      "verified_prior_slot_witnesses": [],
+      "disposition": "eligibility_and_phase_unresolved"
+    },
+    {
+      "profile": "S0045",
+      "target": 2,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "jaguar_family",
+          "slots": [
+            {
+              "pool": "adults",
+              "start": 0,
+              "n": 2,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 2,
+          "phase_consistent": true,
+          "site_candidates": [
+            "jaguar lair"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "S0057",
+      "target": 4,
+      "verified_prior_slot_witnesses": [],
+      "disposition": "eligibility_and_phase_unresolved"
+    },
+    {
+      "profile": "C0033",
+      "target": 50,
+      "verified_prior_slot_witnesses": [],
+      "disposition": "eligibility_and_phase_unresolved"
+    },
+    {
+      "profile": "S0197",
+      "target": 12,
+      "verified_prior_slot_witnesses": [],
+      "disposition": "eligibility_and_phase_unresolved"
+    },
+    {
+      "profile": "S0199",
+      "target": 12,
+      "verified_prior_slot_witnesses": [],
+      "disposition": "eligibility_and_phase_unresolved"
+    },
+    {
+      "profile": "S0200",
+      "target": 4,
+      "verified_prior_slot_witnesses": [],
+      "disposition": "eligibility_and_phase_unresolved"
+    },
+    {
+      "profile": "S0218",
+      "target": 10,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "grell_hive_separate",
+          "slots": [
+            {
+              "pool": "workers",
+              "start": 0,
+              "n": 10,
+              "phase": "worker encounter",
+              "site": null
+            }
+          ],
+          "target": 10,
+          "phase_consistent": true,
+          "site_candidates": [
+            "subterranean hive"
+          ],
+          "selected": null,
+          "global_additive": false
+        },
+        {
+          "case": "grell_hive_joint",
+          "slots": [
+            {
+              "pool": "workers",
+              "start": 0,
+              "n": 10,
+              "phase": "worker encounter",
+              "site": null
+            }
+          ],
+          "target": 10,
+          "phase_consistent": true,
+          "site_candidates": [
+            "subterranean hive"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "S0219",
+      "target": 2,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "grell_hive_separate",
+          "slots": [
+            {
+              "pool": "philosophers",
+              "start": 0,
+              "n": 2,
+              "phase": "philosopher encounter",
+              "site": null
+            }
+          ],
+          "target": 2,
+          "phase_consistent": true,
+          "site_candidates": [
+            "subterranean hive"
+          ],
+          "selected": null,
+          "global_additive": false
+        },
+        {
+          "case": "grell_hive_joint",
+          "slots": [
+            {
+              "pool": "philosophers",
+              "start": 0,
+              "n": 2,
+              "phase": "philosopher encounter",
+              "site": null
+            }
+          ],
+          "target": 2,
+          "phase_consistent": true,
+          "site_candidates": [
+            "subterranean hive"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "S0220",
+      "target": 1,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "grell_hive_separate",
+          "slots": [
+            {
+              "pool": "patriarch",
+              "start": 0,
+              "n": 1,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 1,
+          "phase_consistent": true,
+          "site_candidates": [
+            "subterranean hive"
+          ],
+          "selected": null,
+          "global_additive": false
+        },
+        {
+          "case": "grell_hive_joint",
+          "slots": [
+            {
+              "pool": "patriarch",
+              "start": 0,
+              "n": 1,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 1,
+          "phase_consistent": true,
+          "site_candidates": [
+            "subterranean hive"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "C0048",
+      "target": 10,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "giant_bee_hive",
+          "slots": [
+            {
+              "pool": "workers",
+              "start": 0,
+              "n": 10,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 10,
+          "phase_consistent": true,
+          "site_candidates": [
+            "bee hive"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "C0049",
+      "target": 1,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "giant_bee_hive",
+          "slots": [
+            {
+              "pool": "soldier",
+              "start": 0,
+              "n": 1,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 1,
+          "phase_consistent": true,
+          "site_candidates": [
+            "bee hive"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "C0052",
+      "target": 6,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "jungle_giant_dragonflies",
+          "slots": [
+            {
+              "pool": "dragonflies",
+              "start": 0,
+              "n": 6,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 6,
+          "phase_consistent": true,
+          "site_candidates": [
+            "jungle association site"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "C0063",
+      "target": 1,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "termite_chamber",
+          "slots": [
+            {
+              "pool": "king",
+              "start": 0,
+              "n": 1,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 1,
+          "phase_consistent": true,
+          "site_candidates": [
+            "termite mound"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "C0064",
+      "target": 1,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "termite_chamber",
+          "slots": [
+            {
+              "pool": "queen",
+              "start": 0,
+              "n": 1,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 1,
+          "phase_consistent": true,
+          "site_candidates": [
+            "termite mound"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "C0065",
+      "target": 18,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "termite_chamber",
+          "slots": [
+            {
+              "pool": "soldiers",
+              "start": 0,
+              "n": 18,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 18,
+          "phase_consistent": true,
+          "site_candidates": [
+            "termite mound"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "C0066",
+      "target": 60,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "termite_chamber",
+          "slots": [
+            {
+              "pool": "workers",
+              "start": 0,
+              "n": 60,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 60,
+          "phase_consistent": true,
+          "site_candidates": [
+            "termite mound"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "C0068",
+      "target": 20,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "tasloi_associates",
+          "slots": [
+            {
+              "pool": "wasps",
+              "start": 0,
+              "n": 20,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 20,
+          "phase_consistent": true,
+          "site_candidates": [
+            "wasp site"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "S0273",
+      "target": 4,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "jackalwere_companions",
+          "slots": [
+            {
+              "pool": "jackalweres",
+              "start": 0,
+              "n": 4,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 4,
+          "phase_consistent": true,
+          "site_candidates": [
+            "local hunting site"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "S0287",
+      "target": 20,
+      "verified_prior_slot_witnesses": [],
+      "disposition": "eligibility_and_phase_unresolved"
+    },
+    {
+      "profile": "C0083",
+      "target": 6,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "jackalwere_companions",
+          "slots": [
+            {
+              "pool": "jackals",
+              "start": 0,
+              "n": 6,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 6,
+          "phase_consistent": true,
+          "site_candidates": [
+            "local hunting site"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "S0311",
+      "target": 8,
+      "verified_prior_slot_witnesses": [],
+      "disposition": "eligibility_and_phase_unresolved"
+    },
+    {
+      "profile": "S0326",
+      "target": 20,
+      "verified_prior_slot_witnesses": [],
+      "disposition": "eligibility_and_phase_unresolved"
+    },
+    {
+      "profile": "S0343",
+      "target": 4,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "half_ogre_mixed",
+          "slots": [
+            {
+              "pool": "half_ogres",
+              "start": 0,
+              "n": 4,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 4,
+          "phase_consistent": true,
+          "site_candidates": [
+            "mixed settlement"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "S0397",
+      "target": 8,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "shedu_herd",
+          "slots": [
+            {
+              "pool": "lesser",
+              "start": 0,
+              "n": 8,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 8,
+          "phase_consistent": true,
+          "site_candidates": [
+            "arid herd"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "S0398",
+      "target": 2,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "shedu_herd",
+          "slots": [
+            {
+              "pool": "greater",
+              "start": 0,
+              "n": 2,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 2,
+          "phase_consistent": true,
+          "site_candidates": [
+            "arid herd"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "S0447",
+      "target": 1,
+      "verified_prior_slot_witnesses": [],
+      "disposition": "eligibility_and_phase_unresolved"
+    },
+    {
+      "profile": "S0448",
+      "target": 100,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "tasloi_associates",
+          "slots": [
+            {
+              "pool": "tasloi",
+              "start": 0,
+              "n": 100,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 100,
+          "phase_consistent": true,
+          "site_candidates": [
+            "tropical site"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "S0455",
+      "target": 20,
+      "verified_prior_slot_witnesses": [
+        {
+          "case": "tree_objects",
+          "slots": [
+            {
+              "pool": "treants",
+              "start": 0,
+              "n": 20,
+              "phase": "initial",
+              "site": null
+            }
+          ],
+          "target": 20,
+          "phase_consistent": true,
+          "site_candidates": [
+            "hardwood forest"
+          ],
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "reuse_prior_conditional_witness"
+    },
+    {
+      "profile": "S0470",
+      "target": 16,
+      "verified_prior_slot_witnesses": [],
+      "disposition": "eligibility_and_phase_unresolved"
+    }
+  ],
+  "global_census": null,
+  "prime_area": null
+}
