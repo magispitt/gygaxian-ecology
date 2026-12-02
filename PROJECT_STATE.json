@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V116b",
-  "phase": "candidate pool identity links and full roster allocation routes; conditional joins pending selection",
+  "baseline": "V116c",
+  "phase": "typed encounter slot witnesses across full roster; identity and physical allocation unresolved",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2290,6 +2290,47 @@
         "scripts/compile_pool_links_v116b.mjs",
         "research/reconciliation/v116b_pool_links.json",
         "research/reconciliation/v116b_roster_routes.json"
+      ],
+      "global_census": null,
+      "prime_area": null
+    },
+    "v116c": {
+      "profiles": 693,
+      "local_witnesses": 483,
+      "witness_types": {
+        "local_profile_stock_candidate": 160,
+        "separate_context_stock": 24,
+        "state_or_host_dependent_stock": 50,
+        "membership_or_category_stock": 59,
+        "identity_or_composition_review": 131,
+        "other_identity_review": 34,
+        "production_dependent_stock": 25
+      },
+      "witness_habitat_partitions": {
+        "table_signature_candidate": 272,
+        "separate_context": 32,
+        "missing_clause": 179
+      },
+      "route_counts": {
+        "seek_existing_claim_stock": 45,
+        "encounter_group_candidate": 483,
+        "presence_requirement": 71,
+        "pool_membership_review": 87,
+        "template_or_unresolved": 3,
+        "special_unit_review": 4
+      },
+      "existing_claim_routes_with_reference": 45,
+      "existing_claim_routes_with_numeric_screen": 41,
+      "membership_routes_with_single_pool_screen": 64,
+      "assertions": 2657,
+      "scope": "483 local encounter slot witnesses, heuristic classification using inherited operational classes and identity relationships; 45 claim routes and 87 membership routes numerically screened, no eligibility proof or stock allocation. Habitat and plane constraints inherited. No fresh source checks or canonical edits. Connector compiler executed; standalone validators not run. Five held routes and 42 unassigned legacy pools remain.",
+      "artifacts": [
+        "scripts/compile_encounter_witnesses_v116c.mjs",
+        "research/reconciliation/v116c_encounter_summary.json",
+        "research/reconciliation/v116c_encounter_witnesses_1.json",
+        "research/reconciliation/v116c_encounter_witnesses_2.json",
+        "research/reconciliation/v116c_encounter_witnesses_3.json",
+        "research/reconciliation/v116c_encounter_witnesses_4.json"
       ],
       "global_census": null,
       "prime_area": null
