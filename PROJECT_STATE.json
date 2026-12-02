@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V117c",
-  "phase": "refined population reuse witnesses completed and qualitative habitat resource routes",
+  "baseline": "V118a",
+  "phase": "dependent stock routes and conditional standard construct production schedules",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2404,6 +2404,60 @@
         "scripts/compile_reuse_witnesses_v117c.mjs",
         "research/reconciliation/v117c_reuse_witnesses.json",
         "research/reconciliation/v117c_resource_routes.json"
+      ],
+      "global_census": null,
+      "prime_area": null
+    },
+    "v118a": {
+      "dependent_profiles": 112,
+      "mechanisms": {
+        "planar_or_separate_context": 23,
+        "planar_rank_transformation": 1,
+        "postmortem_or_undead_state": 22,
+        "identity_or_transformation_unresolved": 1,
+        "origin_uncertain": 2,
+        "production_dependency_unquantified": 9,
+        "producer_with_dependents": 1,
+        "native_population_with_role_relation": 1,
+        "breeding_population_with_conversion_relation": 1,
+        "host_dependency": 5,
+        "metamorphic_life_cycle": 1,
+        "cursed_population": 1,
+        "life_stage": 6,
+        "standard_construct_production": 13,
+        "mobile_unknown_recruitment": 1,
+        "later_stage": 1,
+        "leadership_membership": 1,
+        "birth_and_conversion": 5,
+        "managed_feral_state": 2,
+        "reproductive_counterpart": 1,
+        "transferred_state": 1,
+        "fission_lineage": 2,
+        "manufactured_origin_reproducing": 3,
+        "mixed_ancestry": 1,
+        "terminal_replacement": 1,
+        "host_dependent_reproduction": 1,
+        "shapeshifting_lineage": 1,
+        "reversible_state": 1,
+        "shared_morph_population": 1,
+        "postmortem_human": 1,
+        "host_conversion": 1
+      },
+      "standard_construct_types": 13,
+      "construct_slots": 27,
+      "standard_cost_gp": 1943100,
+      "serial_creator_days": 2401,
+      "two_creator_completion_days": [
+        1980,
+        1990,
+        2160,
+        2170
+      ],
+      "assertions": 112,
+      "scope": "112 dependent or held profiles routed with inherited evidence; no selected stock or identity merge. Thirteen construct types, 27 encounter-derived slots, standard initial construction scenario using inherited image-checked creation register. Assumes per-item cost/time, 30-day month, two continuously available qualified creators, no existing stock, no special discounts, serial work per creator; not annual maintenance or necessarily minimal infrastructure. Connector assertions executed; standalone validators not run. No fresh primary-source review.",
+      "artifacts": [
+        "scripts/compile_dependent_stocks_v118a.mjs",
+        "research/reconciliation/v118a_dependent_stocks.json"
       ],
       "global_census": null,
       "prime_area": null
