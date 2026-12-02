@@ -1,0 +1,1466 @@
+{
+  "version": "V118b2",
+  "scope": "Local phase witnesses, no global allocation or selected alternatives; carry V118b1 cases by reference, not duplicated.",
+  "summary": {
+    "new_cases": 9,
+    "new_dependent_profiles": 11,
+    "cumulative_case_profiles": 18,
+    "construct_profiles": 13,
+    "held": 81,
+    "assertions": 150,
+    "rejection_tests": 18
+  },
+  "prior_cases": "research/reconciliation/v118b1_dependent_phases.json",
+  "cases": [
+    {
+      "id": "intellect_devourer_stage_and_prey",
+      "profiles": [
+        "S0269",
+        "S0270"
+      ],
+      "printed_pages": [
+        207
+      ],
+      "verification": "fresh extracted prose; inherited encounter references and population_units classification; no new table image verification",
+      "source": "Ustilagors mature by consuming psionic brains; larval fungal symbiosis; reproduction unknown; adult cannibalism possible.",
+      "assumptions": "Concurrent adult and larval slots; ordinary maturation history for the adult cohort, one consumed brain per maturation.",
+      "variables": [
+        {
+          "id": "adult",
+          "value": 2,
+          "phase": "initial",
+          "unit": "living_individual"
+        },
+        {
+          "id": "larva",
+          "value": 3,
+          "phase": "initial",
+          "unit": "living_individual"
+        },
+        {
+          "id": "prior_maturations",
+          "value": 2,
+          "phase": "preinitial",
+          "unit": "event"
+        },
+        {
+          "id": "prior_psionic_brains",
+          "value": 2,
+          "phase": "preinitial",
+          "unit": "consumed_brain"
+        }
+      ],
+      "rows": [
+        {
+          "op": "ge",
+          "terms": {
+            "adult": 1
+          },
+          "rhs": 2
+        },
+        {
+          "op": "ge",
+          "terms": {
+            "larva": 1
+          },
+          "rhs": 3
+        },
+        {
+          "op": "eq",
+          "terms": {
+            "prior_maturations": 1,
+            "adult": -1
+          },
+          "rhs": 0
+        },
+        {
+          "op": "ge",
+          "terms": {
+            "prior_psionic_brains": 1,
+            "prior_maturations": -1
+          },
+          "rhs": 0
+        }
+      ],
+      "holds": [
+        "Prior victims not automatically humans or current stock; no birth rate or recruitment probability; optional corpse occupation by adults is separate."
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "maedar_glyptar_transfer",
+      "profiles": [
+        "S0315",
+        "S0316"
+      ],
+      "printed_pages": [
+        248
+      ],
+      "verification": "fresh extracted prose; inherited encounter references and population_units classification; no new table image verification",
+      "source": "A maedar can transfer its life force before death; a trapped spirit cannot occupy another glyptar crystal.",
+      "assumptions": "Ordinary transfer path; living and trapped identities distinct at initial time.",
+      "variables": [
+        {
+          "id": "living_maedar",
+          "value": 1,
+          "phase": "initial",
+          "unit": "living_individual"
+        },
+        {
+          "id": "glyptar",
+          "value": 1,
+          "phase": "initial",
+          "unit": "transferred_identity"
+        },
+        {
+          "id": "prior_maedar_transfers",
+          "value": 1,
+          "phase": "preinitial",
+          "unit": "event"
+        },
+        {
+          "id": "occupied_crystals",
+          "value": 1,
+          "phase": "initial",
+          "unit": "gemstone"
+        }
+      ],
+      "rows": [
+        {
+          "op": "ge",
+          "terms": {
+            "living_maedar": 1
+          },
+          "rhs": 1
+        },
+        {
+          "op": "ge",
+          "terms": {
+            "glyptar": 1
+          },
+          "rhs": 1
+        },
+        {
+          "op": "eq",
+          "terms": {
+            "prior_maedar_transfers": 1,
+            "glyptar": -1
+          },
+          "rhs": 0
+        },
+        {
+          "op": "eq",
+          "terms": {
+            "occupied_crystals": 1,
+            "glyptar": -1
+          },
+          "rhs": 0
+        }
+      ],
+      "holds": [
+        "No duplication through animated objects; medusa reproductive and rare maedar recruitment paths not quantified."
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "red_slaad_host_birth",
+      "profiles": [
+        "S0404"
+      ],
+      "printed_pages": [
+        318
+      ],
+      "verification": "fresh extracted prose; inherited encounter references and population_units classification; no new table image verification",
+      "source": "Egg implantation, three-month gestation, emergence kills host; gating is separate from natal recruitment.",
+      "assumptions": "Illustrative ordinary history, one successful pellet per distinct host and survival of all successful emergences to the initial cohort.",
+      "variables": [
+        {
+          "id": "red_slaad",
+          "value": 18,
+          "phase": "initial",
+          "unit": "living_individual"
+        },
+        {
+          "id": "successful_eggs",
+          "value": 18,
+          "phase": "preinitial",
+          "unit": "egg"
+        },
+        {
+          "id": "fatal_host_events",
+          "value": 18,
+          "phase": "preinitial",
+          "unit": "host_death_event"
+        }
+      ],
+      "rows": [
+        {
+          "op": "ge",
+          "terms": {
+            "red_slaad": 1
+          },
+          "rhs": 18
+        },
+        {
+          "op": "ge",
+          "terms": {
+            "successful_eggs": 1,
+            "red_slaad": -1
+          },
+          "rhs": 0
+        },
+        {
+          "op": "eq",
+          "terms": {
+            "fatal_host_events": 1,
+            "successful_eggs": -1
+          },
+          "rhs": 0
+        }
+      ],
+      "holds": [
+        "Host species and site unknown; no Prime allocation, no conversion of attack probability to annual birth rate, no unconditional host ratio where multiple implants are unresolved."
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "phycomid_host_conversion",
+      "profiles": [
+        "S0154"
+      ],
+      "printed_pages": [
+        120,
+        121
+      ],
+      "verification": "fresh extracted prose; inherited encounter references and population_units classification; no new table image verification",
+      "source": "Infection can kill a victim and convert it to a new phycomid.",
+      "assumptions": "Illustrative all-conversion history; one new entity per successful host. Preserve inherited target 4 pending table recheck.",
+      "variables": [
+        {
+          "id": "phycomids",
+          "value": 4,
+          "phase": "initial",
+          "unit": "fungal_entity"
+        },
+        {
+          "id": "successful_conversions",
+          "value": 4,
+          "phase": "preinitial",
+          "unit": "event"
+        },
+        {
+          "id": "consumed_hosts",
+          "value": 4,
+          "phase": "preinitial",
+          "unit": "host_identity"
+        }
+      ],
+      "rows": [
+        {
+          "op": "ge",
+          "terms": {
+            "phycomids": 1
+          },
+          "rhs": 4
+        },
+        {
+          "op": "eq",
+          "terms": {
+            "successful_conversions": 1,
+            "phycomids": -1
+          },
+          "rhs": 0
+        },
+        {
+          "op": "eq",
+          "terms": {
+            "consumed_hosts": 1,
+            "successful_conversions": -1
+          },
+          "rhs": 0
+        }
+      ],
+      "holds": [
+        "Extracted table appears to show one appearing, not four; flag for image-based reconciliation, no canonical change. No assumption that every phycomid must originate by this route or that initial hosts are living."
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "gas_spore_terminal_host_batch",
+      "profiles": [
+        "S0156"
+      ],
+      "printed_pages": [
+        120,
+        121
+      ],
+      "verification": "fresh extracted prose; inherited encounter references and population_units classification; no new table image verification",
+      "source": "Parent spore dies on infection; untreated host dies and produces 2–8 new spores.",
+      "assumptions": "One successful batch yielding three offspring, no subsequent mortality in the witness.",
+      "variables": [
+        {
+          "id": "gas_spores",
+          "value": 3,
+          "phase": "initial",
+          "unit": "fungal_entity"
+        },
+        {
+          "id": "infection_batches",
+          "value": 1,
+          "phase": "preinitial",
+          "unit": "event"
+        },
+        {
+          "id": "dead_parent_spores",
+          "value": 1,
+          "phase": "preinitial",
+          "unit": "fungal_entity"
+        },
+        {
+          "id": "dead_hosts",
+          "value": 1,
+          "phase": "preinitial",
+          "unit": "host_identity"
+        },
+        {
+          "id": "emerged_spores",
+          "value": 3,
+          "phase": "preinitial",
+          "unit": "fungal_entity"
+        }
+      ],
+      "rows": [
+        {
+          "op": "ge",
+          "terms": {
+            "gas_spores": 1
+          },
+          "rhs": 3
+        },
+        {
+          "op": "eq",
+          "terms": {
+            "dead_parent_spores": 1,
+            "infection_batches": -1
+          },
+          "rhs": 0
+        },
+        {
+          "op": "eq",
+          "terms": {
+            "dead_hosts": 1,
+            "infection_batches": -1
+          },
+          "rhs": 0
+        },
+        {
+          "op": "ge",
+          "terms": {
+            "emerged_spores": 1,
+            "gas_spores": -1
+          },
+          "rhs": 0
+        },
+        {
+          "op": "ge",
+          "terms": {
+            "emerged_spores": 1,
+            "infection_batches": -2
+          },
+          "rhs": 0
+        },
+        {
+          "op": "ge",
+          "terms": {
+            "infection_batches": 8,
+            "emerged_spores": -1
+          },
+          "rhs": 0
+        }
+      ],
+      "holds": [
+        "No current host required by this initial cohort; disease treatment, failed batches and ongoing losses unresolved."
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "phoenix_terminal_replacement",
+      "profiles": [
+        "S0362"
+      ],
+      "printed_pages": [
+        288,
+        289
+      ],
+      "verification": "fresh extracted prose; inherited encounter references and population_units classification; no new table image verification",
+      "source": "Self-destruction produces a young successor; predecessor and successor are not simultaneously living.",
+      "assumptions": "Illustrative one replacement within three-member encounter-reference cohort; no extra stock for the event.",
+      "variables": [
+        {
+          "id": "before",
+          "value": 3,
+          "phase": "pre_event",
+          "unit": "living_individual"
+        },
+        {
+          "id": "after",
+          "value": 3,
+          "phase": "post_event",
+          "unit": "living_individual"
+        },
+        {
+          "id": "terminal_events",
+          "value": 1,
+          "phase": "transition",
+          "unit": "event"
+        },
+        {
+          "id": "adult_deaths",
+          "value": 1,
+          "phase": "transition",
+          "unit": "death"
+        },
+        {
+          "id": "young_births",
+          "value": 1,
+          "phase": "transition",
+          "unit": "birth"
+        }
+      ],
+      "rows": [
+        {
+          "op": "ge",
+          "terms": {
+            "before": 1
+          },
+          "rhs": 3
+        },
+        {
+          "op": "ge",
+          "terms": {
+            "after": 1
+          },
+          "rhs": 3
+        },
+        {
+          "op": "eq",
+          "terms": {
+            "adult_deaths": 1,
+            "terminal_events": -1
+          },
+          "rhs": 0
+        },
+        {
+          "op": "eq",
+          "terms": {
+            "young_births": 1,
+            "terminal_events": -1
+          },
+          "rhs": 0
+        },
+        {
+          "op": "eq",
+          "terms": {
+            "after": 1,
+            "before": -1,
+            "adult_deaths": 1,
+            "young_births": -1
+          },
+          "rhs": 0
+        }
+      ],
+      "holds": [
+        "No inferred immortality, replacement frequency, or proof that casualties can always be replaced; Elysium and Prime context not selected."
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "rot_grub_refuse_presence",
+      "profiles": [
+        "V49A008"
+      ],
+      "printed_pages": [
+        364
+      ],
+      "verification": "fresh extracted prose; inherited encounter references and population_units classification; no new table image verification",
+      "source": "Rot grubs live in refuse and may invade living flesh.",
+      "assumptions": "Refuse-only initial encounter witness, no living host allocated.",
+      "variables": [
+        {
+          "id": "refuse_grubs",
+          "value": 20,
+          "phase": "initial",
+          "unit": "living_individual"
+        },
+        {
+          "id": "living_hosts_required_by_witness",
+          "value": 0,
+          "phase": "initial",
+          "unit": "host_identity"
+        }
+      ],
+      "rows": [
+        {
+          "op": "ge",
+          "terms": {
+            "refuse_grubs": 1
+          },
+          "rhs": 20
+        },
+        {
+          "op": "eq",
+          "terms": {
+            "living_hosts_required_by_witness": 1
+          },
+          "rhs": 0
+        }
+      ],
+      "holds": [
+        "Refuse mass, recruitment, adult taxon and actual infestation frequency unknown; does not establish persistence."
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "wolfwere_alternate_forms",
+      "profiles": [
+        "S0481"
+      ],
+      "printed_pages": [
+        230,
+        363
+      ],
+      "verification": "fresh extracted prose; inherited encounter references and population_units classification; no new table image verification",
+      "source": "Antherion form changes are not infectious lycanthropy; inherited classification confirms wolf, human and hybrid states.",
+      "assumptions": "Illustrative all-wolf initial configuration, mutually exclusive physical forms.",
+      "variables": [
+        {
+          "id": "wolfwere_identities",
+          "value": 3,
+          "phase": "initial",
+          "unit": "living_individual"
+        },
+        {
+          "id": "wolf_form",
+          "value": 3,
+          "phase": "initial",
+          "unit": "state_membership"
+        },
+        {
+          "id": "humanoid_form",
+          "value": 0,
+          "phase": "initial",
+          "unit": "state_membership"
+        },
+        {
+          "id": "hybrid_form",
+          "value": 0,
+          "phase": "initial",
+          "unit": "state_membership"
+        }
+      ],
+      "rows": [
+        {
+          "op": "ge",
+          "terms": {
+            "wolfwere_identities": 1
+          },
+          "rhs": 3
+        },
+        {
+          "op": "eq",
+          "terms": {
+            "wolfwere_identities": 1,
+            "wolf_form": -1,
+            "humanoid_form": -1,
+            "hybrid_form": -1
+          },
+          "rhs": 0
+        }
+      ],
+      "holds": [
+        "No simultaneous distinct ordinary wolf, human or werewolf allocation inferred; reproduction rate unknown."
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "hatori_size_stages",
+      "profiles": [
+        "S0237",
+        "S0238"
+      ],
+      "printed_pages": [
+        185
+      ],
+      "verification": "fresh extracted prose; inherited encounter references and population_units classification; no new table image verification",
+      "source": "Continuous growth; lesser and greater are different size/HD stages of one lineage.",
+      "assumptions": "Simultaneous local encounter-reference slots, separate individuals.",
+      "variables": [
+        {
+          "id": "lesser",
+          "value": 1,
+          "phase": "initial",
+          "unit": "living_individual"
+        },
+        {
+          "id": "greater",
+          "value": 1,
+          "phase": "initial",
+          "unit": "living_individual"
+        }
+      ],
+      "rows": [
+        {
+          "op": "ge",
+          "terms": {
+            "lesser": 1
+          },
+          "rhs": 1
+        },
+        {
+          "op": "ge",
+          "terms": {
+            "greater": 1
+          },
+          "rhs": 1
+        }
+      ],
+      "holds": [
+        "Do not override larger independent settlement/group claims; source growth is 1 foot/year and 1 HD/decade; starting age, mortality and recruitment not solved."
+      ],
+      "selected": false,
+      "global_additive": false
+    }
+  ],
+  "routes": [
+    {
+      "profile": "S0005",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0007",
+      "mechanism": "planar_rank_transformation",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0011",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "V5005",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "V5006",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0039",
+      "mechanism": "identity_or_transformation_unresolved",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0055",
+      "mechanism": "origin_uncertain",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0070",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0074",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0075",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "V7A001",
+      "mechanism": "producer_with_dependents",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0093",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0125",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0126",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0127",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0128",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0130",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0132",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "V6A034",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0133",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0134",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0136",
+      "mechanism": "native_population_with_role_relation",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0143",
+      "mechanism": "breeding_population_with_conversion_relation",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0146",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0154",
+      "mechanism": "host_dependency",
+      "phase_case_ids": [
+        "phycomid_host_conversion"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0156",
+      "mechanism": "host_dependency",
+      "phase_case_ids": [
+        "gas_spore_terminal_host_batch"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0160",
+      "mechanism": "metamorphic_life_cycle",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0168",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0169",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0175",
+      "mechanism": "cursed_population",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0193",
+      "mechanism": "life_stage",
+      "phase_case_ids": [
+        "gloomwing_concurrent_stages"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0194",
+      "mechanism": "life_stage",
+      "phase_case_ids": [
+        "gloomwing_concurrent_stages"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0204",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0205",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0206",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0207",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0208",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0209",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0210",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0211",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0212",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0213",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0214",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0215",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0216",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0238",
+      "mechanism": "life_stage",
+      "phase_case_ids": [
+        "hatori_size_stages"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0239",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0241",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0245",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0259",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0260",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "C0047",
+      "mechanism": "host_dependency",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "C0053",
+      "mechanism": "life_stage",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "C0054",
+      "mechanism": "host_dependency",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0269",
+      "mechanism": "life_stage",
+      "phase_case_ids": [
+        "intellect_devourer_stage_and_prey"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0270",
+      "mechanism": "life_stage",
+      "phase_case_ids": [
+        "intellect_devourer_stage_and_prey"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0271",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [
+        "invisible_stalker_visit"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0275",
+      "mechanism": "mobile_unknown_recruitment",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0289",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [
+        "lich_demilich_concurrent_states"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0290",
+      "mechanism": "later_stage",
+      "phase_case_ids": [
+        "lich_demilich_concurrent_states"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "V7A004",
+      "mechanism": "leadership_membership",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0299",
+      "mechanism": "birth_and_conversion",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0302",
+      "mechanism": "birth_and_conversion",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0303",
+      "mechanism": "birth_and_conversion",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0305",
+      "mechanism": "birth_and_conversion",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0307",
+      "mechanism": "birth_and_conversion",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "C0092",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "C0119",
+      "mechanism": "managed_feral_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "C0120",
+      "mechanism": "managed_feral_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0315",
+      "mechanism": "reproductive_counterpart",
+      "phase_case_ids": [
+        "maedar_glyptar_transfer"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0316",
+      "mechanism": "transferred_state",
+      "phase_case_ids": [
+        "maedar_glyptar_transfer"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0318",
+      "mechanism": "fission_lineage",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0319",
+      "mechanism": "fission_lineage",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0322",
+      "mechanism": "origin_uncertain",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0323",
+      "mechanism": "manufactured_origin_reproducing",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0325",
+      "mechanism": "mixed_ancestry",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "V6A004",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0329",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0337",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0347",
+      "mechanism": "manufactured_origin_reproducing",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0348",
+      "mechanism": "manufactured_origin_reproducing",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0362",
+      "mechanism": "terminal_replacement",
+      "phase_case_ids": [
+        "phoenix_terminal_replacement"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0380",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0388",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0396",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0400",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0401",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0402",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0403",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "V7A008",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0404",
+      "mechanism": "host_dependent_reproduction",
+      "phase_case_ids": [
+        "red_slaad_host_birth"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0417",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0426",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0440",
+      "mechanism": "shapeshifting_lineage",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0449",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0463",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0469",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0476",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0481",
+      "mechanism": "reversible_state",
+      "phase_case_ids": [
+        "wolfwere_alternate_forms"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0482",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0484",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0487",
+      "mechanism": "shared_morph_population",
+      "phase_case_ids": [
+        "histachii_conversion"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0488",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0489",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0490",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0491",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0492",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0493",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0494",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0495",
+      "mechanism": "postmortem_human",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "V49A008",
+      "mechanism": "host_dependency",
+      "phase_case_ids": [
+        "rot_grub_refuse_presence"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "V49A009",
+      "mechanism": "host_conversion",
+      "phase_case_ids": [
+        "histachii_conversion"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    }
+  ],
+  "global_census": null,
+  "prime_area": null
+}
