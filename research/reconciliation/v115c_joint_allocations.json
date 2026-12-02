@@ -1,0 +1,4373 @@
+{
+  "version": "V115c",
+  "scope": "Remaining component reference normalization. Alternative branches not simultaneous; inherited sources only. Sensitivities use hypothetical denominator inclusion and ceil rounding, not adopted census.",
+  "records": [
+    {
+      "component": "SCOPE-COMP-002",
+      "id": "kobold_boar",
+      "source": "V106",
+      "pools": [
+        {
+          "id": "males",
+          "n": 400,
+          "unit": "living_individual",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "n": 200,
+          "unit": "living_individual",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "young",
+          "n": 40,
+          "unit": "living_individual",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "eggs",
+          "n": 300,
+          "unit": "egg",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "guards",
+          "n": 5,
+          "unit": "living_individual",
+          "species": "wild boar",
+          "site": "kobold lair",
+          "plane": "Prime"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0010",
+          "value": 400,
+          "slots": [
+            [
+              "males",
+              0,
+              400
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0033",
+          "value": 200,
+          "slots": [
+            [
+              "females",
+              0,
+              200
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0034",
+          "value": 40,
+          "slots": [
+            [
+              "young",
+              0,
+              40
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0011",
+          "value": 300,
+          "slots": [
+            [
+              "eggs",
+              0,
+              300
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0065",
+          "value": 20,
+          "slots": [
+            [
+              "males",
+              0,
+              20
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0066",
+          "value": 9,
+          "slots": [
+            [
+              "males",
+              20,
+              9
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0263",
+          "value": 30,
+          "slots": [
+            [
+              "males",
+              29,
+              30
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0067",
+          "value": 5,
+          "slots": [
+            [
+              "guards",
+              0,
+              5
+            ]
+          ]
+        }
+      ],
+      "note": "Conditional tribe/lair join; offices nested in 400 adult males, distinct designated role slots by assumption; shamans unknown, not counted. Guard alternatives separate.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-014",
+      "id": "kobold_boar",
+      "source": "V106",
+      "pools": [
+        {
+          "id": "males",
+          "n": 400,
+          "unit": "living_individual",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "n": 200,
+          "unit": "living_individual",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "young",
+          "n": 40,
+          "unit": "living_individual",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "eggs",
+          "n": 300,
+          "unit": "egg",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "guards",
+          "n": 5,
+          "unit": "living_individual",
+          "species": "wild boar",
+          "site": "kobold lair",
+          "plane": "Prime"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0010",
+          "value": 400,
+          "slots": [
+            [
+              "males",
+              0,
+              400
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0033",
+          "value": 200,
+          "slots": [
+            [
+              "females",
+              0,
+              200
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0034",
+          "value": 40,
+          "slots": [
+            [
+              "young",
+              0,
+              40
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0011",
+          "value": 300,
+          "slots": [
+            [
+              "eggs",
+              0,
+              300
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0065",
+          "value": 20,
+          "slots": [
+            [
+              "males",
+              0,
+              20
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0066",
+          "value": 9,
+          "slots": [
+            [
+              "males",
+              20,
+              9
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0263",
+          "value": 30,
+          "slots": [
+            [
+              "males",
+              29,
+              30
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0067",
+          "value": 5,
+          "slots": [
+            [
+              "guards",
+              0,
+              5
+            ]
+          ]
+        }
+      ],
+      "note": "Conditional tribe/lair join; offices nested in 400 adult males, distinct designated role slots by assumption; shamans unknown, not counted. Guard alternatives separate.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-002",
+      "id": "kobold_weasel",
+      "source": "V106",
+      "pools": [
+        {
+          "id": "males",
+          "n": 400,
+          "unit": "living_individual",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "n": 200,
+          "unit": "living_individual",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "young",
+          "n": 40,
+          "unit": "living_individual",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "eggs",
+          "n": 300,
+          "unit": "egg",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "guards",
+          "n": 4,
+          "unit": "living_individual",
+          "species": "giant weasel",
+          "site": "kobold lair",
+          "plane": "Prime"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0010",
+          "value": 400,
+          "slots": [
+            [
+              "males",
+              0,
+              400
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0033",
+          "value": 200,
+          "slots": [
+            [
+              "females",
+              0,
+              200
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0034",
+          "value": 40,
+          "slots": [
+            [
+              "young",
+              0,
+              40
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0011",
+          "value": 300,
+          "slots": [
+            [
+              "eggs",
+              0,
+              300
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0065",
+          "value": 20,
+          "slots": [
+            [
+              "males",
+              0,
+              20
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0066",
+          "value": 9,
+          "slots": [
+            [
+              "males",
+              20,
+              9
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0263",
+          "value": 30,
+          "slots": [
+            [
+              "males",
+              29,
+              30
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0068",
+          "value": 4,
+          "slots": [
+            [
+              "guards",
+              0,
+              4
+            ]
+          ]
+        }
+      ],
+      "note": "Conditional tribe/lair join; offices nested in 400 adult males, distinct designated role slots by assumption; shamans unknown, not counted. Guard alternatives separate.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-014",
+      "id": "kobold_weasel",
+      "source": "V106",
+      "pools": [
+        {
+          "id": "males",
+          "n": 400,
+          "unit": "living_individual",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "n": 200,
+          "unit": "living_individual",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "young",
+          "n": 40,
+          "unit": "living_individual",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "eggs",
+          "n": 300,
+          "unit": "egg",
+          "species": "kobold",
+          "site": "kobold lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "guards",
+          "n": 4,
+          "unit": "living_individual",
+          "species": "giant weasel",
+          "site": "kobold lair",
+          "plane": "Prime"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0010",
+          "value": 400,
+          "slots": [
+            [
+              "males",
+              0,
+              400
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0033",
+          "value": 200,
+          "slots": [
+            [
+              "females",
+              0,
+              200
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0034",
+          "value": 40,
+          "slots": [
+            [
+              "young",
+              0,
+              40
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0011",
+          "value": 300,
+          "slots": [
+            [
+              "eggs",
+              0,
+              300
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0065",
+          "value": 20,
+          "slots": [
+            [
+              "males",
+              0,
+              20
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0066",
+          "value": 9,
+          "slots": [
+            [
+              "males",
+              20,
+              9
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0263",
+          "value": 30,
+          "slots": [
+            [
+              "males",
+              29,
+              30
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0068",
+          "value": 4,
+          "slots": [
+            [
+              "guards",
+              0,
+              4
+            ]
+          ]
+        }
+      ],
+      "note": "Conditional tribe/lair join; offices nested in 400 adult males, distinct designated role slots by assumption; shamans unknown, not counted. Guard alternatives separate.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-011",
+      "id": "goblin_nested_worg_guards",
+      "source": "V106",
+      "pools": [
+        {
+          "id": "males",
+          "n": 400,
+          "unit": "living_individual",
+          "species": "goblin",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "n": 240,
+          "unit": "living_individual",
+          "species": "goblin",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "children",
+          "n": 640,
+          "unit": "living_individual",
+          "species": "goblin",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "worgs",
+          "n": 40,
+          "unit": "living_individual",
+          "species": "worg",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "bugbears",
+          "n": 12,
+          "unit": "living_individual",
+          "species": "bugbear",
+          "site": "goblin lair",
+          "plane": "Prime"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0043",
+          "value": 400,
+          "slots": [
+            [
+              "males",
+              0,
+              400
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0044",
+          "value": 240,
+          "slots": [
+            [
+              "females",
+              0,
+              240
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0045",
+          "value": 640,
+          "slots": [
+            [
+              "children",
+              0,
+              640
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0259",
+          "value": 50,
+          "slots": [
+            [
+              "males",
+              0,
+              50
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0260",
+          "value": 18,
+          "slots": [
+            [
+              "males",
+              50,
+              18
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0261",
+          "value": 9,
+          "slots": [
+            [
+              "males",
+              68,
+              9
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0048",
+          "value": 40,
+          "slots": [
+            [
+              "worgs",
+              0,
+              40
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0049",
+          "value": 30,
+          "slots": [
+            [
+              "worgs",
+              0,
+              30
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0050",
+          "value": 12,
+          "slots": [
+            [
+              "bugbears",
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0046",
+          "value": 1280,
+          "slots": [
+            [
+              "males",
+              0,
+              400
+            ],
+            [
+              "females",
+              0,
+              240
+            ],
+            [
+              "children",
+              0,
+              640
+            ]
+          ]
+        }
+      ],
+      "note": "Offices nested within base warriors as explicit hypothesis, mutually distinct; conditional mounted-force unmounted worgs and lair guards either nested or disjoint; mounted animals and separate captive obligations excluded from this partial certificate.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-011",
+      "id": "goblin_disjoint_worg_guards",
+      "source": "V106",
+      "pools": [
+        {
+          "id": "males",
+          "n": 400,
+          "unit": "living_individual",
+          "species": "goblin",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "n": 240,
+          "unit": "living_individual",
+          "species": "goblin",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "children",
+          "n": 640,
+          "unit": "living_individual",
+          "species": "goblin",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "worgs",
+          "n": 70,
+          "unit": "living_individual",
+          "species": "worg",
+          "site": "goblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "bugbears",
+          "n": 12,
+          "unit": "living_individual",
+          "species": "bugbear",
+          "site": "goblin lair",
+          "plane": "Prime"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0043",
+          "value": 400,
+          "slots": [
+            [
+              "males",
+              0,
+              400
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0044",
+          "value": 240,
+          "slots": [
+            [
+              "females",
+              0,
+              240
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0045",
+          "value": 640,
+          "slots": [
+            [
+              "children",
+              0,
+              640
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0259",
+          "value": 50,
+          "slots": [
+            [
+              "males",
+              0,
+              50
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0260",
+          "value": 18,
+          "slots": [
+            [
+              "males",
+              50,
+              18
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0261",
+          "value": 9,
+          "slots": [
+            [
+              "males",
+              68,
+              9
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0048",
+          "value": 40,
+          "slots": [
+            [
+              "worgs",
+              0,
+              40
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0049",
+          "value": 30,
+          "slots": [
+            [
+              "worgs",
+              40,
+              30
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0050",
+          "value": 12,
+          "slots": [
+            [
+              "bugbears",
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0046",
+          "value": 1280,
+          "slots": [
+            [
+              "males",
+              0,
+              400
+            ],
+            [
+              "females",
+              0,
+              240
+            ],
+            [
+              "children",
+              0,
+              640
+            ]
+          ]
+        }
+      ],
+      "note": "Offices nested within base warriors as explicit hypothesis, mutually distinct; conditional mounted-force unmounted worgs and lair guards either nested or disjoint; mounted animals and separate captive obligations excluded from this partial certificate.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-012",
+      "id": "hobgoblin_base_and_offices",
+      "source": "V106",
+      "pools": [
+        {
+          "id": "males",
+          "n": 200,
+          "unit": "living_individual",
+          "species": "hobgoblin",
+          "site": "subterranean hobgoblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "n": 300,
+          "unit": "living_individual",
+          "species": "hobgoblin",
+          "site": "subterranean hobgoblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "children",
+          "n": 600,
+          "unit": "living_individual",
+          "species": "hobgoblin",
+          "site": "subterranean hobgoblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "officers",
+          "n": 30,
+          "unit": "living_individual",
+          "species": "hobgoblin",
+          "site": "subterranean hobgoblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "chief_group",
+          "n": 21,
+          "unit": "living_individual",
+          "species": "hobgoblin",
+          "site": "subterranean hobgoblin lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "apes",
+          "n": 12,
+          "unit": "living_individual",
+          "species": "carnivorous ape",
+          "site": "subterranean hobgoblin lair",
+          "plane": "Prime"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0051",
+          "value": 200,
+          "slots": [
+            [
+              "males",
+              0,
+              200
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0052",
+          "value": 300,
+          "slots": [
+            [
+              "females",
+              0,
+              300
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0053",
+          "value": 600,
+          "slots": [
+            [
+              "children",
+              0,
+              600
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0054",
+          "value": 1100,
+          "slots": [
+            [
+              "males",
+              0,
+              200
+            ],
+            [
+              "females",
+              0,
+              300
+            ],
+            [
+              "children",
+              0,
+              600
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0055",
+          "value": 30,
+          "slots": [
+            [
+              "officers",
+              0,
+              30
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0262",
+          "value": 21,
+          "slots": [
+            [
+              "chief_group",
+              0,
+              21
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0056",
+          "value": 12,
+          "slots": [
+            [
+              "apes",
+              0,
+              12
+            ]
+          ]
+        }
+      ],
+      "note": "Officer stock explicitly additional to ordinary warriors; demographic ratios shown only for base 200; if all male officers included source denominator increases, so this is not a full demographic certificate.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-023",
+      "id": "kuo_toa_base_subsets",
+      "source": "V106",
+      "pools": [
+        {
+          "id": "base",
+          "n": 400,
+          "unit": "living_individual",
+          "species": "kuo-toa",
+          "site": "kuo-toa lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "tierA",
+          "n": 100,
+          "unit": "living_individual",
+          "species": "kuo-toa",
+          "site": "kuo-toa lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "tierB",
+          "n": 50,
+          "unit": "living_individual",
+          "species": "kuo-toa",
+          "site": "kuo-toa lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "offices",
+          "n": 32,
+          "unit": "living_individual",
+          "species": "kuo-toa",
+          "site": "kuo-toa lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "female_base",
+          "n": 80,
+          "unit": "living_individual",
+          "species": "kuo-toa",
+          "site": "kuo-toa lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "captive_base",
+          "n": 200,
+          "unit": "unresolved_captive_entity",
+          "species": "eligible captives unspecified",
+          "site": "kuo-toa lair",
+          "plane": "Prime"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0129",
+          "value": 400,
+          "slots": [
+            [
+              "base",
+              0,
+              400
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0253",
+          "value": 100,
+          "slots": [
+            [
+              "tierA",
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0254",
+          "value": 50,
+          "slots": [
+            [
+              "tierB",
+              0,
+              50
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0255",
+          "value": 550,
+          "slots": [
+            [
+              "base",
+              0,
+              400
+            ],
+            [
+              "tierA",
+              0,
+              100
+            ],
+            [
+              "tierB",
+              0,
+              50
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0256",
+          "value": 32,
+          "slots": [
+            [
+              "offices",
+              0,
+              32
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0257",
+          "value": 582,
+          "slots": [
+            [
+              "base",
+              0,
+              400
+            ],
+            [
+              "tierA",
+              0,
+              100
+            ],
+            [
+              "tierB",
+              0,
+              50
+            ],
+            [
+              "offices",
+              0,
+              32
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0130",
+          "value": 80,
+          "slots": [
+            [
+              "female_base",
+              0,
+              80
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0132",
+          "value": 200,
+          "slots": [
+            [
+              "captive_base",
+              0,
+              200
+            ]
+          ]
+        }
+      ],
+      "note": "Base ratios only; full male denominator and additional religious-area priests unresolved. This is partial, not replacement for V105 captive site or complete lair census.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-028",
+      "id": "gnoll_surface_hyenas",
+      "source": "V106",
+      "pools": [
+        {
+          "id": "males",
+          "n": 200,
+          "unit": "living_individual",
+          "species": "gnoll",
+          "site": "surface_hyenas gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "n": 100,
+          "unit": "living_individual",
+          "species": "gnoll",
+          "site": "surface_hyenas gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "young",
+          "n": 600,
+          "unit": "living_individual",
+          "species": "gnoll",
+          "site": "surface_hyenas gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "captives",
+          "n": 30,
+          "unit": "unresolved_captive_entity",
+          "species": "eligible captives unspecified",
+          "site": "surface_hyenas gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "guards",
+          "n": 16,
+          "unit": "living_individual",
+          "species": "hyena",
+          "site": "surface_hyenas gnoll lair",
+          "plane": "Prime"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0006",
+          "value": 200,
+          "slots": [
+            [
+              "males",
+              0,
+              200
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0007",
+          "value": 100,
+          "slots": [
+            [
+              "females",
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0008",
+          "value": 600,
+          "slots": [
+            [
+              "young",
+              0,
+              600
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0009",
+          "value": 30,
+          "slots": [
+            [
+              "captives",
+              0,
+              30
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0215",
+          "value": 16,
+          "slots": [
+            [
+              "guards",
+              0,
+              16
+            ]
+          ]
+        }
+      ],
+      "note": "Base adults and young only; leadership unresolved. Captives are minimum; guard/pet conditions are alternatives.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-028",
+      "id": "gnoll_surface_hyaenodons",
+      "source": "V106",
+      "pools": [
+        {
+          "id": "males",
+          "n": 200,
+          "unit": "living_individual",
+          "species": "gnoll",
+          "site": "surface_hyaenodons gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "females",
+          "n": 100,
+          "unit": "living_individual",
+          "species": "gnoll",
+          "site": "surface_hyaenodons gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "young",
+          "n": 600,
+          "unit": "living_individual",
+          "species": "gnoll",
+          "site": "surface_hyaenodons gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "captives",
+          "n": 30,
+          "unit": "unresolved_captive_entity",
+          "species": "eligible captives unspecified",
+          "site": "surface_hyaenodons gnoll lair",
+          "plane": "Prime"
+        },
+        {
+          "id": "guards",
+          "n": 12,
+          "unit": "living_individual",
+          "species": "hyaenodon",
+          "site": "surface_hyaenodons gnoll lair",
+          "plane": "Prime"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0006",
+          "value": 200,
+          "slots": [
+            [
+              "males",
+              0,
+              200
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0007",
+          "value": 100,
+          "slots": [
+            [
+              "females",
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0008",
+          "value": 600,
+          "slots": [
+            [
+              "young",
+              0,
+              600
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0009",
+          "value": 30,
+          "slots": [
+            [
+              "captives",
+              0,
+              30
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0216",
+          "value": 12,
+          "slots": [
+            [
+              "guards",
+              0,
+              12
+            ]
+          ]
+        }
+      ],
+      "note": "Base adults and young only; leadership unresolved. Captives are minimum; guard/pet conditions are alternatives.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-007",
+      "id": "migratory_grasshopper",
+      "source": "V112",
+      "pools": [
+        {
+          "id": "grasshoppers",
+          "n": 1000000,
+          "unit": "living_individual"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0023",
+          "value": 1000000,
+          "slots": [
+            [
+              "grasshoppers",
+              0,
+              1000000
+            ]
+          ]
+        }
+      ],
+      "note": "Grasshopper form swarm; temporal or alternative identity with locust unresolved.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-007",
+      "id": "migratory_locust",
+      "source": "V112",
+      "pools": [
+        {
+          "id": "locusts",
+          "n": 2000000,
+          "unit": "living_individual"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0024",
+          "value": 2000000,
+          "slots": [
+            [
+              "locusts",
+              0,
+              2000000
+            ]
+          ]
+        }
+      ],
+      "note": "Locust form swarm; no automatic addition to grasshopper swarm.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-017",
+      "id": "beholder_control_ordinary",
+      "source": "V112",
+      "pools": [
+        {
+          "id": "ordinary",
+          "n": 10,
+          "unit": "living_individual"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0083",
+          "value": 10,
+          "slots": [
+            [
+              "ordinary",
+              0,
+              10
+            ]
+          ]
+        }
+      ],
+      "note": "Ordinary controlled group alternative; controller not included in associated stock.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-017",
+      "id": "beholder_control_kin",
+      "source": "V112",
+      "pools": [
+        {
+          "id": "kin",
+          "n": 20,
+          "unit": "living_individual"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0084",
+          "value": 20,
+          "slots": [
+            [
+              "kin",
+              0,
+              20
+            ]
+          ]
+        }
+      ],
+      "note": "Abomination kin alternative; species composition unresolved.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-027",
+      "id": "storm_guard_rocs",
+      "source": "V112",
+      "pools": [
+        {
+          "id": "rocs",
+          "n": 2,
+          "unit": "living_individual"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0211",
+          "value": 2,
+          "slots": [
+            [
+              "rocs",
+              0,
+              2
+            ]
+          ]
+        }
+      ],
+      "note": "Land/aerial guard alternative; not simultaneous with griffons or underwater stock.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-027",
+      "id": "storm_guard_griffons",
+      "source": "V112",
+      "pools": [
+        {
+          "id": "griffons",
+          "n": 4,
+          "unit": "living_individual"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0212",
+          "value": 4,
+          "slots": [
+            [
+              "griffons",
+              0,
+              4
+            ]
+          ]
+        }
+      ],
+      "note": "Land/aerial guard alternative.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-019",
+      "id": "dolphin_guard_swordfish",
+      "source": "V111",
+      "pools": [
+        {
+          "id": "communities",
+          "n": 5,
+          "unit": "community_unit",
+          "profile": null
+        },
+        {
+          "id": "swordfish",
+          "n": 5,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0224",
+          "value": 4,
+          "slots": [
+            [
+              "communities",
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0094",
+          "value": 5,
+          "slots": [
+            [
+              "swordfish",
+              0,
+              5
+            ]
+          ]
+        }
+      ],
+      "note": "Fresh p59; focal community plus four nearby communities, members unknown; guards alternative. School reference not automatically focal community.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-019",
+      "id": "dolphin_guard_narwhal",
+      "source": "V111",
+      "pools": [
+        {
+          "id": "communities",
+          "n": 5,
+          "unit": "community_unit",
+          "profile": null
+        },
+        {
+          "id": "narwhal",
+          "n": 3,
+          "unit": "living_individual",
+          "profile": "S0475"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0224",
+          "value": 4,
+          "slots": [
+            [
+              "communities",
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0095",
+          "value": 3,
+          "slots": [
+            [
+              "narwhal",
+              0,
+              3
+            ]
+          ]
+        }
+      ],
+      "note": "Fresh p59; focal community plus four nearby communities, members unknown; guards alternative. School reference not automatically focal community.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-031",
+      "id": "rock_gnome_badgers",
+      "source": "V111",
+      "pools": [
+        {
+          "id": "adults",
+          "n": 300,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "children",
+          "n": 100,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "badgers",
+          "n": 30,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0117",
+          "value": 400,
+          "slots": [
+            [
+              "adults",
+              0,
+              300
+            ],
+            [
+              "children",
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0232",
+          "value": 30,
+          "slots": [
+            [
+              "badgers",
+              0,
+              30
+            ]
+          ]
+        }
+      ],
+      "note": "Fresh p159; 400 includes 100 children; allies are alternatives, not servants. Leader inclusion unresolved.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-031",
+      "id": "rock_gnome_giant_badgers",
+      "source": "V111",
+      "pools": [
+        {
+          "id": "adults",
+          "n": 300,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "children",
+          "n": 100,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "giant_badgers",
+          "n": 12,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0117",
+          "value": 400,
+          "slots": [
+            [
+              "adults",
+              0,
+              300
+            ],
+            [
+              "children",
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0233",
+          "value": 12,
+          "slots": [
+            [
+              "giant_badgers",
+              0,
+              12
+            ]
+          ]
+        }
+      ],
+      "note": "Fresh p159; 400 includes 100 children; allies are alternatives, not servants. Leader inclusion unresolved.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-031",
+      "id": "rock_gnome_wolverines",
+      "source": "V111",
+      "pools": [
+        {
+          "id": "adults",
+          "n": 300,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "children",
+          "n": 100,
+          "unit": "living_individual",
+          "profile": null
+        },
+        {
+          "id": "wolverines",
+          "n": 8,
+          "unit": "living_individual",
+          "profile": null
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0117",
+          "value": 400,
+          "slots": [
+            [
+              "adults",
+              0,
+              300
+            ],
+            [
+              "children",
+              0,
+              100
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0234",
+          "value": 8,
+          "slots": [
+            [
+              "wolverines",
+              0,
+              8
+            ]
+          ]
+        }
+      ],
+      "note": "Fresh p159; 400 includes 100 children; allies are alternatives, not servants. Leader inclusion unresolved.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-025",
+      "id": "nixie_80_gar",
+      "source": "V109",
+      "pools": [
+        {
+          "id": "family0",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family1",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family2",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family3",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family4",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family5",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family6",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family7",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family8",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family9",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "gar",
+          "n": 2,
+          "unit": "living_individual",
+          "site": "local"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0156",
+          "value": 80,
+          "slots": [
+            [
+              "family0",
+              0,
+              8
+            ],
+            [
+              "family1",
+              0,
+              8
+            ],
+            [
+              "family2",
+              0,
+              8
+            ],
+            [
+              "family3",
+              0,
+              8
+            ],
+            [
+              "family4",
+              0,
+              8
+            ],
+            [
+              "family5",
+              0,
+              8
+            ],
+            [
+              "family6",
+              0,
+              8
+            ],
+            [
+              "family7",
+              0,
+              8
+            ],
+            [
+              "family8",
+              0,
+              8
+            ],
+            [
+              "family9",
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0218",
+          "value": 2,
+          "slots": [
+            [
+              "gar",
+              0,
+              2
+            ]
+          ]
+        }
+      ],
+      "note": "Alternative printed tribe upper vs joint family maxima; neither branch resolves conflict. One-third young approximate; family sizes chosen at upper. Guard alternatives not simultaneous.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-029",
+      "id": "nixie_80_gar",
+      "source": "V109",
+      "pools": [
+        {
+          "id": "family0",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family1",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family2",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family3",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family4",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family5",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family6",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family7",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family8",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family9",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "gar",
+          "n": 2,
+          "unit": "living_individual",
+          "site": "local"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0156",
+          "value": 80,
+          "slots": [
+            [
+              "family0",
+              0,
+              8
+            ],
+            [
+              "family1",
+              0,
+              8
+            ],
+            [
+              "family2",
+              0,
+              8
+            ],
+            [
+              "family3",
+              0,
+              8
+            ],
+            [
+              "family4",
+              0,
+              8
+            ],
+            [
+              "family5",
+              0,
+              8
+            ],
+            [
+              "family6",
+              0,
+              8
+            ],
+            [
+              "family7",
+              0,
+              8
+            ],
+            [
+              "family8",
+              0,
+              8
+            ],
+            [
+              "family9",
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0218",
+          "value": 2,
+          "slots": [
+            [
+              "gar",
+              0,
+              2
+            ]
+          ]
+        }
+      ],
+      "note": "Alternative printed tribe upper vs joint family maxima; neither branch resolves conflict. One-third young approximate; family sizes chosen at upper. Guard alternatives not simultaneous.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-025",
+      "id": "nixie_80_pike",
+      "source": "V109",
+      "pools": [
+        {
+          "id": "family0",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family1",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family2",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family3",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family4",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family5",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family6",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family7",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family8",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family9",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "pike",
+          "n": 5,
+          "unit": "living_individual",
+          "site": "local"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0156",
+          "value": 80,
+          "slots": [
+            [
+              "family0",
+              0,
+              8
+            ],
+            [
+              "family1",
+              0,
+              8
+            ],
+            [
+              "family2",
+              0,
+              8
+            ],
+            [
+              "family3",
+              0,
+              8
+            ],
+            [
+              "family4",
+              0,
+              8
+            ],
+            [
+              "family5",
+              0,
+              8
+            ],
+            [
+              "family6",
+              0,
+              8
+            ],
+            [
+              "family7",
+              0,
+              8
+            ],
+            [
+              "family8",
+              0,
+              8
+            ],
+            [
+              "family9",
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0219",
+          "value": 5,
+          "slots": [
+            [
+              "pike",
+              0,
+              5
+            ]
+          ]
+        }
+      ],
+      "note": "Alternative printed tribe upper vs joint family maxima; neither branch resolves conflict. One-third young approximate; family sizes chosen at upper. Guard alternatives not simultaneous.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-029",
+      "id": "nixie_80_pike",
+      "source": "V109",
+      "pools": [
+        {
+          "id": "family0",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family1",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family2",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family3",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family4",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family5",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family6",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family7",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family8",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family9",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "pike",
+          "n": 5,
+          "unit": "living_individual",
+          "site": "local"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0156",
+          "value": 80,
+          "slots": [
+            [
+              "family0",
+              0,
+              8
+            ],
+            [
+              "family1",
+              0,
+              8
+            ],
+            [
+              "family2",
+              0,
+              8
+            ],
+            [
+              "family3",
+              0,
+              8
+            ],
+            [
+              "family4",
+              0,
+              8
+            ],
+            [
+              "family5",
+              0,
+              8
+            ],
+            [
+              "family6",
+              0,
+              8
+            ],
+            [
+              "family7",
+              0,
+              8
+            ],
+            [
+              "family8",
+              0,
+              8
+            ],
+            [
+              "family9",
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0219",
+          "value": 5,
+          "slots": [
+            [
+              "pike",
+              0,
+              5
+            ]
+          ]
+        }
+      ],
+      "note": "Alternative printed tribe upper vs joint family maxima; neither branch resolves conflict. One-third young approximate; family sizes chosen at upper. Guard alternatives not simultaneous.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-025",
+      "id": "nixie_120_gar",
+      "source": "V109",
+      "pools": [
+        {
+          "id": "family0",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family1",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family2",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family3",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family4",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family5",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family6",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family7",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family8",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family9",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family10",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family11",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family12",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family13",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family14",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "gar",
+          "n": 2,
+          "unit": "living_individual",
+          "site": "local"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0157",
+          "value": 120,
+          "slots": [
+            [
+              "family0",
+              0,
+              8
+            ],
+            [
+              "family1",
+              0,
+              8
+            ],
+            [
+              "family2",
+              0,
+              8
+            ],
+            [
+              "family3",
+              0,
+              8
+            ],
+            [
+              "family4",
+              0,
+              8
+            ],
+            [
+              "family5",
+              0,
+              8
+            ],
+            [
+              "family6",
+              0,
+              8
+            ],
+            [
+              "family7",
+              0,
+              8
+            ],
+            [
+              "family8",
+              0,
+              8
+            ],
+            [
+              "family9",
+              0,
+              8
+            ],
+            [
+              "family10",
+              0,
+              8
+            ],
+            [
+              "family11",
+              0,
+              8
+            ],
+            [
+              "family12",
+              0,
+              8
+            ],
+            [
+              "family13",
+              0,
+              8
+            ],
+            [
+              "family14",
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0218",
+          "value": 2,
+          "slots": [
+            [
+              "gar",
+              0,
+              2
+            ]
+          ]
+        }
+      ],
+      "note": "Alternative printed tribe upper vs joint family maxima; neither branch resolves conflict. One-third young approximate; family sizes chosen at upper. Guard alternatives not simultaneous.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-029",
+      "id": "nixie_120_gar",
+      "source": "V109",
+      "pools": [
+        {
+          "id": "family0",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family1",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family2",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family3",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family4",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family5",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family6",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family7",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family8",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family9",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family10",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family11",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family12",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family13",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family14",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "gar",
+          "n": 2,
+          "unit": "living_individual",
+          "site": "local"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0157",
+          "value": 120,
+          "slots": [
+            [
+              "family0",
+              0,
+              8
+            ],
+            [
+              "family1",
+              0,
+              8
+            ],
+            [
+              "family2",
+              0,
+              8
+            ],
+            [
+              "family3",
+              0,
+              8
+            ],
+            [
+              "family4",
+              0,
+              8
+            ],
+            [
+              "family5",
+              0,
+              8
+            ],
+            [
+              "family6",
+              0,
+              8
+            ],
+            [
+              "family7",
+              0,
+              8
+            ],
+            [
+              "family8",
+              0,
+              8
+            ],
+            [
+              "family9",
+              0,
+              8
+            ],
+            [
+              "family10",
+              0,
+              8
+            ],
+            [
+              "family11",
+              0,
+              8
+            ],
+            [
+              "family12",
+              0,
+              8
+            ],
+            [
+              "family13",
+              0,
+              8
+            ],
+            [
+              "family14",
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0218",
+          "value": 2,
+          "slots": [
+            [
+              "gar",
+              0,
+              2
+            ]
+          ]
+        }
+      ],
+      "note": "Alternative printed tribe upper vs joint family maxima; neither branch resolves conflict. One-third young approximate; family sizes chosen at upper. Guard alternatives not simultaneous.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-025",
+      "id": "nixie_120_pike",
+      "source": "V109",
+      "pools": [
+        {
+          "id": "family0",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family1",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family2",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family3",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family4",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family5",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family6",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family7",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family8",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family9",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family10",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family11",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family12",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family13",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family14",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "pike",
+          "n": 5,
+          "unit": "living_individual",
+          "site": "local"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0157",
+          "value": 120,
+          "slots": [
+            [
+              "family0",
+              0,
+              8
+            ],
+            [
+              "family1",
+              0,
+              8
+            ],
+            [
+              "family2",
+              0,
+              8
+            ],
+            [
+              "family3",
+              0,
+              8
+            ],
+            [
+              "family4",
+              0,
+              8
+            ],
+            [
+              "family5",
+              0,
+              8
+            ],
+            [
+              "family6",
+              0,
+              8
+            ],
+            [
+              "family7",
+              0,
+              8
+            ],
+            [
+              "family8",
+              0,
+              8
+            ],
+            [
+              "family9",
+              0,
+              8
+            ],
+            [
+              "family10",
+              0,
+              8
+            ],
+            [
+              "family11",
+              0,
+              8
+            ],
+            [
+              "family12",
+              0,
+              8
+            ],
+            [
+              "family13",
+              0,
+              8
+            ],
+            [
+              "family14",
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0219",
+          "value": 5,
+          "slots": [
+            [
+              "pike",
+              0,
+              5
+            ]
+          ]
+        }
+      ],
+      "note": "Alternative printed tribe upper vs joint family maxima; neither branch resolves conflict. One-third young approximate; family sizes chosen at upper. Guard alternatives not simultaneous.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-029",
+      "id": "nixie_120_pike",
+      "source": "V109",
+      "pools": [
+        {
+          "id": "family0",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family1",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family2",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family3",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family4",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family5",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family6",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family7",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family8",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family9",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family10",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family11",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family12",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family13",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "family14",
+          "n": 8,
+          "unit": "living_individual",
+          "site": "local"
+        },
+        {
+          "id": "pike",
+          "n": 5,
+          "unit": "living_individual",
+          "site": "local"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0157",
+          "value": 120,
+          "slots": [
+            [
+              "family0",
+              0,
+              8
+            ],
+            [
+              "family1",
+              0,
+              8
+            ],
+            [
+              "family2",
+              0,
+              8
+            ],
+            [
+              "family3",
+              0,
+              8
+            ],
+            [
+              "family4",
+              0,
+              8
+            ],
+            [
+              "family5",
+              0,
+              8
+            ],
+            [
+              "family6",
+              0,
+              8
+            ],
+            [
+              "family7",
+              0,
+              8
+            ],
+            [
+              "family8",
+              0,
+              8
+            ],
+            [
+              "family9",
+              0,
+              8
+            ],
+            [
+              "family10",
+              0,
+              8
+            ],
+            [
+              "family11",
+              0,
+              8
+            ],
+            [
+              "family12",
+              0,
+              8
+            ],
+            [
+              "family13",
+              0,
+              8
+            ],
+            [
+              "family14",
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0219",
+          "value": 5,
+          "slots": [
+            [
+              "pike",
+              0,
+              5
+            ]
+          ]
+        }
+      ],
+      "note": "Alternative printed tribe upper vs joint family maxima; neither branch resolves conflict. One-third young approximate; family sizes chosen at upper. Guard alternatives not simultaneous.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-024",
+      "id": "ordinary_sahuagin_lair_distinct",
+      "source": "V112",
+      "pools": [
+        {
+          "id": "band",
+          "n": 80,
+          "unit": "living_individual"
+        },
+        {
+          "id": "band_officers",
+          "n": 9,
+          "unit": "living_individual"
+        },
+        {
+          "id": "baron_guards",
+          "n": 10,
+          "unit": "living_individual"
+        },
+        {
+          "id": "female",
+          "n": 120,
+          "unit": "living_individual"
+        },
+        {
+          "id": "hatchling",
+          "n": 40,
+          "unit": "living_individual"
+        },
+        {
+          "id": "eggs",
+          "n": 80,
+          "unit": "egg"
+        },
+        {
+          "id": "sharks",
+          "n": 8,
+          "unit": "living_individual"
+        }
+      ],
+      "evaluations": [
+        {
+          "claim": "CEN-0153",
+          "value": 170,
+          "slots": [
+            [
+              "baron_guards",
+              0,
+              10
+            ],
+            [
+              "female",
+              0,
+              120
+            ],
+            [
+              "hatchling",
+              0,
+              40
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0154",
+          "value": 80,
+          "slots": [
+            [
+              "eggs",
+              0,
+              80
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0189",
+          "value": 8,
+          "slots": [
+            [
+              "sharks",
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "claim": "CEN-0264",
+          "value": 9,
+          "slots": [
+            [
+              "band_officers",
+              0,
+              9
+            ]
+          ]
+        }
+      ],
+      "note": "80 normal band members plus 9 band offices plus 1 baron/9 guards/120 females/40 hatchlings; ordinary lair, not prince or capital; additional priests unresolved. Distinct offices scenario only.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-024",
+      "id": "sahuagin_nested_offices",
+      "source": "V107",
+      "evaluations": [
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province1_female"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province1_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province1_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province1_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province1_prince",
+            "province1_guard",
+            "province1_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province2_female"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province2_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province2_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province2_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province2_prince",
+            "province2_guard",
+            "province2_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province3_female"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province3_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province3_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province3_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province3_prince",
+            "province3_guard",
+            "province3_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province4_female"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province4_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province4_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province4_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province4_prince",
+            "province4_guard",
+            "province4_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province5_female"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province5_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province5_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province5_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province5_prince",
+            "province5_guard",
+            "province5_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province6_female"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province6_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province6_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province6_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province6_prince",
+            "province6_guard",
+            "province6_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province7_female"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province7_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province7_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province7_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province7_prince",
+            "province7_guard",
+            "province7_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province8_female"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province8_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province8_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province8_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province8_prince",
+            "province8_guard",
+            "province8_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province9_female"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province9_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province9_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province9_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province9_prince",
+            "province9_guard",
+            "province9_priest"
+          ]
+        }
+      ],
+      "note": "Prince lairs in existing provincial network; do not add again to V115b capital model.",
+      "global_additive": false
+    },
+    {
+      "component": "SCOPE-COMP-024",
+      "id": "sahuagin_distinct_offices",
+      "source": "V107",
+      "evaluations": [
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province1_female_base240"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province1_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province1_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province1_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province1_prince",
+            "province1_guard",
+            "province1_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province2_female_base240"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province2_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province2_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province2_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province2_prince",
+            "province2_guard",
+            "province2_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province3_female_base240"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province3_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province3_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province3_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province3_prince",
+            "province3_guard",
+            "province3_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province4_female_base240"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province4_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province4_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province4_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province4_prince",
+            "province4_guard",
+            "province4_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province5_female_base240"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province5_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province5_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province5_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province5_prince",
+            "province5_guard",
+            "province5_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province6_female_base240"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province6_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province6_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province6_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province6_prince",
+            "province6_guard",
+            "province6_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province7_female_base240"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province7_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province7_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province7_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province7_prince",
+            "province7_guard",
+            "province7_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province8_female_base240"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province8_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province8_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province8_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province8_prince",
+            "province8_guard",
+            "province8_priest"
+          ]
+        },
+        {
+          "claim": "CEN-0186",
+          "value": 240,
+          "slot_ids": [
+            "province9_female_base240"
+          ]
+        },
+        {
+          "claim": "CEN-0187",
+          "value": 80,
+          "slot_ids": [
+            "province9_hatchling"
+          ]
+        },
+        {
+          "claim": "CEN-0188",
+          "value": 160,
+          "slot_ids": [
+            "province9_egg"
+          ]
+        },
+        {
+          "claim": "CEN-0190",
+          "value": 24,
+          "slot_ids": [
+            "province9_shark"
+          ]
+        },
+        {
+          "claim": "CEN-0265",
+          "value": 15,
+          "slot_ids": [
+            "province9_prince",
+            "province9_guard",
+            "province9_priest"
+          ]
+        }
+      ],
+      "note": "Prince lairs in existing provincial network; do not add again to V115b capital model.",
+      "global_additive": false
+    }
+  ],
+  "component_dispositions": [
+    {
+      "component": "SCOPE-COMP-002",
+      "reference_coverage": "all_numeric_references_covered",
+      "single_case_full_reference": true,
+      "missing": [],
+      "case_ids": [
+        "kobold_boar",
+        "kobold_weasel"
+      ],
+      "physical_joint_solution": false
+    },
+    {
+      "component": "SCOPE-COMP-007",
+      "reference_coverage": "all_numeric_references_covered",
+      "single_case_full_reference": false,
+      "missing": [],
+      "case_ids": [
+        "migratory_grasshopper",
+        "migratory_locust"
+      ],
+      "physical_joint_solution": false
+    },
+    {
+      "component": "SCOPE-COMP-011",
+      "reference_coverage": "all_numeric_references_covered",
+      "single_case_full_reference": true,
+      "missing": [],
+      "case_ids": [
+        "goblin_nested_worg_guards",
+        "goblin_disjoint_worg_guards"
+      ],
+      "physical_joint_solution": false
+    },
+    {
+      "component": "SCOPE-COMP-012",
+      "reference_coverage": "all_numeric_references_covered",
+      "single_case_full_reference": true,
+      "missing": [],
+      "case_ids": [
+        "hobgoblin_base_and_offices"
+      ],
+      "physical_joint_solution": false
+    },
+    {
+      "component": "SCOPE-COMP-014",
+      "reference_coverage": "all_numeric_references_covered",
+      "single_case_full_reference": false,
+      "missing": [],
+      "case_ids": [
+        "kobold_boar",
+        "kobold_weasel"
+      ],
+      "physical_joint_solution": false
+    },
+    {
+      "component": "SCOPE-COMP-017",
+      "reference_coverage": "all_numeric_references_covered",
+      "single_case_full_reference": false,
+      "missing": [],
+      "case_ids": [
+        "beholder_control_ordinary",
+        "beholder_control_kin"
+      ],
+      "physical_joint_solution": false
+    },
+    {
+      "component": "SCOPE-COMP-019",
+      "reference_coverage": "all_numeric_references_covered",
+      "single_case_full_reference": false,
+      "missing": [],
+      "case_ids": [
+        "dolphin_guard_swordfish",
+        "dolphin_guard_narwhal"
+      ],
+      "physical_joint_solution": false
+    },
+    {
+      "component": "SCOPE-COMP-023",
+      "reference_coverage": "partial",
+      "single_case_full_reference": false,
+      "missing": [
+        "CEN-0131"
+      ],
+      "case_ids": [
+        "kuo_toa_base_subsets"
+      ],
+      "physical_joint_solution": false
+    },
+    {
+      "component": "SCOPE-COMP-024",
+      "reference_coverage": "all_numeric_references_covered",
+      "single_case_full_reference": false,
+      "missing": [],
+      "case_ids": [
+        "ordinary_sahuagin_lair_distinct",
+        "sahuagin_nested_offices",
+        "sahuagin_distinct_offices"
+      ],
+      "physical_joint_solution": false
+    },
+    {
+      "component": "SCOPE-COMP-025",
+      "reference_coverage": "all_numeric_references_covered",
+      "single_case_full_reference": false,
+      "missing": [],
+      "case_ids": [
+        "nixie_80_gar",
+        "nixie_80_pike",
+        "nixie_120_gar",
+        "nixie_120_pike"
+      ],
+      "physical_joint_solution": false
+    },
+    {
+      "component": "SCOPE-COMP-027",
+      "reference_coverage": "all_numeric_references_covered",
+      "single_case_full_reference": false,
+      "missing": [],
+      "case_ids": [
+        "storm_guard_rocs",
+        "storm_guard_griffons"
+      ],
+      "physical_joint_solution": false
+    },
+    {
+      "component": "SCOPE-COMP-028",
+      "reference_coverage": "all_numeric_references_covered",
+      "single_case_full_reference": false,
+      "missing": [],
+      "case_ids": [
+        "gnoll_surface_hyenas",
+        "gnoll_surface_hyaenodons"
+      ],
+      "physical_joint_solution": false
+    },
+    {
+      "component": "SCOPE-COMP-029",
+      "reference_coverage": "all_numeric_references_covered",
+      "single_case_full_reference": false,
+      "missing": [],
+      "case_ids": [
+        "nixie_80_gar",
+        "nixie_80_pike",
+        "nixie_120_gar",
+        "nixie_120_pike"
+      ],
+      "physical_joint_solution": false
+    },
+    {
+      "component": "SCOPE-COMP-031",
+      "reference_coverage": "all_numeric_references_covered",
+      "single_case_full_reference": false,
+      "missing": [],
+      "case_ids": [
+        "rock_gnome_badgers",
+        "rock_gnome_giant_badgers",
+        "rock_gnome_wolverines"
+      ],
+      "physical_joint_solution": false
+    }
+  ],
+  "denominator_sensitivity": {
+    "goblin": [
+      {
+        "extra": 0,
+        "male": 400,
+        "female": 240,
+        "young": 640,
+        "total": 1280
+      },
+      {
+        "extra": 50,
+        "male": 450,
+        "female": 270,
+        "young": 720,
+        "total": 1440
+      },
+      {
+        "extra": 68,
+        "male": 468,
+        "female": 281,
+        "young": 749,
+        "total": 1498
+      },
+      {
+        "extra": 77,
+        "male": 477,
+        "female": 287,
+        "young": 764,
+        "total": 1528
+      }
+    ],
+    "hobgoblin": [
+      {
+        "extra": 30,
+        "male": 230,
+        "female": 345,
+        "young": 690,
+        "total": 1265
+      },
+      {
+        "extra": 51,
+        "male": 251,
+        "female": 377,
+        "young": 753,
+        "total": 1381
+      }
+    ],
+    "kuo_toa": [
+      {
+        "male": 550,
+        "female": 110,
+        "young": 165,
+        "captives": 275,
+        "total": 825
+      },
+      {
+        "male": 582,
+        "female": 117,
+        "young": 175,
+        "captives": 291,
+        "total": 874
+      }
+    ]
+  },
+  "held_routes": [
+    {
+      "claim": "CEN-0087",
+      "unit": "hut",
+      "count": 8,
+      "site": "marsh community",
+      "status": "structure_witness_only",
+      "stock_selected": null,
+      "alternatives": [],
+      "condition": "16 encounter individuals may share site only as an explicit scenario; no occupancy ratio",
+      "resource": [
+        "marsh vegetation for structures",
+        "prey"
+      ],
+      "global_additive": false
+    },
+    {
+      "claim": "CEN-0123",
+      "unit": "family",
+      "count": 16,
+      "site": "subterranean clan",
+      "status": "family_witness_only",
+      "stock_selected": null,
+      "alternatives": [],
+      "condition": "48 encounter members cannot establish complete family membership; distinct maternal family groups, chief drawn from elders; published reproductive output one or two offspring per birth, 75% male births, approximately balanced adult sex ratio; no birth interval",
+      "resource": [
+        "small subterranean chambers",
+        "insects",
+        "meat and carrion (especially lizards)",
+        "fungi and molds",
+        "optional rat association"
+      ],
+      "global_additive": false
+    },
+    {
+      "claim": "CEN-0142",
+      "unit": "pack",
+      "count": 4,
+      "site": "warm underground or dark forest mold man settlement",
+      "status": "conditional_alternative_stock_witnesses",
+      "stock_selected": null,
+      "alternatives": [
+        {
+          "mode": "one_encounter_maximum_across_four_packs",
+          "pack_sizes": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "stock": 20,
+          "condition": "Assumed equal disjoint packs; encounter fallback satisfied only if all four can be encountered together, not established"
+        },
+        {
+          "mode": "one_maximum_pack_plus_three_small_packs",
+          "pack_sizes": [
+            20,
+            2,
+            2,
+            2
+          ],
+          "stock": 26,
+          "condition": "Each pack treated as a possible encounter; other three use encounter lower endpoint, assumption"
+        },
+        {
+          "mode": "four_maximum_packs",
+          "pack_sizes": [
+            20,
+            20,
+            20,
+            20
+          ],
+          "stock": 80,
+          "condition": "All four packs individually use encounter maximum; conservative scenario, not minimum"
+        }
+      ],
+      "condition": "No chosen stock; three explicit scenarios, none is a proven minimum or a published resident census.",
+      "resource": [
+        "animal prey",
+        "seed-growing substrate"
+      ],
+      "global_additive": false
+    },
+    {
+      "claim": "CEN-0201",
+      "unit": "shaman role",
+      "count": 6,
+      "site": "urd lair",
+      "status": "role_witness_only",
+      "stock_selected": null,
+      "alternatives": [],
+      "condition": "six distinct members; nesting in 300 encounter stock conditional on co-residence and role compatibility; chief/subchief overlap not resolved",
+      "resource": [
+        "nocturnal hunting",
+        "bat communication does not establish bat stock requirement"
+      ],
+      "global_additive": false
+    },
+    {
+      "claim": "CEN-0235",
+      "unit": "illithid associate",
+      "count": 2,
+      "site": "grimlock wandering group",
+      "status": "association_witness_only",
+      "stock_selected": null,
+      "alternatives": [
+        {
+          "mode": "city_reuse",
+          "additional": 0,
+          "condition": "route and phase compatibility; city census measured before departure or includes absent residents"
+        },
+        {
+          "mode": "separate",
+          "additional": 2,
+          "condition": "simultaneous city floor and independent wandering group"
+        }
+      ],
+      "condition": "2% encounter branch, not simultaneous extra city residents; two distinct illithids from 2000 city stock only if compatible route and phase, otherwise separate stock",
+      "resource": [
+        "humanoid flesh",
+        "conditional access to illithid discarded bodies"
+      ],
+      "global_additive": false
+    }
+  ],
+  "summary": {
+    "prior_covered": 19,
+    "remaining_components_reviewed": 14,
+    "additional_reference_union_complete": 13,
+    "additional_single_case_complete": 3,
+    "reference_union_total": 32,
+    "records": 32,
+    "held_routes": 5,
+    "assertions": 1375
+  },
+  "global_census": null,
+  "prime_area": null
+}
