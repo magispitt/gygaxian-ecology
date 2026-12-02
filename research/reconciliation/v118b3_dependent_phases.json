@@ -1,0 +1,2008 @@
+{
+  "version": "V118b3",
+  "scope": "Conditional local phase witnesses only; no cross-case physical allocation. Historical remains and identities not global additive. V118b1/b2 retained. Mixed fresh and inherited verification identified per case.",
+  "summary": {
+    "new_cases": 17,
+    "new_dependent_profiles": 17,
+    "cumulative_case_profiles": 35,
+    "construct_profiles": 13,
+    "held": 64,
+    "assertions": 254,
+    "rejection_tests": 34
+  },
+  "source_recheck": {
+    "profile": "S0154",
+    "printed_page": 120,
+    "pdf_page": 123,
+    "field": "Number Appearing",
+    "prior_canonical": "1-4",
+    "visual_read": "1-4",
+    "extracted_text": "1",
+    "decision": "retain canonical and inherited target 4; V118b2 discrepancy hold resolved",
+    "verification": "direct original page image inspected in current turn; no PDF checksum verification",
+    "supersedes": "V118b2 phycomid_host_conversion discrepancy hold only"
+  },
+  "prior_cases": "research/reconciliation/v118b2_dependent_phases.json",
+  "cases": [
+    {
+      "id": "elemental_air_transfer",
+      "profiles": [
+        "S0125"
+      ],
+      "printed_pages": [
+        98,
+        99
+      ],
+      "verification": "fresh generic prose p98; individual shell/site conditions inherited from registered classification/evidence",
+      "variables": [
+        {
+          "id": "native_before",
+          "value": 1,
+          "phase": "previsit",
+          "unit": "planar_identity"
+        },
+        {
+          "id": "prime_visitor",
+          "value": 1,
+          "phase": "visit",
+          "unit": "same_planar_identity"
+        },
+        {
+          "id": "local_shell",
+          "value": 1,
+          "phase": "visit",
+          "unit": "elemental_shell"
+        },
+        {
+          "id": "native_returned",
+          "value": 1,
+          "phase": "postvisit",
+          "unit": "same_planar_identity"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "native_before": 1
+          },
+          "op": "ge",
+          "rhs": 1
+        },
+        {
+          "terms": {
+            "native_before": 1,
+            "prime_visitor": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        },
+        {
+          "terms": {
+            "prime_visitor": 1,
+            "local_shell": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        },
+        {
+          "terms": {
+            "native_returned": 1,
+            "prime_visitor": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        }
+      ],
+      "source": "Common elemental normally native to its own Inner Plane; magical summoning requires a local shell; shell destruction returns the being. Site: open air and gusts",
+      "assumptions": "Ordinary summoned visit followed by return; no concurrent native residence for that same identity.",
+      "holds": [
+        "Qualified summoner, timing, site capacity and persistent native population unresolved; shell not independent individual."
+      ],
+      "demographic_evidence_refs": [
+        {
+          "record_prefix": "\"Elemental, General\",98,",
+          "measure": "Material occurrence"
+        }
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "elemental_earth_transfer",
+      "profiles": [
+        "S0126"
+      ],
+      "printed_pages": [
+        98,
+        99
+      ],
+      "verification": "fresh generic prose p98; individual shell/site conditions inherited from registered classification/evidence",
+      "variables": [
+        {
+          "id": "native_before",
+          "value": 1,
+          "phase": "previsit",
+          "unit": "planar_identity"
+        },
+        {
+          "id": "prime_visitor",
+          "value": 1,
+          "phase": "visit",
+          "unit": "same_planar_identity"
+        },
+        {
+          "id": "local_shell",
+          "value": 1,
+          "phase": "visit",
+          "unit": "elemental_shell"
+        },
+        {
+          "id": "native_returned",
+          "value": 1,
+          "phase": "postvisit",
+          "unit": "same_planar_identity"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "native_before": 1
+          },
+          "op": "ge",
+          "rhs": 1
+        },
+        {
+          "terms": {
+            "native_before": 1,
+            "prime_visitor": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        },
+        {
+          "terms": {
+            "prime_visitor": 1,
+            "local_shell": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        },
+        {
+          "terms": {
+            "native_returned": 1,
+            "prime_visitor": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        }
+      ],
+      "source": "Common elemental normally native to its own Inner Plane; magical summoning requires a local shell; shell destruction returns the being. Site: earth or stone",
+      "assumptions": "Ordinary summoned visit followed by return; no concurrent native residence for that same identity.",
+      "holds": [
+        "Qualified summoner, timing, site capacity and persistent native population unresolved; shell not independent individual."
+      ],
+      "demographic_evidence_refs": [
+        {
+          "record_prefix": "\"Elemental, General\",98,",
+          "measure": "Material occurrence"
+        }
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "elemental_fire_transfer",
+      "profiles": [
+        "S0127"
+      ],
+      "printed_pages": [
+        98,
+        100
+      ],
+      "verification": "fresh generic prose p98; individual shell/site conditions inherited from registered classification/evidence",
+      "variables": [
+        {
+          "id": "native_before",
+          "value": 1,
+          "phase": "previsit",
+          "unit": "planar_identity"
+        },
+        {
+          "id": "prime_visitor",
+          "value": 1,
+          "phase": "visit",
+          "unit": "same_planar_identity"
+        },
+        {
+          "id": "local_shell",
+          "value": 1,
+          "phase": "visit",
+          "unit": "elemental_shell"
+        },
+        {
+          "id": "native_returned",
+          "value": 1,
+          "phase": "postvisit",
+          "unit": "same_planar_identity"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "native_before": 1
+          },
+          "op": "ge",
+          "rhs": 1
+        },
+        {
+          "terms": {
+            "native_before": 1,
+            "prime_visitor": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        },
+        {
+          "terms": {
+            "prime_visitor": 1,
+            "local_shell": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        },
+        {
+          "terms": {
+            "native_returned": 1,
+            "prime_visitor": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        }
+      ],
+      "source": "Common elemental normally native to its own Inner Plane; magical summoning requires a local shell; shell destruction returns the being. Site: flame at least 6 ft diameter and 4 ft high",
+      "assumptions": "Ordinary summoned visit followed by return; no concurrent native residence for that same identity.",
+      "holds": [
+        "Qualified summoner, timing, site capacity and persistent native population unresolved; shell not independent individual."
+      ],
+      "demographic_evidence_refs": [
+        {
+          "record_prefix": "\"Elemental, General\",98,",
+          "measure": "Material occurrence"
+        },
+        {
+          "record_prefix": "\"Elemental, Fire\",100,",
+          "measure": "Conjuration flame"
+        }
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "elemental_water_transfer",
+      "profiles": [
+        "S0128"
+      ],
+      "printed_pages": [
+        98,
+        100
+      ],
+      "verification": "fresh generic prose p98; individual shell/site conditions inherited from registered classification/evidence",
+      "variables": [
+        {
+          "id": "native_before",
+          "value": 1,
+          "phase": "previsit",
+          "unit": "planar_identity"
+        },
+        {
+          "id": "prime_visitor",
+          "value": 1,
+          "phase": "visit",
+          "unit": "same_planar_identity"
+        },
+        {
+          "id": "local_shell",
+          "value": 1,
+          "phase": "visit",
+          "unit": "elemental_shell"
+        },
+        {
+          "id": "native_returned",
+          "value": 1,
+          "phase": "postvisit",
+          "unit": "same_planar_identity"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "native_before": 1
+          },
+          "op": "ge",
+          "rhs": 1
+        },
+        {
+          "terms": {
+            "native_before": 1,
+            "prime_visitor": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        },
+        {
+          "terms": {
+            "prime_visitor": 1,
+            "local_shell": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        },
+        {
+          "terms": {
+            "native_returned": 1,
+            "prime_visitor": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        }
+      ],
+      "source": "Common elemental normally native to its own Inner Plane; magical summoning requires a local shell; shell destruction returns the being. Site: at least 1000 cubic feet watery liquid; no more than 60 yards from source water on land",
+      "assumptions": "Ordinary summoned visit followed by return; no concurrent native residence for that same identity.",
+      "holds": [
+        "Qualified summoner, timing, site capacity and persistent native population unresolved; shell not independent individual."
+      ],
+      "demographic_evidence_refs": [
+        {
+          "record_prefix": "\"Elemental, General\",98,",
+          "measure": "Material occurrence"
+        },
+        {
+          "record_prefix": "\"Elemental, Water\",100,",
+          "measure": "Conjuration liquid"
+        },
+        {
+          "record_prefix": "\"Elemental, Water\",100,",
+          "measure": "Maximum source-water separation"
+        }
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "remains_common",
+      "profiles": [
+        "S0400"
+      ],
+      "printed_pages": [
+        315
+      ],
+      "verification": "fresh extracted prose and inherited canonical classification; no new image transcription",
+      "variables": [
+        {
+          "id": "active_undead",
+          "value": 30,
+          "phase": "initial",
+          "unit": "animated_remains"
+        },
+        {
+          "id": "distinct_body_inputs",
+          "value": 30,
+          "phase": "preinitial",
+          "unit": "body_identity:human_or_demihuman_bones"
+        },
+        {
+          "id": "successful_animations",
+          "value": 30,
+          "phase": "preinitial",
+          "unit": "individual_animation_outcome"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "active_undead": 1
+          },
+          "op": "ge",
+          "rhs": 30
+        },
+        {
+          "terms": {
+            "distinct_body_inputs": 1,
+            "active_undead": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        },
+        {
+          "terms": {
+            "successful_animations": 1,
+            "active_undead": -1
+          },
+          "op": "ge",
+          "rhs": 0
+        }
+      ],
+      "source": "Magically joined bones; intact remains can be reanimated after deactivation.",
+      "assumptions": "One distinct body input per concurrent active entity, under ordinary creation; outcome count not number of spells cast.",
+      "holds": [
+        "Creator eligibility and body supply not verified.",
+        "No simultaneous reuse of one physical body across skeleton/zombie cases; disjointness between cases still pending. No claim about additional living residents."
+      ],
+      "demographic_evidence_refs": [
+        {
+          "record_prefix": "Skeleton,315,",
+          "measure": "Creation and reanimation"
+        }
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "remains_animal",
+      "profiles": [
+        "S0401"
+      ],
+      "printed_pages": [
+        315
+      ],
+      "verification": "fresh extracted prose and inherited canonical classification; no new image transcription",
+      "variables": [
+        {
+          "id": "active_undead",
+          "value": 20,
+          "phase": "initial",
+          "unit": "animated_remains"
+        },
+        {
+          "id": "distinct_body_inputs",
+          "value": 20,
+          "phase": "preinitial",
+          "unit": "body_identity:human_sized_or_smaller_animal_bones"
+        },
+        {
+          "id": "successful_animations",
+          "value": 20,
+          "phase": "preinitial",
+          "unit": "individual_animation_outcome"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "active_undead": 1
+          },
+          "op": "ge",
+          "rhs": 20
+        },
+        {
+          "terms": {
+            "distinct_body_inputs": 1,
+            "active_undead": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        },
+        {
+          "terms": {
+            "successful_animations": 1,
+            "active_undead": -1
+          },
+          "op": "ge",
+          "rhs": 0
+        }
+      ],
+      "source": "Magically joined bones; intact remains can be reanimated after deactivation.",
+      "assumptions": "One distinct body input per concurrent active entity, under ordinary creation; outcome count not number of spells cast.",
+      "holds": [
+        "Creator eligibility and body supply not verified.",
+        "No simultaneous reuse of one physical body across skeleton/zombie cases; disjointness between cases still pending. No claim about additional living residents."
+      ],
+      "demographic_evidence_refs": [
+        {
+          "record_prefix": "Skeleton,315,",
+          "measure": "Creation and reanimation"
+        }
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "remains_monster",
+      "profiles": [
+        "S0402"
+      ],
+      "printed_pages": [
+        315
+      ],
+      "verification": "fresh extracted prose and inherited canonical classification; no new image transcription",
+      "variables": [
+        {
+          "id": "active_undead",
+          "value": 6,
+          "phase": "initial",
+          "unit": "animated_remains"
+        },
+        {
+          "id": "distinct_body_inputs",
+          "value": 6,
+          "phase": "preinitial",
+          "unit": "body_identity:large_humanoid_bones"
+        },
+        {
+          "id": "successful_animations",
+          "value": 6,
+          "phase": "preinitial",
+          "unit": "individual_animation_outcome"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "active_undead": 1
+          },
+          "op": "ge",
+          "rhs": 6
+        },
+        {
+          "terms": {
+            "distinct_body_inputs": 1,
+            "active_undead": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        },
+        {
+          "terms": {
+            "successful_animations": 1,
+            "active_undead": -1
+          },
+          "op": "ge",
+          "rhs": 0
+        }
+      ],
+      "source": "Magically joined bones; intact remains can be reanimated after deactivation.",
+      "assumptions": "One distinct body input per concurrent active entity, under ordinary creation; outcome count not number of spells cast.",
+      "holds": [
+        "Creator eligibility and body supply not verified.",
+        "No simultaneous reuse of one physical body across skeleton/zombie cases; disjointness between cases still pending. No claim about additional living residents."
+      ],
+      "demographic_evidence_refs": [
+        {
+          "record_prefix": "Skeleton,315,",
+          "measure": "Creation and reanimation"
+        }
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "remains_giant",
+      "profiles": [
+        "S0403"
+      ],
+      "printed_pages": [
+        316
+      ],
+      "verification": "inherited reviewed population_units classification and demographic evidence where cited; no fresh prose/image review for this case",
+      "variables": [
+        {
+          "id": "active_undead",
+          "value": 8,
+          "phase": "initial",
+          "unit": "animated_remains"
+        },
+        {
+          "id": "distinct_body_inputs",
+          "value": 8,
+          "phase": "preinitial",
+          "unit": "body_identity:normal_human_or_demihuman_skeleton"
+        },
+        {
+          "id": "successful_animations",
+          "value": 8,
+          "phase": "preinitial",
+          "unit": "individual_animation_outcome"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "active_undead": 1
+          },
+          "op": "ge",
+          "rhs": 8
+        },
+        {
+          "terms": {
+            "distinct_body_inputs": 1,
+            "active_undead": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        },
+        {
+          "terms": {
+            "successful_animations": 1,
+            "active_undead": -1
+          },
+          "op": "ge",
+          "rhs": 0
+        }
+      ],
+      "source": "Enlarged normal humanoid skeleton, not giant bones; creation reported unsuccessful outside Ravenloft.",
+      "assumptions": "One distinct body input per concurrent active entity, under ordinary creation; outcome count not number of spells cast.",
+      "holds": [
+        "Ravenloft-specific feasibility remains held; no Prime manufacture asserted.",
+        "No simultaneous reuse of one physical body across skeleton/zombie cases; disjointness between cases still pending. No claim about additional living residents."
+      ],
+      "demographic_evidence_refs": [],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "remains_common_zombie",
+      "profiles": [
+        "S0491"
+      ],
+      "printed_pages": [
+        373
+      ],
+      "verification": "fresh extracted prose and inherited canonical classification; no new image transcription",
+      "variables": [
+        {
+          "id": "active_undead",
+          "value": 24,
+          "phase": "initial",
+          "unit": "animated_remains"
+        },
+        {
+          "id": "distinct_body_inputs",
+          "value": 24,
+          "phase": "preinitial",
+          "unit": "body_identity:dead_humanoid_body"
+        },
+        {
+          "id": "successful_animations",
+          "value": 24,
+          "phase": "preinitial",
+          "unit": "individual_animation_outcome"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "active_undead": 1
+          },
+          "op": "ge",
+          "rhs": 24
+        },
+        {
+          "terms": {
+            "distinct_body_inputs": 1,
+            "active_undead": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        },
+        {
+          "terms": {
+            "successful_animations": 1,
+            "active_undead": -1
+          },
+          "op": "ge",
+          "rhs": 0
+        }
+      ],
+      "source": "Animated corpse, not a separate living creature; body condition retained.",
+      "assumptions": "One distinct body input per concurrent active entity, under ordinary creation; outcome count not number of spells cast.",
+      "holds": [
+        "Creator eligibility and body supply not verified.",
+        "No simultaneous reuse of one physical body across skeleton/zombie cases; disjointness between cases still pending. No claim about additional living residents."
+      ],
+      "demographic_evidence_refs": [],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "remains_monster_zombie",
+      "profiles": [
+        "S0492"
+      ],
+      "printed_pages": [
+        373
+      ],
+      "verification": "fresh extracted prose and inherited canonical classification; no new image transcription",
+      "variables": [
+        {
+          "id": "active_undead",
+          "value": 6,
+          "phase": "initial",
+          "unit": "animated_remains"
+        },
+        {
+          "id": "distinct_body_inputs",
+          "value": 6,
+          "phase": "preinitial",
+          "unit": "body_identity:monster_body"
+        },
+        {
+          "id": "successful_animations",
+          "value": 6,
+          "phase": "preinitial",
+          "unit": "individual_animation_outcome"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "active_undead": 1
+          },
+          "op": "ge",
+          "rhs": 6
+        },
+        {
+          "terms": {
+            "distinct_body_inputs": 1,
+            "active_undead": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        },
+        {
+          "terms": {
+            "successful_animations": 1,
+            "active_undead": -1
+          },
+          "op": "ge",
+          "rhs": 0
+        }
+      ],
+      "source": "Animated corpse, not a separate living creature; body condition retained.",
+      "assumptions": "One distinct body input per concurrent active entity, under ordinary creation; outcome count not number of spells cast.",
+      "holds": [
+        "Creator eligibility and body supply not verified.",
+        "No simultaneous reuse of one physical body across skeleton/zombie cases; disjointness between cases still pending. No claim about additional living residents."
+      ],
+      "demographic_evidence_refs": [],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "postmortem_banshee",
+      "profiles": [
+        "S0011"
+      ],
+      "printed_pages": [
+        13
+      ],
+      "verification": "inherited reviewed population_units classification and demographic evidence where cited; no fresh prose/image review for this case",
+      "variables": [
+        {
+          "id": "current_undead",
+          "value": 1,
+          "phase": "initial",
+          "unit": "undead_identity"
+        },
+        {
+          "id": "prior_precursors",
+          "value": 1,
+          "phase": "preinitial",
+          "unit": "historical_identity:deceased_evil_female_elf"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "current_undead": 1
+          },
+          "op": "ge",
+          "rhs": 1
+        },
+        {
+          "terms": {
+            "prior_precursors": 1,
+            "current_undead": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        }
+      ],
+      "source": "Postmortem spirit; not a breeding population.",
+      "assumptions": "Ordinary origin scenario for each current undead identity; distinct precursor identities within this cohort.",
+      "holds": [
+        "Historical identities not extra living residents at initial phase; no annual recruitment inferred.",
+        "No source-site or cross-case precursor equivalence proven."
+      ],
+      "demographic_evidence_refs": [
+        {
+          "record_prefix": "Banshee,13,",
+          "measure": "Lair influence radius"
+        }
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "postmortem_ghost",
+      "profiles": [
+        "S0168"
+      ],
+      "printed_pages": [
+        130
+      ],
+      "verification": "inherited reviewed population_units classification and demographic evidence where cited; no fresh prose/image review for this case",
+      "variables": [
+        {
+          "id": "current_undead",
+          "value": 1,
+          "phase": "initial",
+          "unit": "undead_identity"
+        },
+        {
+          "id": "prior_precursors",
+          "value": 1,
+          "phase": "preinitial",
+          "unit": "historical_identity:deceased_human"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "current_undead": 1
+          },
+          "op": "ge",
+          "rhs": 1
+        },
+        {
+          "terms": {
+            "prior_precursors": 1,
+            "current_undead": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        }
+      ],
+      "source": "Postmortem spirit with particular formation circumstances.",
+      "assumptions": "Ordinary origin scenario for each current undead identity; distinct precursor identities within this cohort.",
+      "holds": [
+        "Historical identities not extra living residents at initial phase; no annual recruitment inferred.",
+        "No source-site or cross-case precursor equivalence proven."
+      ],
+      "demographic_evidence_refs": [],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "postmortem_revenant",
+      "profiles": [
+        "S0388"
+      ],
+      "printed_pages": [
+        302
+      ],
+      "verification": "inherited reviewed population_units classification and demographic evidence where cited; no fresh prose/image review for this case",
+      "variables": [
+        {
+          "id": "current_undead",
+          "value": 1,
+          "phase": "initial",
+          "unit": "undead_identity"
+        },
+        {
+          "id": "prior_precursors",
+          "value": 1,
+          "phase": "preinitial",
+          "unit": "historical_identity:violently_deceased_eligible_person"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "current_undead": 1
+          },
+          "op": "ge",
+          "rhs": 1
+        },
+        {
+          "terms": {
+            "prior_precursors": 1,
+            "current_undead": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        }
+      ],
+      "source": "Conditional postmortem formation and finite persistence; alternate corpse possible.",
+      "assumptions": "Ordinary origin scenario for each current undead identity; distinct precursor identities within this cohort.",
+      "holds": [
+        "Historical identities not extra living residents at initial phase; no annual recruitment inferred.",
+        "Formation probabilities and finite persistence do not determine supply without eligible violent-death rates. Alternate corpse identity not assigned."
+      ],
+      "demographic_evidence_refs": [
+        {
+          "record_prefix": "Revenant,302,",
+          "measure": "Formation chance"
+        },
+        {
+          "record_prefix": "Revenant,302,",
+          "measure": "Persistence"
+        }
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "postmortem_wight",
+      "profiles": [
+        "S0476"
+      ],
+      "printed_pages": [
+        360
+      ],
+      "verification": "inherited reviewed population_units classification and demographic evidence where cited; no fresh prose/image review for this case",
+      "variables": [
+        {
+          "id": "current_undead",
+          "value": 16,
+          "phase": "initial",
+          "unit": "undead_identity"
+        },
+        {
+          "id": "prior_precursors",
+          "value": 16,
+          "phase": "preinitial",
+          "unit": "historical_identity:victim_of_fatal_energy_drain"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "current_undead": 1
+          },
+          "op": "ge",
+          "rhs": 16
+        },
+        {
+          "terms": {
+            "prior_precursors": 1,
+            "current_undead": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        }
+      ],
+      "source": "Victims become controlled half-strength wights; release on master's destruction.",
+      "assumptions": "Illustrative converted cohort, assuming surviving members were all successful conversions; source creator identities and original founders are unallocated.",
+      "holds": [
+        "Historical identities not extra living residents at initial phase; no annual recruitment inferred.",
+        "Master/follower phase and whether half-strength members satisfy encounter profile remain unresolved."
+      ],
+      "demographic_evidence_refs": [
+        {
+          "record_prefix": "Wight,360,",
+          "measure": "Recruitment and release"
+        }
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "postmortem_wraith",
+      "profiles": [
+        "S0482"
+      ],
+      "printed_pages": [
+        365
+      ],
+      "verification": "fresh extracted prose and inherited canonical classification; no new image transcription",
+      "variables": [
+        {
+          "id": "current_undead",
+          "value": 12,
+          "phase": "initial",
+          "unit": "undead_identity"
+        },
+        {
+          "id": "prior_precursors",
+          "value": 12,
+          "phase": "preinitial",
+          "unit": "historical_identity:deceased_human"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "current_undead": 1
+          },
+          "op": "ge",
+          "rhs": 12
+        },
+        {
+          "terms": {
+            "prior_precursors": 1,
+            "current_undead": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        }
+      ],
+      "source": "Human spirits or conversion by wraith; controlled followers distinct.",
+      "assumptions": "Ordinary origin scenario for each current undead identity; distinct precursor identities within this cohort.",
+      "holds": [
+        "Historical identities not extra living residents at initial phase; no annual recruitment inferred.",
+        "No source-site or cross-case precursor equivalence proven."
+      ],
+      "demographic_evidence_refs": [
+        {
+          "record_prefix": "Wraith,365,",
+          "measure": "Conversion"
+        }
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "postmortem_spectre",
+      "profiles": [
+        "S0417"
+      ],
+      "printed_pages": [
+        323
+      ],
+      "verification": "inherited reviewed population_units classification and demographic evidence where cited; no fresh prose/image review for this case",
+      "variables": [
+        {
+          "id": "current_undead",
+          "value": 6,
+          "phase": "initial",
+          "unit": "undead_identity"
+        },
+        {
+          "id": "prior_precursors",
+          "value": 6,
+          "phase": "preinitial",
+          "unit": "historical_identity:fully_energy_drained_victim"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "current_undead": 1
+          },
+          "op": "ge",
+          "rhs": 6
+        },
+        {
+          "terms": {
+            "prior_precursors": 1,
+            "current_undead": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        }
+      ],
+      "source": "Complete life-energy drain can produce controlled followers.",
+      "assumptions": "Illustrative converted cohort, assuming surviving members were all successful conversions; source creator identities and original founders are unallocated.",
+      "holds": [
+        "Historical identities not extra living residents at initial phase; no annual recruitment inferred.",
+        "Master/follower phase and whether half-strength members satisfy encounter profile remain unresolved."
+      ],
+      "demographic_evidence_refs": [
+        {
+          "record_prefix": "Spectre,323,",
+          "measure": "Recruitment"
+        }
+      ],
+      "selected": false,
+      "global_additive": false
+    },
+    {
+      "id": "postmortem_sea_zombie",
+      "profiles": [
+        "S0495"
+      ],
+      "printed_pages": [
+        374
+      ],
+      "verification": "inherited reviewed population_units classification and demographic evidence where cited; no fresh prose/image review for this case",
+      "variables": [
+        {
+          "id": "current_undead",
+          "value": 24,
+          "phase": "initial",
+          "unit": "undead_identity"
+        },
+        {
+          "id": "prior_precursors",
+          "value": 24,
+          "phase": "preinitial",
+          "unit": "historical_identity:drowned_human"
+        }
+      ],
+      "rows": [
+        {
+          "terms": {
+            "current_undead": 1
+          },
+          "op": "ge",
+          "rhs": 24
+        },
+        {
+          "terms": {
+            "prior_precursors": 1,
+            "current_undead": -1
+          },
+          "op": "eq",
+          "rhs": 0
+        }
+      ],
+      "source": "Human corpse from death at sea; reported divine origin.",
+      "assumptions": "Ordinary origin scenario for each current undead identity; distinct precursor identities within this cohort.",
+      "holds": [
+        "Historical identities not extra living residents at initial phase; no annual recruitment inferred.",
+        "Coastal site and priest roles not assigned."
+      ],
+      "demographic_evidence_refs": [],
+      "selected": false,
+      "global_additive": false
+    }
+  ],
+  "routes": [
+    {
+      "profile": "S0005",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0007",
+      "mechanism": "planar_rank_transformation",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0011",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [
+        "postmortem_banshee"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "V5005",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "V5006",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0039",
+      "mechanism": "identity_or_transformation_unresolved",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0055",
+      "mechanism": "origin_uncertain",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0070",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0074",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0075",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "V7A001",
+      "mechanism": "producer_with_dependents",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0093",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0125",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [
+        "elemental_air_transfer"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0126",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [
+        "elemental_earth_transfer"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0127",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [
+        "elemental_fire_transfer"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0128",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [
+        "elemental_water_transfer"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0130",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0132",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "V6A034",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0133",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0134",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0136",
+      "mechanism": "native_population_with_role_relation",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0143",
+      "mechanism": "breeding_population_with_conversion_relation",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0146",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0154",
+      "mechanism": "host_dependency",
+      "phase_case_ids": [
+        "phycomid_host_conversion"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0156",
+      "mechanism": "host_dependency",
+      "phase_case_ids": [
+        "gas_spore_terminal_host_batch"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0160",
+      "mechanism": "metamorphic_life_cycle",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0168",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [
+        "postmortem_ghost"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0169",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0175",
+      "mechanism": "cursed_population",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0193",
+      "mechanism": "life_stage",
+      "phase_case_ids": [
+        "gloomwing_concurrent_stages"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0194",
+      "mechanism": "life_stage",
+      "phase_case_ids": [
+        "gloomwing_concurrent_stages"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0204",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0205",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0206",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0207",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0208",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0209",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0210",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0211",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0212",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0213",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0214",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0215",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0216",
+      "mechanism": "standard_construct_production",
+      "phase_case_ids": [],
+      "status": "standard_production_creator_candidate",
+      "global_additive": false
+    },
+    {
+      "profile": "S0238",
+      "mechanism": "life_stage",
+      "phase_case_ids": [
+        "hatori_size_stages"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0239",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0241",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0245",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0259",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0260",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "C0047",
+      "mechanism": "host_dependency",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "C0053",
+      "mechanism": "life_stage",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "C0054",
+      "mechanism": "host_dependency",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0269",
+      "mechanism": "life_stage",
+      "phase_case_ids": [
+        "intellect_devourer_stage_and_prey"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0270",
+      "mechanism": "life_stage",
+      "phase_case_ids": [
+        "intellect_devourer_stage_and_prey"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0271",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [
+        "invisible_stalker_visit"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0275",
+      "mechanism": "mobile_unknown_recruitment",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0289",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [
+        "lich_demilich_concurrent_states"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0290",
+      "mechanism": "later_stage",
+      "phase_case_ids": [
+        "lich_demilich_concurrent_states"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "V7A004",
+      "mechanism": "leadership_membership",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0299",
+      "mechanism": "birth_and_conversion",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0302",
+      "mechanism": "birth_and_conversion",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0303",
+      "mechanism": "birth_and_conversion",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0305",
+      "mechanism": "birth_and_conversion",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0307",
+      "mechanism": "birth_and_conversion",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "C0092",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "C0119",
+      "mechanism": "managed_feral_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "C0120",
+      "mechanism": "managed_feral_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0315",
+      "mechanism": "reproductive_counterpart",
+      "phase_case_ids": [
+        "maedar_glyptar_transfer"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0316",
+      "mechanism": "transferred_state",
+      "phase_case_ids": [
+        "maedar_glyptar_transfer"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0318",
+      "mechanism": "fission_lineage",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0319",
+      "mechanism": "fission_lineage",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0322",
+      "mechanism": "origin_uncertain",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0323",
+      "mechanism": "manufactured_origin_reproducing",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0325",
+      "mechanism": "mixed_ancestry",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "V6A004",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0329",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0337",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0347",
+      "mechanism": "manufactured_origin_reproducing",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0348",
+      "mechanism": "manufactured_origin_reproducing",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0362",
+      "mechanism": "terminal_replacement",
+      "phase_case_ids": [
+        "phoenix_terminal_replacement"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0380",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0388",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [
+        "postmortem_revenant"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0396",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0400",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [
+        "remains_common"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0401",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [
+        "remains_animal"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0402",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [
+        "remains_monster"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0403",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [
+        "remains_giant"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "V7A008",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0404",
+      "mechanism": "host_dependent_reproduction",
+      "phase_case_ids": [
+        "red_slaad_host_birth"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0417",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [
+        "postmortem_spectre"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0426",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0440",
+      "mechanism": "shapeshifting_lineage",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0449",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0463",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0469",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0476",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [
+        "postmortem_wight"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0481",
+      "mechanism": "reversible_state",
+      "phase_case_ids": [
+        "wolfwere_alternate_forms"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0482",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [
+        "postmortem_wraith"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0484",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0487",
+      "mechanism": "shared_morph_population",
+      "phase_case_ids": [
+        "histachii_conversion"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0488",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0489",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0490",
+      "mechanism": "planar_or_separate_context",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0491",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [
+        "remains_common_zombie"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0492",
+      "mechanism": "production_dependency_unquantified",
+      "phase_case_ids": [
+        "remains_monster_zombie"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "S0493",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0494",
+      "mechanism": "postmortem_or_undead_state",
+      "phase_case_ids": [],
+      "status": "held_for_phase_evidence",
+      "global_additive": false
+    },
+    {
+      "profile": "S0495",
+      "mechanism": "postmortem_human",
+      "phase_case_ids": [
+        "postmortem_sea_zombie"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "V49A008",
+      "mechanism": "host_dependency",
+      "phase_case_ids": [
+        "rot_grub_refuse_presence"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    },
+    {
+      "profile": "V49A009",
+      "mechanism": "host_conversion",
+      "phase_case_ids": [
+        "histachii_conversion"
+      ],
+      "status": "conditional_case",
+      "global_additive": false
+    }
+  ],
+  "global_census": null,
+  "prime_area": null
+}
