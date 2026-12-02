@@ -1,0 +1,809 @@
+{
+  "version": "V119a",
+  "scope": "First whole-catalogue numerical reservation screen, not physical placement or feasible upper/lower bound. All profiles and claims routed, nonindividual and unresolved requirements explicitly retained. Separate budget slots can overcount overlapping roles, populations and historical/temporary events; not census. Base geometry plus dedicated incremental demand for all routed stock intentionally gives no credit for food already included in subset geometry. Generic food/yield assumptions not source-calibrated; resource exceptions, local habitat/plane requirements, true predator biomass and climate physics not validated.",
+  "summary": {
+    "profiles": 693,
+    "included_profiles": 690,
+    "reference_only": 3,
+    "claim_dispositions": {
+      "separate_reservation": 202,
+      "separate_nonindividual_requirement": 19,
+      "provisionally_nested": 34,
+      "unquantified_or_conflict": 16
+    },
+    "provisional_encounter_reuse": 73,
+    "presence_placeholders": 77,
+    "profile_region_counts": {
+      "temperate_land": 212,
+      "mountain": 77,
+      "forest": 26,
+      "wetland": 112,
+      "warm_land": 41,
+      "cold_land": 55,
+      "desert": 25,
+      "freshwater": 41,
+      "ocean": 30,
+      "cold_ocean": 2,
+      "underground": 34,
+      "planar": 33,
+      "wildspace": 2
+    },
+    "budget_slots_by_region": {
+      "temperate_land": {
+        "slots": 3118975,
+        "food_counts": {
+          "mixed": 1438,
+          "prey": 12708,
+          "unknown": 3973,
+          "large_prey": 647,
+          "plant": 89,
+          "nonfood_or_special": 118,
+          "swarm": 3100002
+        },
+        "records": 234
+      },
+      "mountain": {
+        "slots": 9508,
+        "food_counts": {
+          "mixed": 5546,
+          "unknown": 667,
+          "prey": 3021,
+          "large_prey": 6,
+          "nonfood_or_special": 15,
+          "plant": 253
+        },
+        "records": 87
+      },
+      "forest": {
+        "slots": 845,
+        "food_counts": {
+          "mixed": 254,
+          "prey": 17,
+          "large_plant": 10,
+          "plant": 187,
+          "unknown": 361,
+          "large_prey": 16
+        },
+        "records": 30
+      },
+      "wetland": {
+        "slots": 29360,
+        "food_counts": {
+          "prey": 25063,
+          "mixed": 2840,
+          "unknown": 431,
+          "large_plant": 43,
+          "large_prey": 84,
+          "nonfood_or_special": 46,
+          "plant": 353,
+          "swarm": 500
+        },
+        "records": 148
+      },
+      "warm_land": {
+        "slots": 689,
+        "food_counts": {
+          "plant": 14,
+          "unknown": 66,
+          "mixed": 395,
+          "large_prey": 19,
+          "prey": 195
+        },
+        "records": 47
+      },
+      "cold_land": {
+        "slots": 60383,
+        "food_counts": {
+          "mixed": 59282,
+          "prey": 216,
+          "plant": 36,
+          "unknown": 717,
+          "nonfood_or_special": 2,
+          "large_prey": 130
+        },
+        "records": 64
+      },
+      "desert": {
+        "slots": 208,
+        "food_counts": {
+          "unknown": 136,
+          "large_prey": 38,
+          "plant": 12,
+          "prey": 14,
+          "mixed": 8
+        },
+        "records": 26
+      },
+      "freshwater": {
+        "slots": 1569,
+        "food_counts": {
+          "mixed": 221,
+          "unknown": 221,
+          "prey": 875,
+          "large_prey": 240,
+          "nonfood_or_special": 4,
+          "plant": 8
+        },
+        "records": 46
+      },
+      "ocean": {
+        "slots": 9899,
+        "food_counts": {
+          "large_prey": 14,
+          "unknown": 113,
+          "nonfood_or_special": 25,
+          "prey": 7061,
+          "mixed": 2501,
+          "marine_giant": 185
+        },
+        "records": 51
+      },
+      "cold_ocean": {
+        "slots": 2,
+        "food_counts": {
+          "mixed": 2
+        },
+        "records": 2
+      },
+      "underground": {
+        "slots": 469,
+        "food_counts": {
+          "nonfood_or_special": 78,
+          "unknown": 158,
+          "large_prey": 7,
+          "mixed": 129,
+          "prey": 96,
+          "marine_giant": 1
+        },
+        "records": 38
+      },
+      "planar": {
+        "slots": 2004530,
+        "food_counts": {
+          "prey": 94,
+          "unknown": 64,
+          "mixed": 2004372
+        },
+        "records": 44
+      },
+      "wildspace": {
+        "slots": 2,
+        "food_counts": {
+          "mixed": 1,
+          "prey": 1
+        },
+        "records": 2
+      }
+    },
+    "prime_reservation_slots": 3231907,
+    "extraplanar_reservation_slots": 2004530,
+    "wildspace_slots": 2,
+    "verified_physically_accommodated": 0,
+    "assertions": 1099
+  },
+  "base_geometry": {
+    "version": "V109",
+    "id": "Y0.5-C0-R0.95-N59400-F10000-W25-N10320-nested-Y100000-nested-K1-D3000",
+    "extension": "gnoll_subterranean+kobold_boar+goblin_nested_worg_guards+myconid_king_nested+orc_city_only|bundle2|ordinary",
+    "total_sq_mi": 14153.960742915904,
+    "land_sq_mi": 12429.510700757575,
+    "marine_sq_mi": 1371.0208686294766,
+    "freshwater_sq_mi": 353.4291735288517,
+    "subsurface_extension_ft3": 615800000.0000004
+  },
+  "food_proxy_kg_per_slot_day": {
+    "swarm": 0.001,
+    "marine_giant": 1000,
+    "large_plant": 20,
+    "large_prey": 20,
+    "plant": 0.5,
+    "prey": 1,
+    "mixed": 1,
+    "unknown": 1,
+    "nonfood_or_special": 0
+  },
+  "scenarios": [
+    {
+      "name": "optimistic",
+      "assumptions": {
+        "name": "optimistic",
+        "yield": {
+          "plant": 100000,
+          "prey": 8000,
+          "marine": 80000,
+          "freshwater": 15000
+        },
+        "demand_multiplier": 0.5,
+        "habitat_patch": 1,
+        "underground_floor": 1000,
+        "underground_height": 25
+      },
+      "land_sq_mi": 14360.172713782575,
+      "marine_sq_mi": 1817.7665248794767,
+      "freshwater_sq_mi": 428.9013401955184,
+      "total_sq_mi": 16606.84057885757,
+      "equivalent_sphere_radius_mi": 36.352859359782514,
+      "underground_volume_proxy_ft3": 627525000.0000004,
+      "regions": {
+        "temperate_land": {
+          "slots": 3118975,
+          "annual_plant_kg": 1314502.24,
+          "annual_prey_kg": 4927636.875,
+          "annual_large_marine_kg": 0,
+          "plant_area": 13.1450224,
+          "prey_area": 615.954609375,
+          "aquatic_area": 0,
+          "supplemental_area": 630.099631775
+        },
+        "mountain": {
+          "slots": 9508,
+          "annual_plant_kg": 873490.625,
+          "annual_prey_kg": 856700.625,
+          "annual_large_marine_kg": 0,
+          "plant_area": 8.73490625,
+          "prey_area": 107.087578125,
+          "aquatic_area": 0,
+          "supplemental_area": 116.82248437499999
+        },
+        "forest": {
+          "slots": 845,
+          "annual_plant_kg": 137741.875,
+          "annual_prey_kg": 89561.875,
+          "annual_large_marine_kg": 0,
+          "plant_area": 1.37741875,
+          "prey_area": 11.195234375,
+          "aquatic_area": 0,
+          "supplemental_area": 13.572653125
+        },
+        "wetland": {
+          "slots": 29360,
+          "annual_plant_kg": 636970.625,
+          "annual_prey_kg": 5029836.875,
+          "annual_large_marine_kg": 0,
+          "plant_area": 6.36970625,
+          "prey_area": 628.729609375,
+          "aquatic_area": 0,
+          "supplemental_area": 636.099315625
+        },
+        "warm_land": {
+          "slots": 689,
+          "annual_plant_kg": 64376.875,
+          "annual_prey_kg": 125970.625,
+          "annual_large_marine_kg": 0,
+          "plant_area": 0.64376875,
+          "prey_area": 15.746328125,
+          "aquatic_area": 0,
+          "supplemental_area": 17.390096875
+        },
+        "cold_land": {
+          "slots": 60383,
+          "annual_plant_kg": 8215648.125,
+          "annual_prey_kg": 3251374.375,
+          "annual_large_marine_kg": 0,
+          "plant_area": 82.15648125,
+          "prey_area": 406.421796875,
+          "aquatic_area": 0,
+          "supplemental_area": 489.578278125
+        },
+        "desert": {
+          "slots": 208,
+          "annual_plant_kg": 20805,
+          "annual_prey_kg": 147825,
+          "annual_large_marine_kg": 0,
+          "plant_area": 0.20805,
+          "prey_area": 18.478125,
+          "aquatic_area": 0,
+          "supplemental_area": 19.686175
+        },
+        "freshwater": {
+          "slots": 1569,
+          "annual_plant_kg": 61228.75,
+          "annual_prey_kg": 1055853.75,
+          "annual_large_marine_kg": 0,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 74.47216666666667,
+          "supplemental_area": 75.47216666666667
+        },
+        "ocean": {
+          "slots": 9899,
+          "annual_plant_kg": 357791.25,
+          "annual_prey_kg": 1458996.25,
+          "annual_large_marine_kg": 33762500,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 444.74109375,
+          "supplemental_area": 445.74109375
+        },
+        "cold_ocean": {
+          "slots": 2,
+          "annual_plant_kg": 273.75,
+          "annual_prey_kg": 91.25,
+          "annual_large_marine_kg": 0,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 0.0045625,
+          "supplemental_area": 1.0045625
+        },
+        "underground": {
+          "slots": 469,
+          "annual_plant_kg": 39283.125,
+          "annual_prey_kg": 56164.375,
+          "annual_large_marine_kg": 182500,
+          "plant_area": 0.39283125,
+          "prey_area": 7.020546875,
+          "aquatic_area": 0,
+          "supplemental_area": 7.413378125
+        },
+        "planar": {
+          "slots": 2004530,
+          "annual_plant_kg": 274357177.5,
+          "annual_prey_kg": 91469547.5,
+          "annual_large_marine_kg": 0,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 0,
+          "supplemental_area": null
+        },
+        "wildspace": {
+          "slots": 2,
+          "annual_plant_kg": 136.875,
+          "annual_prey_kg": 228.125,
+          "annual_large_marine_kg": 0,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 0,
+          "supplemental_area": null
+        }
+      },
+      "rank": [
+        {
+          "region": "wetland",
+          "sq_mi": 636.099315625
+        },
+        {
+          "region": "temperate_land",
+          "sq_mi": 630.099631775
+        },
+        {
+          "region": "cold_land",
+          "sq_mi": 489.578278125
+        },
+        {
+          "region": "ocean",
+          "sq_mi": 445.74109375
+        },
+        {
+          "region": "mountain",
+          "sq_mi": 116.82248437499999
+        },
+        {
+          "region": "freshwater",
+          "sq_mi": 75.47216666666667
+        },
+        {
+          "region": "desert",
+          "sq_mi": 19.686175
+        },
+        {
+          "region": "warm_land",
+          "sq_mi": 17.390096875
+        },
+        {
+          "region": "forest",
+          "sq_mi": 13.572653125
+        },
+        {
+          "region": "underground",
+          "sq_mi": 7.413378125
+        },
+        {
+          "region": "cold_ocean",
+          "sq_mi": 1.0045625
+        }
+      ]
+    },
+    {
+      "name": "reference",
+      "assumptions": {
+        "name": "reference",
+        "yield": {
+          "plant": 20000,
+          "prey": 2000,
+          "marine": 20000,
+          "freshwater": 5000
+        },
+        "demand_multiplier": 1,
+        "habitat_patch": 10,
+        "underground_floor": 2000,
+        "underground_height": 40
+      },
+      "land_sq_mi": 28114.86317475758,
+      "marine_sq_mi": 4948.986118629477,
+      "freshwater_sq_mi": 810.2621735288517,
+      "total_sq_mi": 33874.11146691591,
+      "equivalent_sphere_radius_mi": 51.919323391226506,
+      "underground_volume_proxy_ft3": 653320000.0000004,
+      "regions": {
+        "temperate_land": {
+          "slots": 3118975,
+          "annual_plant_kg": 2629004.48,
+          "annual_prey_kg": 9855273.75,
+          "annual_large_marine_kg": 0,
+          "plant_area": 131.450224,
+          "prey_area": 4927.636875,
+          "aquatic_area": 0,
+          "supplemental_area": 5069.087099
+        },
+        "mountain": {
+          "slots": 9508,
+          "annual_plant_kg": 1746981.25,
+          "annual_prey_kg": 1713401.25,
+          "annual_large_marine_kg": 0,
+          "plant_area": 87.3490625,
+          "prey_area": 856.700625,
+          "aquatic_area": 0,
+          "supplemental_area": 954.0496874999999
+        },
+        "forest": {
+          "slots": 845,
+          "annual_plant_kg": 275483.75,
+          "annual_prey_kg": 179123.75,
+          "annual_large_marine_kg": 0,
+          "plant_area": 13.7741875,
+          "prey_area": 89.561875,
+          "aquatic_area": 0,
+          "supplemental_area": 113.3360625
+        },
+        "wetland": {
+          "slots": 29360,
+          "annual_plant_kg": 1273941.25,
+          "annual_prey_kg": 10059673.75,
+          "annual_large_marine_kg": 0,
+          "plant_area": 63.6970625,
+          "prey_area": 5029.836875,
+          "aquatic_area": 0,
+          "supplemental_area": 5103.5339375
+        },
+        "warm_land": {
+          "slots": 689,
+          "annual_plant_kg": 128753.75,
+          "annual_prey_kg": 251941.25,
+          "annual_large_marine_kg": 0,
+          "plant_area": 6.4376875,
+          "prey_area": 125.970625,
+          "aquatic_area": 0,
+          "supplemental_area": 142.4083125
+        },
+        "cold_land": {
+          "slots": 60383,
+          "annual_plant_kg": 16431296.25,
+          "annual_prey_kg": 6502748.75,
+          "annual_large_marine_kg": 0,
+          "plant_area": 821.5648125,
+          "prey_area": 3251.374375,
+          "aquatic_area": 0,
+          "supplemental_area": 4082.9391875
+        },
+        "desert": {
+          "slots": 208,
+          "annual_plant_kg": 41610,
+          "annual_prey_kg": 295650,
+          "annual_large_marine_kg": 0,
+          "plant_area": 2.0805,
+          "prey_area": 147.825,
+          "aquatic_area": 0,
+          "supplemental_area": 159.9055
+        },
+        "freshwater": {
+          "slots": 1569,
+          "annual_plant_kg": 122457.5,
+          "annual_prey_kg": 2111707.5,
+          "annual_large_marine_kg": 0,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 446.833,
+          "supplemental_area": 456.833
+        },
+        "ocean": {
+          "slots": 9899,
+          "annual_plant_kg": 715582.5,
+          "annual_prey_kg": 2917992.5,
+          "annual_large_marine_kg": 67525000,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 3557.92875,
+          "supplemental_area": 3567.92875
+        },
+        "cold_ocean": {
+          "slots": 2,
+          "annual_plant_kg": 547.5,
+          "annual_prey_kg": 182.5,
+          "annual_large_marine_kg": 0,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 0.0365,
+          "supplemental_area": 10.0365
+        },
+        "underground": {
+          "slots": 469,
+          "annual_plant_kg": 78566.25,
+          "annual_prey_kg": 112328.75,
+          "annual_large_marine_kg": 365000,
+          "plant_area": 3.9283125,
+          "prey_area": 56.164375,
+          "aquatic_area": 0,
+          "supplemental_area": 60.0926875
+        },
+        "planar": {
+          "slots": 2004530,
+          "annual_plant_kg": 548714355,
+          "annual_prey_kg": 182939095,
+          "annual_large_marine_kg": 0,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 0,
+          "supplemental_area": null
+        },
+        "wildspace": {
+          "slots": 2,
+          "annual_plant_kg": 273.75,
+          "annual_prey_kg": 456.25,
+          "annual_large_marine_kg": 0,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 0,
+          "supplemental_area": null
+        }
+      },
+      "rank": [
+        {
+          "region": "wetland",
+          "sq_mi": 5103.5339375
+        },
+        {
+          "region": "temperate_land",
+          "sq_mi": 5069.087099
+        },
+        {
+          "region": "cold_land",
+          "sq_mi": 4082.9391875
+        },
+        {
+          "region": "ocean",
+          "sq_mi": 3567.92875
+        },
+        {
+          "region": "mountain",
+          "sq_mi": 954.0496874999999
+        },
+        {
+          "region": "freshwater",
+          "sq_mi": 456.833
+        },
+        {
+          "region": "desert",
+          "sq_mi": 159.9055
+        },
+        {
+          "region": "warm_land",
+          "sq_mi": 142.4083125
+        },
+        {
+          "region": "forest",
+          "sq_mi": 113.3360625
+        },
+        {
+          "region": "underground",
+          "sq_mi": 60.0926875
+        },
+        {
+          "region": "cold_ocean",
+          "sq_mi": 10.0365
+        }
+      ]
+    },
+    {
+      "name": "resource_constrained",
+      "assumptions": {
+        "name": "resource_constrained",
+        "yield": {
+          "plant": 5000,
+          "prey": 500,
+          "marine": 5000,
+          "freshwater": 1000
+        },
+        "demand_multiplier": 2,
+        "habitat_patch": 100,
+        "underground_floor": 5000,
+        "underground_height": 60
+      },
+      "land_sq_mi": 138052.33049275758,
+      "marine_sq_mi": 30034.742868629477,
+      "freshwater_sq_mi": 4921.7591735288515,
+      "total_sq_mi": 173008.8325349159,
+      "equivalent_sphere_radius_mi": 117.33543986470966,
+      "underground_volume_proxy_ft3": 756500000.0000004,
+      "regions": {
+        "temperate_land": {
+          "slots": 3118975,
+          "annual_plant_kg": 5258008.96,
+          "annual_prey_kg": 19710547.5,
+          "annual_large_marine_kg": 0,
+          "plant_area": 1051.601792,
+          "prey_area": 39421.095,
+          "aquatic_area": 0,
+          "supplemental_area": 40572.696792
+        },
+        "mountain": {
+          "slots": 9508,
+          "annual_plant_kg": 3493962.5,
+          "annual_prey_kg": 3426802.5,
+          "annual_large_marine_kg": 0,
+          "plant_area": 698.7925,
+          "prey_area": 6853.605,
+          "aquatic_area": 0,
+          "supplemental_area": 7652.397499999999
+        },
+        "forest": {
+          "slots": 845,
+          "annual_plant_kg": 550967.5,
+          "annual_prey_kg": 358247.5,
+          "annual_large_marine_kg": 0,
+          "plant_area": 110.1935,
+          "prey_area": 716.495,
+          "aquatic_area": 0,
+          "supplemental_area": 926.6885
+        },
+        "wetland": {
+          "slots": 29360,
+          "annual_plant_kg": 2547882.5,
+          "annual_prey_kg": 20119347.5,
+          "annual_large_marine_kg": 0,
+          "plant_area": 509.5765,
+          "prey_area": 40238.695,
+          "aquatic_area": 0,
+          "supplemental_area": 40848.2715
+        },
+        "warm_land": {
+          "slots": 689,
+          "annual_plant_kg": 257507.5,
+          "annual_prey_kg": 503882.5,
+          "annual_large_marine_kg": 0,
+          "plant_area": 51.5015,
+          "prey_area": 1007.765,
+          "aquatic_area": 0,
+          "supplemental_area": 1159.2665
+        },
+        "cold_land": {
+          "slots": 60383,
+          "annual_plant_kg": 32862592.5,
+          "annual_prey_kg": 13005497.5,
+          "annual_large_marine_kg": 0,
+          "plant_area": 6572.5185,
+          "prey_area": 26010.995,
+          "aquatic_area": 0,
+          "supplemental_area": 32683.5135
+        },
+        "desert": {
+          "slots": 208,
+          "annual_plant_kg": 83220,
+          "annual_prey_kg": 591300,
+          "annual_large_marine_kg": 0,
+          "plant_area": 16.644,
+          "prey_area": 1182.6,
+          "aquatic_area": 0,
+          "supplemental_area": 1299.244
+        },
+        "freshwater": {
+          "slots": 1569,
+          "annual_plant_kg": 244915,
+          "annual_prey_kg": 4223415,
+          "annual_large_marine_kg": 0,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 4468.33,
+          "supplemental_area": 4568.33
+        },
+        "ocean": {
+          "slots": 9899,
+          "annual_plant_kg": 1431165,
+          "annual_prey_kg": 5835985,
+          "annual_large_marine_kg": 135050000,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 28463.43,
+          "supplemental_area": 28563.43
+        },
+        "cold_ocean": {
+          "slots": 2,
+          "annual_plant_kg": 1095,
+          "annual_prey_kg": 365,
+          "annual_large_marine_kg": 0,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 0.292,
+          "supplemental_area": 100.292
+        },
+        "underground": {
+          "slots": 469,
+          "annual_plant_kg": 157132.5,
+          "annual_prey_kg": 224657.5,
+          "annual_large_marine_kg": 730000,
+          "plant_area": 31.4265,
+          "prey_area": 449.315,
+          "aquatic_area": 0,
+          "supplemental_area": 480.7415
+        },
+        "planar": {
+          "slots": 2004530,
+          "annual_plant_kg": 1097428710,
+          "annual_prey_kg": 365878190,
+          "annual_large_marine_kg": 0,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 0,
+          "supplemental_area": null
+        },
+        "wildspace": {
+          "slots": 2,
+          "annual_plant_kg": 547.5,
+          "annual_prey_kg": 912.5,
+          "annual_large_marine_kg": 0,
+          "plant_area": 0,
+          "prey_area": 0,
+          "aquatic_area": 0,
+          "supplemental_area": null
+        }
+      },
+      "rank": [
+        {
+          "region": "wetland",
+          "sq_mi": 40848.2715
+        },
+        {
+          "region": "temperate_land",
+          "sq_mi": 40572.696792
+        },
+        {
+          "region": "cold_land",
+          "sq_mi": 32683.5135
+        },
+        {
+          "region": "ocean",
+          "sq_mi": 28563.43
+        },
+        {
+          "region": "mountain",
+          "sq_mi": 7652.397499999999
+        },
+        {
+          "region": "freshwater",
+          "sq_mi": 4568.33
+        },
+        {
+          "region": "desert",
+          "sq_mi": 1299.244
+        },
+        {
+          "region": "warm_land",
+          "sq_mi": 1159.2665
+        },
+        {
+          "region": "forest",
+          "sq_mi": 926.6885
+        },
+        {
+          "region": "underground",
+          "sq_mi": 480.7415
+        },
+        {
+          "region": "cold_ocean",
+          "sq_mi": 100.292
+        }
+      ]
+    }
+  ],
+  "global_census": null,
+  "prime_area": null
+}
