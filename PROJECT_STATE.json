@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V115c",
-  "phase": "reference coverage across all linked scope components; physical identity and habitat joins pending",
+  "baseline": "V116a",
+  "phase": "case-local pool identity registry and full roster fallback routing; cross-case physical joins pending",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2243,6 +2243,28 @@
       "artifacts": [
         "scripts/compile_joint_allocations_v115c.mjs",
         "research/reconciliation/v115c_joint_allocations.json"
+      ],
+      "global_census": null,
+      "prime_area": null
+    },
+    "v116a": {
+      "input_case_records": 86,
+      "unique_cases": 79,
+      "duplicate_case_records": 7,
+      "pool_records": 627,
+      "pools_with_profile": 384,
+      "pools_without_profile": 243,
+      "profile_habitat_joins": 384,
+      "shared_claim_candidates": 55,
+      "alternative_groups": 8,
+      "profiles_with_pool_candidates": 61,
+      "profiles_with_no_pool_candidates": 632,
+      "assertions": 2006,
+      "scope": "Exact duplicate certificate records suppressed in derived projection; case-local pool IDs, reference overlaps and candidate joins, not physical identity equivalence. Full 693-profile fallback routing. Inherited habitat links only, no new source verification or canonical changes. Connector compiler executed; standalone validators not run.",
+      "artifacts": [
+        "scripts/compile_pool_registry_v116a.mjs",
+        "research/reconciliation/v116a_pool_registry.json",
+        "research/reconciliation/v116a_fallback_registry.json"
       ],
       "global_census": null,
       "prime_area": null
