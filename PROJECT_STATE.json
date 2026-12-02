@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V119a",
-  "phase": "whole-catalogue numerical reservation screen; area-first sensitivity refinement",
+  "baseline": "V119b",
+  "phase": "empirically anchored food-resource sensitivity and recalculation",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2719,6 +2719,77 @@
         "research/reconciliation/v119a_world_screen_summary.json",
         "research/reconciliation/v119a_world_roster.json",
         "research/reconciliation/v119a_claim_dispositions.json"
+      ],
+      "global_census": null,
+      "prime_area": null
+    },
+    "v119b": {
+      "profiles": 693,
+      "claims": 271,
+      "budget_rows": 819,
+      "group_counts": {
+        "allometric": 563,
+        "special": 54,
+        "humanoid": 135,
+        "elephant": 3,
+        "velvet_ant": 2,
+        "locust": 3,
+        "kraken": 1,
+        "common": 3,
+        "giant": 2,
+        "killer": 1,
+        "narwhal": 1,
+        "illithid": 1,
+        "wemic": 1,
+        "associated": 48,
+        "leviathan": 1
+      },
+      "prior_base": {
+        "version": "V109",
+        "id": "Y0.5-C0-R0.95-N59400-F10000-W25-N10320-nested-Y100000-nested-K1-D3000",
+        "extension": "gnoll_subterranean+kobold_boar+goblin_nested_worg_guards+myconid_king_nested+orc_city_only|bundle2|ordinary",
+        "total_sq_mi": 14153.960742915904,
+        "land_sq_mi": 12429.510700757575,
+        "marine_sq_mi": 1371.0208686294766,
+        "freshwater_sq_mi": 353.4291735288517,
+        "subsurface_extension_ft3": 615800000.0000004
+      },
+      "prime_planning_slots": 3231907,
+      "extraplanar_planning_slots": 2004530,
+      "physically_verified": 0,
+      "assertions": 8965,
+      "scope": "Evidence-anchored annual resource reservation screen; not validated ecological carrying capacity or a feasible minimum. V119a stock and prior geometry unchanged; no credit for overlap, including earlier food areas. Body masses, fantasy metabolism, allocatable yields, livestock share, energy densities and animal brain victim rates are explicit modelling assumptions, not direct observations. Human harvest used as a proxy for allocated wild prey; no proof of prey standing stock/turnover, intelligent prey, seasonal supply, climate, exact sites or persistence. Crop and forage dry mass, meat/fish/plankton wet mass. Managed yield includes assumed feed/pasture land; no credit for overlap with catalogue animal stock. Allometric extrapolation of reptiles to fantastical creatures especially uncertain. Aquatic captive food sourced on land; food supply region not habitat assignment. Special resources unpriced. Fresh web research and selected extracted primary prose; no PDF checksum or page-image verification. Connector compiler executed; standalone validators not run.",
+      "scenario_areas": [
+        {
+          "name": "productive",
+          "total_sq_mi": 49550.216870236574,
+          "land_sq_mi": 46420.53165155709,
+          "marine_sq_mi": 2758.6362331188493,
+          "freshwater_sq_mi": 371.0489855606334,
+          "radius_mi": 62.79395650129706
+        },
+        {
+          "name": "reference",
+          "total_sq_mi": 141742.48200871554,
+          "land_sq_mi": 125602.64843711146,
+          "marine_sq_mi": 15686.441203539327,
+          "freshwater_sq_mi": 453.3923680647628,
+          "radius_mi": 106.20502967797975
+        },
+        {
+          "name": "conservative",
+          "total_sq_mi": 708011.6670192222,
+          "land_sq_mi": 561271.7855512457,
+          "marine_sq_mi": 145832.20369304615,
+          "freshwater_sq_mi": 907.677774930352,
+          "radius_mi": 237.3642312700486
+        }
+      ],
+      "artifacts": [
+        "scripts/compile_world_food_v119b.mjs",
+        "research/reconciliation/v119b_world_food_summary.json",
+        "research/reconciliation/v119b_nutrition_assignments.json",
+        "research/reconciliation/v119b_reference_food_detail.json"
       ],
       "global_census": null,
       "prime_area": null
