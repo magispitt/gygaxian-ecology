@@ -1,0 +1,660 @@
+{
+  "version": "V117c",
+  "scope": "Conditional encounter reuse witnesses with explicit eligible intervals. Inherited source evidence only. No physical site or phase verified, no automatic stock merge; alternative witnesses not additive.",
+  "summary": {
+    "routes_reviewed": 27,
+    "conditional_routes": 20,
+    "held_routes": 7,
+    "claim_conditional_routes": 12,
+    "membership_conditional_routes": 8,
+    "conditional_witnesses": 27,
+    "assertions": 386
+  },
+  "claims": [
+    {
+      "profile": "S0001",
+      "target": 10,
+      "witnesses": [
+        {
+          "certificate": "V111/aarakocra_tribe",
+          "claim": "CEN-0001",
+          "reference": 30,
+          "disposition": "conditional_subset",
+          "slots": [
+            {
+              "pool": "tribe",
+              "start": 0,
+              "n": 10
+            }
+          ],
+          "phase": "same_reference_site_or_compatible_excursion",
+          "site": "temperate mountain candidate",
+          "condition": "Ten eligible tribe members may form encounter at same mountain site or hunting range; ages and travel not proven.",
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "conditional_subset"
+    },
+    {
+      "profile": "S0002",
+      "target": 4,
+      "witnesses": [
+        {
+          "certificate": "V111/aboleth_brood",
+          "claim": "CEN-0002",
+          "reference": 4,
+          "disposition": "held",
+          "reason": "Brood contains one parent and three offspring; encounter eligibility of offspring not established.",
+          "slots": []
+        }
+      ],
+      "disposition": "held"
+    },
+    {
+      "profile": "S25A001",
+      "target": 12,
+      "witnesses": [
+        {
+          "certificate": "V111/broken_ones_tribe",
+          "claim": "CEN-0069",
+          "reference": 60,
+          "disposition": "conditional_subset",
+          "slots": [
+            {
+              "pool": "ordinary",
+              "start": 0,
+              "n": 12
+            }
+          ],
+          "phase": "same_reference_site_or_compatible_excursion",
+          "site": "local lair candidate",
+          "condition": "Ordinary members only; encounter at lair or compatible excursion.",
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "conditional_subset"
+    },
+    {
+      "profile": "S0091",
+      "target": 20,
+      "witnesses": [
+        {
+          "certificate": "V111/aquatic_elf_school_overlap",
+          "claim": "CEN-0194",
+          "reference": 20,
+          "disposition": "conditional_subset",
+          "slots": [
+            {
+              "pool": "dolphins",
+              "start": 0,
+              "n": 20
+            }
+          ],
+          "phase": "same_reference_site_or_compatible_excursion",
+          "site": "same aquatic elf community",
+          "condition": "Use existing school-overlap branch; no addition to aquatic elf associated school.",
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "conditional_subset"
+    },
+    {
+      "profile": "S0131",
+      "target": 20,
+      "witnesses": [
+        {
+          "certificate": "V112/pech_inclusive",
+          "claim": "CEN-0172",
+          "reference": 40,
+          "disposition": "conditional_subset",
+          "slots": [
+            {
+              "pool": "male",
+              "start": 0,
+              "n": 16
+            },
+            {
+              "pool": "female",
+              "start": 0,
+              "n": 4
+            }
+          ],
+          "phase": "same_reference_site_or_compatible_excursion",
+          "site": null,
+          "condition": "Adult members only; retain inclusive and adult denominator scenarios independently.",
+          "selected": null,
+          "global_additive": false
+        },
+        {
+          "certificate": "V112/pech_adult_denominator",
+          "claim": "CEN-0172",
+          "reference": 40,
+          "disposition": "conditional_subset",
+          "slots": [
+            {
+              "pool": "male",
+              "start": 0,
+              "n": 20
+            }
+          ],
+          "phase": "same_reference_site_or_compatible_excursion",
+          "site": null,
+          "condition": "Adult members only; retain inclusive and adult denominator scenarios independently.",
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "conditional_subset"
+    },
+    {
+      "profile": "S0177",
+      "target": 1,
+      "witnesses": [
+        {
+          "certificate": "V111/firbolg_clan",
+          "claim": "CEN-0109",
+          "reference": 16,
+          "disposition": "conditional_subset",
+          "slots": [
+            {
+              "pool": "clan",
+              "start": 0,
+              "n": 1
+            }
+          ],
+          "phase": "same_reference_site_or_compatible_excursion",
+          "site": "clan candidate",
+          "condition": "At least one encounter-eligible clan member; no extra shaman assumed.",
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "conditional_subset"
+    },
+    {
+      "profile": "S0178",
+      "target": 8,
+      "witnesses": [
+        {
+          "certificate": "V111/fire_giant_lair",
+          "claim": "CEN-0110",
+          "reference": 20,
+          "disposition": "conditional_subset",
+          "slots": [
+            {
+              "pool": "adults",
+              "start": 0,
+              "n": 8
+            }
+          ],
+          "phase": "same_reference_site_or_compatible_excursion",
+          "site": "volcanic or hot spring cavern",
+          "condition": "Eight of ten mature residents, subject to sex/combat eligibility and same lair or excursion.",
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "conditional_subset"
+    },
+    {
+      "profile": "S0181",
+      "target": 8,
+      "witnesses": [
+        {
+          "certificate": "V109/frost_normal_lair",
+          "claim": "CEN-0111",
+          "reference": 16,
+          "disposition": "conditional_subset",
+          "slots": [
+            {
+              "pool": "adults",
+              "start": 0,
+              "n": 8
+            }
+          ],
+          "phase": "same_reference_site_or_compatible_excursion",
+          "site": null,
+          "condition": "Eight mature residents in normal lair branch; no large-band requirement discharged.",
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "conditional_subset"
+    },
+    {
+      "profile": "S0182",
+      "target": 12,
+      "witnesses": [
+        {
+          "certificate": "V111/hill_giant_lair",
+          "claim": "CEN-0112",
+          "reference": 16,
+          "disposition": "conditional_subset",
+          "slots": [
+            {
+              "pool": "male",
+              "start": 0,
+              "n": 8
+            },
+            {
+              "pool": "female",
+              "start": 0,
+              "n": 4
+            }
+          ],
+          "phase": "same_reference_site_or_compatible_excursion",
+          "site": "hilly or mountainous land",
+          "condition": "Eight adult males and four adult females; encounter eligibility of females explicitly assumed, not demonstrated.",
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "conditional_subset"
+    },
+    {
+      "profile": "S0198",
+      "target": 8,
+      "witnesses": [
+        {
+          "certificate": "V111/svirfneblin_reported_city",
+          "claim": "CEN-0029",
+          "reference": 1000,
+          "disposition": "held",
+          "reason": "Reported city existence and patrol/mining-party membership not demonstrated; cannot establish same encounter site or actual stock.",
+          "slots": []
+        }
+      ],
+      "disposition": "held"
+    },
+    {
+      "profile": "S0240",
+      "target": 8,
+      "witnesses": [
+        {
+          "certificate": "V111/hell_hound_native_pack",
+          "claim": "CEN-0127",
+          "reference": 40,
+          "disposition": "held",
+          "reason": "Native-plane pack cannot automatically discharge Prime encounter requirement; movement or native encounter scope unresolved.",
+          "slots": []
+        }
+      ],
+      "disposition": "held"
+    },
+    {
+      "profile": "S0242",
+      "target": 8,
+      "witnesses": [
+        {
+          "certificate": "V111/hippocampus_herd",
+          "claim": "CEN-0128",
+          "reference": 8,
+          "disposition": "held",
+          "reason": "Herd includes unspecified young; eight encounter-eligible individuals not established.",
+          "slots": []
+        }
+      ],
+      "disposition": "held"
+    },
+    {
+      "profile": "S0283",
+      "target": 2,
+      "witnesses": [
+        {
+          "certificate": "V112/lammasu_monthly_nested",
+          "claim": "CEN-0240",
+          "reference": 2,
+          "disposition": "conditional_subset",
+          "slots": [
+            {
+              "pool": "greater",
+              "start": 0,
+              "n": 2
+            }
+          ],
+          "phase": "co_residence",
+          "site": null,
+          "condition": "Two greater lammasu from co-residence interval, not an additional monthly gathering stock.",
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "conditional_subset"
+    },
+    {
+      "profile": "S0360",
+      "target": 8,
+      "witnesses": [
+        {
+          "certificate": "V111/peryton_nest",
+          "claim": "CEN-0150",
+          "reference": 8,
+          "disposition": "conditional_subset",
+          "slots": [
+            {
+              "pool": "residents",
+              "start": 0,
+              "n": 8
+            }
+          ],
+          "phase": "same_reference_site_or_compatible_excursion",
+          "site": "nest candidate",
+          "condition": "Nest residents assumed eligible; eggs excluded.",
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "conditional_subset"
+    },
+    {
+      "profile": "S0464",
+      "target": 12,
+      "witnesses": [
+        {
+          "certificate": "V111/giant_troll_lair",
+          "claim": "CEN-0205",
+          "reference": 12,
+          "disposition": "conditional_subset",
+          "slots": [
+            {
+              "pool": "giant_trolls",
+              "start": 0,
+              "n": 12
+            }
+          ],
+          "phase": "same_reference_site_or_compatible_excursion",
+          "site": "local lair candidate",
+          "condition": "Giant troll residents only; ordinary troll servants excluded.",
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "conditional_subset"
+    },
+    {
+      "profile": "S0465",
+      "target": 12,
+      "witnesses": [
+        {
+          "certificate": "V111/ice_troll_lair",
+          "claim": "CEN-0164",
+          "reference": 12,
+          "disposition": "conditional_subset",
+          "slots": [
+            {
+              "pool": "trolls",
+              "start": 0,
+              "n": 12
+            }
+          ],
+          "phase": "same_reference_site_or_compatible_excursion",
+          "site": "cold local lair candidate",
+          "condition": "Ice troll residents only; captive stock excluded.",
+          "selected": null,
+          "global_additive": false
+        }
+      ],
+      "disposition": "conditional_subset"
+    }
+  ],
+  "members": [
+    {
+      "profile": "C0005",
+      "target": 12,
+      "disposition": "held",
+      "reason": "Feeding aggregation only, not proven resident group; separate encounter phase needed.",
+      "witnesses": []
+    },
+    {
+      "profile": "S0057",
+      "target": 4,
+      "disposition": "conditional_subset",
+      "reason": null,
+      "witnesses": [
+        {
+          "case": "V114/local_192",
+          "pool": "V114/local_192/stock",
+          "start": 0,
+          "n": 4,
+          "site": "cave lair",
+          "plane": "Prime candidate",
+          "phase": "same_stock_encounter_reference",
+          "condition": "Four eligible cave lair residents assumed at encounter phase.",
+          "selected": null,
+          "global_additive": false
+        }
+      ]
+    },
+    {
+      "profile": "C0033",
+      "target": 50,
+      "disposition": "conditional_subset",
+      "reason": null,
+      "witnesses": [
+        {
+          "case": "V114/local_195",
+          "pool": "V114/local_195/stock",
+          "start": 0,
+          "n": 50,
+          "site": "aquatic school",
+          "plane": "Prime candidate",
+          "phase": "same_stock_encounter_reference",
+          "condition": "Same aquatic school and encounter phase; not independent fish population.",
+          "selected": null,
+          "global_additive": false
+        }
+      ]
+    },
+    {
+      "profile": "S0197",
+      "target": 12,
+      "disposition": "conditional_subset",
+      "reason": null,
+      "witnesses": [
+        {
+          "case": "V114/tinker_gnome_nested",
+          "pool": "V114/tinker_gnome_nested/rock",
+          "start": 0,
+          "n": 12,
+          "site": "rock gnome lair",
+          "plane": "Prime candidate",
+          "phase": "same_stock_encounter_reference",
+          "condition": "Twelve eligible rock gnome residents assumed at same lair or excursion.",
+          "selected": null,
+          "global_additive": false
+        },
+        {
+          "case": "V114/tinker_gnome_distinct",
+          "pool": "V114/tinker_gnome_distinct/rock",
+          "start": 0,
+          "n": 12,
+          "site": "rock gnome lair",
+          "plane": "Prime candidate",
+          "phase": "same_stock_encounter_reference",
+          "condition": "Twelve eligible rock gnome residents assumed at same lair or excursion.",
+          "selected": null,
+          "global_additive": false
+        }
+      ]
+    },
+    {
+      "profile": "S0199",
+      "target": 12,
+      "disposition": "held",
+      "reason": "Named settlement versus ordinary colony and expedition membership unresolved; do not choose automatically.",
+      "witnesses": []
+    },
+    {
+      "profile": "S0200",
+      "target": 4,
+      "disposition": "conditional_subset",
+      "reason": null,
+      "witnesses": [
+        {
+          "case": "V114/local_119",
+          "pool": "V114/local_119/stock",
+          "start": 0,
+          "n": 4,
+          "site": "forest village",
+          "plane": "Prime candidate",
+          "phase": "same_stock_encounter_reference",
+          "condition": "Four eligible forest village residents assumed.",
+          "selected": null,
+          "global_additive": false
+        }
+      ]
+    },
+    {
+      "profile": "S0287",
+      "target": 20,
+      "disposition": "conditional_subset",
+      "reason": null,
+      "witnesses": [
+        {
+          "case": "V114/local_133",
+          "pool": "V114/local_133/stock",
+          "start": 0,
+          "n": 20,
+          "site": "family clan",
+          "plane": "Prime candidate",
+          "phase": "same_stock_encounter_reference",
+          "condition": "Twenty clan members assumed encounter-eligible; age structure unresolved.",
+          "selected": null,
+          "global_additive": false
+        }
+      ]
+    },
+    {
+      "profile": "S0311",
+      "target": 8,
+      "disposition": "conditional_subset",
+      "reason": null,
+      "witnesses": [
+        {
+          "case": "V114/manscorpion_city",
+          "pool": "V114/manscorpion_city/squad0",
+          "start": 0,
+          "n": 8,
+          "site": "desert city",
+          "plane": "Prime candidate",
+          "phase": "same_stock_encounter_reference",
+          "condition": "One eight-member squad, not other city residents. Alternative squad choices are not simultaneous requirements.",
+          "selected": null,
+          "global_additive": false
+        },
+        {
+          "case": "V114/manscorpion_city",
+          "pool": "V114/manscorpion_city/squad1",
+          "start": 0,
+          "n": 8,
+          "site": "desert city",
+          "plane": "Prime candidate",
+          "phase": "same_stock_encounter_reference",
+          "condition": "One eight-member squad, not other city residents. Alternative squad choices are not simultaneous requirements.",
+          "selected": null,
+          "global_additive": false
+        },
+        {
+          "case": "V114/manscorpion_city",
+          "pool": "V114/manscorpion_city/squad2",
+          "start": 0,
+          "n": 8,
+          "site": "desert city",
+          "plane": "Prime candidate",
+          "phase": "same_stock_encounter_reference",
+          "condition": "One eight-member squad, not other city residents. Alternative squad choices are not simultaneous requirements.",
+          "selected": null,
+          "global_additive": false
+        },
+        {
+          "case": "V114/manscorpion_city",
+          "pool": "V114/manscorpion_city/squad3",
+          "start": 0,
+          "n": 8,
+          "site": "desert city",
+          "plane": "Prime candidate",
+          "phase": "same_stock_encounter_reference",
+          "condition": "One eight-member squad, not other city residents. Alternative squad choices are not simultaneous requirements.",
+          "selected": null,
+          "global_additive": false
+        },
+        {
+          "case": "V114/manscorpion_city",
+          "pool": "V114/manscorpion_city/squad4",
+          "start": 0,
+          "n": 8,
+          "site": "desert city",
+          "plane": "Prime candidate",
+          "phase": "same_stock_encounter_reference",
+          "condition": "One eight-member squad, not other city residents. Alternative squad choices are not simultaneous requirements.",
+          "selected": null,
+          "global_additive": false
+        },
+        {
+          "case": "V114/manscorpion_city",
+          "pool": "V114/manscorpion_city/squad5",
+          "start": 0,
+          "n": 8,
+          "site": "desert city",
+          "plane": "Prime candidate",
+          "phase": "same_stock_encounter_reference",
+          "condition": "One eight-member squad, not other city residents. Alternative squad choices are not simultaneous requirements.",
+          "selected": null,
+          "global_additive": false
+        }
+      ]
+    },
+    {
+      "profile": "S0326",
+      "target": 20,
+      "disposition": "conditional_subset",
+      "reason": null,
+      "witnesses": [
+        {
+          "case": "V114/local_143",
+          "pool": "V114/local_143/stock",
+          "start": 0,
+          "n": 20,
+          "site": "wetland lair",
+          "plane": "Prime candidate",
+          "phase": "same_stock_encounter_reference",
+          "condition": "Twenty wetland lair residents assumed encounter-eligible.",
+          "selected": null,
+          "global_additive": false
+        }
+      ]
+    },
+    {
+      "profile": "S0447",
+      "target": 1,
+      "disposition": "conditional_subset",
+      "reason": null,
+      "witnesses": [
+        {
+          "case": "V114/local_19",
+          "pool": "V114/local_19/stock",
+          "start": 0,
+          "n": 1,
+          "site": "known individual",
+          "plane": "Prime candidate",
+          "phase": "same_stock_encounter_reference",
+          "condition": "Unique known individual satisfies one-individual encounter; no extra stock.",
+          "selected": null,
+          "global_additive": false
+        }
+      ]
+    },
+    {
+      "profile": "S0470",
+      "target": 16,
+      "disposition": "held",
+      "reason": "Pride has mixed demographic stock; 16 eligible members and excursion context not established.",
+      "witnesses": []
+    }
+  ],
+  "global_census": null,
+  "prime_area": null
+}
