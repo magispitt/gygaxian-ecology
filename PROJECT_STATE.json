@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V115b",
-  "phase": "conditional local population allocation expansion and phase-aware legacy reference checks",
+  "baseline": "V115c",
+  "phase": "reference coverage across all linked scope components; physical identity and habitat joins pending",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2226,6 +2226,23 @@
       "artifacts": [
         "scripts/compile_joint_allocations_v115b.mjs",
         "research/reconciliation/v115b_joint_allocations.json"
+      ],
+      "global_census": null,
+      "prime_area": null
+    },
+    "v115c": {
+      "prior_covered": 19,
+      "remaining_components_reviewed": 14,
+      "additional_reference_union_complete": 13,
+      "additional_single_case_complete": 3,
+      "reference_union_total": 32,
+      "records": 32,
+      "held_routes": 5,
+      "assertions": 1375,
+      "scope": "32/33 reference union coverage across alternatives; three additional single-case full-reference components, not globally simultaneous allocations. Kuo-toa CEN-0131 remains unquantified. Five held declarations carried as typed routes, not solved. Inherited evidence only; connector assertions executed, standalone validators not executed. No canonical changes.",
+      "artifacts": [
+        "scripts/compile_joint_allocations_v115c.mjs",
+        "research/reconciliation/v115c_joint_allocations.json"
       ],
       "global_census": null,
       "prime_area": null
