@@ -1,0 +1,925 @@
+{
+  "version": "V117c",
+  "scope": "Qualitative dependency routing from inherited V117b extracted prose; no new primary verification, no implied mandatory stock or intake rates.",
+  "summary": {
+    "profiles_with_dependencies": 36,
+    "edges": 59,
+    "catalogue_linked_edges": 4,
+    "assertions": 5
+  },
+  "edges": [
+    {
+      "id": "C0001/resource/0",
+      "consumer": "C0001",
+      "resource": "humanoid prey",
+      "source": "V117b/C0001",
+      "pages": [
+        27
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0001/resource/1",
+      "consumer": "C0001",
+      "resource": "nest material including gems",
+      "source": "V117b/C0001",
+      "pages": [
+        27
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0002/resource/0",
+      "consumer": "C0002",
+      "resource": "giant catfish",
+      "source": "V117b/C0002",
+      "pages": [
+        27
+      ],
+      "catalogue_candidates": [
+        {
+          "profile": "C0021",
+          "name": "Fish, Catfish (Giant)",
+          "status": "candidate resource match; not exclusive or confirmed supply"
+        }
+      ],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0002/resource/1",
+      "consumer": "C0002",
+      "resource": "other wetland prey",
+      "source": "V117b/C0002",
+      "pages": [
+        27
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0002/resource/2",
+      "consumer": "C0002",
+      "resource": "fallback reptiles and spiders",
+      "source": "V117b/C0002",
+      "pages": [
+        27
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0006/resource/0",
+      "consumer": "C0006",
+      "resource": "marsh vegetation",
+      "source": "V117b/C0006",
+      "pages": [
+        27
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0006/resource/1",
+      "consumer": "C0006",
+      "resource": "traveler encounters",
+      "source": "V117b/C0006",
+      "pages": [
+        27
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0011/resource/0",
+      "consumer": "C0011",
+      "resource": "rodents",
+      "source": "V117b/C0011",
+      "pages": [
+        28
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0011/resource/1",
+      "consumer": "C0011",
+      "resource": "game birds",
+      "source": "V117b/C0011",
+      "pages": [
+        28
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0011/resource/2",
+      "consumer": "C0011",
+      "resource": "rabbits",
+      "source": "V117b/C0011",
+      "pages": [
+        28
+      ],
+      "catalogue_candidates": [
+        {
+          "profile": "C0121",
+          "name": "Mammal Small, Rabbit",
+          "status": "candidate resource match; not exclusive or confirmed supply"
+        }
+      ],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0018/resource/0",
+      "consumer": "C0018",
+      "resource": "scavenging context",
+      "source": "V117b/C0018",
+      "pages": [
+        28
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0018/resource/1",
+      "consumer": "C0018",
+      "resource": "possible managed stock",
+      "source": "V117b/C0018",
+      "pages": [
+        28
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0059/resource/0",
+      "consumer": "S0059",
+      "resource": "small mammals",
+      "source": "V117b/S0059",
+      "pages": [
+        42
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0059/resource/1",
+      "consumer": "S0059",
+      "resource": "daily prey intake",
+      "source": "V117b/S0059",
+      "pages": [
+        42
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0060/resource/0",
+      "consumer": "S0060",
+      "resource": "mice",
+      "source": "V117b/S0060",
+      "pages": [
+        42
+      ],
+      "catalogue_candidates": [
+        {
+          "profile": "C0113",
+          "name": "Mammal Small, Mouse",
+          "status": "candidate resource match; not exclusive or confirmed supply"
+        }
+      ],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0060/resource/1",
+      "consumer": "S0060",
+      "resource": "large insects",
+      "source": "V117b/S0060",
+      "pages": [
+        42
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0061/resource/0",
+      "consumer": "S0061",
+      "resource": "deer-sized prey outdoors",
+      "source": "V117b/S0061",
+      "pages": [
+        42
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0061/resource/1",
+      "consumer": "S0061",
+      "resource": "humanoid-sized or smaller prey underground",
+      "source": "V117b/S0061",
+      "pages": [
+        42
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "V7A001/resource/0",
+      "consumer": "V7A001",
+      "resource": "organic food",
+      "source": "V117b/V7A001",
+      "pages": [
+        53
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "V7A001/resource/1",
+      "consumer": "V7A001",
+      "resource": "fresh meat",
+      "source": "V117b/V7A001",
+      "pages": [
+        53
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "V7A001/resource/2",
+      "consumer": "V7A001",
+      "resource": "water or blood",
+      "source": "V117b/V7A001",
+      "pages": [
+        53
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "V7A001/resource/3",
+      "consumer": "V7A001",
+      "resource": "spawn production",
+      "source": "V117b/V7A001",
+      "pages": [
+        53
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0081/resource/0",
+      "consumer": "S0081",
+      "resource": "marine prey",
+      "source": "V117b/S0081",
+      "pages": [
+        55
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0086/resource/0",
+      "consumer": "S0086",
+      "resource": "small game",
+      "source": "V117b/S0086",
+      "pages": [
+        57
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0086/resource/1",
+      "consumer": "S0086",
+      "resource": "deer or antelope",
+      "source": "V117b/S0086",
+      "pages": [
+        57
+      ],
+      "catalogue_candidates": [
+        {
+          "profile": "C0101",
+          "name": "Mammal Herd, Antelope",
+          "status": "candidate resource match; not exclusive or confirmed supply"
+        }
+      ],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0086/resource/2",
+      "consumer": "S0086",
+      "resource": "forage",
+      "source": "V117b/S0086",
+      "pages": [
+        57
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0020/resource/0",
+      "consumer": "C0020",
+      "resource": "prey",
+      "source": "V117b/C0020",
+      "pages": [
+        117
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0021/resource/0",
+      "consumer": "C0021",
+      "resource": "prey",
+      "source": "V117b/C0021",
+      "pages": [
+        117
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0024/resource/0",
+      "consumer": "C0024",
+      "resource": "prey",
+      "source": "V117b/C0024",
+      "pages": [
+        117,
+        118
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0028/resource/0",
+      "consumer": "C0028",
+      "resource": "blood-feeding host",
+      "source": "V117b/C0028",
+      "pages": [
+        118
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0029/resource/0",
+      "consumer": "C0029",
+      "resource": "blood-feeding host",
+      "source": "V117b/C0029",
+      "pages": [
+        117,
+        118
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0030/resource/0",
+      "consumer": "C0030",
+      "resource": "blood-feeding host",
+      "source": "V117b/C0030",
+      "pages": [
+        118
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0031/resource/0",
+      "consumer": "C0031",
+      "resource": "prey",
+      "source": "V117b/C0031",
+      "pages": [
+        118
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0034/resource/0",
+      "consumer": "C0034",
+      "resource": "aquatic prey",
+      "source": "V117b/C0034",
+      "pages": [
+        118
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0034/resource/1",
+      "consumer": "C0034",
+      "resource": "low-flying waterfowl",
+      "source": "V117b/C0034",
+      "pages": [
+        118
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0038/resource/0",
+      "consumer": "C0038",
+      "resource": "animal prey",
+      "source": "V117b/C0038",
+      "pages": [
+        118
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0039/resource/0",
+      "consumer": "C0039",
+      "resource": "large prey",
+      "source": "V117b/C0039",
+      "pages": [
+        118
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0042/resource/0",
+      "consumer": "C0042",
+      "resource": "prey",
+      "source": "V117b/C0042",
+      "pages": [
+        204
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0043/resource/0",
+      "consumer": "C0043",
+      "resource": "animal prey",
+      "source": "V117b/C0043",
+      "pages": [
+        204
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0059/resource/0",
+      "consumer": "C0059",
+      "resource": "prey",
+      "source": "V117b/C0059",
+      "pages": [
+        205
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0060/resource/0",
+      "consumer": "C0060",
+      "resource": "prey",
+      "source": "V117b/C0060",
+      "pages": [
+        205
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0061/resource/0",
+      "consumer": "C0061",
+      "resource": "animal prey",
+      "source": "V117b/C0061",
+      "pages": [
+        205
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0062/resource/0",
+      "consumer": "C0062",
+      "resource": "animal prey",
+      "source": "V117b/C0062",
+      "pages": [
+        205
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0067/resource/0",
+      "consumer": "C0067",
+      "resource": "blood-feeding host",
+      "source": "V117b/C0067",
+      "pages": [
+        205
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0305/resource/0",
+      "consumer": "S0305",
+      "resource": "human prey",
+      "source": "V117b/S0305",
+      "pages": [
+        237
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0305/resource/1",
+      "consumer": "S0305",
+      "resource": "urban infrastructure",
+      "source": "V117b/S0305",
+      "pages": [
+        237
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0305/resource/2",
+      "consumer": "S0305",
+      "resource": "human and ratling offspring",
+      "source": "V117b/S0305",
+      "pages": [
+        237
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0073/resource/0",
+      "consumer": "C0073",
+      "resource": "prey",
+      "source": "V117b/C0073",
+      "pages": [
+        241
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0073/resource/1",
+      "consumer": "C0073",
+      "resource": "vertical ambush opportunity",
+      "source": "V117b/C0073",
+      "pages": [
+        241
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0081/resource/0",
+      "consumer": "C0081",
+      "resource": "seasonal raid access",
+      "source": "V117b/C0081",
+      "pages": [
+        241
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0088/resource/0",
+      "consumer": "C0088",
+      "resource": "lichen",
+      "source": "V117b/C0088",
+      "pages": [
+        242
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0088/resource/1",
+      "consumer": "C0088",
+      "resource": "moss",
+      "source": "V117b/C0088",
+      "pages": [
+        242
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0103/resource/0",
+      "consumer": "C0103",
+      "resource": "trees for construction",
+      "source": "V117b/C0103",
+      "pages": [
+        244
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "C0106/resource/0",
+      "consumer": "C0106",
+      "resource": "small burrowing prey in managed hunting context",
+      "source": "V117b/C0106",
+      "pages": [
+        244
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0312/resource/0",
+      "consumer": "S0312",
+      "resource": "animal prey",
+      "source": "V117b/S0312",
+      "pages": [
+        246
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0325/resource/0",
+      "consumer": "S0325",
+      "resource": "domestic game",
+      "source": "V117b/S0325",
+      "pages": [
+        257
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0325/resource/1",
+      "consumer": "S0325",
+      "resource": "fruit",
+      "source": "V117b/S0325",
+      "pages": [
+        257
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0325/resource/2",
+      "consumer": "S0325",
+      "resource": "vegetables",
+      "source": "V117b/S0325",
+      "pages": [
+        257
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    },
+    {
+      "id": "S0325/resource/3",
+      "consumer": "S0325",
+      "resource": "tools",
+      "source": "V117b/S0325",
+      "pages": [
+        257
+      ],
+      "catalogue_candidates": [],
+      "ordinary_resource_allowed": true,
+      "rate": null,
+      "availability": null,
+      "capacity_verified": false,
+      "shared_supply_credit": null
+    }
+  ],
+  "global_census": null,
+  "prime_area": null
+}
