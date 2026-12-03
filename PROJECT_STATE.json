@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V119c",
-  "phase": "explicit wemic prey renewal and area sensitivity",
+  "baseline": "V119d",
+  "phase": "higher-density prey and shared supply scenarios",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2837,6 +2837,48 @@
       "artifacts": [
         "scripts/compile_wemic_prey_v119c.mjs",
         "research/reconciliation/v119c_wemic_prey.json"
+      ]
+    },
+    "v119d": {
+      "profiles": 693,
+      "claims": 271,
+      "tests": 203,
+      "physical_placement_verified": 0,
+      "global_census": null,
+      "prime_area": null,
+      "scope": "Conditional higher-density grassland and explicit shared allocation of previously reserved competing removals, only two named food consumers. Selected densities are design scenarios, not fitted or mathematically minimal. Biomass caps are conservative fractions of observed whole savanna herbivore biomass, transferred provisionally to temperate buffalo-antelope; not measured local K. Keep V119c demographic rates unchanged; increased density does not establish unchanged recruitment. Shared supply assumes safe hunting/trade/import logistics and edible mass equivalence, not verified cohabitation. Protect unallocated competing predator share. No credit against other consumers or V109 geographical overlap. Previous forage budget only annual, no seasonal water or vegetation competition. Stress stops all juvenile harvest; even then recruitment may fall below target; reserve days only covers immediate lost wemic juvenile harvest and no next-year recovery. Productive and reference scenario total lion-equivalent prey flows may exceed specific savanna benchmark, flagged. No proven global feasibility, no independent prey census. Fresh extracted MM prose, fresh web research, no image/checksum verification. Connector compiler executed; standalone validators not run.",
+      "scenario_areas": [
+        {
+          "name": "productive",
+          "total_sq_mi": 49738.32602130681,
+          "land_sq_mi": 46608.64080262733,
+          "marine_sq_mi": 2758.6362331188493,
+          "freshwater_sq_mi": 371.0489855606334,
+          "radius_mi": 62.9130369931671,
+          "credit_sq_mi": 1025.4529426227077
+        },
+        {
+          "name": "reference",
+          "total_sq_mi": 205310.59853926825,
+          "land_sq_mi": 189170.76496766417,
+          "marine_sq_mi": 15686.441203539327,
+          "freshwater_sq_mi": 453.3923680647628,
+          "radius_mi": 127.82057077536504,
+          "credit_sq_mi": 16654.200441601424
+        },
+        {
+          "name": "conservative",
+          "total_sq_mi": 2111355.9810257247,
+          "land_sq_mi": 1964616.0995577483,
+          "marine_sq_mi": 145832.20369304615,
+          "freshwater_sq_mi": 907.677774930352,
+          "radius_mi": 409.89800012129973,
+          "credit_sq_mi": 81850.56879373017
+        }
+      ],
+      "artifacts": [
+        "scripts/compile_shared_prey_v119d.mjs",
+        "research/reconciliation/v119d_shared_prey.json"
       ]
     }
   },
