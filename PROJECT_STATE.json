@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119e",
-  "phase": "first equal-area reference world atlas and provisional placements",
+  "phase": "V119e atlas retained; V119f encounter-support objective approved, recalculation pending",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2951,5 +2951,19 @@
       "H dynamic persistence tests",
       "I refine limiting assumptions"
     ]
+  },
+  "objective_amendment": {
+    "version": "V119f",
+    "confirmed": "2026-12-04",
+    "mode": "every_attainable_encounter_size_plus_maximum_demographic_obligations",
+    "status": "approved_not_compiled",
+    "prior_atlas_baseline": "V119e",
+    "preliminary_raw_screen": {
+      "profiles": 400,
+      "maxima_slots": 8500,
+      "all_size_slots": 621217,
+      "not_global_census": true
+    },
+    "reference_area_under_new_objective": null
   }
 }
