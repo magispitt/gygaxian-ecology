@@ -1,0 +1,3579 @@
+{
+  "version": "V119f",
+  "scope": "Option A provisional encounter support and incremental reference-world area. Exact finite straightforward range/dice supports; qualified outcomes provisionally unioned except explicit lair ranges; malformed, contradictory, unbounded and contextual entries held, not solved. All groups are disjoint slot partitions within each profile, not actual individual identities or physical placements. Only prior profile reservations, explicitly inherited same-profile claim candidates with compatible unit, and wemic prey pools credited; conditional claim membership not validated. Other possible cross-profile/role and settlement overlap deliberately not deducted. New encounter slots may overcount occupations, life stages and alternate contexts. V119b per-capita nutrition proxy scaled linearly, old V119d shared allocations unchanged, no additional shared credit; extra special/planar demands unpriced; no local capacity or resilience proof. Extra underground residence space/depth not recalculated; retained earlier volumes only. All previous claims and atlas sites preserved; rectangular area-equivalent repack, not a literal world map. No new primary source verification.",
+  "summary": {
+    "profiles": 693,
+    "claims": 271,
+    "groups": 11133,
+    "raw_encounter_slots": 868202,
+    "raw_maxima": 13272,
+    "credited_slots": 23649,
+    "credit_existing_profile_slots": 10156,
+    "credit_claim_slots": 12905,
+    "credit_prey_slots": 588,
+    "additional_prime_slots": 843204,
+    "additional_nonplanetary_slots": 1349,
+    "held_profiles": 24,
+    "priced_additional_profiles": 499,
+    "unpriced_additional_profiles": 12,
+    "tests": 2171,
+    "physical_placement_verified": 0,
+    "global_census": null,
+    "prime_area": null
+  },
+  "prior_area_sq_mi": 205310.59853926828,
+  "area_sq_mi": 953709.0870859622,
+  "delta_sq_mi": 748398.4885466939,
+  "change_pct": 364.52014356363253,
+  "land_sq_mi": 911384.920663191,
+  "marine_sq_mi": 41749.00980890709,
+  "freshwater_sq_mi": 575.1566138641688,
+  "radius_mi": 275.48821706326186,
+  "width_mi": 976.5803024257464,
+  "height_mi": 976.5803024257463,
+  "area_budgets": {
+    "forest": 19004.045617564814,
+    "temperate_land": 87619.75728450924,
+    "wetland": 15865.658391195288,
+    "mountain": 406796.2781480921,
+    "cold_land": 134369.23218102666,
+    "warm_land": 75830.0378888966,
+    "freshwater": 575.1566138641688,
+    "cold_ocean": 373.65232734602534,
+    "desert": 13294.112756773953,
+    "ocean": 41375.35748156106,
+    "wemic_steppe": 146176.28769437474,
+    "legacy_core": 12429.510700757575
+  },
+  "extra_area_by_region": {
+    "freshwater": 121.7642457994059,
+    "mountain": 401311.9655766745,
+    "forest": 18000.300292758806,
+    "temperate_land": 75198.3550368948,
+    "wetland": 12555.193249932701,
+    "cold_land": 130944.30259024048,
+    "warm_land": 75303.85890687372,
+    "desert": 8900.180042151755,
+    "ocean": 25700.36982495939,
+    "cold_ocean": 362.1987804083734
+  },
+  "extra_area_by_resource": {
+    "fish": 24558.07055938639,
+    "forage": 1444.5479402864808,
+    "wild": 694179.8853974834,
+    "crop": 3211.4104997313975,
+    "managed": 23378.31185802567,
+    "plankton": 1626.2622917807819
+  },
+  "rectangles": [
+    {
+      "id": "cold_land",
+      "medium": "land",
+      "box": [
+        0,
+        0,
+        933.8300957041835,
+        143.89044945023042
+      ],
+      "area_sq_mi": 134369.23218102666
+    },
+    {
+      "id": "forest",
+      "medium": "land",
+      "box": [
+        0,
+        143.89044945023042,
+        933.8300957041835,
+        164.24109536000293
+      ],
+      "area_sq_mi": 19004.045617564814
+    },
+    {
+      "id": "mountain",
+      "medium": "land",
+      "box": [
+        0,
+        164.24109536000293,
+        933.8300957041835,
+        599.8623930879743
+      ],
+      "area_sq_mi": 406796.2781480921
+    },
+    {
+      "id": "wetland_west",
+      "medium": "land",
+      "box": [
+        0,
+        599.8623930879743,
+        450.5807433907744,
+        617.4681814221592
+      ],
+      "area_sq_mi": 7932.829195597643
+    },
+    {
+      "id": "freshwater",
+      "medium": "freshwater",
+      "box": [
+        450.5807433907744,
+        599.8623930879743,
+        483.249352313409,
+        617.4681814221592
+      ],
+      "area_sq_mi": 575.1566138641687
+    },
+    {
+      "id": "wetland_east",
+      "medium": "land",
+      "box": [
+        483.249352313409,
+        599.8623930879743,
+        933.8300957041835,
+        617.4681814221592
+      ],
+      "area_sq_mi": 7932.829195597644
+    },
+    {
+      "id": "legacy_core",
+      "medium": "land",
+      "box": [
+        0,
+        617.4681814221592,
+        933.8300957041835,
+        630.7784299972865
+      ],
+      "area_sq_mi": 12429.510700757575
+    },
+    {
+      "id": "temperate_land",
+      "medium": "land",
+      "box": [
+        0,
+        630.7784299972865,
+        933.8300957041835,
+        724.6068016545919
+      ],
+      "area_sq_mi": 87619.75728450924
+    },
+    {
+      "id": "wemic_steppe",
+      "medium": "land",
+      "box": [
+        0,
+        724.6068016545919,
+        933.8300957041835,
+        881.1409381820145
+      ],
+      "area_sq_mi": 146176.28769437474
+    },
+    {
+      "id": "desert",
+      "medium": "land",
+      "box": [
+        0,
+        881.1409381820145,
+        933.8300957041835,
+        895.3770533146597
+      ],
+      "area_sq_mi": 13294.112756773953
+    },
+    {
+      "id": "warm_land",
+      "medium": "land",
+      "box": [
+        0,
+        895.3770533146597,
+        933.8300957041835,
+        976.5803024257463
+      ],
+      "area_sq_mi": 75830.0378888966
+    },
+    {
+      "id": "cold_ocean",
+      "medium": "marine",
+      "box": [
+        933.8300957041835,
+        0,
+        976.5803024257464,
+        8.740363053205016
+      ],
+      "area_sq_mi": 373.65232734602534
+    },
+    {
+      "id": "ocean",
+      "medium": "marine",
+      "box": [
+        933.8300957041835,
+        8.740363053205016,
+        976.5803024257464,
+        976.5803024257463
+      ],
+      "area_sq_mi": 41375.35748156106
+    }
+  ],
+  "sites": [
+    {
+      "id": "temperate_forest",
+      "region": "forest",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:oak_present",
+        "condition:outside",
+        "condition:remote",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:forest",
+        "terrain:hill",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:treetop",
+        "terrain:wilderness"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        466.91504785209173,
+        154.0657724051167
+      ]
+    },
+    {
+      "id": "temperate_mountains",
+      "region": "mountain",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:dark",
+        "condition:high_altitude",
+        "condition:remote",
+        "condition:rocky",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:hill",
+        "terrain:land",
+        "terrain:mountain",
+        "terrain:ridge",
+        "terrain:underground"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        93.38300957041835,
+        382.05174422398863
+      ]
+    },
+    {
+      "id": "temperate_plains",
+      "region": "wemic_steppe",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:outside",
+        "condition:pastoral",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:open_region",
+        "terrain:plain"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        466.91504785209173,
+        802.8738699183032
+      ]
+    },
+    {
+      "id": "temperate_settlement",
+      "region": "temperate_land",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:books_present",
+        "condition:human_presence",
+        "condition:inhabited",
+        "condition:refuse_present",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:city",
+        "terrain:land"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        311.2766985680612,
+        677.6926158259391
+      ]
+    },
+    {
+      "id": "temperate_farm",
+      "region": "temperate_land",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:human_presence",
+        "condition:inhabited",
+        "condition:outside",
+        "condition:pastoral",
+        "condition:rural",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:plain"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        622.5533971361224,
+        677.6926158259391
+      ]
+    },
+    {
+      "id": "temperate_wetland",
+      "region": "wetland_west",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:damp",
+        "condition:moist",
+        "condition:outside",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:bog",
+        "terrain:land",
+        "terrain:marsh",
+        "terrain:river_bank",
+        "terrain:swamp",
+        "terrain:wetland"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        225.2903716953872,
+        608.6652872550667
+      ]
+    },
+    {
+      "id": "temperate_freshwater",
+      "region": "freshwater",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:large_water_area",
+        "condition:shallow",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:freshwater",
+        "terrain:lake",
+        "terrain:lake_shore",
+        "terrain:pool",
+        "terrain:river"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        457.11446517530135,
+        608.6652872550667
+      ]
+    },
+    {
+      "id": "temperate_freshwater_deep",
+      "region": "freshwater",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:deep",
+        "condition:large_water_area",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:cave",
+        "terrain:freshwater",
+        "terrain:lake",
+        "terrain:underground"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        463.64818695982825,
+        608.6652872550667
+      ]
+    },
+    {
+      "id": "temperate_coast",
+      "region": "ocean",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:outside",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:coast",
+        "terrain:land",
+        "terrain:marine",
+        "terrain:sea_shore"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        938.580118673246,
+        492.6603327394756
+      ]
+    },
+    {
+      "id": "temperate_marine",
+      "region": "ocean",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:deep",
+        "condition:large_water_area",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:marine",
+        "terrain:reef",
+        "terrain:sea_bed"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        943.3301416423085,
+        492.6603327394756
+      ]
+    },
+    {
+      "id": "warm_marine",
+      "region": "ocean",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:deep",
+        "condition:large_water_area",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:marine",
+        "terrain:reef",
+        "terrain:sea_bed"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        948.0801646113712,
+        492.6603327394756
+      ]
+    },
+    {
+      "id": "warm_coast",
+      "region": "ocean",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:outside",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:coast",
+        "terrain:land",
+        "terrain:marine",
+        "terrain:sea_shore"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        952.8301875804336,
+        492.6603327394756
+      ]
+    },
+    {
+      "id": "tropical_forest",
+      "region": "warm_land",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!terrain:desert",
+        "climate:tropical",
+        "climate:warm",
+        "condition:moist",
+        "condition:outside",
+        "condition:remote",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:forest",
+        "terrain:jungle",
+        "terrain:land",
+        "terrain:treetop",
+        "terrain:wilderness"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        133.40429938631192,
+        935.978677870203
+      ]
+    },
+    {
+      "id": "tropical_plain",
+      "region": "warm_land",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:tropical",
+        "climate:warm",
+        "condition:outside",
+        "condition:remote",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:open_region",
+        "terrain:plain"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        266.80859877262384,
+        935.978677870203
+      ]
+    },
+    {
+      "id": "tropical_freshwater",
+      "region": "freshwater",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "climate:tropical",
+        "climate:warm",
+        "condition:large_water_area",
+        "condition:shallow",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:freshwater",
+        "terrain:lake",
+        "terrain:pool",
+        "terrain:river"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        470.18190874435516,
+        608.6652872550667
+      ]
+    },
+    {
+      "id": "desert",
+      "region": "desert",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:arid",
+        "condition:dry",
+        "condition:outside",
+        "condition:remote",
+        "condition:sandy",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:desert",
+        "terrain:land",
+        "terrain:oasis",
+        "terrain:plain"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        233.45752392604587,
+        888.2589957483372
+      ]
+    },
+    {
+      "id": "subarctic_forest",
+      "region": "cold_land",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:cold",
+        "climate:subarctic",
+        "condition:cold_to_subarctic",
+        "condition:dark",
+        "condition:remote",
+        "condition:rocky",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:forest",
+        "terrain:land",
+        "terrain:mountain"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        233.45752392604587,
+        71.94522472511521
+      ]
+    },
+    {
+      "id": "arctic_land",
+      "region": "cold_land",
+      "literals": [
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:arctic",
+        "climate:cold",
+        "condition:cold_to_subarctic",
+        "condition:remote",
+        "condition:rocky",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:hill",
+        "terrain:land",
+        "terrain:mountain",
+        "terrain:plain",
+        "terrain:tundra"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        466.91504785209173,
+        71.94522472511521
+      ]
+    },
+    {
+      "id": "arctic_marine",
+      "region": "cold_ocean",
+      "literals": [
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:arctic",
+        "climate:cold",
+        "condition:cold_to_subarctic",
+        "condition:deep",
+        "condition:large_water_area",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:marine",
+        "terrain:sea_bed"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        955.205199064965,
+        4.370181526602508
+      ]
+    },
+    {
+      "id": "underground",
+      "region": "mountain",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:damp",
+        "condition:dark",
+        "condition:deep",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:dungeon",
+        "terrain:labyrinth",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        186.7660191408367,
+        382.05174422398863
+      ]
+    },
+    {
+      "id": "underground_city",
+      "region": "mountain",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        280.149028711255,
+        382.05174422398863
+      ]
+    },
+    {
+      "id": "cloud_island",
+      "region": "mountain",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:high_altitude",
+        "condition:magical",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:air",
+        "terrain:cloud",
+        "terrain:cloud_island"
+      ],
+      "layer": "air",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        373.5320382816734,
+        382.05174422398863
+      ]
+    },
+    {
+      "id": "ruin_crypt",
+      "region": "legacy_core",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:desolate",
+        "condition:remote",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:dungeon",
+        "terrain:grave_area",
+        "terrain:land",
+        "terrain:ruin",
+        "terrain:tomb",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        233.45752392604587,
+        624.1233057097228
+      ]
+    },
+    {
+      "id": "volcanic_region",
+      "region": "warm_land",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:arid",
+        "condition:rocky",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:land",
+        "terrain:mountain",
+        "terrain:volcano"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        400.2128981589358,
+        935.978677870203
+      ]
+    },
+    {
+      "id": "mountain_lake",
+      "region": "mountain",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:mountain",
+        "terrain:lake",
+        "terrain:freshwater",
+        "terrain:lake_shore",
+        "terrain:cave",
+        "condition:remote",
+        "condition:deep"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        466.9150478520917,
+        382.05174422398863
+      ]
+    },
+    {
+      "id": "extinct_volcano",
+      "region": "warm_land",
+      "literals": [
+        "climate:subtropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:volcano",
+        "terrain:mountain",
+        "terrain:cave",
+        "condition:extinct",
+        "condition:rocky"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        533.6171975452477,
+        935.978677870203
+      ]
+    },
+    {
+      "id": "dry_temperate_hills",
+      "region": "mountain",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:hill",
+        "terrain:mountain",
+        "terrain:cave",
+        "terrain:land",
+        "condition:arid",
+        "condition:rocky"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        560.29805742251,
+        382.05174422398863
+      ]
+    },
+    {
+      "id": "subarctic_plain",
+      "region": "cold_land",
+      "literals": [
+        "climate:subarctic",
+        "plane:prime",
+        "terrain:plain",
+        "terrain:land",
+        "terrain:grassland",
+        "condition:outside"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        700.3725717781376,
+        71.94522472511521
+      ]
+    },
+    {
+      "id": "temperate_shallow_sea",
+      "region": "ocean",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:marine",
+        "terrain:aquatic",
+        "terrain:reef",
+        "condition:shallow"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        957.5802105494962,
+        492.6603327394756
+      ]
+    },
+    {
+      "id": "remote_tropical_island",
+      "region": "warm_land",
+      "literals": [
+        "climate:tropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:island",
+        "terrain:land",
+        "terrain:jungle",
+        "terrain:mountain",
+        "condition:remote"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        667.0214969315597,
+        935.978677870203
+      ]
+    },
+    {
+      "id": "unpopulated_rolling_hill",
+      "region": "legacy_core",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:hill",
+        "terrain:land",
+        "terrain:plain",
+        "condition:unpopulated",
+        "condition:remote",
+        "condition:outside"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        466.91504785209173,
+        624.1233057097228
+      ]
+    },
+    {
+      "id": "dark_moist_underground",
+      "region": "mountain",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:underground",
+        "terrain:cave",
+        "condition:dark",
+        "condition:moist",
+        "condition:damp"
+      ],
+      "layer": "subsurface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        653.6810669929284,
+        382.05174422398863
+      ]
+    },
+    {
+      "id": "forested_ridge",
+      "region": "mountain",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:forest",
+        "terrain:ridge",
+        "terrain:mountain",
+        "terrain:cave",
+        "condition:remote"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        747.0640765633468,
+        382.05174422398863
+      ]
+    },
+    {
+      "id": "broken_temperate_land",
+      "region": "legacy_core",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:wasteland",
+        "terrain:broken_terrain",
+        "terrain:ravine",
+        "terrain:land",
+        "terrain:cave",
+        "condition:rocky"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        700.3725717781376,
+        624.1233057097228
+      ]
+    },
+    {
+      "id": "desert_crypt",
+      "region": "desert",
+      "literals": [
+        "climate:subtropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:desert",
+        "terrain:underground",
+        "terrain:tomb",
+        "condition:dry",
+        "condition:dark"
+      ],
+      "layer": "subsurface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        466.91504785209173,
+        888.2589957483372
+      ]
+    },
+    {
+      "id": "dim_aquatic",
+      "region": "freshwater",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:freshwater",
+        "terrain:cave",
+        "condition:dimly_lit"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        476.7156305288821,
+        608.6652872550667
+      ]
+    },
+    {
+      "id": "wild_temperate_shore",
+      "region": "ocean",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:marine",
+        "terrain:freshwater",
+        "terrain:wilderness",
+        "terrain:coast",
+        "terrain:aquatic",
+        "condition:remote"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        962.3302335185587,
+        492.6603327394756
+      ]
+    },
+    {
+      "id": "tropical_reef",
+      "region": "ocean",
+      "literals": [
+        "climate:tropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:marine",
+        "terrain:aquatic",
+        "terrain:reef",
+        "condition:shallow"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        967.0802564876213,
+        492.6603327394756
+      ]
+    },
+    {
+      "id": "warm_hill",
+      "region": "warm_land",
+      "literals": [
+        "climate:subtropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:hill",
+        "terrain:land",
+        "condition:outside"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        800.4257963178716,
+        935.978677870203
+      ]
+    },
+    {
+      "id": "deep_marine_cavern",
+      "region": "ocean",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:marine",
+        "terrain:aquatic",
+        "terrain:sea_bed",
+        "terrain:cave",
+        "condition:very_deep",
+        "condition:dark"
+      ],
+      "layer": "subsurface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        971.8302794566838,
+        492.6603327394756
+      ]
+    },
+    {
+      "id": "arid_land",
+      "region": "desert",
+      "literals": [
+        "climate:tropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:land",
+        "terrain:desert",
+        "terrain:plain",
+        "condition:arid"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        700.3725717781376,
+        888.2589957483372
+      ]
+    },
+    {
+      "id": "underground_pool",
+      "region": "mountain",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:underground",
+        "terrain:pool",
+        "terrain:aquatic",
+        "terrain:cave",
+        "condition:dark"
+      ],
+      "layer": "subsurface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        840.4470861337651,
+        382.05174422398863
+      ]
+    },
+    {
+      "id": "aarakocra_territory",
+      "region": "mountain",
+      "template": "mountain_lake",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:mountain",
+        "terrain:lake",
+        "terrain:freshwater",
+        "terrain:lake_shore",
+        "terrain:cave",
+        "condition:remote",
+        "condition:deep"
+      ],
+      "layer": "surface",
+      "status": "named_site_anchor",
+      "note": "30; 10,000 mi² inherited hunting envelope in legacy core; mountain anchor and old envelope not yet geometrically connected",
+      "coordinate": [
+        77.8191746420153,
+        273.14641979199575
+      ]
+    },
+    {
+      "id": "mount_nevermind",
+      "region": "mountain",
+      "template": "temperate_mountains",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:dark",
+        "condition:high_altitude",
+        "condition:remote",
+        "condition:rocky",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:hill",
+        "terrain:land",
+        "terrain:mountain",
+        "terrain:ridge",
+        "terrain:underground"
+      ],
+      "layer": "surface",
+      "status": "named_site_anchor",
+      "note": "59,000 named tinker gnomes; imports",
+      "coordinate": [
+        155.6383492840306,
+        273.14641979199575
+      ]
+    },
+    {
+      "id": "illithid_city",
+      "region": "mountain",
+      "template": "underground_city",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "2,000 illithids and 4,000 captive slots; brain-source supply unresolved",
+      "coordinate": [
+        233.45752392604587,
+        273.14641979199575
+      ]
+    },
+    {
+      "id": "svirfneblin_city",
+      "region": "mountain",
+      "template": "underground_city",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "1,000 deep gnomes",
+      "coordinate": [
+        311.2766985680612,
+        273.14641979199575
+      ]
+    },
+    {
+      "id": "orc_city",
+      "region": "temperate_land",
+      "template": "temperate_settlement",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:books_present",
+        "condition:human_presence",
+        "condition:inhabited",
+        "condition:refuse_present",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:city",
+        "terrain:land"
+      ],
+      "layer": "surface",
+      "status": "named_site_anchor",
+      "note": "20,000 orcs; shared meat supply",
+      "coordinate": [
+        233.45752392604587,
+        654.2355229116129
+      ]
+    },
+    {
+      "id": "orc_mine",
+      "region": "mountain",
+      "template": "underground_city",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "2,000 orc slots retained separately",
+      "coordinate": [
+        389.09587321007643,
+        273.14641979199575
+      ]
+    },
+    {
+      "id": "orc_fort",
+      "region": "temperate_land",
+      "template": "temperate_settlement",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:books_present",
+        "condition:human_presence",
+        "condition:inhabited",
+        "condition:refuse_present",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:city",
+        "terrain:land"
+      ],
+      "layer": "surface",
+      "status": "named_site_anchor",
+      "note": "400 orc slots retained separately",
+      "coordinate": [
+        466.91504785209173,
+        654.2355229116129
+      ]
+    },
+    {
+      "id": "wemic_nation",
+      "region": "wemic_steppe",
+      "template": "temperate_plains",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:outside",
+        "condition:pastoral",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:open_region",
+        "terrain:plain"
+      ],
+      "layer": "surface",
+      "status": "named_site_anchor",
+      "note": "240 pride locations generated below",
+      "coordinate": [
+        311.2766985680612,
+        763.7403357864475
+      ]
+    },
+    {
+      "id": "sahuagin_capital",
+      "region": "ocean",
+      "template": "warm_marine",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:deep",
+        "condition:large_water_area",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:marine",
+        "terrain:reef",
+        "terrain:sea_bed"
+      ],
+      "layer": "water_or_shore",
+      "status": "named_site_anchor",
+      "note": "5,000 plus retinue reference 1,000; deep/shallow habitats and provinces need site checks",
+      "coordinate": [
+        942.3801370484961,
+        250.70034789634033
+      ]
+    },
+    {
+      "id": "githyanki_prime",
+      "region": "mountain",
+      "template": "underground_city",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "61 Prime stronghold slots",
+      "coordinate": [
+        466.91504785209173,
+        273.14641979199575
+      ]
+    },
+    {
+      "id": "githzerai_prime",
+      "region": "legacy_core",
+      "template": "ruin_crypt",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:desolate",
+        "condition:remote",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:dungeon",
+        "terrain:grave_area",
+        "terrain:land",
+        "terrain:ruin",
+        "terrain:tomb",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "500 fortress slots; wasteland buffer unquantified",
+      "coordinate": [
+        466.91504785209173,
+        620.795743565941
+      ]
+    },
+    {
+      "id": "kraken_trench",
+      "region": "ocean",
+      "template": "deep_marine_cavern",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:marine",
+        "terrain:aquatic",
+        "terrain:sea_bed",
+        "terrain:cave",
+        "condition:very_deep",
+        "condition:dark"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "one deep-water kraken; depth and circulation unverified",
+      "coordinate": [
+        950.9301783928087,
+        250.70034789634033
+      ]
+    },
+    {
+      "id": "kuo_toa_lair",
+      "region": "mountain",
+      "template": "underground_pool",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:underground",
+        "terrain:pool",
+        "terrain:aquatic",
+        "terrain:cave",
+        "condition:dark"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "underground aquatic lair; salinity unknown",
+      "coordinate": [
+        544.734222494107,
+        273.14641979199575
+      ]
+    },
+    {
+      "id": "merfolk_community",
+      "region": "ocean",
+      "template": "temperate_shallow_sea",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:marine",
+        "terrain:aquatic",
+        "terrain:reef",
+        "condition:shallow"
+      ],
+      "layer": "water_or_shore",
+      "status": "named_site_anchor",
+      "note": "1,800 community reference",
+      "coordinate": [
+        959.4802197371212,
+        250.70034789634033
+      ]
+    },
+    {
+      "id": "nixie_lake",
+      "region": "freshwater",
+      "template": "temperate_freshwater",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:large_water_area",
+        "condition:shallow",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:freshwater",
+        "terrain:lake",
+        "terrain:lake_shore",
+        "terrain:pool",
+        "terrain:river"
+      ],
+      "layer": "water_or_shore",
+      "status": "named_site_anchor",
+      "note": "120 conditional reference; retain earlier 80 alternative",
+      "coordinate": [
+        466.9150478520917,
+        604.2638401715205
+      ]
+    },
+    {
+      "id": "goblin_lair",
+      "region": "mountain",
+      "template": "underground_city",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "tribe and dependents",
+      "coordinate": [
+        622.5533971361224,
+        273.14641979199575
+      ]
+    },
+    {
+      "id": "gnoll_lair",
+      "region": "temperate_land",
+      "template": "temperate_plains",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:outside",
+        "condition:pastoral",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:open_region",
+        "terrain:plain"
+      ],
+      "layer": "surface",
+      "status": "named_site_anchor",
+      "note": "900 adults and young base; source alternative lairs",
+      "coordinate": [
+        700.3725717781376,
+        654.2355229116129
+      ]
+    },
+    {
+      "id": "hobgoblin_lair",
+      "region": "mountain",
+      "template": "underground_city",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "1,100 base plus roles",
+      "coordinate": [
+        700.3725717781376,
+        273.14641979199575
+      ]
+    },
+    {
+      "id": "kobold_lair",
+      "region": "mountain",
+      "template": "underground_city",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "adult, young, eggs and guards",
+      "coordinate": [
+        778.1917464201529,
+        273.14641979199575
+      ]
+    },
+    {
+      "id": "myconid_colony",
+      "region": "mountain",
+      "template": "dark_moist_underground",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:underground",
+        "terrain:cave",
+        "condition:dark",
+        "condition:moist",
+        "condition:damp"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "200 colony; king/circle ambiguity retained",
+      "coordinate": [
+        856.0109210621682,
+        273.14641979199575
+      ]
+    },
+    {
+      "id": "manscorpion_city",
+      "region": "desert",
+      "template": "desert_crypt",
+      "literals": [
+        "climate:subtropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:desert",
+        "terrain:underground",
+        "terrain:tomb",
+        "condition:dry",
+        "condition:dark"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "400 underground city; imports retained",
+      "coordinate": [
+        466.91504785209173,
+        884.6999669651757
+      ]
+    },
+    {
+      "id": "tako_tribe",
+      "region": "ocean",
+      "template": "warm_marine",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:deep",
+        "condition:large_water_area",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:marine",
+        "terrain:reef",
+        "terrain:sea_bed"
+      ],
+      "layer": "water_or_shore",
+      "status": "named_site_anchor",
+      "note": "20 shared tribe",
+      "coordinate": [
+        968.0302610814338,
+        250.70034789634033
+      ]
+    },
+    {
+      "id": "wemic_prey",
+      "region": "wemic_steppe",
+      "template": "temperate_plains",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:outside",
+        "condition:pastoral",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:open_region",
+        "terrain:plain"
+      ],
+      "layer": "surface",
+      "status": "named_site_anchor",
+      "note": "4.54 million expected buffalo/antelope combined",
+      "coordinate": [
+        622.5533971361224,
+        763.7403357864475
+      ]
+    }
+  ],
+  "planes": [
+    {
+      "id": "plane:Prime Wildspace",
+      "plane": "Prime Wildspace",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Nine Hells",
+      "plane": "Nine Hells",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Elysium",
+      "plane": "Elysium",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Demiplane of Shadow",
+      "plane": "Demiplane of Shadow",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Elemental Plane of Air",
+      "plane": "Elemental Plane of Air",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Elemental Plane of Earth",
+      "plane": "Elemental Plane of Earth",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Elemental Plane of Fire",
+      "plane": "Elemental Plane of Fire",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Elemental Plane of Water",
+      "plane": "Elemental Plane of Water",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Astral Plane",
+      "plane": "Astral Plane",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Ethereal Plane",
+      "plane": "Ethereal Plane",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Abyss",
+      "plane": "Abyss",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Limbo",
+      "plane": "Limbo",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Lower Planes (unspecified)",
+      "plane": "Lower Planes (unspecified)",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Outer Planes (unspecified for maharajah only)",
+      "plane": "Outer Planes (unspecified for maharajah only)",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Border Ethereal",
+      "plane": "Border Ethereal",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Olympus",
+      "plane": "Olympus",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Outer Planes (unspecified)",
+      "plane": "Outer Planes (unspecified)",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:mobile extraplanar",
+      "plane": "mobile extraplanar",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    }
+  ],
+  "flows": [
+    {
+      "from": "wemic_prey",
+      "to": "wemic_nation",
+      "kg_year": 30222000,
+      "status": "conditional annual mass balance"
+    },
+    {
+      "from": "wemic_prey",
+      "to": "orc_city",
+      "kg_year": 6083333.333333333,
+      "status": "conditional import; route and logistics unverified"
+    },
+    {
+      "from": "wemic_prey",
+      "to": "mount_nevermind",
+      "kg_year": 2543502.892846717,
+      "status": "conditional import; route and logistics unverified"
+    },
+    {
+      "from": "temperate_land",
+      "to": "illithid_city",
+      "kg_year": null,
+      "status": "brain supply unresolved; no eligible victims proven"
+    }
+  ],
+  "top_area_drivers": [
+    {
+      "profile": "V6A001",
+      "name": "Gibberling",
+      "raw": "40-400",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 361,
+      "encounter_sum": 79420,
+      "existing_capacity": 400,
+      "credited": 400,
+      "credit_source": "V6A001",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 79020,
+      "plane": "Prime",
+      "site": "temperate_mountains",
+      "habitat_region": "mountain",
+      "supply_region": "mountain",
+      "proxy_id": "V6A001",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 65158287.38698959,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 314471.9425880714,
+      "resource_cost": {
+        "wild": 314471.9425880714
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0324",
+      "name": "Mold Man",
+      "raw": "6-24 or 30-300",
+      "status": "qualified_or_alternative",
+      "hold": true,
+      "note": "Both alternatives reserved provisionally; larger scope needs source audit.",
+      "group_count": 290,
+      "encounter_sum": 45000,
+      "existing_capacity": 1,
+      "credited": 1,
+      "credit_source": "S0324",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 44999,
+      "plane": "Prime",
+      "site": "tropical_forest",
+      "habitat_region": "warm_land",
+      "supply_region": "warm_land",
+      "proxy_id": "S0324",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 37105261.63157612,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 71632.10804616868,
+      "resource_cost": {
+        "wild": 71632.10804616868
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0122",
+      "name": "Dwarf, Mountain",
+      "raw": "40-400",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 361,
+      "encounter_sum": 79420,
+      "existing_capacity": 400,
+      "credited": 400,
+      "credit_source": "S0122",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 79020,
+      "plane": "Prime",
+      "site": "subarctic_forest",
+      "habitat_region": "cold_land",
+      "supply_region": "cold_land",
+      "proxy_id": "S0122",
+      "annual_extra": {
+        "crop": 11796215.526043136,
+        "forage": 0,
+        "wild": 4587417.149016775,
+        "managed": 4587417.149016775,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 54274.98597040959,
+      "resource_cost": {
+        "crop": 1138.636069309292,
+        "wild": 44280.29158425024,
+        "managed": 8856.05831685005
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0278",
+      "name": "Urd",
+      "raw": "3-300",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 298,
+      "encounter_sum": 45147,
+      "existing_capacity": 300,
+      "credited": 300,
+      "credit_source": "S0278",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 44847,
+      "plane": "Prime",
+      "site": "temperate_mountains",
+      "habitat_region": "mountain",
+      "supply_region": "mountain",
+      "proxy_id": "S0278",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 23772809.261668753,
+        "wild": 9244981.379537847,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 45077.77747758093,
+      "resource_cost": {
+        "forage": 458.93664852740767,
+        "wild": 44618.84082905352
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "V7A011",
+      "name": "Rat, giant",
+      "raw": "1-100 (5-50)",
+      "status": "qualified_or_alternative",
+      "hold": true,
+      "note": "Parenthetical context unresolved; union already within first range.",
+      "group_count": 100,
+      "encounter_sum": 5050,
+      "existing_capacity": 1,
+      "credited": 1,
+      "credit_source": "V7A011",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 5049,
+      "plane": "Prime",
+      "site": "underground",
+      "habitat_region": "mountain",
+      "supply_region": "temperate_land",
+      "proxy_id": "V7A011",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 15509615.23752458,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 29941.47960685525,
+      "resource_cost": {
+        "wild": 29941.47960685525
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0228",
+      "name": "Grimlock",
+      "raw": "20-200",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 181,
+      "encounter_sum": 19910,
+      "existing_capacity": 200,
+      "credited": 200,
+      "credit_source": "S0228",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 19710,
+      "plane": "Prime",
+      "site": "subarctic_forest",
+      "habitat_region": "cold_land",
+      "supply_region": "cold_land",
+      "proxy_id": "S0228",
+      "annual_extra": {
+        "crop": 3854008.9285714286,
+        "forage": 0,
+        "wild": 2997562.5,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 29306.14408198808,
+      "resource_cost": {
+        "crop": 372.0102915908219,
+        "wild": 28934.13379039726
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0457",
+      "name": "Troglodyte",
+      "raw": "10-100",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 91,
+      "encounter_sum": 5005,
+      "existing_capacity": 100,
+      "credited": 100,
+      "credit_source": "S0457",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 4905,
+      "plane": "Prime",
+      "site": "subarctic_forest",
+      "habitat_region": "cold_land",
+      "supply_region": "cold_land",
+      "proxy_id": "S0457",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 2983875,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 28802.014458021018,
+      "resource_cost": {
+        "wild": 28802.014458021018
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0121",
+      "name": "Dwarf, Hill",
+      "raw": "40-400",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 361,
+      "encounter_sum": 79420,
+      "existing_capacity": 400,
+      "credited": 400,
+      "credit_source": "S0121",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 79020,
+      "plane": "Prime",
+      "site": "temperate_mountains",
+      "habitat_region": "mountain",
+      "supply_region": "mountain",
+      "proxy_id": "S0121",
+      "annual_extra": {
+        "crop": 11796215.526043136,
+        "forage": 0,
+        "wild": 4587417.149016775,
+        "managed": 4587417.149016775,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 27851.399727073316,
+      "resource_cost": {
+        "crop": 650.6491824624526,
+        "wild": 22140.14579212512,
+        "managed": 5060.604752485742
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0141",
+      "name": "Elf",
+      "raw": "20-200",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 181,
+      "encounter_sum": 19910,
+      "existing_capacity": 200,
+      "credited": 200,
+      "credit_source": "CEN-0174",
+      "credit_type": "conditional_inherited_claim_membership",
+      "additional_slots": 19710,
+      "plane": "Prime",
+      "site": "temperate_forest",
+      "habitat_region": "forest",
+      "supply_region": "forest",
+      "proxy_id": "CEN-0174",
+      "annual_extra": {
+        "crop": 3854008.9285714286,
+        "forage": 0,
+        "wild": 1498781.25,
+        "managed": 1498781.25,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 16544.81326452811,
+      "resource_cost": {
+        "crop": 148.80411663632876,
+        "wild": 14467.06689519863,
+        "managed": 1928.942252693151
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0474",
+      "name": "Whale, Killer",
+      "raw": "5-40",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 36,
+      "encounter_sum": 810,
+      "existing_capacity": 40,
+      "credited": 40,
+      "credit_source": "S0474",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 770,
+      "plane": "Prime",
+      "site": "temperate_shallow_sea",
+      "habitat_region": "ocean",
+      "supply_region": "ocean",
+      "proxy_id": "S0474",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 0,
+        "managed": 0,
+        "fish": 26165755,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 10102.654485392795,
+      "resource_cost": {
+        "fish": 10102.654485392795
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0429",
+      "name": "Sprite",
+      "raw": "10-100",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 91,
+      "encounter_sum": 5005,
+      "existing_capacity": 100,
+      "credited": 100,
+      "credit_source": "S0429",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 4905,
+      "plane": "Prime",
+      "site": "subarctic_forest",
+      "habitat_region": "cold_land",
+      "supply_region": "cold_land",
+      "proxy_id": "S0429",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 2600076.4695182554,
+        "wild": 1011140.8492570993,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 9860.481125940842,
+      "resource_cost": {
+        "forage": 100.38951372564205,
+        "wild": 9760.0916122152
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0124",
+      "name": "Dwarf, Duergar",
+      "raw": "2-9 or 201-300",
+      "status": "qualified_or_alternative",
+      "hold": true,
+      "note": "Provisionally include both printed alternatives; larger range may be settlement rather than encounter.",
+      "group_count": 108,
+      "encounter_sum": 25094,
+      "existing_capacity": 1,
+      "credited": 1,
+      "credit_source": "S0124",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 25093,
+      "plane": "Prime",
+      "site": "temperate_mountains",
+      "habitat_region": "mountain",
+      "supply_region": "mountain",
+      "proxy_id": "S0124",
+      "annual_extra": {
+        "crop": 3745917.9472918296,
+        "forage": 0,
+        "wild": 1456745.868391267,
+        "managed": 1456745.868391267,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 8844.282122898641,
+      "resource_cost": {
+        "crop": 206.6152864531805,
+        "wild": 7030.659052920724,
+        "managed": 1607.007783524737
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "V6A011",
+      "name": "Human NPC: Barbarian/Nomad",
+      "raw": "30-300 (30d10)",
+      "status": "range_with_consistent_dice",
+      "hold": false,
+      "note": "",
+      "group_count": 271,
+      "encounter_sum": 44715,
+      "existing_capacity": 300,
+      "credited": 300,
+      "credit_source": "V6A011",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 44415,
+      "plane": "Prime",
+      "site": "temperate_settlement",
+      "habitat_region": "temperate_land",
+      "supply_region": "temperate_land",
+      "proxy_id": "V6A011",
+      "annual_extra": {
+        "crop": 8684718.75,
+        "forage": 0,
+        "wild": 3377390.625,
+        "managed": 3377390.625,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 8317.770748744953,
+      "resource_cost": {
+        "crop": 167.6594327854526,
+        "wild": 6520.089052767601,
+        "managed": 1630.0222631919003
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "V6A022",
+      "name": "Human NPC: Pirate/Buccaneer",
+      "raw": "30-300 (30d10)",
+      "status": "range_with_consistent_dice",
+      "hold": false,
+      "note": "",
+      "group_count": 271,
+      "encounter_sum": 44715,
+      "existing_capacity": 300,
+      "credited": 300,
+      "credit_source": "V6A022",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 44415,
+      "plane": "Prime",
+      "site": "temperate_settlement",
+      "habitat_region": "temperate_land",
+      "supply_region": "temperate_land",
+      "proxy_id": "V6A022",
+      "annual_extra": {
+        "crop": 8684718.75,
+        "forage": 0,
+        "wild": 3377390.625,
+        "managed": 3377390.625,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 8317.770748744953,
+      "resource_cost": {
+        "crop": 167.6594327854526,
+        "wild": 6520.089052767601,
+        "managed": 1630.0222631919003
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0042",
+      "name": "Bullywug",
+      "raw": "10-80",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 71,
+      "encounter_sum": 3195,
+      "existing_capacity": 80,
+      "credited": 80,
+      "credit_source": "S0042",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 3115,
+      "plane": "Prime",
+      "site": "temperate_wetland",
+      "habitat_region": "wetland_west",
+      "supply_region": "wetland",
+      "proxy_id": "S0042",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 2568565.7455134476,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 6611.525191339526,
+      "resource_cost": {
+        "wild": 6611.525191339526
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0189",
+      "name": "Gith",
+      "raw": "10-100",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 91,
+      "encounter_sum": 5005,
+      "existing_capacity": 100,
+      "credited": 100,
+      "credit_source": "S0189",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 4905,
+      "plane": "Prime",
+      "site": "dry_temperate_hills",
+      "habitat_region": "mountain",
+      "supply_region": "temperate_land",
+      "proxy_id": "S0189",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 2983875,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 5760.402891604204,
+      "resource_cost": {
+        "wild": 5760.402891604204
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0295",
+      "name": "Locathah",
+      "raw": "20-200",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 181,
+      "encounter_sum": 19910,
+      "existing_capacity": 200,
+      "credited": 200,
+      "credit_source": "S0295",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 19710,
+      "plane": "Prime",
+      "site": "warm_coast",
+      "habitat_region": "ocean",
+      "supply_region": "ocean",
+      "proxy_id": "S0295",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 0,
+        "managed": 0,
+        "fish": 14388300,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 5555.353687756274,
+      "resource_cost": {
+        "fish": 5555.353687756274
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0317",
+      "name": "Merman",
+      "raw": "20-200",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 181,
+      "encounter_sum": 19910,
+      "existing_capacity": 1800,
+      "credited": 1800,
+      "credit_source": "CEN-0041",
+      "credit_type": "conditional_inherited_claim_membership",
+      "additional_slots": 18110,
+      "plane": "Prime",
+      "site": "merfolk_community",
+      "habitat_region": "ocean",
+      "supply_region": "ocean",
+      "proxy_id": "CEN-0041",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 0,
+        "managed": 0,
+        "fish": 13220300,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 5104.386366578698,
+      "resource_cost": {
+        "fish": 5104.386366578698
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "V6A010",
+      "name": "Human NPC: Bandit/Brigand",
+      "raw": "20-200 (20d10)",
+      "status": "range_with_consistent_dice",
+      "hold": false,
+      "note": "",
+      "group_count": 181,
+      "encounter_sum": 19910,
+      "existing_capacity": 200,
+      "credited": 200,
+      "credit_source": "V6A010",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 19710,
+      "plane": "Prime",
+      "site": "temperate_settlement",
+      "habitat_region": "temperate_land",
+      "supply_region": "temperate_land",
+      "proxy_id": "V6A010",
+      "annual_extra": {
+        "crop": 3854008.9285714286,
+        "forage": 0,
+        "wild": 1498781.25,
+        "managed": 1498781.25,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 3691.1687821178225,
+      "resource_cost": {
+        "crop": 74.40205831816438,
+        "wild": 2893.4133790397264,
+        "managed": 723.3533447599316
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "V10A001",
+      "name": "Stirge",
+      "raw": "3-30",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 28,
+      "encounter_sum": 462,
+      "existing_capacity": 30,
+      "credited": 30,
+      "credit_source": "V10A001",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 432,
+      "plane": "Prime",
+      "site": "subarctic_forest",
+      "habitat_region": "cold_land",
+      "supply_region": "cold_land",
+      "proxy_id": "V10A001",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 356218.42762818915,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 3438.4175954959965,
+      "resource_cost": {
+        "wild": 3438.4175954959965
+      },
+      "claim_hold": null
+    }
+  ],
+  "top_count_drivers": [
+    {
+      "profile": "S0286",
+      "name": "Leech, Swarm",
+      "raw": "200-500",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 301,
+      "encounter_sum": 105350,
+      "existing_capacity": 500,
+      "credited": 500,
+      "credit_source": "S0286",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 104850,
+      "plane": "Prime",
+      "site": "temperate_wetland",
+      "habitat_region": "wetland_west",
+      "supply_region": "wetland",
+      "proxy_id": "S0286",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 54300.1551262568,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 139.7693806895827,
+      "resource_cost": {
+        "wild": 139.7693806895827
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0121",
+      "name": "Dwarf, Hill",
+      "raw": "40-400",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 361,
+      "encounter_sum": 79420,
+      "existing_capacity": 400,
+      "credited": 400,
+      "credit_source": "S0121",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 79020,
+      "plane": "Prime",
+      "site": "temperate_mountains",
+      "habitat_region": "mountain",
+      "supply_region": "mountain",
+      "proxy_id": "S0121",
+      "annual_extra": {
+        "crop": 11796215.526043136,
+        "forage": 0,
+        "wild": 4587417.149016775,
+        "managed": 4587417.149016775,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 27851.399727073316,
+      "resource_cost": {
+        "crop": 650.6491824624526,
+        "wild": 22140.14579212512,
+        "managed": 5060.604752485742
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0122",
+      "name": "Dwarf, Mountain",
+      "raw": "40-400",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 361,
+      "encounter_sum": 79420,
+      "existing_capacity": 400,
+      "credited": 400,
+      "credit_source": "S0122",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 79020,
+      "plane": "Prime",
+      "site": "subarctic_forest",
+      "habitat_region": "cold_land",
+      "supply_region": "cold_land",
+      "proxy_id": "S0122",
+      "annual_extra": {
+        "crop": 11796215.526043136,
+        "forage": 0,
+        "wild": 4587417.149016775,
+        "managed": 4587417.149016775,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 54274.98597040959,
+      "resource_cost": {
+        "crop": 1138.636069309292,
+        "wild": 44280.29158425024,
+        "managed": 8856.05831685005
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "V6A001",
+      "name": "Gibberling",
+      "raw": "40-400",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 361,
+      "encounter_sum": 79420,
+      "existing_capacity": 400,
+      "credited": 400,
+      "credit_source": "V6A001",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 79020,
+      "plane": "Prime",
+      "site": "temperate_mountains",
+      "habitat_region": "mountain",
+      "supply_region": "mountain",
+      "proxy_id": "V6A001",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 65158287.38698959,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 314471.9425880714,
+      "resource_cost": {
+        "wild": 314471.9425880714
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0324",
+      "name": "Mold Man",
+      "raw": "6-24 or 30-300",
+      "status": "qualified_or_alternative",
+      "hold": true,
+      "note": "Both alternatives reserved provisionally; larger scope needs source audit.",
+      "group_count": 290,
+      "encounter_sum": 45000,
+      "existing_capacity": 1,
+      "credited": 1,
+      "credit_source": "S0324",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 44999,
+      "plane": "Prime",
+      "site": "tropical_forest",
+      "habitat_region": "warm_land",
+      "supply_region": "warm_land",
+      "proxy_id": "S0324",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 37105261.63157612,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 71632.10804616868,
+      "resource_cost": {
+        "wild": 71632.10804616868
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0278",
+      "name": "Urd",
+      "raw": "3-300",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 298,
+      "encounter_sum": 45147,
+      "existing_capacity": 300,
+      "credited": 300,
+      "credit_source": "S0278",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 44847,
+      "plane": "Prime",
+      "site": "temperate_mountains",
+      "habitat_region": "mountain",
+      "supply_region": "mountain",
+      "proxy_id": "S0278",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 23772809.261668753,
+        "wild": 9244981.379537847,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 45077.77747758093,
+      "resource_cost": {
+        "forage": 458.93664852740767,
+        "wild": 44618.84082905352
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "V6A011",
+      "name": "Human NPC: Barbarian/Nomad",
+      "raw": "30-300 (30d10)",
+      "status": "range_with_consistent_dice",
+      "hold": false,
+      "note": "",
+      "group_count": 271,
+      "encounter_sum": 44715,
+      "existing_capacity": 300,
+      "credited": 300,
+      "credit_source": "V6A011",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 44415,
+      "plane": "Prime",
+      "site": "temperate_settlement",
+      "habitat_region": "temperate_land",
+      "supply_region": "temperate_land",
+      "proxy_id": "V6A011",
+      "annual_extra": {
+        "crop": 8684718.75,
+        "forage": 0,
+        "wild": 3377390.625,
+        "managed": 3377390.625,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 8317.770748744953,
+      "resource_cost": {
+        "crop": 167.6594327854526,
+        "wild": 6520.089052767601,
+        "managed": 1630.0222631919003
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "V6A022",
+      "name": "Human NPC: Pirate/Buccaneer",
+      "raw": "30-300 (30d10)",
+      "status": "range_with_consistent_dice",
+      "hold": false,
+      "note": "",
+      "group_count": 271,
+      "encounter_sum": 44715,
+      "existing_capacity": 300,
+      "credited": 300,
+      "credit_source": "V6A022",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 44415,
+      "plane": "Prime",
+      "site": "temperate_settlement",
+      "habitat_region": "temperate_land",
+      "supply_region": "temperate_land",
+      "proxy_id": "V6A022",
+      "annual_extra": {
+        "crop": 8684718.75,
+        "forage": 0,
+        "wild": 3377390.625,
+        "managed": 3377390.625,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 8317.770748744953,
+      "resource_cost": {
+        "crop": 167.6594327854526,
+        "wild": 6520.089052767601,
+        "managed": 1630.0222631919003
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0124",
+      "name": "Dwarf, Duergar",
+      "raw": "2-9 or 201-300",
+      "status": "qualified_or_alternative",
+      "hold": true,
+      "note": "Provisionally include both printed alternatives; larger range may be settlement rather than encounter.",
+      "group_count": 108,
+      "encounter_sum": 25094,
+      "existing_capacity": 1,
+      "credited": 1,
+      "credit_source": "S0124",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 25093,
+      "plane": "Prime",
+      "site": "temperate_mountains",
+      "habitat_region": "mountain",
+      "supply_region": "mountain",
+      "proxy_id": "S0124",
+      "annual_extra": {
+        "crop": 3745917.9472918296,
+        "forage": 0,
+        "wild": 1456745.868391267,
+        "managed": 1456745.868391267,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 8844.282122898641,
+      "resource_cost": {
+        "crop": 206.6152864531805,
+        "wild": 7030.659052920724,
+        "managed": 1607.007783524737
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "C0061",
+      "name": "Insect, Pernicon",
+      "raw": "4-200",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 197,
+      "encounter_sum": 20094,
+      "existing_capacity": 200,
+      "credited": 200,
+      "credit_source": "C0061",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 19894,
+      "plane": "Prime",
+      "site": "temperate_settlement",
+      "habitat_region": "temperate_land",
+      "supply_region": "temperate_land",
+      "proxy_id": "C0061",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 6623.220638146861,
+        "wild": 2575.69691483489,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 5.0363416874666305,
+      "resource_cost": {
+        "forage": 0.06393099462228446,
+        "wild": 4.972410692844346
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0141",
+      "name": "Elf",
+      "raw": "20-200",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 181,
+      "encounter_sum": 19910,
+      "existing_capacity": 200,
+      "credited": 200,
+      "credit_source": "CEN-0174",
+      "credit_type": "conditional_inherited_claim_membership",
+      "additional_slots": 19710,
+      "plane": "Prime",
+      "site": "temperate_forest",
+      "habitat_region": "forest",
+      "supply_region": "forest",
+      "proxy_id": "CEN-0174",
+      "annual_extra": {
+        "crop": 3854008.9285714286,
+        "forage": 0,
+        "wild": 1498781.25,
+        "managed": 1498781.25,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 16544.81326452811,
+      "resource_cost": {
+        "crop": 148.80411663632876,
+        "wild": 14467.06689519863,
+        "managed": 1928.942252693151
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0228",
+      "name": "Grimlock",
+      "raw": "20-200",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 181,
+      "encounter_sum": 19910,
+      "existing_capacity": 200,
+      "credited": 200,
+      "credit_source": "S0228",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 19710,
+      "plane": "Prime",
+      "site": "subarctic_forest",
+      "habitat_region": "cold_land",
+      "supply_region": "cold_land",
+      "proxy_id": "S0228",
+      "annual_extra": {
+        "crop": 3854008.9285714286,
+        "forage": 0,
+        "wild": 2997562.5,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 29306.14408198808,
+      "resource_cost": {
+        "crop": 372.0102915908219,
+        "wild": 28934.13379039726
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "V6A010",
+      "name": "Human NPC: Bandit/Brigand",
+      "raw": "20-200 (20d10)",
+      "status": "range_with_consistent_dice",
+      "hold": false,
+      "note": "",
+      "group_count": 181,
+      "encounter_sum": 19910,
+      "existing_capacity": 200,
+      "credited": 200,
+      "credit_source": "V6A010",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 19710,
+      "plane": "Prime",
+      "site": "temperate_settlement",
+      "habitat_region": "temperate_land",
+      "supply_region": "temperate_land",
+      "proxy_id": "V6A010",
+      "annual_extra": {
+        "crop": 3854008.9285714286,
+        "forage": 0,
+        "wild": 1498781.25,
+        "managed": 1498781.25,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 3691.1687821178225,
+      "resource_cost": {
+        "crop": 74.40205831816438,
+        "wild": 2893.4133790397264,
+        "managed": 723.3533447599316
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0295",
+      "name": "Locathah",
+      "raw": "20-200",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 181,
+      "encounter_sum": 19910,
+      "existing_capacity": 200,
+      "credited": 200,
+      "credit_source": "S0295",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 19710,
+      "plane": "Prime",
+      "site": "warm_coast",
+      "habitat_region": "ocean",
+      "supply_region": "ocean",
+      "proxy_id": "S0295",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 0,
+        "managed": 0,
+        "fish": 14388300,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 5555.353687756274,
+      "resource_cost": {
+        "fish": 5555.353687756274
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "C0099",
+      "name": "Mammal Herd, Cattle",
+      "raw": "20-200",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 181,
+      "encounter_sum": 19910,
+      "existing_capacity": 200,
+      "credited": 200,
+      "credit_source": "C0099",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 19710,
+      "plane": "Prime",
+      "site": "temperate_wetland",
+      "habitat_region": "wetland_west",
+      "supply_region": "wetland",
+      "proxy_id": "C0099",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 64097415.81018166,
+        "wild": 0,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 494.96301202607674,
+      "resource_cost": {
+        "forage": 494.96301202607674
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0317",
+      "name": "Merman",
+      "raw": "20-200",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 181,
+      "encounter_sum": 19910,
+      "existing_capacity": 1800,
+      "credited": 1800,
+      "credit_source": "CEN-0041",
+      "credit_type": "conditional_inherited_claim_membership",
+      "additional_slots": 18110,
+      "plane": "Prime",
+      "site": "merfolk_community",
+      "habitat_region": "ocean",
+      "supply_region": "ocean",
+      "proxy_id": "CEN-0041",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 0,
+        "managed": 0,
+        "fish": 13220300,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 5104.386366578698,
+      "resource_cost": {
+        "fish": 5104.386366578698
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0142",
+      "name": "Elf, Aquatic",
+      "raw": "20-120",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 101,
+      "encounter_sum": 7070,
+      "existing_capacity": 400,
+      "credited": 400,
+      "credit_source": "CEN-0030",
+      "credit_type": "conditional_inherited_claim_membership",
+      "additional_slots": 6670,
+      "plane": "Prime",
+      "site": "temperate_shallow_sea",
+      "habitat_region": "ocean",
+      "supply_region": "ocean",
+      "proxy_id": "CEN-0030",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 0,
+        "managed": 0,
+        "fish": 4869100,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 1879.9700201590233,
+      "resource_cost": {
+        "fish": 1879.9700201590233
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "V7A011",
+      "name": "Rat, giant",
+      "raw": "1-100 (5-50)",
+      "status": "qualified_or_alternative",
+      "hold": true,
+      "note": "Parenthetical context unresolved; union already within first range.",
+      "group_count": 100,
+      "encounter_sum": 5050,
+      "existing_capacity": 1,
+      "credited": 1,
+      "credit_source": "V7A011",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 5049,
+      "plane": "Prime",
+      "site": "underground",
+      "habitat_region": "mountain",
+      "supply_region": "temperate_land",
+      "proxy_id": "V7A011",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 0,
+        "wild": 15509615.23752458,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 29941.47960685525,
+      "resource_cost": {
+        "wild": 29941.47960685525
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "S0015",
+      "name": "Bat, Common",
+      "raw": "1-100",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 100,
+      "encounter_sum": 5050,
+      "existing_capacity": 100,
+      "credited": 100,
+      "credit_source": "S0015",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 4950,
+      "plane": "Prime",
+      "site": "temperate_wetland",
+      "habitat_region": "wetland_west",
+      "supply_region": "wetland",
+      "proxy_id": "S0015",
+      "annual_extra": {
+        "crop": 0,
+        "forage": 89320.73912662081,
+        "wild": 34735.842993685874,
+        "managed": 0,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 90.1002983279453,
+      "resource_cost": {
+        "forage": 0.6897386035879,
+        "wild": 89.4105597243574
+      },
+      "claim_hold": null
+    },
+    {
+      "profile": "V6A020",
+      "name": "Human NPC: Peasant/Serf",
+      "raw": "1-100",
+      "status": "range_unspecified_distribution",
+      "hold": false,
+      "note": "",
+      "group_count": 100,
+      "encounter_sum": 5050,
+      "existing_capacity": 100,
+      "credited": 100,
+      "credit_source": "V6A020",
+      "credit_type": "existing_encounter_or_presence_reservation",
+      "additional_slots": 4950,
+      "plane": "Prime",
+      "site": "temperate_settlement",
+      "habitat_region": "temperate_land",
+      "supply_region": "temperate_land",
+      "proxy_id": "V6A020",
+      "annual_extra": {
+        "crop": 967901.7857142857,
+        "forage": 0,
+        "wild": 376406.25,
+        "managed": 376406.25,
+        "fish": 0,
+        "plankton": 0,
+        "brain_victims": 0
+      },
+      "area_extra_sq_mi": 927.0058585227407,
+      "resource_cost": {
+        "crop": 18.68544843606868,
+        "wild": 726.6563280693376,
+        "managed": 181.6640820173344
+      },
+      "claim_hold": null
+    }
+  ]
+}
