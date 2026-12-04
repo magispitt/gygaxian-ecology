@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V119d",
-  "phase": "higher-density prey and shared supply scenarios",
+  "baseline": "V119e",
+  "phase": "first equal-area reference world atlas and provisional placements",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2879,6 +2879,51 @@
       "artifacts": [
         "scripts/compile_shared_prey_v119d.mjs",
         "research/reconciliation/v119d_shared_prey.json"
+      ]
+    },
+    "v119e": {
+      "profiles": 693,
+      "claims": 271,
+      "profile_status": {
+        "table_clause_matched": 427,
+        "assumed_no_clause": 182,
+        "nonplanetary_context_reserved": 35,
+        "prose_or_design_candidate": 41,
+        "table_clause_indeterminate": 4,
+        "reference_only": 3,
+        "table_clause_conflict": 1
+      },
+      "region_counts": {
+        "mountain": 131,
+        "forest": 27,
+        "temperate_land": 189,
+        "legacy_core": 11,
+        "wetland_west": 107,
+        "warm_land": 36,
+        "cold_land": 54,
+        "cold_ocean": 2,
+        "freshwater": 16,
+        "desert": 29,
+        "ocean": 46,
+        "wemic_steppe": 7
+      },
+      "physical_placement_verified": 0,
+      "tests": 1419,
+      "world_area_change_pct": 0,
+      "global_census": null,
+      "prime_area": null,
+      "scope": "First equal-area rectangular macro-atlas of V119d reference world, not literal shape or climate physics. Exact nonoverlapping region area accounting; named and template coordinate anchors, not proven local habitat size/capacity or simultaneous occupancy. V109 legacy core is area-equivalent repacking only; original 100x100 geometry not embedded, no overlap credit and no source spatial constraints proven by this atlas. Lake and coast anchor complexes require local cross-boundary geometry; warm/cold water and islands not yet resolved as separate physical parcels. Planar native context placeholders and Prime links not verified. Source expressions checked three-valued against inherited template literals; false and unknown retained. No new canonical stocks, no verified actual census or sustainable world. Prior food budgets retained, spatial imports conditional; no new scientific calibration. Inherited source data; no new image review. Connector compiler executed; standalone validators not run.",
+      "area_sq_mi": 205310.59853926828,
+      "land_sq_mi": 189170.76496766417,
+      "marine_sq_mi": 15686.441203539327,
+      "freshwater_sq_mi": 453.3923680647628,
+      "radius_mi": 127.82057077536504,
+      "artifacts": [
+        "scripts/compile_world_atlas_v119e.mjs",
+        "research/reconciliation/v119e_world_atlas.json",
+        "research/reconciliation/v119e_profile_placements.json",
+        "research/reconciliation/v119e_claim_placements.json",
+        "research/reconciliation/v119e_wemic_prides.json"
       ]
     }
   },
