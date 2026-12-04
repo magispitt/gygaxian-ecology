@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V119f",
-  "phase": "Option A encounter-support screen and revised reference macro-atlas",
+  "baseline": "V119g",
+  "phase": "high-impact ecological and humanoid-prey audit",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2956,6 +2956,56 @@
         "research/reconciliation/v119f_encounter_world.json",
         "research/reconciliation/v119f_encounter_groups.json"
       ]
+    },
+    "v119g": {
+      "profiles": 693,
+      "claims": 271,
+      "groups": 11133,
+      "additional_prime_slots": 843204,
+      "additional_nonplanetary_slots": 1349,
+      "held_profiles": 24,
+      "audited_profiles": 8,
+      "checks": 70,
+      "physical_placement_verified": 0,
+      "global_census": null,
+      "prime_area": null,
+      "scope": "Eight highest V119f area drivers audited against fresh extracted MM prose/table and scientific/historical analogues. Replace full existing profile plus new encounter area, preserve all other reservations and Option A counts; no canonical edits. Each scenario changes only these eight, all other world budgets reference V119f. No new prey dynamics, actual trade logistics, lair demography or physical geography/capacity proof. Grimlock supporting cohort is hypothetical and added independently, no identity or feasibility credit; area without cohort leaves explicit unresolved requirement, not feasible bound. Illustrative rates not observed fantasy physiology or confidence limits. No actual world census. Source review text-only, rat typography not verified. Historical atlas not spatially repacked in this audit. Connector compiler executed, standalone validators not run.",
+      "scenarios": [
+        {
+          "name": "productive",
+          "area_sq_mi": 901065.12951776,
+          "area_without_new_grimlock_cohort_sq_mi": 607731.2780524105,
+          "grimlock_cohort_area_sq_mi": 293333.85146534955,
+          "land_sq_mi": 858740.9630949888,
+          "marine_sq_mi": 41749.00980890709,
+          "freshwater_sq_mi": 575.1566138641688,
+          "radius_mi": 267.7769308682979
+        },
+        {
+          "name": "reference",
+          "area_sq_mi": 3192809.334153374,
+          "area_without_new_grimlock_cohort_sq_mi": 1316380.9669330898,
+          "grimlock_cohort_area_sq_mi": 1876428.3672202844,
+          "land_sq_mi": 3150485.167730603,
+          "marine_sq_mi": 41749.00980890709,
+          "freshwater_sq_mi": 575.1566138641688,
+          "radius_mi": 504.0592167000086
+        },
+        {
+          "name": "constrained",
+          "area_sq_mi": 31453900.69864231,
+          "area_without_new_grimlock_cohort_sq_mi": 3363210.686394077,
+          "grimlock_cohort_area_sq_mi": 28090690.012248233,
+          "land_sq_mi": 31411576.53221954,
+          "marine_sq_mi": 41749.00980890709,
+          "freshwater_sq_mi": 575.1566138641688,
+          "radius_mi": 1582.0941463311442
+        }
+      ],
+      "artifacts": [
+        "scripts/compile_ecological_audit_v119g.mjs",
+        "research/reconciliation/v119g_ecological_audit.json"
+      ]
     }
   },
   "objective": {
@@ -2995,6 +3045,7 @@
       "all_size_slots": 621217,
       "not_global_census": true
     },
-    "reference_area_under_new_objective": 953709.0870859622
+    "reference_area_under_new_objective": 953709.0870859622,
+    "permanent": true
   }
 }
