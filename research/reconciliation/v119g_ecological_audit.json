@@ -1,0 +1,1296 @@
+{
+  "version": "V119g",
+  "scope": "Eight highest V119f area drivers audited against fresh extracted MM prose/table and scientific/historical analogues. Replace full existing profile plus new encounter area, preserve all other reservations and Option A counts; no canonical edits. Each scenario changes only these eight, all other world budgets reference V119f. No new prey dynamics, actual trade logistics, lair demography or physical geography/capacity proof. Grimlock supporting cohort is hypothetical and added independently, no identity or feasibility credit; area without cohort leaves explicit unresolved requirement, not feasible bound. Illustrative rates not observed fantasy physiology or confidence limits. No actual world census. Source review text-only, rat typography not verified. Historical atlas not spatially repacked in this audit.",
+  "evidence": [
+    [
+      "MM-gib",
+      "MM 1994 p149 (PDF 152)",
+      "Fresh extracted text: 4–5 ft hunchbacked humanoids, dense forests and subterranean passages, nocturnal manic activity, prodigious food requirement, indiscriminate predation and cannibalism, reproduction unknown. No source mass or intake."
+    ],
+    [
+      "MM-mold",
+      "MM 1994 p256 (PDF 259)",
+      "Fresh extracted text: fungal bipeds, height 1.5 ft plus 0.5 ft/HD; hunt and scavenge animal flesh, budding/spore conversion, warm moist forest/caverns. Both table ranges retained as provisional, no independent image review."
+    ],
+    [
+      "MM-dwarf",
+      "MM 1994 pp94–95 (PDF 97–98)",
+      "Fresh extracted text: 130–170 lb, omnivores, hill and mountain habitats spanning subarctic to subtropical, extensive human trade, additional lair females/young and leaders. Trade food import conditional, not explicit diet."
+    ],
+    [
+      "MM-urd",
+      "MM 1994 p214 (PDF 217)",
+      "Fresh extracted text: 3-ft frail winged scaled omnivores, night hunters, temperate to tropical hills/mountains."
+    ],
+    [
+      "MM-rat",
+      "MM 1994 p300 (PDF 303)",
+      "Fresh extracted text: common/giant stats distinguished by italic type, giant rats are roughly 2 ft, scavenging/omnivorous, food stores and corpses. Page image not returned; parenthetical 5–50 may be giant-specific, retain V119f 5050 until visual verification."
+    ],
+    [
+      "MM-grim",
+      "MM 1994 p179 (PDF 182)",
+      "Fresh extracted text: strictly raw humanoid flesh, prefer humans; raid settlements, explicitly associate with illithids for discarded bodies. Lair females nearly as many as males and young at least as many; no exact finite maximum. No reliable yearly carcass supply proven."
+    ],
+    [
+      "MM-trog",
+      "MM 1994 p348 (PDF 351)",
+      "Fresh extracted text: 6-ft reptilian carnivore, natural caverns/mountains, prey on settlers and livestock; thermal physiology unknown."
+    ],
+    [
+      "FMR",
+      "https://pubmed.ncbi.nlm.nih.gov/15855393/",
+      "Field metabolic rates vary strongly with body mass and physiology; equivalent ectotherms ~12-fold lower than mammals; extrapolations to fantasy speculative."
+    ],
+    [
+      "FMR-equations",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7597118/",
+      "Reports Nagy 2005 equations: mammal 4.82*M_g^0.734, reptile 0.196*M_g^0.889 kJ/day."
+    ],
+    [
+      "FMR-dataset",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12480154/",
+      "2025 FmrBT data across taxa; field energy expenditure depends on mass, temperature and physiology; supports future analogue fitting, no direct fantasy estimates."
+    ],
+    [
+      "forest",
+      "https://pubmed.ncbi.nlm.nih.gov/19765039/",
+      "Amazon primary/secondary sustainable human wild-meat harvest 39/22 kg/km²/year; not directly predator-available edible yield or temperate forest analogue. Use ranges, not transfer as measured capacity."
+    ],
+    [
+      "rodent",
+      "https://zenodo.org/records/6600275",
+      "Mammal handbook Cricetomys 0.5–1.5 kg, head-body 28.4–38.6 cm. D&D rat 2-ft dimension uncertain; 2–10 kg scenarios conservative relative to analogy."
+    ],
+    [
+      "dwarf-diet",
+      "https://academic.oup.com/book/47620/chapter-abstract/422427248",
+      "Medieval grain share up to 80% worker energy, 78% soldiers, 65–70% nobles; historical analogue, not published dwarf diet."
+    ],
+    [
+      "adult-energy",
+      "https://www.fao.org/4/y5686e/y5686e08.htm",
+      "FAO adult energy estimates depend on activity, sex and size; 11.7 MJ/day example, 65–70 kg moderately active men ~12.5 MJ/day."
+    ],
+    [
+      "human-renewal",
+      "https://www.ncbi.nlm.nih.gov/books/NBK233803/",
+      "Large preindustrial populations typically natural increase below 1%/year; realized net growth is not proof of sustainable removal; use conditional net surplus rates."
+    ],
+    [
+      "human-demography",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2781829/",
+      "Pretransition high fertility and mortality nearly offset; very low growth historically; additional demographic loss cannot be assumed renewable."
+    ]
+  ],
+  "scenarios": [
+    {
+      "name": "productive",
+      "policy": {
+        "name": "productive",
+        "gibMass": 35,
+        "gibActivity": 1.1,
+        "gibYield": 100,
+        "moldMass": 10,
+        "moldActivity": 0.5,
+        "moldYield": 100,
+        "dwarfE": 10,
+        "dwarfPlant": 0.85,
+        "dwarfManaged": 0.95,
+        "urdMass": 8,
+        "urdActivity": 1.2,
+        "urdPlant": 0.85,
+        "ratMass": 2,
+        "ratPlant": 0.9,
+        "ratManaged": 0.5,
+        "grimE": 8,
+        "humanoidYieldKg": 45,
+        "humanoidSurplus": 0.01,
+        "preyE": 7,
+        "preyPlant": 0.95,
+        "trogMass": 55,
+        "trogReptileFraction": 1,
+        "trogManaged": 0.75
+      },
+      "details": [
+        {
+          "id": "V6A001",
+          "name": "Gibberling",
+          "n": 79420,
+          "oldRegion": "mountain",
+          "oldArea": 316063.8025859862,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 65488119.2644231,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 11.475871270662392,
+          "annual": {
+            "wild": 55444333.192557104
+          },
+          "costs": [
+            {
+              "resource": "wild",
+              "kg_year": 55444333.192557104,
+              "yield_kg_km2_year": 100,
+              "supply_region": "forest",
+              "area_sq_mi": 214071.7672459288
+            }
+          ],
+          "newArea": 214071.7672459288,
+          "delta": -101992.03534005742,
+          "note": "Dense temperate forest supply and explicit high activity; 100/40/20 are assumed allocated edible prey yields, not measured capacity. Cannibalism not credited as renewable; reproduction unresolved."
+        },
+        {
+          "id": "S0324",
+          "name": "Mold Man",
+          "n": 45000,
+          "oldRegion": "warm_land",
+          "oldArea": 71633.6999061666,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 37106086.21126971,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 2.0797783001183983,
+          "annual": {
+            "wild_or_carrion": 5693393.096574116
+          },
+          "costs": [
+            {
+              "resource": "wild_or_carrion",
+              "kg_year": 5693393.096574116,
+              "yield_kg_km2_year": 100,
+              "supply_region": "warm_land",
+              "area_sq_mi": 21982.31364017926
+            }
+          ],
+          "newArea": 21982.31364017926,
+          "delta": -49651.38626598734,
+          "note": "Fungal creature: mass-equivalent mammal rate only a sensitivity proxy, not biological fungal metabolism. Carrion not free; moist forest rate separate from generic warm plains. Retain both printed ranges conditionally."
+        },
+        {
+          "id": "S0122",
+          "name": "Dwarf, Mountain",
+          "n": 79420,
+          "oldRegion": "cold_land",
+          "oldArea": 54549.72647139875,
+          "oldAnnual": {
+            "crop": 11855928.082489824,
+            "forage": 0,
+            "wild": 4610638.698746042,
+            "managed": 4610638.698746042,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 10,
+          "annual": {
+            "crop": 17600039.285714287,
+            "managed": 6884721.250000001,
+            "wild": 362353.7500000004
+          },
+          "costs": [
+            {
+              "resource": "crop",
+              "kg_year": 17600039.285714287,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 339.7706579323067
+            },
+            {
+              "resource": "managed",
+              "kg_year": 6884721.250000001,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 3322.757169485058
+            },
+            {
+              "resource": "wild",
+              "kg_year": 362353.7500000004,
+              "yield_kg_km2_year": 80,
+              "supply_region": "mountain",
+              "area_sq_mi": 1748.8195628868746
+            }
+          ],
+          "newArea": 5411.3473903042395,
+          "delta": -49138.379081094514,
+          "note": "Source 59–77 kg adult mass; historical human diet analogue. Temperate agricultural imports conditional on trade, not site placement. Animal products treated as meat-equivalent; no dairy-specific efficiency credit."
+        },
+        {
+          "id": "S0278",
+          "name": "Urd",
+          "n": 45147,
+          "oldRegion": "mountain",
+          "oldArea": 45379.32124290022,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 23931835.34543134,
+            "wild": 9306824.85655663,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 4.2373694850337955,
+          "annual": {
+            "forage": 8478889.624812806,
+            "wild": 1745653.7462849899
+          },
+          "costs": [
+            {
+              "resource": "forage",
+              "kg_year": 8478889.624812806,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "mountain",
+              "area_sq_mi": 163.68587930916868
+            },
+            {
+              "resource": "wild",
+              "kg_year": 1745653.7462849899,
+              "yield_kg_km2_year": 80,
+              "supply_region": "mountain",
+              "area_sq_mi": 8425.008493854271
+            }
+          ],
+          "newArea": 8588.69437316344,
+          "delta": -36790.626869736785,
+          "note": "Assumed light body and flight activity; unknown reptile/endotherm physiology, conservative mammal-like scaling retained."
+        },
+        {
+          "id": "V7A011",
+          "name": "Rat, giant",
+          "n": 5050,
+          "oldRegion": "temperate_land",
+          "oldArea": 29947.409787011093,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 15512687.056743737,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 1.2764477879860519,
+          "annual": {
+            "crop_or_refuse_equivalent": 151252.2247631972,
+            "managed_or_carrion_equivalent": 19606.769876710747,
+            "wild": 19606.769876710747
+          },
+          "costs": [
+            {
+              "resource": "crop_or_refuse_equivalent",
+              "kg_year": 151252.2247631972,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 2.9199405232708813
+            },
+            {
+              "resource": "managed_or_carrion_equivalent",
+              "kg_year": 19606.769876710747,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 9.46277021430378
+            },
+            {
+              "resource": "wild",
+              "kg_year": 19606.769876710747,
+              "yield_kg_km2_year": 200,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 37.85108085721512
+            }
+          ],
+          "newArea": 50.233791594789786,
+          "delta": -29897.175995416303,
+          "note": "No free waste credit; fresh-production equivalent. Size and omnivory corrected; exact giant-specific group range held until italic typography verified."
+        },
+        {
+          "id": "S0228",
+          "name": "Grimlock",
+          "n": 19910,
+          "oldRegion": "cold_land",
+          "oldArea": 29603.517436447626,
+          "oldAnnual": {
+            "crop": 3893116.0714285714,
+            "forage": 0,
+            "wild": 3027979.1666666665,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 8,
+          "annual": {
+            "humanoid_flesh": 9689533.333333334,
+            "support_cohort_crop": 3733161870.3703704,
+            "support_cohort_managed": 458458475.3086424
+          },
+          "costs": [
+            {
+              "resource": "support_cohort_crop",
+              "kg_year": 3733161870.3703704,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 72069.09281691772
+            },
+            {
+              "resource": "support_cohort_managed",
+              "kg_year": 458458475.3086424,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 221264.7586484318
+            }
+          ],
+          "newArea": 293333.85146534955,
+          "delta": 263730.33402890194,
+          "note": "Humanoid flesh only. Conditional annual eligible carcass availability, from natural deaths and/or extra mortality only where renewal permits. Rates and usable mass speculative; no age structure, eligibility, access or stock proven. No credit to illithid bodies because earlier brain-victim proxy does not establish humanoid supply."
+        },
+        {
+          "id": "S0457",
+          "name": "Troglodyte",
+          "n": 5005,
+          "oldRegion": "cold_land",
+          "oldArea": 29389.211490804322,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 3044708.3333333335,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 6.419016587894254,
+          "annual": {
+            "managed": 1465802.4972724903,
+            "wild": 488600.83242416335
+          },
+          "costs": [
+            {
+              "resource": "managed",
+              "kg_year": 1465802.4972724903,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 707.4368852422701
+            },
+            {
+              "resource": "wild",
+              "kg_year": 488600.83242416335,
+              "yield_kg_km2_year": 80,
+              "supply_region": "mountain",
+              "area_sq_mi": 2358.122950807567
+            }
+          ],
+          "newArea": 3065.559836049837,
+          "delta": -26323.651654754485,
+          "note": "Explicit reptilian anatomy, unknown thermophysiology; weighted metabolic sensitivity not a fitted physiological model. Livestock/animal predation conditional; source also includes humanoids, no additional human flesh requirement asserted."
+        },
+        {
+          "id": "S0121",
+          "name": "Dwarf, Hill",
+          "n": 79420,
+          "oldRegion": "mountain",
+          "oldArea": 27992.383780361462,
+          "oldAnnual": {
+            "crop": 11855928.082489824,
+            "forage": 0,
+            "wild": 4610638.698746042,
+            "managed": 4610638.698746042,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 10,
+          "annual": {
+            "crop": 17600039.285714287,
+            "managed": 6884721.250000001,
+            "wild": 362353.7500000004
+          },
+          "costs": [
+            {
+              "resource": "crop",
+              "kg_year": 17600039.285714287,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 339.7706579323067
+            },
+            {
+              "resource": "managed",
+              "kg_year": 6884721.250000001,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 3322.757169485058
+            },
+            {
+              "resource": "wild",
+              "kg_year": 362353.7500000004,
+              "yield_kg_km2_year": 80,
+              "supply_region": "mountain",
+              "area_sq_mi": 1748.8195628868746
+            }
+          ],
+          "newArea": 5411.3473903042395,
+          "delta": -22581.036390057223,
+          "note": "Source 59–77 kg adult mass; historical human diet analogue. Temperate agricultural imports conditional on trade, not site placement. Animal products treated as meat-equivalent; no dairy-specific efficiency credit."
+        }
+      ],
+      "demog": {
+        "required_humanoid_flesh_kg_year": 9689533.333333334,
+        "usable_kg_per_eligible_carcass": 45,
+        "annual_eligible_carcasses": 215322.96296296298,
+        "net_eligible_carcasses_per_person_year": 0.01,
+        "conditional_supporting_population": 21532296.2962963,
+        "illithid_credit": 0,
+        "unverified_illithid_annual_brain_events": 104285.71428571429,
+        "upper_illustrative_fraction_if_all_illithid_events_eligible": 0.4843223075267274,
+        "cohort_daily_MJ_per_person": 7,
+        "cohort_plant_energy_share": 0.95,
+        "not_census": true,
+        "demography_verified": false
+      },
+      "area_without_new_grimlock_cohort_sq_mi": 607731.2780524105,
+      "grimlock_cohort_area_sq_mi": 293333.85146534955,
+      "area_sq_mi": 901065.12951776,
+      "land_sq_mi": 858740.9630949888,
+      "marine_sq_mi": 41749.00980890709,
+      "freshwater_sq_mi": 575.1566138641688,
+      "radius_mi": 267.7769308682979,
+      "change_pct": -5.519917790555473,
+      "regions": {
+        "forest": 233075.8128634936,
+        "temperate_land": 359088.92529451946,
+        "wetland": 15865.658391195288,
+        "mountain": 31805.226988588955,
+        "cold_land": 20826.776782375957,
+        "warm_land": 26178.651622909256,
+        "freshwater": 575.1566138641688,
+        "cold_ocean": 373.65232734602534,
+        "desert": 13294.112756773953,
+        "ocean": 41375.35748156106,
+        "wemic_steppe": 146176.28769437474,
+        "legacy_core": 12429.510700757575
+      }
+    },
+    {
+      "name": "reference",
+      "policy": {
+        "name": "reference",
+        "gibMass": 45,
+        "gibActivity": 1.25,
+        "gibYield": 40,
+        "moldMass": 20,
+        "moldActivity": 1,
+        "moldYield": 40,
+        "dwarfE": 11.5,
+        "dwarfPlant": 0.8,
+        "dwarfManaged": 0.9,
+        "urdMass": 12,
+        "urdActivity": 1.5,
+        "urdPlant": 0.75,
+        "ratMass": 5,
+        "ratPlant": 0.75,
+        "ratManaged": 0.5,
+        "grimE": 10,
+        "humanoidYieldKg": 35,
+        "humanoidSurplus": 0.005,
+        "preyE": 8,
+        "preyPlant": 0.9,
+        "trogMass": 65,
+        "trogReptileFraction": 0.75,
+        "trogManaged": 0.5
+      },
+      "details": [
+        {
+          "id": "V6A001",
+          "name": "Gibberling",
+          "n": 79420,
+          "oldRegion": "mountain",
+          "oldArea": 316063.8025859862,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 65488119.2644231,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 15.682490616694519,
+          "annual": {
+            "wild": 75768123.79065429
+          },
+          "costs": [
+            {
+              "resource": "wild",
+              "kg_year": 75768123.79065429,
+              "yield_kg_km2_year": 40,
+              "supply_region": "forest",
+              "area_sq_mi": 731355.9036070717
+            }
+          ],
+          "newArea": 731355.9036070717,
+          "delta": 415292.1010210855,
+          "note": "Dense temperate forest supply and explicit high activity; 100/40/20 are assumed allocated edible prey yields, not measured capacity. Cannibalism not credited as renewable; reproduction unresolved."
+        },
+        {
+          "id": "S0324",
+          "name": "Mold Man",
+          "n": 45000,
+          "oldRegion": "warm_land",
+          "oldArea": 71633.6999061666,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 37106086.21126971,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 6.918358376396233,
+          "annual": {
+            "wild_or_carrion": 18939006.055384688
+          },
+          "costs": [
+            {
+              "resource": "wild_or_carrion",
+              "kg_year": 18939006.055384688,
+              "yield_kg_km2_year": 40,
+              "supply_region": "warm_land",
+              "area_sq_mi": 182809.77796581204
+            }
+          ],
+          "newArea": 182809.77796581204,
+          "delta": 111176.07805964544,
+          "note": "Fungal creature: mass-equivalent mammal rate only a sensitivity proxy, not biological fungal metabolism. Carrion not free; moist forest rate separate from generic warm plains. Retain both printed ranges conditionally."
+        },
+        {
+          "id": "S0122",
+          "name": "Dwarf, Mountain",
+          "n": 79420,
+          "oldRegion": "cold_land",
+          "oldArea": 54549.72647139875,
+          "oldAnnual": {
+            "crop": 11855928.082489824,
+            "forage": 0,
+            "wild": 4610638.698746042,
+            "managed": 4610638.698746042,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 11.5,
+          "annual": {
+            "crop": 19049454.285714287,
+            "managed": 10000963.499999998,
+            "wild": 1111218.166666666
+          },
+          "costs": [
+            {
+              "resource": "crop",
+              "kg_year": 19049454.285714287,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 367.75177093849663
+            },
+            {
+              "resource": "managed",
+              "kg_year": 10000963.499999998,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 4826.741993567767
+            },
+            {
+              "resource": "wild",
+              "kg_year": 1111218.166666666,
+              "yield_kg_km2_year": 80,
+              "supply_region": "mountain",
+              "area_sq_mi": 5363.0466595197395
+            }
+          ],
+          "newArea": 10557.540424026003,
+          "delta": -43992.18604737275,
+          "note": "Source 59–77 kg adult mass; historical human diet analogue. Temperate agricultural imports conditional on trade, not site placement. Animal products treated as meat-equivalent; no dairy-specific efficiency credit."
+        },
+        {
+          "id": "S0278",
+          "name": "Urd",
+          "n": 45147,
+          "oldRegion": "mountain",
+          "oldArea": 45379.32124290022,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 23931835.34543134,
+            "wild": 9306824.85655663,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 7.132755410841083,
+          "annual": {
+            "forage": 12593380.244425016,
+            "wild": 4897425.650609728
+          },
+          "costs": [
+            {
+              "resource": "forage",
+              "kg_year": 12593380.244425016,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "mountain",
+              "area_sq_mi": 243.11656478591465
+            },
+            {
+              "resource": "wild",
+              "kg_year": 4897425.650609728,
+              "yield_kg_km2_year": 80,
+              "supply_region": "mountain",
+              "area_sq_mi": 23636.33268751948
+            }
+          ],
+          "newArea": 23879.449252305396,
+          "delta": -21499.871990594827,
+          "note": "Assumed light body and flight activity; unknown reptile/endotherm physiology, conservative mammal-like scaling retained."
+        },
+        {
+          "id": "V7A011",
+          "name": "Rat, giant",
+          "n": 5050,
+          "oldRegion": "temperate_land",
+          "oldArea": 29947.409787011093,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 15512687.056743737,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 2.500869450418099,
+          "annual": {
+            "crop_or_refuse_equivalent": 246949.69363302647,
+            "managed_or_carrion_equivalent": 96035.99196839919,
+            "wild": 96035.99196839919
+          },
+          "costs": [
+            {
+              "resource": "crop_or_refuse_equivalent",
+              "kg_year": 246949.69363302647,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 4.767390488155361
+            },
+            {
+              "resource": "managed_or_carrion_equivalent",
+              "kg_year": 96035.99196839919,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 46.3496297459549
+            },
+            {
+              "resource": "wild",
+              "kg_year": 96035.99196839919,
+              "yield_kg_km2_year": 200,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 185.3985189838196
+            }
+          ],
+          "newArea": 236.51553921792987,
+          "delta": -29710.894247793163,
+          "note": "No free waste credit; fresh-production equivalent. Size and omnivory corrected; exact giant-specific group range held until italic typography verified."
+        },
+        {
+          "id": "S0228",
+          "name": "Grimlock",
+          "n": 19910,
+          "oldRegion": "cold_land",
+          "oldArea": 29603.517436447626,
+          "oldAnnual": {
+            "crop": 3893116.0714285714,
+            "forage": 0,
+            "wild": 3027979.1666666665,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 10,
+          "annual": {
+            "humanoid_flesh": 12111916.666666666,
+            "support_cohort_crop": 12991884489.795916,
+            "support_cohort_managed": 3368266349.206348
+          },
+          "costs": [
+            {
+              "resource": "support_cohort_crop",
+              "kg_year": 12991884489.795916,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 250809.7322522163
+            },
+            {
+              "resource": "support_cohort_managed",
+              "kg_year": 3368266349.206348,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 1625618.6349680682
+            }
+          ],
+          "newArea": 1876428.3672202844,
+          "delta": 1846824.8497838369,
+          "note": "Humanoid flesh only. Conditional annual eligible carcass availability, from natural deaths and/or extra mortality only where renewal permits. Rates and usable mass speculative; no age structure, eligibility, access or stock proven. No credit to illithid bodies because earlier brain-victim proxy does not establish humanoid supply."
+        },
+        {
+          "id": "S0457",
+          "name": "Troglodyte",
+          "n": 5005,
+          "oldRegion": "cold_land",
+          "oldArea": 29389.211490804322,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 3044708.3333333335,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 9.693384301547145,
+          "annual": {
+            "managed": 1475676.398056155,
+            "wild": 1475676.398056155
+          },
+          "costs": [
+            {
+              "resource": "managed",
+              "kg_year": 1475676.398056155,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 712.2023032495288
+            },
+            {
+              "resource": "wild",
+              "kg_year": 1475676.398056155,
+              "yield_kg_km2_year": 80,
+              "supply_region": "mountain",
+              "area_sq_mi": 7122.023032495288
+            }
+          ],
+          "newArea": 7834.225335744817,
+          "delta": -21554.986155059505,
+          "note": "Explicit reptilian anatomy, unknown thermophysiology; weighted metabolic sensitivity not a fitted physiological model. Livestock/animal predation conditional; source also includes humanoids, no additional human flesh requirement asserted."
+        },
+        {
+          "id": "S0121",
+          "name": "Dwarf, Hill",
+          "n": 79420,
+          "oldRegion": "mountain",
+          "oldArea": 27992.383780361462,
+          "oldAnnual": {
+            "crop": 11855928.082489824,
+            "forage": 0,
+            "wild": 4610638.698746042,
+            "managed": 4610638.698746042,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 11.5,
+          "annual": {
+            "crop": 19049454.285714287,
+            "managed": 10000963.499999998,
+            "wild": 1111218.166666666
+          },
+          "costs": [
+            {
+              "resource": "crop",
+              "kg_year": 19049454.285714287,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 367.75177093849663
+            },
+            {
+              "resource": "managed",
+              "kg_year": 10000963.499999998,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 4826.741993567767
+            },
+            {
+              "resource": "wild",
+              "kg_year": 1111218.166666666,
+              "yield_kg_km2_year": 80,
+              "supply_region": "mountain",
+              "area_sq_mi": 5363.0466595197395
+            }
+          ],
+          "newArea": 10557.540424026003,
+          "delta": -17434.84335633546,
+          "note": "Source 59–77 kg adult mass; historical human diet analogue. Temperate agricultural imports conditional on trade, not site placement. Animal products treated as meat-equivalent; no dairy-specific efficiency credit."
+        }
+      ],
+      "demog": {
+        "required_humanoid_flesh_kg_year": 12111916.666666666,
+        "usable_kg_per_eligible_carcass": 35,
+        "annual_eligible_carcasses": 346054.7619047619,
+        "net_eligible_carcasses_per_person_year": 0.005,
+        "conditional_supporting_population": 69210952.38095237,
+        "illithid_credit": 0,
+        "unverified_illithid_annual_brain_events": 104285.71428571429,
+        "upper_illustrative_fraction_if_all_illithid_events_eligible": 0.30135610246107486,
+        "cohort_daily_MJ_per_person": 8,
+        "cohort_plant_energy_share": 0.9,
+        "not_census": true,
+        "demography_verified": false
+      },
+      "area_without_new_grimlock_cohort_sq_mi": 1316380.9669330898,
+      "grimlock_cohort_area_sq_mi": 1876428.3672202844,
+      "area_sq_mi": 3192809.334153374,
+      "land_sq_mi": 3150485.167730603,
+      "marine_sq_mi": 41749.00980890709,
+      "freshwater_sq_mi": 575.1566138641688,
+      "radius_mi": 504.0592167000086,
+      "change_pct": 234.77811812708373,
+      "regions": {
+        "forest": 750359.9492246365,
+        "temperate_land": 1945438.4200892628,
+        "wetland": 15865.658391195288,
+        "mountain": 59088.33614268436,
+        "cold_land": 20826.776782375957,
+        "warm_land": 187006.11594854202,
+        "freshwater": 575.1566138641688,
+        "cold_ocean": 373.65232734602534,
+        "desert": 13294.112756773953,
+        "ocean": 41375.35748156106,
+        "wemic_steppe": 146176.28769437474,
+        "legacy_core": 12429.510700757575
+      }
+    },
+    {
+      "name": "constrained",
+      "policy": {
+        "name": "constrained",
+        "gibMass": 60,
+        "gibActivity": 1.5,
+        "gibYield": 20,
+        "moldMass": 35,
+        "moldActivity": 1.25,
+        "moldYield": 22,
+        "dwarfE": 13,
+        "dwarfPlant": 0.7,
+        "dwarfManaged": 0.5,
+        "urdMass": 20,
+        "urdActivity": 2,
+        "urdPlant": 0.5,
+        "ratMass": 10,
+        "ratPlant": 0.5,
+        "ratManaged": 0,
+        "grimE": 12,
+        "humanoidYieldKg": 25,
+        "humanoidSurplus": 0.001,
+        "preyE": 10,
+        "preyPlant": 0.85,
+        "trogMass": 80,
+        "trogReptileFraction": 0,
+        "trogManaged": 0.1
+      },
+      "details": [
+        {
+          "id": "V6A001",
+          "name": "Gibberling",
+          "n": 79420,
+          "oldRegion": "mountain",
+          "oldArea": 316063.8025859862,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 65488119.2644231,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 23.24348878683862,
+          "annual": {
+            "wild": 112298204.33325231
+          },
+          "costs": [
+            {
+              "resource": "wild",
+              "kg_year": 112298204.33325231,
+              "yield_kg_km2_year": 20,
+              "supply_region": "forest",
+              "area_sq_mi": 2167928.954675468
+            }
+          ],
+          "newArea": 2167928.954675468,
+          "delta": 1851865.152089482,
+          "note": "Dense temperate forest supply and explicit high activity; 100/40/20 are assumed allocated edible prey yields, not measured capacity. Cannibalism not credited as renewable; reproduction unresolved."
+        },
+        {
+          "id": "S0324",
+          "name": "Mold Man",
+          "n": 45000,
+          "oldRegion": "warm_land",
+          "oldArea": 71633.6999061666,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 37106086.21126971,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 13.040762807570898,
+          "annual": {
+            "wild_or_carrion": 35699088.18572533
+          },
+          "costs": [
+            {
+              "resource": "wild_or_carrion",
+              "kg_year": 35699088.18572533,
+              "yield_kg_km2_year": 22,
+              "supply_region": "warm_land",
+              "area_sq_mi": 626522.5002957126
+            }
+          ],
+          "newArea": 626522.5002957126,
+          "delta": 554888.800389546,
+          "note": "Fungal creature: mass-equivalent mammal rate only a sensitivity proxy, not biological fungal metabolism. Carrion not free; moist forest rate separate from generic warm plains. Retain both printed ranges conditionally."
+        },
+        {
+          "id": "S0122",
+          "name": "Dwarf, Mountain",
+          "n": 79420,
+          "oldRegion": "cold_land",
+          "oldArea": 54549.72647139875,
+          "oldAnnual": {
+            "crop": 11855928.082489824,
+            "forage": 0,
+            "wild": 4610638.698746042,
+            "managed": 4610638.698746042,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 13,
+          "annual": {
+            "crop": 18842394.999999996,
+            "managed": 9421197.500000002,
+            "wild": 9421197.500000002
+          },
+          "costs": [
+            {
+              "resource": "crop",
+              "kg_year": 18842394.999999996,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 363.7544690804694
+            },
+            {
+              "resource": "managed",
+              "kg_year": 9421197.500000002,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 4546.93086350587
+            },
+            {
+              "resource": "wild",
+              "kg_year": 9421197.500000002,
+              "yield_kg_km2_year": 80,
+              "supply_region": "mountain",
+              "area_sq_mi": 45469.3086350587
+            }
+          ],
+          "newArea": 50379.99396764504,
+          "delta": -4169.732503753716,
+          "note": "Source 59–77 kg adult mass; historical human diet analogue. Temperate agricultural imports conditional on trade, not site placement. Animal products treated as meat-equivalent; no dairy-specific efficiency credit."
+        },
+        {
+          "id": "S0278",
+          "name": "Urd",
+          "n": 45147,
+          "oldRegion": "mountain",
+          "oldArea": 45379.32124290022,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 23931835.34543134,
+            "wild": 9306824.85655663,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 13.836716752792466,
+          "annual": {
+            "forage": 16286462.97871338,
+            "wild": 19000873.47516561
+          },
+          "costs": [
+            {
+              "resource": "forage",
+              "kg_year": 16286462.97871338,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "mountain",
+              "area_sq_mi": 314.41192555514345
+            },
+            {
+              "resource": "wild",
+              "kg_year": 19000873.47516561,
+              "yield_kg_km2_year": 80,
+              "supply_region": "mountain",
+              "area_sq_mi": 91703.47828691683
+            }
+          ],
+          "newArea": 92017.89021247198,
+          "delta": 46638.56896957175,
+          "note": "Assumed light body and flight activity; unknown reptile/endotherm physiology, conservative mammal-like scaling retained."
+        },
+        {
+          "id": "V7A011",
+          "name": "Rat, giant",
+          "n": 5050,
+          "oldRegion": "temperate_land",
+          "oldArea": 29947.409787011093,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 15512687.056743737,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 4.1595566002367965,
+          "annual": {
+            "crop_or_refuse_equivalent": 273825.09654951695,
+            "managed_or_carrion_equivalent": 0,
+            "wild": 638925.2252822063
+          },
+          "costs": [
+            {
+              "resource": "crop_or_refuse_equivalent",
+              "kg_year": 273825.09654951695,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 5.2862230420431064
+            },
+            {
+              "resource": "managed_or_carrion_equivalent",
+              "kg_year": 0,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 0
+            },
+            {
+              "resource": "wild",
+              "kg_year": 638925.2252822063,
+              "yield_kg_km2_year": 200,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 1233.4520431433918
+            }
+          ],
+          "newArea": 1238.738266185435,
+          "delta": -28708.671520825657,
+          "note": "No free waste credit; fresh-production equivalent. Size and omnivory corrected; exact giant-specific group range held until italic typography verified."
+        },
+        {
+          "id": "S0228",
+          "name": "Grimlock",
+          "n": 19910,
+          "oldRegion": "cold_land",
+          "oldArea": 29603.517436447626,
+          "oldAnnual": {
+            "crop": 3893116.0714285714,
+            "forage": 0,
+            "wild": 3027979.1666666665,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 12,
+          "annual": {
+            "humanoid_flesh": 14534300,
+            "support_cohort_crop": 128836187857.14285,
+            "support_cohort_managed": 53050195000.00001
+          },
+          "costs": [
+            {
+              "resource": "support_cohort_crop",
+              "kg_year": 128836187857.14285,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 2487196.5115011455
+            },
+            {
+              "resource": "support_cohort_managed",
+              "kg_year": 53050195000.00001,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 25603493.50074709
+            }
+          ],
+          "newArea": 28090690.012248233,
+          "delta": 28061086.494811784,
+          "note": "Humanoid flesh only. Conditional annual eligible carcass availability, from natural deaths and/or extra mortality only where renewal permits. Rates and usable mass speculative; no age structure, eligibility, access or stock proven. No credit to illithid bodies because earlier brain-victim proxy does not establish humanoid supply."
+        },
+        {
+          "id": "S0457",
+          "name": "Troglodyte",
+          "n": 5005,
+          "oldRegion": "cold_land",
+          "oldArea": 29389.211490804322,
+          "oldAnnual": {
+            "crop": 0,
+            "forage": 0,
+            "wild": 3044708.3333333335,
+            "managed": 0,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 19.138816948741564,
+          "annual": {
+            "managed": 582721.1545397468,
+            "wild": 5244490.390857722
+          },
+          "costs": [
+            {
+              "resource": "managed",
+              "kg_year": 582721.1545397468,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 281.23736949517803
+            },
+            {
+              "resource": "wild",
+              "kg_year": 5244490.390857722,
+              "yield_kg_km2_year": 80,
+              "supply_region": "mountain",
+              "area_sq_mi": 25311.363254566022
+            }
+          ],
+          "newArea": 25592.6006240612,
+          "delta": -3796.6108667431217,
+          "note": "Explicit reptilian anatomy, unknown thermophysiology; weighted metabolic sensitivity not a fitted physiological model. Livestock/animal predation conditional; source also includes humanoids, no additional human flesh requirement asserted."
+        },
+        {
+          "id": "S0121",
+          "name": "Dwarf, Hill",
+          "n": 79420,
+          "oldRegion": "mountain",
+          "oldArea": 27992.383780361462,
+          "oldAnnual": {
+            "crop": 11855928.082489824,
+            "forage": 0,
+            "wild": 4610638.698746042,
+            "managed": 4610638.698746042,
+            "fish": 0,
+            "plankton": 0,
+            "brain_victims": 0
+          },
+          "energy_MJ_day": 13,
+          "annual": {
+            "crop": 18842394.999999996,
+            "managed": 9421197.500000002,
+            "wild": 9421197.500000002
+          },
+          "costs": [
+            {
+              "resource": "crop",
+              "kg_year": 18842394.999999996,
+              "yield_kg_km2_year": 20000,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 363.7544690804694
+            },
+            {
+              "resource": "managed",
+              "kg_year": 9421197.500000002,
+              "yield_kg_km2_year": 800,
+              "supply_region": "temperate_land",
+              "area_sq_mi": 4546.93086350587
+            },
+            {
+              "resource": "wild",
+              "kg_year": 9421197.500000002,
+              "yield_kg_km2_year": 80,
+              "supply_region": "mountain",
+              "area_sq_mi": 45469.3086350587
+            }
+          ],
+          "newArea": 50379.99396764504,
+          "delta": 22387.610187283575,
+          "note": "Source 59–77 kg adult mass; historical human diet analogue. Temperate agricultural imports conditional on trade, not site placement. Animal products treated as meat-equivalent; no dairy-specific efficiency credit."
+        }
+      ],
+      "demog": {
+        "required_humanoid_flesh_kg_year": 14534300,
+        "usable_kg_per_eligible_carcass": 25,
+        "annual_eligible_carcasses": 581372,
+        "net_eligible_carcasses_per_person_year": 0.001,
+        "conditional_supporting_population": 581372000,
+        "illithid_credit": 0,
+        "unverified_illithid_annual_brain_events": 104285.71428571429,
+        "upper_illustrative_fraction_if_all_illithid_events_eligible": 0.17937863241730645,
+        "cohort_daily_MJ_per_person": 10,
+        "cohort_plant_energy_share": 0.85,
+        "not_census": true,
+        "demography_verified": false
+      },
+      "area_without_new_grimlock_cohort_sq_mi": 3363210.686394077,
+      "grimlock_cohort_area_sq_mi": 28090690.012248233,
+      "area_sq_mi": 31453900.69864231,
+      "land_sq_mi": 31411576.53221954,
+      "marine_sq_mi": 41749.00980890709,
+      "freshwater_sq_mi": 575.1566138641688,
+      "radius_mi": 1582.0941463311442,
+      "change_pct": 3198.060291608318,
+      "regions": {
+        "forest": 2186933.000293033,
+        "temperate_land": 28159703.70604659,
+        "wetland": 15865.658391195288,
+        "mountain": 225628.64127599957,
+        "cold_land": 20826.776782375957,
+        "warm_land": 630718.8382784426,
+        "freshwater": 575.1566138641688,
+        "cold_ocean": 373.65232734602534,
+        "desert": 13294.112756773953,
+        "ocean": 41375.35748156106,
+        "wemic_steppe": 146176.28769437474,
+        "legacy_core": 12429.510700757575
+      }
+    }
+  ],
+  "summary": {
+    "profiles": 693,
+    "claims": 271,
+    "groups": 11133,
+    "additional_prime_slots": 843204,
+    "additional_nonplanetary_slots": 1349,
+    "held_profiles": 24,
+    "audited_profiles": 8,
+    "checks": 70,
+    "physical_placement_verified": 0,
+    "global_census": null,
+    "prime_area": null
+  },
+  "demographic_holds": [
+    "Dwarf p95 max lair includes females = 50% adult males and children = 25%, plus leaders; 400 adult male example implies 300 dependents plus roles, not yet allocated, not automatically multiplied across all encounter groups. Need verify whether claims missing and reserve explicit max lair.",
+    "Grimlock lair females nearly equal males; young at least as many, finite maximum unresolved. Retain 19,910 encounter slots; no automatic per-group lair families.",
+    "Gibberling breeding unknown; long-run existence not demonstrated.",
+    "Mold man larger printed range may be tribe/lair; maintain previous provisional support until clarified.",
+    "Rat typography unresolved; retain 5050 as conservative support pending image check."
+  ]
+}
