@@ -29,3 +29,7 @@ Produce an integrated numerical world estimate now; use clearly tagged provision
 
 ## V119f encounter-support objective (user confirmed 2026-12-04)
 Follow the amendment in docs/MINIMUM_WORLD_OBJECTIVE.md. Require disjoint groups for every attainable encounter size, not every possible settlement size; retain maximum applicable demographic obligations. Explicitly allocate encounter memberships before summing increments. Recompute food/area and atlas; historical V119e is not a feasible bound under the revised objective.
+
+
+## Permanent Option A (user reconfirmed 2026-12-04)
+Retain every attainable Number Appearing group-size requirement plus maximum applicable demographic/settlement requirements permanently unless the user explicitly reverses the decision. High-impact ecological assumptions must be audited against primary prose, with source-backed requirements distinguished from physiological analogues and provisional supply rates.
