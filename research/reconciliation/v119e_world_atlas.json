@@ -1,0 +1,2170 @@
+{
+  "version": "V119e",
+  "scope": "First equal-area rectangular macro-atlas of V119d reference world, not literal shape or climate physics. Exact nonoverlapping region area accounting; named and template coordinate anchors, not proven local habitat size/capacity or simultaneous occupancy. V109 legacy core is area-equivalent repacking only; original 100x100 geometry not embedded, no overlap credit and no source spatial constraints proven by this atlas. Lake and coast anchor complexes require local cross-boundary geometry; warm/cold water and islands not yet resolved as separate physical parcels. Planar native context placeholders and Prime links not verified. Source expressions checked three-valued against inherited template literals; false and unknown retained. No new canonical stocks, no verified actual census or sustainable world. Prior food budgets retained, spatial imports conditional; no new scientific calibration.",
+  "area_sq_mi": 205310.59853926828,
+  "land_sq_mi": 189170.76496766417,
+  "marine_sq_mi": 15686.441203539327,
+  "freshwater_sq_mi": 453.3923680647628,
+  "radius_mi": 127.82057077536504,
+  "width_mi": 450,
+  "height_mi": 456.2457745317073,
+  "land_width_mi": 415.6184405879924,
+  "area_budgets": {
+    "forest": 1003.7453248060101,
+    "temperate_land": 12421.402247614431,
+    "wetland": 3310.4651412625853,
+    "mountain": 5484.312571417584,
+    "cold_land": 3424.929590786182,
+    "warm_land": 526.1789820228746,
+    "freshwater": 453.3923680647628,
+    "cold_ocean": 11.453546937651929,
+    "desert": 4393.932714622199,
+    "ocean": 15674.987656601676,
+    "wemic_steppe": 146176.28769437474,
+    "legacy_core": 12429.510700757575
+  },
+  "rectangles": [
+    {
+      "id": "cold_land",
+      "box": [
+        0,
+        0,
+        415.6184405879924,
+        8.240562151046028
+      ],
+      "area_sq_mi": 3424.929590786182,
+      "medium": "land"
+    },
+    {
+      "id": "forest",
+      "box": [
+        0,
+        8.240562151046028,
+        415.6184405879924,
+        10.655626611097345
+      ],
+      "area_sq_mi": 1003.7453248060101,
+      "medium": "land"
+    },
+    {
+      "id": "mountain",
+      "box": [
+        0,
+        10.655626611097345,
+        415.6184405879924,
+        23.851173381492572
+      ],
+      "area_sq_mi": 5484.312571417584,
+      "medium": "land"
+    },
+    {
+      "id": "wetland_west",
+      "region": "wetland",
+      "box": [
+        0,
+        23.851173381492572,
+        182.77662693431157,
+        32.90721407112719
+      ],
+      "area_sq_mi": 1655.2325706312927,
+      "medium": "land"
+    },
+    {
+      "id": "freshwater",
+      "box": [
+        182.77662693431157,
+        23.851173381492572,
+        232.84181365368082,
+        32.90721407112719
+      ],
+      "area_sq_mi": 453.3923680647628,
+      "medium": "freshwater"
+    },
+    {
+      "id": "wetland_east",
+      "region": "wetland",
+      "box": [
+        232.84181365368082,
+        23.851173381492572,
+        415.6184405879924,
+        32.90721407112719
+      ],
+      "area_sq_mi": 1655.2325706312927,
+      "medium": "land"
+    },
+    {
+      "id": "legacy_core",
+      "box": [
+        0,
+        32.90721407112719,
+        415.6184405879924,
+        62.8132757058637
+      ],
+      "area_sq_mi": 12429.510700757575,
+      "medium": "land"
+    },
+    {
+      "id": "temperate_land",
+      "box": [
+        0,
+        62.8132757058637,
+        415.6184405879924,
+        92.69982797250847
+      ],
+      "area_sq_mi": 12421.402247614431,
+      "medium": "land"
+    },
+    {
+      "id": "wemic_steppe",
+      "box": [
+        0,
+        92.69982797250847,
+        415.6184405879924,
+        444.40772497431897
+      ],
+      "area_sq_mi": 146176.28769437474,
+      "medium": "land"
+    },
+    {
+      "id": "desert",
+      "box": [
+        0,
+        444.40772497431897,
+        415.6184405879924,
+        454.97976000819745
+      ],
+      "area_sq_mi": 4393.932714622199,
+      "medium": "land"
+    },
+    {
+      "id": "warm_land",
+      "box": [
+        0,
+        454.97976000819745,
+        415.6184405879924,
+        456.2457745317072
+      ],
+      "area_sq_mi": 526.1789820228746,
+      "medium": "land"
+    },
+    {
+      "id": "cold_ocean",
+      "box": [
+        415.6184405879924,
+        0,
+        450,
+        0.33313052501195817
+      ],
+      "area_sq_mi": 11.453546937651929,
+      "medium": "marine"
+    },
+    {
+      "id": "ocean",
+      "box": [
+        415.6184405879924,
+        0.33313052501195817,
+        450,
+        456.2457745317073
+      ],
+      "area_sq_mi": 15674.987656601676,
+      "medium": "marine"
+    }
+  ],
+  "sites": [
+    {
+      "id": "temperate_forest",
+      "region": "forest",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:oak_present",
+        "condition:outside",
+        "condition:remote",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:forest",
+        "terrain:hill",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:treetop",
+        "terrain:wilderness"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        207.8092202939962,
+        9.448094381071687
+      ]
+    },
+    {
+      "id": "temperate_mountains",
+      "region": "mountain",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:dark",
+        "condition:high_altitude",
+        "condition:remote",
+        "condition:rocky",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:hill",
+        "terrain:land",
+        "terrain:mountain",
+        "terrain:ridge",
+        "terrain:underground"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        41.56184405879924,
+        17.25339999629496
+      ]
+    },
+    {
+      "id": "temperate_plains",
+      "region": "wemic_steppe",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:outside",
+        "condition:pastoral",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:open_region",
+        "terrain:plain"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        207.8092202939962,
+        268.55377647341373
+      ]
+    },
+    {
+      "id": "temperate_settlement",
+      "region": "temperate_land",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:books_present",
+        "condition:human_presence",
+        "condition:inhabited",
+        "condition:refuse_present",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:city",
+        "terrain:land"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        138.53948019599747,
+        77.75655183918609
+      ]
+    },
+    {
+      "id": "temperate_farm",
+      "region": "temperate_land",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:human_presence",
+        "condition:inhabited",
+        "condition:outside",
+        "condition:pastoral",
+        "condition:rural",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:plain"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        277.07896039199494,
+        77.75655183918609
+      ]
+    },
+    {
+      "id": "temperate_wetland",
+      "region": "wetland_west",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:damp",
+        "condition:moist",
+        "condition:outside",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:bog",
+        "terrain:land",
+        "terrain:marsh",
+        "terrain:river_bank",
+        "terrain:swamp",
+        "terrain:wetland"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        91.38831346715578,
+        28.379193726309882
+      ]
+    },
+    {
+      "id": "temperate_freshwater",
+      "region": "freshwater",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:large_water_area",
+        "condition:shallow",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:freshwater",
+        "terrain:lake",
+        "terrain:lake_shore",
+        "terrain:pool",
+        "terrain:river"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        192.78966427818543,
+        28.379193726309882
+      ]
+    },
+    {
+      "id": "temperate_freshwater_deep",
+      "region": "freshwater",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:deep",
+        "condition:large_water_area",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:cave",
+        "terrain:freshwater",
+        "terrain:lake",
+        "terrain:underground"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        202.80270162205926,
+        28.379193726309882
+      ]
+    },
+    {
+      "id": "temperate_coast",
+      "region": "ocean",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:outside",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:coast",
+        "terrain:land",
+        "terrain:marine",
+        "terrain:sea_shore"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        419.43861385599325,
+        228.28945252835962
+      ]
+    },
+    {
+      "id": "temperate_marine",
+      "region": "ocean",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:deep",
+        "condition:large_water_area",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:marine",
+        "terrain:reef",
+        "terrain:sea_bed"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        423.25878712399407,
+        228.28945252835962
+      ]
+    },
+    {
+      "id": "warm_marine",
+      "region": "ocean",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:deep",
+        "condition:large_water_area",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:marine",
+        "terrain:reef",
+        "terrain:sea_bed"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        427.07896039199494,
+        228.28945252835962
+      ]
+    },
+    {
+      "id": "warm_coast",
+      "region": "ocean",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:outside",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:coast",
+        "terrain:land",
+        "terrain:marine",
+        "terrain:sea_shore"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        430.89913365999575,
+        228.28945252835962
+      ]
+    },
+    {
+      "id": "tropical_forest",
+      "region": "warm_land",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!terrain:desert",
+        "climate:tropical",
+        "climate:warm",
+        "condition:moist",
+        "condition:outside",
+        "condition:remote",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:forest",
+        "terrain:jungle",
+        "terrain:land",
+        "terrain:treetop",
+        "terrain:wilderness"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        59.374062941141766,
+        455.6127672699523
+      ]
+    },
+    {
+      "id": "tropical_plain",
+      "region": "warm_land",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:tropical",
+        "climate:warm",
+        "condition:outside",
+        "condition:remote",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:open_region",
+        "terrain:plain"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        118.74812588228353,
+        455.6127672699523
+      ]
+    },
+    {
+      "id": "tropical_freshwater",
+      "region": "freshwater",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "climate:tropical",
+        "climate:warm",
+        "condition:large_water_area",
+        "condition:shallow",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:freshwater",
+        "terrain:lake",
+        "terrain:pool",
+        "terrain:river"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        212.81573896593312,
+        28.379193726309882
+      ]
+    },
+    {
+      "id": "desert",
+      "region": "desert",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:arid",
+        "condition:dry",
+        "condition:outside",
+        "condition:remote",
+        "condition:sandy",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:desert",
+        "terrain:land",
+        "terrain:oasis",
+        "terrain:plain"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        103.9046101469981,
+        449.6937424912582
+      ]
+    },
+    {
+      "id": "subarctic_forest",
+      "region": "cold_land",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:cold",
+        "climate:subarctic",
+        "condition:cold_to_subarctic",
+        "condition:dark",
+        "condition:remote",
+        "condition:rocky",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:forest",
+        "terrain:land",
+        "terrain:mountain"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        103.9046101469981,
+        4.120281075523014
+      ]
+    },
+    {
+      "id": "arctic_land",
+      "region": "cold_land",
+      "literals": [
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:arctic",
+        "climate:cold",
+        "condition:cold_to_subarctic",
+        "condition:remote",
+        "condition:rocky",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:hill",
+        "terrain:land",
+        "terrain:mountain",
+        "terrain:plain",
+        "terrain:tundra"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        207.8092202939962,
+        4.120281075523014
+      ]
+    },
+    {
+      "id": "arctic_marine",
+      "region": "cold_ocean",
+      "literals": [
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:arctic",
+        "climate:cold",
+        "condition:cold_to_subarctic",
+        "condition:deep",
+        "condition:large_water_area",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:marine",
+        "terrain:sea_bed"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        432.8092202939962,
+        0.16656526250597908
+      ]
+    },
+    {
+      "id": "underground",
+      "region": "mountain",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:damp",
+        "condition:dark",
+        "condition:deep",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:dungeon",
+        "terrain:labyrinth",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        83.12368811759848,
+        17.25339999629496
+      ]
+    },
+    {
+      "id": "underground_city",
+      "region": "mountain",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        124.68553217639771,
+        17.25339999629496
+      ]
+    },
+    {
+      "id": "cloud_island",
+      "region": "mountain",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:high_altitude",
+        "condition:magical",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:air",
+        "terrain:cloud",
+        "terrain:cloud_island"
+      ],
+      "layer": "air",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        166.24737623519695,
+        17.25339999629496
+      ]
+    },
+    {
+      "id": "ruin_crypt",
+      "region": "legacy_core",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:desolate",
+        "condition:remote",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:dungeon",
+        "terrain:grave_area",
+        "terrain:land",
+        "terrain:ruin",
+        "terrain:tomb",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        103.9046101469981,
+        47.860244888495444
+      ]
+    },
+    {
+      "id": "volcanic_region",
+      "region": "warm_land",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:arid",
+        "condition:rocky",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:land",
+        "terrain:mountain",
+        "terrain:volcano"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        178.12218882342532,
+        455.6127672699523
+      ]
+    },
+    {
+      "id": "mountain_lake",
+      "region": "mountain",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:mountain",
+        "terrain:lake",
+        "terrain:freshwater",
+        "terrain:lake_shore",
+        "terrain:cave",
+        "condition:remote",
+        "condition:deep"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        207.80922029399616,
+        17.25339999629496
+      ]
+    },
+    {
+      "id": "extinct_volcano",
+      "region": "warm_land",
+      "literals": [
+        "climate:subtropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:volcano",
+        "terrain:mountain",
+        "terrain:cave",
+        "condition:extinct",
+        "condition:rocky"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        237.49625176456706,
+        455.6127672699523
+      ]
+    },
+    {
+      "id": "dry_temperate_hills",
+      "region": "mountain",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:hill",
+        "terrain:mountain",
+        "terrain:cave",
+        "terrain:land",
+        "condition:arid",
+        "condition:rocky"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        249.37106435279543,
+        17.25339999629496
+      ]
+    },
+    {
+      "id": "subarctic_plain",
+      "region": "cold_land",
+      "literals": [
+        "climate:subarctic",
+        "plane:prime",
+        "terrain:plain",
+        "terrain:land",
+        "terrain:grassland",
+        "condition:outside"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        311.7138304409943,
+        4.120281075523014
+      ]
+    },
+    {
+      "id": "temperate_shallow_sea",
+      "region": "ocean",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:marine",
+        "terrain:aquatic",
+        "terrain:reef",
+        "condition:shallow"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        434.7193069279966,
+        228.28945252835962
+      ]
+    },
+    {
+      "id": "remote_tropical_island",
+      "region": "warm_land",
+      "literals": [
+        "climate:tropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:island",
+        "terrain:land",
+        "terrain:jungle",
+        "terrain:mountain",
+        "condition:remote"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        296.87031470570884,
+        455.6127672699523
+      ]
+    },
+    {
+      "id": "unpopulated_rolling_hill",
+      "region": "legacy_core",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:hill",
+        "terrain:land",
+        "terrain:plain",
+        "condition:unpopulated",
+        "condition:remote",
+        "condition:outside"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        207.8092202939962,
+        47.860244888495444
+      ]
+    },
+    {
+      "id": "dark_moist_underground",
+      "region": "mountain",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:underground",
+        "terrain:cave",
+        "condition:dark",
+        "condition:moist",
+        "condition:damp"
+      ],
+      "layer": "subsurface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        290.93290841159467,
+        17.25339999629496
+      ]
+    },
+    {
+      "id": "forested_ridge",
+      "region": "mountain",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:forest",
+        "terrain:ridge",
+        "terrain:mountain",
+        "terrain:cave",
+        "condition:remote"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        332.4947524703939,
+        17.25339999629496
+      ]
+    },
+    {
+      "id": "broken_temperate_land",
+      "region": "legacy_core",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:wasteland",
+        "terrain:broken_terrain",
+        "terrain:ravine",
+        "terrain:land",
+        "terrain:cave",
+        "condition:rocky"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        311.7138304409943,
+        47.860244888495444
+      ]
+    },
+    {
+      "id": "desert_crypt",
+      "region": "desert",
+      "literals": [
+        "climate:subtropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:desert",
+        "terrain:underground",
+        "terrain:tomb",
+        "condition:dry",
+        "condition:dark"
+      ],
+      "layer": "subsurface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        207.8092202939962,
+        449.6937424912582
+      ]
+    },
+    {
+      "id": "dim_aquatic",
+      "region": "freshwater",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:freshwater",
+        "terrain:cave",
+        "condition:dimly_lit"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        222.82877630980698,
+        28.379193726309882
+      ]
+    },
+    {
+      "id": "wild_temperate_shore",
+      "region": "ocean",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:marine",
+        "terrain:freshwater",
+        "terrain:wilderness",
+        "terrain:coast",
+        "terrain:aquatic",
+        "condition:remote"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        438.53948019599744,
+        228.28945252835962
+      ]
+    },
+    {
+      "id": "tropical_reef",
+      "region": "ocean",
+      "literals": [
+        "climate:tropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:marine",
+        "terrain:aquatic",
+        "terrain:reef",
+        "condition:shallow"
+      ],
+      "layer": "water_or_shore",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        442.3596534639983,
+        228.28945252835962
+      ]
+    },
+    {
+      "id": "warm_hill",
+      "region": "warm_land",
+      "literals": [
+        "climate:subtropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:hill",
+        "terrain:land",
+        "condition:outside"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        356.24437764685064,
+        455.6127672699523
+      ]
+    },
+    {
+      "id": "deep_marine_cavern",
+      "region": "ocean",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:marine",
+        "terrain:aquatic",
+        "terrain:sea_bed",
+        "terrain:cave",
+        "condition:very_deep",
+        "condition:dark"
+      ],
+      "layer": "subsurface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        446.1798267319991,
+        228.28945252835962
+      ]
+    },
+    {
+      "id": "arid_land",
+      "region": "desert",
+      "literals": [
+        "climate:tropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:land",
+        "terrain:desert",
+        "terrain:plain",
+        "condition:arid"
+      ],
+      "layer": "surface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        311.7138304409943,
+        449.6937424912582
+      ]
+    },
+    {
+      "id": "underground_pool",
+      "region": "mountain",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:underground",
+        "terrain:pool",
+        "terrain:aquatic",
+        "terrain:cave",
+        "condition:dark"
+      ],
+      "layer": "subsurface",
+      "status": "provisional_microhabitat",
+      "coordinate": [
+        374.05659652919314,
+        17.25339999629496
+      ]
+    },
+    {
+      "id": "aarakocra_territory",
+      "region": "mountain",
+      "template": "mountain_lake",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:mountain",
+        "terrain:lake",
+        "terrain:freshwater",
+        "terrain:lake_shore",
+        "terrain:cave",
+        "condition:remote",
+        "condition:deep"
+      ],
+      "layer": "surface",
+      "status": "named_site_anchor",
+      "note": "30; 10,000 mi² inherited hunting envelope in legacy core; mountain anchor and old envelope not yet geometrically connected",
+      "coordinate": [
+        34.63487004899937,
+        13.954513303696151
+      ]
+    },
+    {
+      "id": "mount_nevermind",
+      "region": "mountain",
+      "template": "temperate_mountains",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:dark",
+        "condition:high_altitude",
+        "condition:remote",
+        "condition:rocky",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:hill",
+        "terrain:land",
+        "terrain:mountain",
+        "terrain:ridge",
+        "terrain:underground"
+      ],
+      "layer": "surface",
+      "status": "named_site_anchor",
+      "note": "59,000 named tinker gnomes; imports",
+      "coordinate": [
+        69.26974009799873,
+        13.954513303696151
+      ]
+    },
+    {
+      "id": "illithid_city",
+      "region": "mountain",
+      "template": "underground_city",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "2,000 illithids and 4,000 captive slots; brain-source supply unresolved",
+      "coordinate": [
+        103.9046101469981,
+        13.954513303696151
+      ]
+    },
+    {
+      "id": "svirfneblin_city",
+      "region": "mountain",
+      "template": "underground_city",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "1,000 deep gnomes",
+      "coordinate": [
+        138.53948019599747,
+        13.954513303696151
+      ]
+    },
+    {
+      "id": "orc_city",
+      "region": "temperate_land",
+      "template": "temperate_settlement",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:books_present",
+        "condition:human_presence",
+        "condition:inhabited",
+        "condition:refuse_present",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:city",
+        "terrain:land"
+      ],
+      "layer": "surface",
+      "status": "named_site_anchor",
+      "note": "20,000 orcs; shared meat supply",
+      "coordinate": [
+        103.9046101469981,
+        70.2849137725249
+      ]
+    },
+    {
+      "id": "orc_mine",
+      "region": "mountain",
+      "template": "underground_city",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "2,000 orc slots retained separately",
+      "coordinate": [
+        173.17435024499682,
+        13.954513303696151
+      ]
+    },
+    {
+      "id": "orc_fort",
+      "region": "temperate_land",
+      "template": "temperate_settlement",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:books_present",
+        "condition:human_presence",
+        "condition:inhabited",
+        "condition:refuse_present",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:city",
+        "terrain:land"
+      ],
+      "layer": "surface",
+      "status": "named_site_anchor",
+      "note": "400 orc slots retained separately",
+      "coordinate": [
+        207.8092202939962,
+        70.2849137725249
+      ]
+    },
+    {
+      "id": "wemic_nation",
+      "region": "wemic_steppe",
+      "template": "temperate_plains",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:outside",
+        "condition:pastoral",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:open_region",
+        "terrain:plain"
+      ],
+      "layer": "surface",
+      "status": "named_site_anchor",
+      "note": "240 pride locations generated below",
+      "coordinate": [
+        138.53948019599747,
+        180.6268022229611
+      ]
+    },
+    {
+      "id": "sahuagin_capital",
+      "region": "ocean",
+      "template": "warm_marine",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:deep",
+        "condition:large_water_area",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:marine",
+        "terrain:reef",
+        "terrain:sea_bed"
+      ],
+      "layer": "water_or_shore",
+      "status": "named_site_anchor",
+      "note": "5,000 plus retinue reference 1,000; deep/shallow habitats and provinces need site checks",
+      "coordinate": [
+        422.4947524703939,
+        114.31129152668579
+      ]
+    },
+    {
+      "id": "githyanki_prime",
+      "region": "mountain",
+      "template": "underground_city",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "61 Prime stronghold slots",
+      "coordinate": [
+        207.8092202939962,
+        13.954513303696151
+      ]
+    },
+    {
+      "id": "githzerai_prime",
+      "region": "legacy_core",
+      "template": "ruin_crypt",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:desolate",
+        "condition:remote",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:dungeon",
+        "terrain:grave_area",
+        "terrain:land",
+        "terrain:ruin",
+        "terrain:tomb",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "500 fortress slots; wasteland buffer unquantified",
+      "coordinate": [
+        207.8092202939962,
+        40.38372947981132
+      ]
+    },
+    {
+      "id": "kraken_trench",
+      "region": "ocean",
+      "template": "deep_marine_cavern",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:marine",
+        "terrain:aquatic",
+        "terrain:sea_bed",
+        "terrain:cave",
+        "condition:very_deep",
+        "condition:dark"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "one deep-water kraken; depth and circulation unverified",
+      "coordinate": [
+        429.37106435279543,
+        114.31129152668579
+      ]
+    },
+    {
+      "id": "kuo_toa_lair",
+      "region": "mountain",
+      "template": "underground_pool",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:underground",
+        "terrain:pool",
+        "terrain:aquatic",
+        "terrain:cave",
+        "condition:dark"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "underground aquatic lair; salinity unknown",
+      "coordinate": [
+        242.44409034299557,
+        13.954513303696151
+      ]
+    },
+    {
+      "id": "merfolk_community",
+      "region": "ocean",
+      "template": "temperate_shallow_sea",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:marine",
+        "terrain:aquatic",
+        "terrain:reef",
+        "condition:shallow"
+      ],
+      "layer": "water_or_shore",
+      "status": "named_site_anchor",
+      "note": "1,800 community reference",
+      "coordinate": [
+        436.24737623519695,
+        114.31129152668579
+      ]
+    },
+    {
+      "id": "nixie_lake",
+      "region": "freshwater",
+      "template": "temperate_freshwater",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "climate:temperate",
+        "condition:large_water_area",
+        "condition:shallow",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:wet",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:freshwater",
+        "terrain:lake",
+        "terrain:lake_shore",
+        "terrain:pool",
+        "terrain:river"
+      ],
+      "layer": "water_or_shore",
+      "status": "named_site_anchor",
+      "note": "120 conditional reference; retain earlier 80 alternative",
+      "coordinate": [
+        207.8092202939962,
+        26.115183553901225
+      ]
+    },
+    {
+      "id": "goblin_lair",
+      "region": "mountain",
+      "template": "underground_city",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "tribe and dependents",
+      "coordinate": [
+        277.07896039199494,
+        13.954513303696151
+      ]
+    },
+    {
+      "id": "gnoll_lair",
+      "region": "temperate_land",
+      "template": "temperate_plains",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:outside",
+        "condition:pastoral",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:open_region",
+        "terrain:plain"
+      ],
+      "layer": "surface",
+      "status": "named_site_anchor",
+      "note": "900 adults and young base; source alternative lairs",
+      "coordinate": [
+        311.7138304409943,
+        70.2849137725249
+      ]
+    },
+    {
+      "id": "hobgoblin_lair",
+      "region": "mountain",
+      "template": "underground_city",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "1,100 base plus roles",
+      "coordinate": [
+        311.7138304409943,
+        13.954513303696151
+      ]
+    },
+    {
+      "id": "kobold_lair",
+      "region": "mountain",
+      "template": "underground_city",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "climate:temperate",
+        "condition:dark",
+        "condition:inhabited",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:urban",
+        "plane:prime",
+        "terrain:cave",
+        "terrain:chamber",
+        "terrain:city",
+        "terrain:underground"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "adult, young, eggs and guards",
+      "coordinate": [
+        346.34870048999363,
+        13.954513303696151
+      ]
+    },
+    {
+      "id": "myconid_colony",
+      "region": "mountain",
+      "template": "dark_moist_underground",
+      "literals": [
+        "climate:temperate",
+        "plane:prime",
+        "terrain:underground",
+        "terrain:cave",
+        "condition:dark",
+        "condition:moist",
+        "condition:damp"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "200 colony; king/circle ambiguity retained",
+      "coordinate": [
+        380.98357053899304,
+        13.954513303696151
+      ]
+    },
+    {
+      "id": "manscorpion_city",
+      "region": "desert",
+      "template": "desert_crypt",
+      "literals": [
+        "climate:subtropical",
+        "plane:prime",
+        "climate:warm",
+        "terrain:desert",
+        "terrain:underground",
+        "terrain:tomb",
+        "condition:dry",
+        "condition:dark"
+      ],
+      "layer": "subsurface",
+      "status": "named_site_anchor",
+      "note": "400 underground city; imports retained",
+      "coordinate": [
+        207.8092202939962,
+        447.05073373278856
+      ]
+    },
+    {
+      "id": "tako_tribe",
+      "region": "ocean",
+      "template": "warm_marine",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:temperate",
+        "!climate:tropical",
+        "climate:subtropical",
+        "climate:warm",
+        "condition:deep",
+        "condition:large_water_area",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_tropical",
+        "condition:subtropical_to_tropical",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "condition:warm_temperate_to_tropical",
+        "plane:prime",
+        "terrain:aquatic",
+        "terrain:marine",
+        "terrain:reef",
+        "terrain:sea_bed"
+      ],
+      "layer": "water_or_shore",
+      "status": "named_site_anchor",
+      "note": "20 shared tribe",
+      "coordinate": [
+        443.1236881175985,
+        114.31129152668579
+      ]
+    },
+    {
+      "id": "wemic_prey",
+      "region": "wemic_steppe",
+      "template": "temperate_plains",
+      "literals": [
+        "!climate:arctic",
+        "!climate:subarctic",
+        "!climate:subtropical",
+        "!climate:tropical",
+        "!terrain:desert",
+        "!terrain:mountain",
+        "climate:temperate",
+        "condition:outside",
+        "condition:pastoral",
+        "condition:subarctic_to_subtropical",
+        "condition:subarctic_to_temperate",
+        "condition:subarctic_to_tropical",
+        "condition:temperate_to_subarctic",
+        "condition:temperate_to_subtropical",
+        "condition:temperate_to_tropical",
+        "plane:prime",
+        "terrain:grassland",
+        "terrain:land",
+        "terrain:meadow",
+        "terrain:open_region",
+        "terrain:plain"
+      ],
+      "layer": "surface",
+      "status": "named_site_anchor",
+      "note": "4.54 million expected buffalo/antelope combined",
+      "coordinate": [
+        277.07896039199494,
+        180.6268022229611
+      ]
+    }
+  ],
+  "planes": [
+    {
+      "id": "plane:Prime Wildspace",
+      "plane": "Prime Wildspace",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Nine Hells",
+      "plane": "Nine Hells",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Elysium",
+      "plane": "Elysium",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Demiplane of Shadow",
+      "plane": "Demiplane of Shadow",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Elemental Plane of Air",
+      "plane": "Elemental Plane of Air",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Elemental Plane of Earth",
+      "plane": "Elemental Plane of Earth",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Elemental Plane of Fire",
+      "plane": "Elemental Plane of Fire",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Elemental Plane of Water",
+      "plane": "Elemental Plane of Water",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Astral Plane",
+      "plane": "Astral Plane",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Ethereal Plane",
+      "plane": "Ethereal Plane",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Abyss",
+      "plane": "Abyss",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Limbo",
+      "plane": "Limbo",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Lower Planes (unspecified)",
+      "plane": "Lower Planes (unspecified)",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Outer Planes (unspecified for maharajah only)",
+      "plane": "Outer Planes (unspecified for maharajah only)",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Border Ethereal",
+      "plane": "Border Ethereal",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Olympus",
+      "plane": "Olympus",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:Outer Planes (unspecified)",
+      "plane": "Outer Planes (unspecified)",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    },
+    {
+      "id": "plane:mobile extraplanar",
+      "plane": "mobile extraplanar",
+      "status": "required_environment_placeholder",
+      "area_sq_mi": null
+    }
+  ],
+  "flows": [
+    {
+      "from": "wemic_prey",
+      "to": "wemic_nation",
+      "kg_year": 30222000,
+      "status": "conditional annual mass balance"
+    },
+    {
+      "from": "wemic_prey",
+      "to": "orc_city",
+      "kg_year": 6083333.333333333,
+      "status": "conditional import; route and logistics unverified"
+    },
+    {
+      "from": "wemic_prey",
+      "to": "mount_nevermind",
+      "kg_year": 2543502.892846717,
+      "status": "conditional import; route and logistics unverified"
+    },
+    {
+      "from": "temperate_land",
+      "to": "illithid_city",
+      "kg_year": null,
+      "status": "brain supply unresolved; no eligible victims proven"
+    }
+  ],
+  "summary": {
+    "profiles": 693,
+    "claims": 271,
+    "profile_status": {
+      "table_clause_matched": 427,
+      "assumed_no_clause": 182,
+      "nonplanetary_context_reserved": 35,
+      "prose_or_design_candidate": 41,
+      "table_clause_indeterminate": 4,
+      "reference_only": 3,
+      "table_clause_conflict": 1
+    },
+    "region_counts": {
+      "mountain": 131,
+      "forest": 27,
+      "temperate_land": 189,
+      "legacy_core": 11,
+      "wetland_west": 107,
+      "warm_land": 36,
+      "cold_land": 54,
+      "cold_ocean": 2,
+      "freshwater": 16,
+      "desert": 29,
+      "ocean": 46,
+      "wemic_steppe": 7
+    },
+    "physical_placement_verified": 0,
+    "tests": 1419,
+    "world_area_change_pct": 0,
+    "global_census": null,
+    "prime_area": null
+  }
+}
