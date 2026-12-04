@@ -25,3 +25,7 @@ Follow docs/MINIMUM_WORLD_OBJECTIVE.md. Minimize the physical Prime Material wor
 
 ## V119 area-first execution priority (user approved 2026-12-02)
 Produce an integrated numerical world estimate now; use clearly tagged provisional assumptions for unknown inputs rather than indefinitely deferring integration. Report area, surface components, equivalent radius, stock/placement coverage, binding constraints, sensitivity and change each iteration where available. Initial accommodation precedes sustainable world and optimization. Prioritize uncertainties by material effect on area; defer low-impact identity/phase details. A conditional reservation screen is not a proven feasible bound, and planning-slot sums must never be described as distinct population. Preserve all source obligations and historical research; no silent assumptions or canonical edits.
+
+
+## V119f encounter-support objective (user confirmed 2026-12-04)
+Follow the amendment in docs/MINIMUM_WORLD_OBJECTIVE.md. Require disjoint groups for every attainable encounter size, not every possible settlement size; retain maximum applicable demographic obligations. Explicitly allocate encounter memberships before summing increments. Recompute food/area and atlas; historical V119e is not a feasible bound under the revised objective.
