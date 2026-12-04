@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "baseline": "V119e",
-  "phase": "V119e atlas retained; V119f encounter-support objective approved, recalculation pending",
+  "baseline": "V119f",
+  "phase": "Option A encounter-support screen and revised reference macro-atlas",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -2925,6 +2925,37 @@
         "research/reconciliation/v119e_claim_placements.json",
         "research/reconciliation/v119e_wemic_prides.json"
       ]
+    },
+    "v119f": {
+      "profiles": 693,
+      "claims": 271,
+      "groups": 11133,
+      "raw_encounter_slots": 868202,
+      "raw_maxima": 13272,
+      "credited_slots": 23649,
+      "credit_existing_profile_slots": 10156,
+      "credit_claim_slots": 12905,
+      "credit_prey_slots": 588,
+      "additional_prime_slots": 843204,
+      "additional_nonplanetary_slots": 1349,
+      "held_profiles": 24,
+      "priced_additional_profiles": 499,
+      "unpriced_additional_profiles": 12,
+      "tests": 2171,
+      "physical_placement_verified": 0,
+      "global_census": null,
+      "prime_area": null,
+      "scope": "Option A provisional encounter support and incremental reference-world area. Exact finite straightforward range/dice supports; qualified outcomes provisionally unioned except explicit lair ranges; malformed, contradictory, unbounded and contextual entries held, not solved. All groups are disjoint slot partitions within each profile, not actual individual identities or physical placements. Only prior profile reservations, explicitly inherited same-profile claim candidates with compatible unit, and wemic prey pools credited; conditional claim membership not validated. Other possible cross-profile/role and settlement overlap deliberately not deducted. New encounter slots may overcount occupations, life stages and alternate contexts. V119b per-capita nutrition proxy scaled linearly, old V119d shared allocations unchanged, no additional shared credit; extra special/planar demands unpriced; no local capacity or resilience proof. Extra underground residence space/depth not recalculated; retained earlier volumes only. All previous claims and atlas sites preserved; rectangular area-equivalent repack, not a literal world map. No new primary source verification. Connector compiler executed, standalone validators not run.",
+      "area_sq_mi": 953709.0870859622,
+      "land_sq_mi": 911384.920663191,
+      "marine_sq_mi": 41749.00980890709,
+      "freshwater_sq_mi": 575.1566138641688,
+      "radius_mi": 275.48821706326186,
+      "artifacts": [
+        "scripts/compile_encounter_world_v119f.mjs",
+        "research/reconciliation/v119f_encounter_world.json",
+        "research/reconciliation/v119f_encounter_groups.json"
+      ]
     }
   },
   "objective": {
@@ -2956,7 +2987,7 @@
     "version": "V119f",
     "confirmed": "2026-12-04",
     "mode": "every_attainable_encounter_size_plus_maximum_demographic_obligations",
-    "status": "approved_not_compiled",
+    "status": "provisional_screen_compiled",
     "prior_atlas_baseline": "V119e",
     "preliminary_raw_screen": {
       "profiles": 400,
@@ -2964,6 +2995,6 @@
       "all_size_slots": 621217,
       "not_global_census": true
     },
-    "reference_area_under_new_objective": null
+    "reference_area_under_new_objective": 953709.0870859622
   }
 }
