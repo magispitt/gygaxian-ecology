@@ -33,3 +33,6 @@ Follow the amendment in docs/MINIMUM_WORLD_OBJECTIVE.md. Require disjoint groups
 
 ## Permanent Option A (user reconfirmed 2026-12-04)
 Retain every attainable Number Appearing group-size requirement plus maximum applicable demographic/settlement requirements permanently unless the user explicitly reverses the decision. High-impact ecological assumptions must be audited against primary prose, with source-backed requirements distinguished from physiological analogues and provisional supply rates.
+
+## V119o scoped interpretation register
+For new encounter and resource work read `data/scoped_requirements_v119o.json` before reusing V119f outputs. Raw fields and historical compiler outputs remain unchanged; scoped rat/wolf interpretations, resource corrections and conditional rank/attendant obligations are active for new work. Run `scripts/validate_scoped_requirements_v119o.mjs` alongside structural validation when runtime permits. No automatic identity/area credit.

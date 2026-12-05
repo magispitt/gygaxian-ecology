@@ -1,0 +1,38 @@
+{
+  "version": "V119o",
+  "parent_commit": "57f485d6dfc227c78d6969890e191a8c70983fe2",
+  "scope": "Source interpretation integration in active separate register; original CSVs and historical compiler outputs unchanged. No human demographic refinements.",
+  "source_review": "Fresh extracted MM pp108–109,256,300,328; dwarf and whale prose V119n; prior V119i rat image check inherited. No fresh images.",
+  "catalogue_validation": {
+    "full_profiles": 567,
+    "compact_profiles": 126,
+    "total_profiles": 693,
+    "population_classifications": 693,
+    "reviewed_profiles": 693,
+    "remaining_reviews": 0,
+    "demographic_evidence_rows": 884,
+    "legacy_population_rows": 12,
+    "legacy_territory_rows": 15,
+    "construct_production_rows": 13,
+    "dragon_age_stages": 12,
+    "checks_passed": 16,
+    "method": "All nine CSVs parsed and existing Python validator structural checks reproduced in connector JS. Python not executed."
+  },
+  "scope_checks_passed": 17,
+  "area_bridge": {
+    "prior_reference_sq_mi": 2051036.3881904099,
+    "sea_lion_land_delta_sq_mi": -267.4072229185631,
+    "sea_lion_marine_delta_sq_mi": 108.80827755475184,
+    "wolf_delta_sq_mi": 1.4588365101391878,
+    "corrected_conditional_area_sq_mi": 2050879.2480815563,
+    "land_sq_mi": 1965350.0631053816,
+    "marine_sq_mi": 84954.02836231046,
+    "freshwater_sq_mi": 575.1566138641688,
+    "radius_mi": 403.98488215326154,
+    "note": "Rat/sprite corrections already included in V119i through V119l; no repeat deduction. Only sea lion and wolf delta booked; all other obligations retained. Abstract marine trophic reference retained; seal alternative separate."
+  },
+  "active_register": "data/scoped_requirements_v119o.json",
+  "validation_script": "scripts/validate_scoped_requirements_v119o.mjs",
+  "physical_placement_verified": 0,
+  "global_census": null
+}

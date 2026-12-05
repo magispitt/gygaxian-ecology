@@ -3127,5 +3127,17 @@
     "canonical_validator_run": false,
     "physical_placement_verified": 0,
     "global_census": null
+  },
+  "v119o_scope_integration": {
+    "file": "research/reconciliation/v119o_scope_integration.json",
+    "active_register": "data/scoped_requirements_v119o.json",
+    "script": "scripts/validate_scoped_requirements_v119o.mjs",
+    "status": "active interpretation register; historic raw catalogue/atlas unchanged; candidate area only",
+    "catalogue_equivalent_checks_passed": 16,
+    "scope_assertions_passed": 17,
+    "reference_area_sq_mi": 2050879.2480815563,
+    "canonical_python_validator_run": false,
+    "physical_placement_verified": 0,
+    "global_census": null
   }
 }

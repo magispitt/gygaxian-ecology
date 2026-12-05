@@ -1,6 +1,6 @@
-# Next run — V119o (V119n marine animal overlay)
+# Next run — V119p (V119o scope integration)
 
-Read `research/reconciliation/v119n_marine_animals.json`, V119m spatial audit and V119l marine ledger. Option A permanent; retain V119l reference 2051036 mi² as conditional comparator. V119n seal/split marine candidate 3932420 mi²; giant 150-ft sensitivity 4109969 mi². None demonstrated viable. No human demographic refinement; canonical V119g and historical atlas V119f remain.
+Read `data/scoped_requirements_v119o.json` and `research/reconciliation/v119o_scope_integration.json`. Use scoped register rather than legacy giant rat/wolf interpretation. Raw catalogue and historical compilers unchanged; do not deduct rat/sprite area twice. V119o habitat/wolf corrected conditional comparator 2050879 mi²; V119n seal/giant alternatives and V119m failed spatial tests retained. Option A permanent. No human demographic refinement.
 
-1. Prioritize canonical validation/integration of confirmed rat scope and sea-lion habitat mapping, sprite proxy, elf/dwarf ranks and thornies; keep raw source fields unchanged. Audit generic free agricultural settlements independently, subterranean habitat capacity and named water habitats. Resolve deep squid production, actual whale/cetacean memberships and giant whale diet uncertainty; preserve leviathan gathering obligations. 
-2. Revisit gibberling alternative ecology without inventing source reproduction; retain failed V119m spatial tests. Build integrated conditional atlas only with explicit resource, membership, compatibility and access assumptions. No Twin Peaks data.
+1. Run actual Python and standalone Node validators where runtime permits; wire scoped register into new versioned integrated compiler. Reconcile additive elf ranks, dwarf role overlap, max camps, animal attendants, thorny subgroup scope and common whale aggregate. Price only justified incremental stocks.
+2. Audit ordinary free-settlement agriculture, underground water and marine deep production; construct provisional atlas with explicit capacity/access statuses. Preserve all plane and source obligations. No Twin Peaks data.
