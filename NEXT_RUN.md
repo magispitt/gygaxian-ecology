@@ -1,6 +1,6 @@
-# Next run — V119p (V119o scope integration)
+# Next run — V119q (V119p integrated conditional compiler)
 
-Read `data/scoped_requirements_v119o.json` and `research/reconciliation/v119o_scope_integration.json`. Use scoped register rather than legacy giant rat/wolf interpretation. Raw catalogue and historical compilers unchanged; do not deduct rat/sprite area twice. V119o habitat/wolf corrected conditional comparator 2050879 mi²; V119n seal/giant alternatives and V119m failed spatial tests retained. Option A permanent. No human demographic refinement.
+Read `research/reconciliation/v119p_integrated_world.json` and `scripts/compile_integrated_world_v119p.mjs`. Option A permanent. Reproduces V119o and adds explicitly priced elf-rank candidate 2052524 mi²; balanced camps/whole thorny packs/seasonal owlbear 2054288 mi². All are conditional. Human-region reservation unchanged. Historical V119g baseline and V119f atlas retained.
 
-1. Run actual Python and standalone Node validators where runtime permits; wire scoped register into new versioned integrated compiler. Reconcile additive elf ranks, dwarf role overlap, max camps, animal attendants, thorny subgroup scope and common whale aggregate. Price only justified incremental stocks.
-2. Audit ordinary free-settlement agriculture, underground water and marine deep production; construct provisional atlas with explicit capacity/access statuses. Preserve all plane and source obligations. No Twin Peaks data.
+1. Prioritize provisional integrated atlas: derive traceable resource parcels with residual land and regional labels, retain unverified placement/access statuses and separately track subsurface/plane capacity. Audit free-settlement agricultural productivity and transport separately from stipulated human region; no new captive demographic calculations.
+2. Reconcile whale attendant scope, mold leaders/tribe, elves' animal companions and conditional rank/camp membership with explicit identities. Audit aquatic habitat and food production. Run actual Python/Node validators when repository runtime available. No unverified overlap credits, no Twin Peaks data.

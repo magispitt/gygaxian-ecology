@@ -1,0 +1,665 @@
+{
+  "version": "V119p",
+  "scope": "Reproducible integration of existing V119g–o overlays and incremental nonhuman rank/settlement sensitivities. No new human demographic/support calculation. Historical raw data and compilers unchanged. No physical placements or census. All axes conditional, not feasible bounds.",
+  "bridge": [
+    {
+      "id": "V119g",
+      "type": "historical_base",
+      "delta": 3192809.334153374,
+      "cumulative_sq_mi": 3192809.334153374
+    },
+    {
+      "id": "V119h",
+      "type": "inherited_stipulated_region",
+      "delta": -1431796.0631735357,
+      "note": "Carry forward recorded regional reservation unchanged; no new demographic, dietary or support calculation.",
+      "cumulative_sq_mi": 1761013.2709798384
+    },
+    {
+      "id": "V119i:rat",
+      "type": "replace",
+      "delta": -147.27637485196001,
+      "cumulative_sq_mi": 1760865.9946049864
+    },
+    {
+      "id": "V119i:sprite",
+      "type": "replace",
+      "delta": -8116.128139203411,
+      "cumulative_sq_mi": 1752749.866465783
+    },
+    {
+      "id": "V119j:forest",
+      "type": "replace",
+      "delta": 100202.82704337931,
+      "cumulative_sq_mi": 1852952.6935091624
+    },
+    {
+      "id": "V119j:warm_forest",
+      "type": "replace",
+      "delta": 86265.55021465904,
+      "cumulative_sq_mi": 1939218.2437238214
+    },
+    {
+      "id": "V119k:species_forest",
+      "type": "replace",
+      "delta": 68721.93419073988,
+      "cumulative_sq_mi": 2007940.1779145612
+    },
+    {
+      "id": "V119l:marine",
+      "type": "replace",
+      "delta": 43096.21027584862,
+      "cumulative_sq_mi": 2051036.3881904099
+    },
+    {
+      "id": "V119o:sea_lion_land",
+      "type": "replace",
+      "delta": -267.4072229185631,
+      "cumulative_sq_mi": 2050768.9809674914
+    },
+    {
+      "id": "V119o:sea_lion_marine",
+      "type": "replace",
+      "delta": 108.80827755475184,
+      "cumulative_sq_mi": 2050877.7892450462
+    },
+    {
+      "id": "V119o:wolf",
+      "type": "add",
+      "delta": 1.4588365101391878,
+      "cumulative_sq_mi": 2050879.2480815563
+    }
+  ],
+  "modelAxes": {
+    "forest": [
+      {
+        "id": "regional_reference",
+        "area": 900280.6648411909,
+        "spatial_test": "not_tested_for_this_exact_reservation"
+      },
+      {
+        "id": "baseline_narrow",
+        "area": 903826.5429320115,
+        "spatial_test": "failed",
+        "normal_fed_fraction": 0.4575258074513866,
+        "worst_group_quarter": 0.16032732405091296
+      },
+      {
+        "id": "baseline_wide",
+        "area": 903826.5429320115,
+        "spatial_test": "failed",
+        "normal_fed_fraction": 0.6572598186593547,
+        "worst_group_quarter": 0.21442382743484628
+      },
+      {
+        "id": "expanded_wide",
+        "area": 1801398.2308956354,
+        "spatial_test": "failed",
+        "normal_fed_fraction": 0.7453944415032242,
+        "worst_group_quarter": 0.2776096782302551
+      },
+      {
+        "id": "fast_wide",
+        "area": 1801398.2308956354,
+        "spatial_test": "failed",
+        "normal_fed_fraction": 0.8785025455316214,
+        "worst_group_quarter": 0.44548048401645013
+      },
+      {
+        "id": "fast_wide_repeat",
+        "area": 1801398.2308956354,
+        "spatial_test": "failed",
+        "normal_fed_fraction": 0.8754497616340803,
+        "worst_group_quarter": 0.3805569680023884
+      },
+      {
+        "id": "fast_fragmented",
+        "area": 1801398.2308956354,
+        "spatial_test": "failed",
+        "normal_fed_fraction": 0.5972731193001574,
+        "worst_group_quarter": 0.02580359745524661
+      },
+      {
+        "id": "fast_short_window",
+        "area": 1801398.2308956354,
+        "spatial_test": "failed",
+        "normal_fed_fraction": 0.5696835362472149,
+        "worst_group_quarter": 0.24041683839479522
+      },
+      {
+        "id": "fast_long_window",
+        "area": 1801398.2308956354,
+        "spatial_test": "failed",
+        "normal_fed_fraction": 0.9543785185833038,
+        "worst_group_quarter": 0.5391204140072876
+      },
+      {
+        "id": "expanded_shock",
+        "area": 1801398.2308956354,
+        "spatial_test": "failed",
+        "normal_fed_fraction": 0.8717661779446066,
+        "worst_group_quarter": 0.2287067517798748
+      },
+      {
+        "id": "large_shock",
+        "area": 3615306.171728046,
+        "spatial_test": "failed",
+        "normal_fed_fraction": 0.9174767343414368,
+        "worst_group_quarter": 0.25592693375229564
+      }
+    ],
+    "mold": [
+      {
+        "id": "prior_mass",
+        "area": 269075.3281804711
+      },
+      {
+        "id": "geometric_mass",
+        "area": 143956.18245830058
+      }
+    ],
+    "marine": [
+      {
+        "id": "habitat_correction_only",
+        "area": 84954.02836231046,
+        "notes": "V119n candidate; sea lion land correction already in V119o; no second land subtraction"
+      },
+      {
+        "id": "seal_stock_pooled",
+        "area": 1961028.8279729155,
+        "notes": "V119n candidate; sea lion land correction already in V119o; no second land subtraction"
+      },
+      {
+        "id": "seal_stock_split",
+        "area": 1966496.1186206704,
+        "notes": "V119n candidate; sea lion land correction already in V119o; no second land subtraction"
+      },
+      {
+        "id": "giant_100_ft_split",
+        "area": 2036000.8111321146,
+        "notes": "V119n candidate; sea lion land correction already in V119o; no second land subtraction"
+      },
+      {
+        "id": "giant_150_ft_split",
+        "area": 2144045.48527564,
+        "notes": "V119n candidate; sea lion land correction already in V119o; no second land subtraction"
+      },
+      {
+        "id": "giant_200_ft_split",
+        "area": 2305817.6714256103,
+        "notes": "V119n candidate; sea lion land correction already in V119o; no second land subtraction"
+      },
+      {
+        "id": "giant_400_ft_split",
+        "area": 3547290.2597652916,
+        "notes": "V119n candidate; sea lion land correction already in V119o; no second land subtraction"
+      },
+      {
+        "id": "giant_150_ft_deep_low_productivity",
+        "area": 2332678.9429918523,
+        "notes": "V119n candidate; sea lion land correction already in V119o; no second land subtraction"
+      }
+    ],
+    "rank": [
+      {
+        "id": "historical",
+        "entries": [],
+        "note": "Retain unresolved extra membership costs as holds; comparator only.",
+        "area_delta": 0
+      },
+      {
+        "id": "explicit_elf_ranks",
+        "entries": [
+          {
+            "name": "Elf explicitly additive encounter leaders",
+            "adult_increment": 1959,
+            "child_increment": 0,
+            "child_equivalent": 1,
+            "area_per_adult_sq_mi": 0.8394121392454648,
+            "increment_area_sq_mi": 1644.4083807818654
+          }
+        ],
+        "note": "Prior 200-member elf claim consumed by ordinary encounter credit; no separate priced leader claim in inspected ledger. Price all 1959 distinct explicit roles; other holds retained.",
+        "area_delta": 1644.4083807818654
+      },
+      {
+        "id": "balanced_maximum_camps",
+        "entries": [
+          {
+            "name": "Elf leaders, camp specialists and children",
+            "adult_increment": 1978,
+            "child_increment": 61,
+            "child_equivalent": 1,
+            "area_per_adult_sq_mi": 0.8394121392454648,
+            "increment_area_sq_mi": 1711.5613519215026
+          },
+          {
+            "name": "Dwarf, Mountain maximum home extra roles and children",
+            "adult_increment": 20,
+            "child_increment": 70,
+            "child_equivalent": 1,
+            "area_per_adult_sq_mi": 0.1329330196931,
+            "increment_area_sq_mi": 11.963971772379
+          },
+          {
+            "name": "Dwarf, Hill maximum home extra roles and children",
+            "adult_increment": 20,
+            "child_increment": 70,
+            "child_equivalent": 1,
+            "area_per_adult_sq_mi": 0.1329330196931,
+            "increment_area_sq_mi": 11.963971772379
+          }
+        ],
+        "note": "Hypothetical home/camp adult sex mix, not source maximum or global sex assignment: elf adults 244=122+122, children61; each dwarf home 420=280+140, children70. Dwarf encounter ranks assigned within ordinary slots, additional home roles distinct. All children charged full adult-equivalent conservatively; no verified local compatibility.",
+        "area_delta": 1735.4892954662605
+      },
+      {
+        "id": "additive_all_male_maximum_camps",
+        "entries": [
+          {
+            "name": "Elf additional leaders, camp specialists, female dependents and children",
+            "adult_increment": 2222,
+            "child_increment": 122,
+            "child_equivalent": 1,
+            "area_per_adult_sq_mi": 0.8394121392454648,
+            "increment_area_sq_mi": 1967.5820543913694
+          },
+          {
+            "name": "Dwarf, Mountain additive rank and all-male maximum home dependents",
+            "adult_increment": 3137,
+            "child_increment": 110,
+            "child_equivalent": 1,
+            "area_per_adult_sq_mi": 0.1329330196931,
+            "increment_area_sq_mi": 431.6335149434957
+          },
+          {
+            "name": "Dwarf, Hill additive rank and all-male maximum home dependents",
+            "adult_increment": 3137,
+            "child_increment": 110,
+            "child_equivalent": 1,
+            "area_per_adult_sq_mi": 0.1329330196931,
+            "increment_area_sq_mi": 431.6335149434957
+          }
+        ],
+        "note": "All encounter ranks distinct for dwarf sensitivity; all ordinary and leader adults male in one maximum home/camp only, add associated female/young. No multiplication of households across groups.",
+        "area_delta": 2830.849084278361
+      }
+    ],
+    "owlbear": [
+      {
+        "id": "prior_proxy",
+        "delta": 0
+      },
+      {
+        "id": "seasonal_candidate",
+        "delta": 1577.473654220264
+      }
+    ],
+    "thorny": [
+      {
+        "id": "subgroups_candidate",
+        "delta": 0
+      },
+      {
+        "id": "whole_pack_candidate",
+        "delta": 95.51159987488883
+      }
+    ]
+  },
+  "other_land_sq_mi": 795994.0700837196,
+  "memberships": {
+    "elf": {
+      "existing_claim": "CEN-0174",
+      "ordinary_credit": 200,
+      "ordinary_slots": 19910,
+      "explicit_leader_slots": 1959,
+      "ordinary_and_leader_total": 21869,
+      "balanced_maximum_camp": {
+        "ordinary": 200,
+        "encounter_leaders": 25,
+        "camp_leaders": 19,
+        "men": 122,
+        "women": 122,
+        "children": 61,
+        "total": 305,
+        "new_beyond_encounter": 80
+      },
+      "all_male_maximum_camp": {
+        "ordinary": 200,
+        "encounter_roles": 25,
+        "camp_roles": 19,
+        "all_male_example": 244,
+        "females": 244,
+        "children": 122,
+        "total": 610,
+        "guard_eagles_max": 12,
+        "conditional_female_unit_max": 30,
+        "unicorn_mounts_max": 30
+      }
+    },
+    "dwarf": {
+      "ordinary_slots_each": 79420,
+      "rank_roles_each": 2898,
+      "balanced_home": {
+        "ordinary": 400,
+        "rank_roles_within_ordinary": 18,
+        "additional_home_roles": 20,
+        "men": 280,
+        "women": 140,
+        "children": 70,
+        "total": 490,
+        "new_beyond_encounter": 90
+      },
+      "all_male_maximum_home": {
+        "ordinary": 400,
+        "rank_roles": 18,
+        "additional_home_roles": 20,
+        "all_male_example": 438,
+        "females": 219,
+        "children_rounded_up": 110,
+        "total": 767
+      }
+    },
+    "whale": {
+      "giant_planning_slots": 23,
+      "existing_common_attendant_claim": 8,
+      "ordinary_common_slots": 36,
+      "leviathan_other_attendant_slots": 100,
+      "per_giant_max_attendant_sensitivity": 184,
+      "extra_if_no_reuse_and_all_max": 176,
+      "note": "No price/credit: per-giant versus per-context maximum and gathering overlap unresolved; all prior whale budgets retained."
+    },
+    "thorny": {
+      "ordinarySlots": 209,
+      "ordinaryGroups": [
+        {
+          "size": 2,
+          "member_start": 1,
+          "member_end": 2
+        },
+        {
+          "size": 3,
+          "member_start": 3,
+          "member_end": 5
+        },
+        {
+          "size": 4,
+          "member_start": 6,
+          "member_end": 9
+        },
+        {
+          "size": 5,
+          "member_start": 10,
+          "member_end": 14
+        },
+        {
+          "size": 6,
+          "member_start": 15,
+          "member_end": 20
+        },
+        {
+          "size": 7,
+          "member_start": 21,
+          "member_end": 27
+        },
+        {
+          "size": 8,
+          "member_start": 28,
+          "member_end": 35
+        },
+        {
+          "size": 9,
+          "member_start": 36,
+          "member_end": 44
+        },
+        {
+          "size": 10,
+          "member_start": 45,
+          "member_end": 54
+        },
+        {
+          "size": 11,
+          "member_start": 55,
+          "member_end": 65
+        },
+        {
+          "size": 12,
+          "member_start": 66,
+          "member_end": 77
+        },
+        {
+          "size": 13,
+          "member_start": 78,
+          "member_end": 90
+        },
+        {
+          "size": 14,
+          "member_start": 91,
+          "member_end": 104
+        },
+        {
+          "size": 15,
+          "member_start": 105,
+          "member_end": 119
+        },
+        {
+          "size": 16,
+          "member_start": 120,
+          "member_end": 135
+        },
+        {
+          "size": 17,
+          "member_start": 136,
+          "member_end": 152
+        },
+        {
+          "size": 18,
+          "member_start": 153,
+          "member_end": 170
+        },
+        {
+          "size": 19,
+          "member_start": 171,
+          "member_end": 189
+        },
+        {
+          "size": 20,
+          "member_start": 190,
+          "member_end": 209
+        }
+      ],
+      "maximumSettlementPacks": 4,
+      "maximumPackSize": 20,
+      "subgroupExample": [
+        [
+          20
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "wholePackExtra": 60,
+      "wholePackTotal": 269,
+      "note": "Subgroup example reuses disjoint encounter groups within resident packs only if scope permits. Entire pack interpretation needs three additional size-20 packs. No area credit."
+    }
+  },
+  "scenarios": [
+    {
+      "name": "reproduced_V119o",
+      "choices": {
+        "forest": "regional_reference",
+        "mold": "prior_mass",
+        "marine": "habitat_correction_only",
+        "rank": "historical",
+        "owlbear": "prior_proxy",
+        "thorny": "subgroups_candidate"
+      },
+      "land_sq_mi": 1965350.0631053816,
+      "marine_sq_mi": 84954.02836231046,
+      "freshwater_sq_mi": 575.1566138641688,
+      "area_sq_mi": 2050879.2480815563,
+      "radius_mi": 403.98488215326154,
+      "change_pct": 0,
+      "forest_test": "not_tested_for_this_exact_reservation",
+      "feasibility": "not_demonstrated"
+    },
+    {
+      "name": "explicit_elf_ranks",
+      "choices": {
+        "forest": "regional_reference",
+        "mold": "prior_mass",
+        "marine": "habitat_correction_only",
+        "rank": "explicit_elf_ranks",
+        "owlbear": "prior_proxy",
+        "thorny": "subgroups_candidate"
+      },
+      "land_sq_mi": 1966994.4714861633,
+      "marine_sq_mi": 84954.02836231046,
+      "freshwater_sq_mi": 575.1566138641688,
+      "area_sq_mi": 2052523.656462338,
+      "radius_mi": 404.14680856035,
+      "change_pct": 0.08018065336221625,
+      "forest_test": "not_tested_for_this_exact_reservation",
+      "feasibility": "not_demonstrated"
+    },
+    {
+      "name": "balanced_camps_with_owlbear_and_whole_packs",
+      "choices": {
+        "forest": "regional_reference",
+        "mold": "prior_mass",
+        "marine": "habitat_correction_only",
+        "rank": "balanced_maximum_camps",
+        "owlbear": "seasonal_candidate",
+        "thorny": "whole_pack_candidate"
+      },
+      "land_sq_mi": 1968758.537654943,
+      "marine_sq_mi": 84954.02836231046,
+      "freshwater_sq_mi": 575.1566138641688,
+      "area_sq_mi": 2054287.7226311178,
+      "radius_mi": 404.3204456799921,
+      "change_pct": 0.16619576958272209,
+      "forest_test": "not_tested_for_this_exact_reservation",
+      "feasibility": "not_demonstrated"
+    },
+    {
+      "name": "additive_ranks_all_male_camps",
+      "choices": {
+        "forest": "regional_reference",
+        "mold": "prior_mass",
+        "marine": "habitat_correction_only",
+        "rank": "additive_all_male_maximum_camps",
+        "owlbear": "seasonal_candidate",
+        "thorny": "whole_pack_candidate"
+      },
+      "land_sq_mi": 1969853.897443755,
+      "marine_sq_mi": 84954.02836231046,
+      "freshwater_sq_mi": 575.1566138641688,
+      "area_sq_mi": 2055383.0824199298,
+      "radius_mi": 404.428224481544,
+      "change_pct": 0.21960504708342654,
+      "forest_test": "not_tested_for_this_exact_reservation",
+      "feasibility": "not_demonstrated"
+    },
+    {
+      "name": "geometric_mold_balanced_camps",
+      "choices": {
+        "forest": "regional_reference",
+        "mold": "geometric_mass",
+        "marine": "habitat_correction_only",
+        "rank": "balanced_maximum_camps",
+        "owlbear": "seasonal_candidate",
+        "thorny": "whole_pack_candidate"
+      },
+      "land_sq_mi": 1843639.3919327727,
+      "marine_sq_mi": 84954.02836231046,
+      "freshwater_sq_mi": 575.1566138641688,
+      "area_sq_mi": 1929168.5769089474,
+      "radius_mi": 391.81418751279045,
+      "change_pct": -5.9345605689101415,
+      "forest_test": "not_tested_for_this_exact_reservation",
+      "feasibility": "not_demonstrated"
+    },
+    {
+      "name": "seal_split_balanced_camps",
+      "choices": {
+        "forest": "regional_reference",
+        "mold": "prior_mass",
+        "marine": "seal_stock_split",
+        "rank": "balanced_maximum_camps",
+        "owlbear": "seasonal_candidate",
+        "thorny": "whole_pack_candidate"
+      },
+      "land_sq_mi": 1968758.537654943,
+      "marine_sq_mi": 1966496.1186206704,
+      "freshwater_sq_mi": 575.1566138641688,
+      "area_sq_mi": 3935829.8128894772,
+      "radius_mi": 559.6457673787098,
+      "change_pct": 91.90938796475467,
+      "forest_test": "not_tested_for_this_exact_reservation",
+      "feasibility": "not_demonstrated"
+    },
+    {
+      "name": "giant_150ft_balanced_camps",
+      "choices": {
+        "forest": "regional_reference",
+        "mold": "prior_mass",
+        "marine": "giant_150_ft_split",
+        "rank": "balanced_maximum_camps",
+        "owlbear": "seasonal_candidate",
+        "thorny": "whole_pack_candidate"
+      },
+      "land_sq_mi": 1968758.537654943,
+      "marine_sq_mi": 2144045.48527564,
+      "freshwater_sq_mi": 575.1566138641688,
+      "area_sq_mi": 4113379.179544447,
+      "radius_mi": 572.1296309560377,
+      "change_pct": 100.56661957997792,
+      "forest_test": "not_tested_for_this_exact_reservation",
+      "feasibility": "not_demonstrated"
+    },
+    {
+      "name": "combined_shock_seal_giant_150ft",
+      "choices": {
+        "forest": "large_shock",
+        "mold": "prior_mass",
+        "marine": "giant_150_ft_split",
+        "rank": "balanced_maximum_camps",
+        "owlbear": "seasonal_candidate",
+        "thorny": "whole_pack_candidate"
+      },
+      "land_sq_mi": 4683784.044541798,
+      "marine_sq_mi": 2144045.48527564,
+      "freshwater_sq_mi": 575.1566138641688,
+      "area_sq_mi": 6828404.686431302,
+      "radius_mi": 737.1480038897905,
+      "change_pct": 232.95010873110945,
+      "forest_test": "failed",
+      "feasibility": "not_demonstrated"
+    }
+  ],
+  "assertions_passed": 24,
+  "validation": {
+    "connector_execution": true,
+    "standalone_node_execution": false,
+    "python_validator_execution": false,
+    "physical_placement_verified": 0,
+    "global_census": null
+  },
+  "holds": [
+    "Forest spatial tests all failed and reproduction unknown; no result here fixes this.",
+    "Marine prey life-history and geography remain conditional; no new whale overlap credit.",
+    "Rank area uses inherited adult proxies; child full adult-equivalent deliberately conservative. No food sharing credits.",
+    "Separate rank and camp role requirements from unknown global demographics.",
+    "Legacy reserve within residual land not repartitioned; geography and plane obligations not automatically validated.",
+    "Source-backed elf rank addition has no dedicated existing priced claim; conditional credits preserved elsewhere."
+  ]
+}

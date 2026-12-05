@@ -3139,5 +3139,16 @@
     "canonical_python_validator_run": false,
     "physical_placement_verified": 0,
     "global_census": null
+  },
+  "v119p_integrated": {
+    "file": "research/reconciliation/v119p_integrated_world.json",
+    "script": "scripts/compile_integrated_world_v119p.mjs",
+    "status": "versioned conditional overlay compiler; no canonical rewrite",
+    "reference_area_sq_mi": 2052523.656462338,
+    "comparison_area_sq_mi": 2050879.2480815563,
+    "assertions_passed": 24,
+    "canonical_python_validator_run": false,
+    "physical_placement_verified": 0,
+    "global_census": null
   }
 }

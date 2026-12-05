@@ -36,3 +36,6 @@ Retain every attainable Number Appearing group-size requirement plus maximum app
 
 ## V119o scoped interpretation register
 For new encounter and resource work read `data/scoped_requirements_v119o.json` before reusing V119f outputs. Raw fields and historical compiler outputs remain unchanged; scoped rat/wolf interpretations, resource corrections and conditional rank/attendant obligations are active for new work. Run `scripts/validate_scoped_requirements_v119o.mjs` alongside structural validation when runtime permits. No automatic identity/area credit.
+
+## V119p integrated conditional compiler
+Use `scripts/compile_integrated_world_v119p.mjs` and its output as the reproducible area-bridge/scenario layer for new work. Do not reapply prior corrections, add mutually exclusive alternatives or treat the residual land aggregate as an actual atlas. Preserve Option A and all outstanding source/plane constraints. No automatic feasible bound or census.
