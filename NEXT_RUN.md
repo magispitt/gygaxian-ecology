@@ -1,3 +1,12 @@
+# Next run — V119l (V119k provisional overlay)
+
+Read `research/reconciliation/v119k_species_forest.json` and `scripts/v119k_forest_model.mjs`. Option A permanent. Species-level animal-only reference 2007940 mi²; geometric mold candidate 1882821 mi²; neither feasible. Closed 12-year shock test exposes fixed-pressure prey failure and adaptive predator food shortfall. Canonical V119g, historical atlas V119f; no human demographic refinements.
+
+1. Resolve forest catchment/movement and disturbance tolerance; integrate actual animal profile memberships (boar, stag, mouse) and competing predator local allocations with no double credit. Review owlbear area/age, wolf singleton, thorny pack scope and rat overlay; standalone validators before canonical edits.
+2. Develop marine animal food web (orca, fish, plankton and squid), reconcile dwarf/elf leadership and camps; audit agricultural assumptions for general catalogue, not captive-population optimization. Preserve all claims/planes; geometry only after capacity checks. No Twin Peaks data.
+
+Previous checkpoint:
+
 # Next run — V119k (V119j provisional overlay)
 
 Read `research/reconciliation/v119j_forest_food_web.json` and V119i audit. Option A permanent. V119j animal-only stock/flow and season screens: reference 1939218 mi²; geometric candidate 1814099 mi²; productive 1310204 mi². These are conditional reservations, not feasible bounds. Canonical baseline V119g, old atlas V119f; no human demographic refinement.

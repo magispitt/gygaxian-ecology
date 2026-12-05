@@ -3082,5 +3082,16 @@
     "canonical_validator_run": false,
     "physical_placement_verified": 0,
     "global_census": null
+  },
+  "v119k_species_forest": {
+    "file": "research/reconciliation/v119k_species_forest.json",
+    "script": "scripts/v119k_forest_model.mjs",
+    "status": "provisional species and multi-year animal model; canonical baseline V119g unchanged",
+    "reference_area_sq_mi": 2007940.1779145612,
+    "geometric_area_sq_mi": 1882821.0321923909,
+    "arithmetic_assertions_passed": 28,
+    "canonical_validator_run": false,
+    "physical_placement_verified": 0,
+    "global_census": null
   }
 }
