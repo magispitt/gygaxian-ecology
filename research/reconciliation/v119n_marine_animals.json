@@ -1,0 +1,628 @@
+{
+  "version": "V119n",
+  "parent_commit": "8302e8a8a0466ae47b156ce81fbe638b7909bac8",
+  "scope": "Animal-only marine prey replacement, source habitat/diet audit, and dwarf-only cavern geometry screen. V119m failed spatial tests retained; prior human region and all other reserves unchanged. Option A permanent. No canonical data changes or new placement proof.",
+  "sources": {
+    "primary": "MM 1994 extracted prose pp94–95,310,331,358–359; no fresh page-image inspection.",
+    "external": [
+      [
+        "https://academic.oup.com/icesjms/article/79/5/1583/6594656",
+        "Estimated marine mammal intake: harbour seal 3.6 kg/day, sperm whale 428.7 kg/day; modeled regional means."
+      ],
+      [
+        "https://www.gov.scot/publications/developing-marine-mammal-dynamic-energy-budget-models-potential-integration-ipcod-framework/",
+        "Illustrative juvenile/adult survival pairs .79/.92 and .86/.96."
+      ],
+      [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12552807/",
+        "Adult female fecundity 0.631, CI .574–.685; not same population as all survival inputs."
+      ],
+      [
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/harbour-seal/chapter-6.html",
+        "Female maturity around 4 years; age-specific fecundity differs."
+      ],
+      [
+        "https://cd1-www.fisheries.noaa.gov/species/sperm-whale",
+        "Routine deep dives and squid/fish feeding."
+      ]
+    ]
+  },
+  "seal": {
+    "demandEdibleKg": 2395695.75,
+    "scenarios": [
+      {
+        "fec": 0.631,
+        "juvenile": 0.79,
+        "adult": 0.92,
+        "unharvestedReplacement": 1.5360938194375011,
+        "extraPredationFraction": 0.028585975084101378,
+        "stocksPerAdult": [
+          0.306481124860966,
+          0.23519884981893505,
+          0.18049561447297932,
+          0.13851541735454348,
+          1
+        ],
+        "prePredationPerAdult": [
+          0.3155,
+          0.24212008864016316,
+          0.1858070913569587,
+          0.14259153543365366,
+          1.0294271797100893
+        ],
+        "removalsPerAdult": [
+          0.009018875139033985,
+          0.006921238821228121,
+          0.00531147688397937,
+          0.004076118079110182,
+          0.029427179710089367
+        ],
+        "representativeMassKg": [
+          25,
+          40,
+          55,
+          70,
+          90
+        ],
+        "edibleFraction": 0.65,
+        "edibleKgPerAdultUnit": 2.4233476146032373,
+        "adultCount": 988589.3940941013,
+        "standingCount": 1839459.3947195176,
+        "ageStocks": [
+          302983.98952758097,
+          232515.0884341305,
+          178436.0501484851,
+          136934.8725152197,
+          988589.3940941013
+        ],
+        "annualAnimalRemovals": 54130.10217782346,
+        "annualEdibleKg": 2395695.75,
+        "annualFishKg": 2417049644.661446,
+        "naturalDeathsPerAdult": 0.260745111366559,
+        "closingStocks": [
+          0.306481124860966,
+          0.23519884981893505,
+          0.18049561447297932,
+          0.13851541735454348,
+          1
+        ],
+        "status": "conditional stationary animal population"
+      },
+      {
+        "fec": 0.631,
+        "juvenile": 0.86,
+        "adult": 0.96,
+        "unharvestedReplacement": 4.314526861999996,
+        "extraPredationFraction": 0.0780674105153159,
+        "stocksPerAdult": [
+          0.29086973198241783,
+          0.2306195652799692,
+          0.18284949598377898,
+          0.14497442201373345,
+          1
+        ],
+        "prePredationPerAdult": [
+          0.3155,
+          0.25014796950487933,
+          0.19833282614077352,
+          0.1572505665460499,
+          1.0846780029318108
+        ],
+        "removalsPerAdult": [
+          0.02463026801758217,
+          0.01952840422491014,
+          0.015483330156994544,
+          0.01227614453231648,
+          0.0846780029318107
+        ],
+        "representativeMassKg": [
+          25,
+          40,
+          55,
+          70,
+          90
+        ],
+        "edibleFraction": 0.65,
+        "edibleKgPerAdultUnit": 6.973737165977255,
+        "adultCount": 343531.1215466897,
+        "standingCount": 635296.642929348,
+        "ageStocks": [
+          99922.80525190504,
+          79224.99791123785,
+          62814.49242955453,
+          49803.225789960954,
+          343531.1215466897
+        ],
+        "annualAnimalRemovals": 53795.65099254083,
+        "annualEdibleKg": 2395695.75,
+        "annualFishKg": 834779788.8091633,
+        "naturalDeathsPerAdult": 0.15890385013638597,
+        "closingStocks": [
+          0.29086973198241783,
+          0.2306195652799692,
+          0.18284949598377898,
+          0.14497442201373345,
+          1.0000000000000002
+        ],
+        "status": "conditional stationary animal population"
+      },
+      {
+        "fec": 0.631,
+        "juvenile": 0.75,
+        "adult": 0.87,
+        "unharvestedReplacement": 0.7678936298076923,
+        "status": "no positive surplus"
+      },
+      {
+        "fec": 0.574,
+        "juvenile": 0.79,
+        "adult": 0.92,
+        "unharvestedReplacement": 1.3973341558750008,
+        "extraPredationFraction": 0.021845943580861726,
+        "stocksPerAdult": [
+          0.28073021419229266,
+          0.21693194423956763,
+          0.16763236036761048,
+          0.12953651589174744,
+          1
+        ],
+        "prePredationPerAdult": [
+          0.287,
+          0.2217768692119112,
+          0.17137623594925844,
+          0.13242956469041228,
+          1.0223338475544805
+        ],
+        "removalsPerAdult": [
+          0.006269785807707315,
+          0.004844924972343562,
+          0.003743875581647947,
+          0.002893048798664825,
+          0.022333847554480476
+        ],
+        "representativeMassKg": [
+          25,
+          40,
+          55,
+          70,
+          90
+        ],
+        "edibleFraction": 0.65,
+        "edibleKgPerAdultUnit": 1.7998594229764482,
+        "adultCount": 1331046.0358277373,
+        "standingCount": 2389002.733706342,
+        "ageStocks": [
+          373664.8387377227,
+          288746.4044244802,
+          223126.38874375462,
+          172419.06597264713,
+          1331046.0358277373
+        ],
+        "annualAnimalRemovals": 53355.62286183456,
+        "annualEdibleKg": 2395695.75,
+        "annualFishKg": 3139149592.090133,
+        "naturalDeathsPerAdult": 0.2469145172851558,
+        "closingStocks": [
+          0.28073021419229266,
+          0.21693194423956763,
+          0.16763236036761048,
+          0.12953651589174744,
+          1
+        ],
+        "status": "conditional stationary animal population"
+      }
+    ],
+    "note": "Real harbour seal analogue, distinct from S0395; closed five-stage annual equilibrium, sexes balanced, constant adult fecundity, adult plus-group without senescence, additional animal predation after natural mortality and births. Uniform predation fraction across destination stages solved to replacement equality. Mass, edible fraction and constant stage-averaged food intake assumptions; not validated local ecology or sustainable real harvest advice. No credits against catalogue. Food replaces previous abstract upstream fish cost, not added on top."
+  },
+  "seaLion": {
+    "n": 75,
+    "oldLandArea": 267.4072229185631,
+    "annualFoodKg": 138516.30559540933,
+    "fishShare": 1,
+    "note": "S0395 fantasy gilled sea lion, not real pinniped; retained previous food mass as proxy, transferred all to fish; fish-only is allowed dietary scenario, not source exclusive. Shark kills not consumed; no extra mortality estimate."
+  },
+  "giantWhale": {
+    "n": 23,
+    "oldFishKg": 6900000,
+    "oldPlanktonKg": 20700000,
+    "baseLengthFt": 50,
+    "baseDailyKg": 428.7,
+    "exponent": 2.202,
+    "candidates": [
+      {
+        "lengthFt": 100,
+        "annualFoodKg": 16559309.9225344,
+        "fishKg": 3311861.9845068804,
+        "squidKg": 13247447.938027522
+      },
+      {
+        "lengthFt": 150,
+        "annualFoodKg": 40438513.88343962,
+        "fishKg": 8087702.776687925,
+        "squidKg": 32350811.1067517
+      },
+      {
+        "lengthFt": 200,
+        "annualFoodKg": 76192159.85348624,
+        "fishKg": 15238431.970697248,
+        "squidKg": 60953727.88278899
+      },
+      {
+        "lengthFt": 400,
+        "annualFoodKg": 350572895.26535463,
+        "fishKg": 70114579.05307093,
+        "squidKg": 280458316.21228373
+      }
+    ],
+    "note": "23 inherited planning reservations, not distinct verified census. Source giant whale enlarged sperm whale but table omnivore; squid-heavy diet and scaling are explicit sensitivity, not resolution. 100–400 ft source range, reference analogue length 50 ft, mammalian allometric exponent; extrapolation extremely uncertain, activity and magical physiology unverified. Leviathan inherited budget retained; centennial gathering, years of hibernation, one per ocean normally, 2d10 giant and 10d10 other whale entourage remain scoped obligations."
+  },
+  "deepHabitat": {
+    "source": "MM p331 giant squid any deep waters, prose ships/ocean; current freshwater placement not sufficient for marine sperm-whale prey. Kraken very deep oceans, cavern lairs thousands of feet down. Retain freshwater giant squid reservation and add no unverified identity credit.",
+    "spermWhaleAnalogueDepthM": 610,
+    "krakenDepthExampleM": 1000,
+    "note": "Depth examples not canonical numeric minima. Separate coastal/deep surface production footprints in split case; deep yield discount .5 or .25 assumed, not observed. Cold-water food retained separately. Water volume, circulation, export and migration unresolved."
+  },
+  "dwarfGeometry": {
+    "page": 95,
+    "conditionalMaxHome": 767,
+    "ordinarySlotsPerSubtype": 79420,
+    "homeFloorSqMPerPerson": [
+      10,
+      25,
+      50
+    ],
+    "clearHeightM": 3,
+    "hostRockDepthM": 100,
+    "voidFractions": [
+      0.001,
+      0.01,
+      0.05
+    ],
+    "note": "Illustrative occupied floor/void geometry only; no ventilation, excavation, water, food, support pillars, depth safety or political separation verification. No human or captive population geometry; dwarf encounter slots not a verified resident census. Dwarf maximum home example includes all-male combatant assumption and rounded dependent roles inherited V119j.",
+    "cases": [
+      {
+        "conditionalPopulation": 767,
+        "cases": [
+          {
+            "floorSqM": 10,
+            "volumeM3": 23010,
+            "rockFootprintKm2": [
+              {
+                "voidFraction": 0.001,
+                "areaKm2": 0.2301
+              },
+              {
+                "voidFraction": 0.01,
+                "areaKm2": 0.02301
+              },
+              {
+                "voidFraction": 0.05,
+                "areaKm2": 0.004602
+              }
+            ]
+          },
+          {
+            "floorSqM": 25,
+            "volumeM3": 57525,
+            "rockFootprintKm2": [
+              {
+                "voidFraction": 0.001,
+                "areaKm2": 0.57525
+              },
+              {
+                "voidFraction": 0.01,
+                "areaKm2": 0.057525
+              },
+              {
+                "voidFraction": 0.05,
+                "areaKm2": 0.011505
+              }
+            ]
+          },
+          {
+            "floorSqM": 50,
+            "volumeM3": 115050,
+            "rockFootprintKm2": [
+              {
+                "voidFraction": 0.001,
+                "areaKm2": 1.1505
+              },
+              {
+                "voidFraction": 0.01,
+                "areaKm2": 0.11505
+              },
+              {
+                "voidFraction": 0.05,
+                "areaKm2": 0.02301
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "conditionalPopulation": 79420,
+        "cases": [
+          {
+            "floorSqM": 10,
+            "volumeM3": 2382600,
+            "rockFootprintKm2": [
+              {
+                "voidFraction": 0.001,
+                "areaKm2": 23.826
+              },
+              {
+                "voidFraction": 0.01,
+                "areaKm2": 2.3826
+              },
+              {
+                "voidFraction": 0.05,
+                "areaKm2": 0.47652
+              }
+            ]
+          },
+          {
+            "floorSqM": 25,
+            "volumeM3": 5956500,
+            "rockFootprintKm2": [
+              {
+                "voidFraction": 0.001,
+                "areaKm2": 59.565
+              },
+              {
+                "voidFraction": 0.01,
+                "areaKm2": 5.9565
+              },
+              {
+                "voidFraction": 0.05,
+                "areaKm2": 1.1913
+              }
+            ]
+          },
+          {
+            "floorSqM": 50,
+            "volumeM3": 11913000,
+            "rockFootprintKm2": [
+              {
+                "voidFraction": 0.001,
+                "areaKm2": 119.13
+              },
+              {
+                "voidFraction": 0.01,
+                "areaKm2": 11.913
+              },
+              {
+                "voidFraction": 0.05,
+                "areaKm2": 2.3826
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "name": "habitat_correction_only",
+      "sealFishKg": 28748349,
+      "directFishKg": 76800328.01386397,
+      "squidKg": 1001443.2000000001,
+      "planktonKg": 120420000,
+      "split": false,
+      "deepFactor": 1,
+      "requirements": {
+        "fish": 214739.33311739902,
+        "squid": 7334.789062500002,
+        "plankton": 18815.625
+      },
+      "warmKm2": 214739.33311739902,
+      "coastalKm2": null,
+      "deepKm2": null,
+      "marineSqMi": 84954.02836231046,
+      "totalSqMi": 2050877.7892450462,
+      "landSqMi": 1965348.6042688715,
+      "freshwaterSqMi": 575.1566138641688,
+      "radiusMi": 403.9847384714721,
+      "changePct": -0.00773262465145752
+    },
+    {
+      "name": "seal_stock_pooled",
+      "sealFishKg": 2417049644.661446,
+      "directFishKg": 76800328.01386397,
+      "squidKg": 1001443.2000000001,
+      "planktonKg": 120420000,
+      "split": false,
+      "deepFactor": 1,
+      "requirements": {
+        "fish": 5073750.75820986,
+        "squid": 7334.789062500002,
+        "plankton": 18815.625
+      },
+      "warmKm2": 5073750.75820986,
+      "coastalKm2": null,
+      "deepKm2": null,
+      "marineSqMi": 1961028.8279729155,
+      "totalSqMi": 3926952.5888556507,
+      "landSqMi": 1965348.6042688715,
+      "freshwaterSqMi": 575.1566138641688,
+      "radiusMi": 559.0142734331084,
+      "changePct": 91.46186832503376
+    },
+    {
+      "name": "seal_stock_split",
+      "sealFishKg": 2417049644.661446,
+      "directFishKg": 76800328.01386397,
+      "squidKg": 1001443.2000000001,
+      "planktonKg": 120420000,
+      "split": true,
+      "deepFactor": 0.5,
+      "requirements": {
+        "coastal": {
+          "fish": 5073241.3978582965,
+          "squid": 0,
+          "plankton": 18815.625
+        },
+        "deep": {
+          "fish": 1018.7207031250001,
+          "squid": 14669.578125000004
+        }
+      },
+      "warmKm2": 5087910.9759832965,
+      "coastalKm2": 5073241.3978582965,
+      "deepKm2": 14669.578125000004,
+      "marineSqMi": 1966496.1186206704,
+      "totalSqMi": 3932419.879503406,
+      "landSqMi": 1965348.6042688715,
+      "freshwaterSqMi": 575.1566138641688,
+      "radiusMi": 559.4032812452044,
+      "changePct": 91.72843066781984
+    },
+    {
+      "name": "giant_100_ft_split",
+      "sealFishKg": 2417049644.661446,
+      "directFishKg": 73212189.99837084,
+      "squidKg": 14248891.13802752,
+      "planktonKg": 99720000,
+      "split": true,
+      "deepFactor": 0.5,
+      "requirements": {
+        "coastal": {
+          "fish": 5059203.3119207965,
+          "squid": 0,
+          "plankton": 15581.25
+        },
+        "deep": {
+          "fish": 14494.721616645835,
+          "squid": 208723.99127970007
+        }
+      },
+      "warmKm2": 5267927.303200496,
+      "coastalKm2": 5059203.3119207965,
+      "deepKm2": 208723.99127970007,
+      "marineSqMi": 2036000.8111321146,
+      "totalSqMi": 4001924.57201485,
+      "landSqMi": 1965348.6042688715,
+      "freshwaterSqMi": 575.1566138641688,
+      "radiusMi": 564.3252951609918,
+      "changePct": 95.11719026816836
+    },
+    {
+      "name": "giant_150_ft_split",
+      "sealFishKg": 2417049644.661446,
+      "directFishKg": 77988030.79055189,
+      "squidKg": 33352254.3067517,
+      "planktonKg": 99720000,
+      "split": true,
+      "deepFactor": 0.5,
+      "requirements": {
+        "coastal": {
+          "fish": 5059203.3119207965,
+          "squid": 0,
+          "plankton": 15581.25
+        },
+        "deep": {
+          "fish": 33927.66754837209,
+          "squid": 488558.41269655817
+        }
+      },
+      "warmKm2": 5547761.724617355,
+      "coastalKm2": 5059203.3119207965,
+      "deepKm2": 488558.41269655817,
+      "marineSqMi": 2144045.48527564,
+      "totalSqMi": 4109969.246158376,
+      "landSqMi": 1965348.6042688715,
+      "freshwaterSqMi": 575.1566138641688,
+      "radiusMi": 571.8924380868208,
+      "changePct": 100.38499900942873
+    },
+    {
+      "name": "giant_200_ft_split",
+      "sealFishKg": 2417049644.661446,
+      "directFishKg": 85138759.98456122,
+      "squidKg": 61955171.082789,
+      "planktonKg": 99720000,
+      "split": true,
+      "deepFactor": 0.5,
+      "requirements": {
+        "coastal": {
+          "fish": 5059203.311920797,
+          "squid": 0,
+          "plankton": 15581.25
+        },
+        "deep": {
+          "fish": 63024.05912555847,
+          "squid": 907546.4514080421
+        }
+      },
+      "warmKm2": 5966749.763328839,
+      "coastalKm2": 5059203.311920797,
+      "deepKm2": 907546.4514080421,
+      "marineSqMi": 2305817.6714256103,
+      "totalSqMi": 4271741.432308346,
+      "landSqMi": 1965348.6042688715,
+      "freshwaterSqMi": 575.1566138641688,
+      "radiusMi": 583.0389200397888,
+      "changePct": 108.27233767789082
+    },
+    {
+      "name": "giant_400_ft_split",
+      "sealFishKg": 2417049644.661446,
+      "directFishKg": 140014907.06693488,
+      "squidKg": 281459759.4122837,
+      "planktonKg": 99720000,
+      "split": true,
+      "deepFactor": 0.5,
+      "requirements": {
+        "coastal": {
+          "fish": 5059203.311920797,
+          "squid": 0,
+          "plankton": 15581.25
+        },
+        "deep": {
+          "fish": 286315.6732302691,
+          "squid": 4122945.6945158755
+        }
+      },
+      "warmKm2": 9182149.006436672,
+      "coastalKm2": 5059203.311920797,
+      "deepKm2": 4122945.6945158755,
+      "marineSqMi": 3547290.2597652916,
+      "totalSqMi": 5513214.020648028,
+      "landSqMi": 1965348.6042688715,
+      "freshwaterSqMi": 575.1566138641688,
+      "radiusMi": 662.3651801346733,
+      "changePct": 168.80137536283453
+    },
+    {
+      "name": "giant_150_ft_deep_low_productivity",
+      "sealFishKg": 2417049644.661446,
+      "directFishKg": 77988030.79055189,
+      "squidKg": 33352254.3067517,
+      "planktonKg": 99720000,
+      "split": true,
+      "deepFactor": 0.25,
+      "requirements": {
+        "coastal": {
+          "fish": 5059203.3119207965,
+          "squid": 0,
+          "plankton": 15581.25
+        },
+        "deep": {
+          "fish": 67855.33509674418,
+          "squid": 977116.8253931163
+        }
+      },
+      "warmKm2": 6036320.137313913,
+      "coastalKm2": 5059203.3119207965,
+      "deepKm2": 977116.8253931163,
+      "marineSqMi": 2332678.9429918523,
+      "totalSqMi": 4298602.703874588,
+      "landSqMi": 1965348.6042688715,
+      "freshwaterSqMi": 575.1566138641688,
+      "radiusMi": 584.8691600306121,
+      "changePct": 109.58198151068217
+    }
+  ],
+  "referenceDecision": "Retain V119l reference 2051036 mi² as comparison, not viable. Seal-based and giant-whale alternatives materially increase cost but are not demonstrated feasible; retain original giant diet as comparator only, not a source claim. Sea-lion habitat correction booked in every new candidate, not canonical.",
+  "assertionsPassed": 28,
+  "validation": "Arithmetic executed in connector JS isolate. No canonical validator, new source image check, global census or physical placement."
+}

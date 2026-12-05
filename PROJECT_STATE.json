@@ -3116,5 +3116,16 @@
     "global_census": null,
     "supplemental_file": "research/reconciliation/v119m_local_bounds.json",
     "supplemental_assertions_passed": 8
+  },
+  "v119n_marine_animals": {
+    "file": "research/reconciliation/v119n_marine_animals.json",
+    "status": "provisional seal prey and marine habitat scenarios; canonical baseline unchanged",
+    "reference_area_sq_mi": 2051036.3881904099,
+    "seal_split_candidate_area_sq_mi": 3932419.879503406,
+    "giant_150ft_candidate_area_sq_mi": 4109969.246158376,
+    "assertions_passed": 28,
+    "canonical_validator_run": false,
+    "physical_placement_verified": 0,
+    "global_census": null
   }
 }
