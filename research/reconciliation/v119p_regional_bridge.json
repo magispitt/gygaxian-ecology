@@ -1,0 +1,641 @@
+{
+  "version": "V119p.1",
+  "scope": "Regional accounting bridge from historical V119g budgets to V119p scenarios. No new human demographic refinement or site design, no actual atlas or physical placement. Inherited opaque V119h area adjustment assigned to its historical budget category only. No overlapping resource credits. Historic coordinates not reused as if they fit new geography.",
+  "moves": [
+    {
+      "id": "V119h:fixed_region",
+      "region": "temperate_land",
+      "delta": -1431796.0631735357,
+      "note": "Inherited fixed regional area adjustment only; no new demographic or location inference."
+    },
+    {
+      "id": "V119i:rat",
+      "region": "temperate_land",
+      "delta": -147.27637485196001,
+      "note": "Replace prior giant-rat charge once, retain ordinary aggregate."
+    },
+    {
+      "id": "V119i:sprite:remove",
+      "region": "cold_land",
+      "delta": -10061.51030282037,
+      "note": "Original cold-land base and encounter charge both verified in V119b/f ledger."
+    },
+    {
+      "id": "V119i:sprite:add",
+      "region": "forest",
+      "delta": 1945.38216361696,
+      "note": "Inherited geometric woodland proxy."
+    },
+    {
+      "id": "V119j:forest",
+      "region": "forest",
+      "delta": 100202.82704337931,
+      "note": "Seasonality replacement."
+    },
+    {
+      "id": "V119j:warm_forest",
+      "region": "warm_land",
+      "delta": 86265.55021465904,
+      "note": "Seasonality replacement."
+    },
+    {
+      "id": "V119k:forest",
+      "region": "forest",
+      "delta": 68721.93419073988,
+      "note": "Species-level replacement."
+    },
+    {
+      "id": "V119o:sea_lion_land",
+      "region": "warm_land",
+      "delta": -267.4072229185631,
+      "note": "Move fantasy marine predator out of terrestrial food charge."
+    },
+    {
+      "id": "V119o:wolf",
+      "region": "wetland",
+      "delta": 1.4588365101391878,
+      "note": "Inherited food proxy region; not verified wolf habitat."
+    },
+    {
+      "id": "V119l_o:replace_ocean",
+      "region": "ocean",
+      "delta": 41535.962559032036,
+      "note": "Warm marine production reservation."
+    },
+    {
+      "id": "V119l_o:replace_cold",
+      "region": "cold_ocean",
+      "delta": 278.0351257418613,
+      "note": "Cold marine production reservation."
+    },
+    {
+      "id": "V119l_o:legacy",
+      "region": "marine_unassigned_reserve",
+      "delta": 1391.0208686294718,
+      "note": "Unassigned marine capacity reserve, retained without habitat label inference."
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "V119o",
+      "regions": {
+        "forest": 921230.0926223727,
+        "temperate_land": 513495.0805408751,
+        "wetland": 15867.117227705427,
+        "mountain": 59088.33614268436,
+        "cold_land": 10765.266479555587,
+        "warm_land": 273004.2589402825,
+        "freshwater": 575.1566138641688,
+        "cold_ocean": 651.6874530878866,
+        "desert": 13294.112756773953,
+        "ocean": 82911.3200405931,
+        "wemic_steppe": 146176.28769437474,
+        "legacy_core": 12429.510700757575,
+        "marine_unassigned_reserve": 1391.0208686294718
+      },
+      "totals": {
+        "land": 1965350.063105382,
+        "marine": 84954.02836231046,
+        "freshwater": 575.1566138641688
+      },
+      "area_sq_mi": 2050879.2480815568,
+      "radius_mi": 403.9848821532616,
+      "region_status": "Accounting parcels only; do not interpret as geographic sites, habitat feasibility or population placement."
+    },
+    {
+      "name": "V119p_explicit_elf_ranks",
+      "regions": {
+        "forest": 922874.5010031546,
+        "temperate_land": 513495.0805408751,
+        "wetland": 15867.117227705427,
+        "mountain": 59088.33614268436,
+        "cold_land": 10765.266479555587,
+        "warm_land": 273004.2589402825,
+        "freshwater": 575.1566138641688,
+        "cold_ocean": 651.6874530878866,
+        "desert": 13294.112756773953,
+        "ocean": 82911.3200405931,
+        "wemic_steppe": 146176.28769437474,
+        "legacy_core": 12429.510700757575,
+        "marine_unassigned_reserve": 1391.0208686294718
+      },
+      "totals": {
+        "land": 1966994.4714861638,
+        "marine": 84954.02836231046,
+        "freshwater": 575.1566138641688
+      },
+      "area_sq_mi": 2052523.6564623385,
+      "radius_mi": 404.14680856035005,
+      "region_status": "Accounting parcels only; do not interpret as geographic sites, habitat feasibility or population placement."
+    },
+    {
+      "name": "V119p_balanced_camps",
+      "regions": {
+        "forest": 924519.1276285144,
+        "temperate_land": 513506.8535058412,
+        "wetland": 15867.117227705427,
+        "mountain": 59100.49112126298,
+        "cold_land": 10765.266479555587,
+        "warm_land": 273099.7705401574,
+        "freshwater": 575.1566138641688,
+        "cold_ocean": 651.6874530878866,
+        "desert": 13294.112756773953,
+        "ocean": 82911.3200405931,
+        "wemic_steppe": 146176.28769437474,
+        "legacy_core": 12429.510700757575,
+        "marine_unassigned_reserve": 1391.0208686294718
+      },
+      "totals": {
+        "land": 1968758.5376549433,
+        "marine": 84954.02836231046,
+        "freshwater": 575.1566138641688
+      },
+      "area_sq_mi": 2054287.722631118,
+      "radius_mi": 404.3204456799921,
+      "region_status": "Accounting parcels only; do not interpret as geographic sites, habitat feasibility or population placement."
+    }
+  ],
+  "componentNotes": {
+    "forest": {
+      "gibberling_resource_sq_mi": 900280.6648411909,
+      "other_forest_sq_mi": 22593.83616196364,
+      "status": "Independent reservations, no sharing credit; actual spatial food tests unsuccessful."
+    },
+    "warm_land": {
+      "mold_resource_sq_mi": 269075.3281804711,
+      "other_warm_land_sq_mi": 3928.9307598114247,
+      "status": "Separate resource allocations; habitat labels insufficient for exact co-location."
+    }
+  },
+  "historical_anchor_register": [
+    {
+      "id": "temperate_forest",
+      "region": "forest",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "temperate_mountains",
+      "region": "mountain",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "temperate_plains",
+      "region": "wemic_steppe",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "temperate_settlement",
+      "region": "temperate_land",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "temperate_farm",
+      "region": "temperate_land",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "temperate_wetland",
+      "region": "wetland_west",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "temperate_freshwater",
+      "region": "freshwater",
+      "layer": "water_or_shore",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "temperate_freshwater_deep",
+      "region": "freshwater",
+      "layer": "water_or_shore",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "temperate_coast",
+      "region": "ocean",
+      "layer": "water_or_shore",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "temperate_marine",
+      "region": "ocean",
+      "layer": "water_or_shore",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "warm_marine",
+      "region": "ocean",
+      "layer": "water_or_shore",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "warm_coast",
+      "region": "ocean",
+      "layer": "water_or_shore",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "tropical_forest",
+      "region": "warm_land",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "tropical_plain",
+      "region": "warm_land",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "tropical_freshwater",
+      "region": "freshwater",
+      "layer": "water_or_shore",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "desert",
+      "region": "desert",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "subarctic_forest",
+      "region": "cold_land",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "arctic_land",
+      "region": "cold_land",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "arctic_marine",
+      "region": "cold_ocean",
+      "layer": "water_or_shore",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "underground",
+      "region": "mountain",
+      "layer": "subsurface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "underground_city",
+      "region": "mountain",
+      "layer": "subsurface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "cloud_island",
+      "region": "mountain",
+      "layer": "air",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "ruin_crypt",
+      "region": "legacy_core",
+      "layer": "subsurface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "volcanic_region",
+      "region": "warm_land",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "mountain_lake",
+      "region": "mountain",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "extinct_volcano",
+      "region": "warm_land",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "dry_temperate_hills",
+      "region": "mountain",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "subarctic_plain",
+      "region": "cold_land",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "temperate_shallow_sea",
+      "region": "ocean",
+      "layer": "water_or_shore",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "remote_tropical_island",
+      "region": "warm_land",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "unpopulated_rolling_hill",
+      "region": "legacy_core",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "dark_moist_underground",
+      "region": "mountain",
+      "layer": "subsurface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "forested_ridge",
+      "region": "mountain",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "broken_temperate_land",
+      "region": "legacy_core",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "desert_crypt",
+      "region": "desert",
+      "layer": "subsurface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "dim_aquatic",
+      "region": "freshwater",
+      "layer": "water_or_shore",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "wild_temperate_shore",
+      "region": "ocean",
+      "layer": "water_or_shore",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "tropical_reef",
+      "region": "ocean",
+      "layer": "water_or_shore",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "warm_hill",
+      "region": "warm_land",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "deep_marine_cavern",
+      "region": "ocean",
+      "layer": "subsurface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "arid_land",
+      "region": "desert",
+      "layer": "surface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "underground_pool",
+      "region": "mountain",
+      "layer": "subsurface",
+      "prior_status": "provisional_microhabitat",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "aarakocra_territory",
+      "region": "mountain",
+      "layer": "surface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "mount_nevermind",
+      "region": "mountain",
+      "layer": "surface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "illithid_city",
+      "region": "mountain",
+      "layer": "subsurface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "svirfneblin_city",
+      "region": "mountain",
+      "layer": "subsurface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "orc_city",
+      "region": "temperate_land",
+      "layer": "surface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "orc_mine",
+      "region": "mountain",
+      "layer": "subsurface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "orc_fort",
+      "region": "temperate_land",
+      "layer": "surface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "wemic_nation",
+      "region": "wemic_steppe",
+      "layer": "surface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "sahuagin_capital",
+      "region": "ocean",
+      "layer": "water_or_shore",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "githyanki_prime",
+      "region": "mountain",
+      "layer": "subsurface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "githzerai_prime",
+      "region": "legacy_core",
+      "layer": "subsurface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "kraken_trench",
+      "region": "ocean",
+      "layer": "subsurface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "kuo_toa_lair",
+      "region": "mountain",
+      "layer": "subsurface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "merfolk_community",
+      "region": "ocean",
+      "layer": "water_or_shore",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "nixie_lake",
+      "region": "freshwater",
+      "layer": "water_or_shore",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "goblin_lair",
+      "region": "mountain",
+      "layer": "subsurface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "gnoll_lair",
+      "region": "temperate_land",
+      "layer": "surface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "hobgoblin_lair",
+      "region": "mountain",
+      "layer": "subsurface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "kobold_lair",
+      "region": "mountain",
+      "layer": "subsurface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "myconid_colony",
+      "region": "mountain",
+      "layer": "subsurface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "manscorpion_city",
+      "region": "desert",
+      "layer": "subsurface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "tako_tribe",
+      "region": "ocean",
+      "layer": "water_or_shore",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    },
+    {
+      "id": "wemic_prey",
+      "region": "wemic_steppe",
+      "layer": "surface",
+      "prior_status": "named_site_anchor",
+      "current_status": "historical anchor retained; new site coordinates unverified"
+    }
+  ],
+  "anchor_count": 65,
+  "assertions_passed": 21,
+  "validation": {
+    "connector_execution": true,
+    "standalone_node_execution": false,
+    "physical_placement_verified": 0,
+    "global_census": null
+  },
+  "holds": [
+    "Historical cold/warm and generic resource labels not habitat proof.",
+    "Wetland wolf allocation is inherited supply cost, not ecological habitat confirmation.",
+    "Marine unassigned capacity reserve must be allocated before any physical atlas.",
+    "Separate depth, ventilation, water, seasonal and resource access constraints remain."
+  ]
+}
