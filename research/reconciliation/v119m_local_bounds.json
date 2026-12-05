@@ -1,0 +1,153 @@
+{
+  "version": "V119m.1",
+  "parent": "fe79469cd11eaab6d6d2405cd9720dd37ab071ac",
+  "scope": "Analytic local opportunity upper bound and exact connected-component reconstruction of V119m fragmented mask. Animal-only. No area change. No additional external or primary sources.",
+  "individualDailyKg": 2.6209290636874996,
+  "normalMinimumQuarterYield": 8.123643349999996,
+  "shockMinimumQuarterYield": 4.3975228749999955,
+  "localCeilings": [
+    {
+      "name": "baseline_narrow",
+      "normal": {
+        "maxPatches": 3,
+        "maxDailyKg": 803.4372543956042,
+        "maxGroupDaily": 306,
+        "groupsAboveCeiling": 94
+      },
+      "shock": {
+        "maxPatches": 3,
+        "maxDailyKg": 434.9198447802193,
+        "maxGroupDaily": 165,
+        "groupsAboveCeiling": 235
+      }
+    },
+    {
+      "name": "baseline_wide",
+      "normal": {
+        "maxPatches": 11,
+        "maxDailyKg": 2945.936599450548,
+        "maxGroupDaily": 1124,
+        "groupsAboveCeiling": 0
+      },
+      "shock": {
+        "maxPatches": 11,
+        "maxDailyKg": 1594.7060975274708,
+        "maxGroupDaily": 608,
+        "groupsAboveCeiling": 0
+      }
+    },
+    {
+      "name": "fast_wide",
+      "normal": {
+        "maxPatches": 17,
+        "maxDailyKg": 4552.811108241756,
+        "maxGroupDaily": 1737,
+        "groupsAboveCeiling": 0
+      },
+      "shock": {
+        "maxPatches": 17,
+        "maxDailyKg": 2464.5457870879095,
+        "maxGroupDaily": 940,
+        "groupsAboveCeiling": 0
+      }
+    },
+    {
+      "name": "fast_short_window",
+      "normal": {
+        "maxPatches": 17,
+        "maxDailyKg": 1062.3225919230765,
+        "maxGroupDaily": 405,
+        "groupsAboveCeiling": 0
+      },
+      "shock": {
+        "maxPatches": 17,
+        "maxDailyKg": 575.0606836538456,
+        "maxGroupDaily": 219,
+        "groupsAboveCeiling": 181
+      }
+    },
+    {
+      "name": "fast_long_window",
+      "normal": {
+        "maxPatches": 17,
+        "maxDailyKg": 9105.622216483513,
+        "maxGroupDaily": 3474,
+        "groupsAboveCeiling": 0
+      },
+      "shock": {
+        "maxPatches": 17,
+        "maxDailyKg": 4929.091574175819,
+        "maxGroupDaily": 1880,
+        "groupsAboveCeiling": 0
+      }
+    }
+  ],
+  "localNote": "At most 1+steps path patches or 5+3*steps cross-neighbour patches, since moving between cardinally adjacent patches adds at most three new patches to the previous cross. Every visited patch at cap is an optimistic upper bound on daily collection; not guaranteed. Ceiling only for modeled patch/opportunity settings. Groups above ceiling cannot meet a full day's energy from local food during that quarter, even if all accessed patches are full.",
+  "fragmentation": {
+    "totalComponents": 171,
+    "activePatches": 35082,
+    "largestComponentPatches": 34842,
+    "largestComponentShare": 0.9931588848982384,
+    "isolatedPatches": 143,
+    "initialGroupsOutsideLargest": [
+      {
+        "size": 71,
+        "patch": 24165,
+        "component": 84,
+        "componentPatches": 11
+      },
+      {
+        "size": 132,
+        "patch": 9564,
+        "component": 34,
+        "componentPatches": 1
+      }
+    ],
+    "componentGroups": [
+      {
+        "component": 0,
+        "patches": 34842,
+        "population": 79217,
+        "springSupplyKg": 28304398.160069987,
+        "springDemandKg": 18893614.52507007,
+        "seasonalSupplyRatio": 1.4980933437862132
+      },
+      {
+        "component": 34,
+        "patches": 1,
+        "population": 132,
+        "springSupplyKg": 812.3643349999996,
+        "springDemandKg": 31482.599913014245,
+        "seasonalSupplyRatio": 0.02580359745524655
+      },
+      {
+        "component": 84,
+        "patches": 11,
+        "population": 71,
+        "springSupplyKg": 8936.007684999997,
+        "springDemandKg": 16933.822680484933,
+        "seasonalSupplyRatio": 0.5277017395072957
+      }
+    ],
+    "groupsInInsufficientComponents": [
+      {
+        "component": 34,
+        "patches": 1,
+        "population": 132,
+        "springSupplyKg": 812.3643349999996,
+        "springDemandKg": 31482.599913014245,
+        "seasonalSupplyRatio": 0.02580359745524655
+      },
+      {
+        "component": 84,
+        "patches": 11,
+        "population": 71,
+        "springSupplyKg": 8936.007684999997,
+        "springDemandKg": 16933.822680484933,
+        "seasonalSupplyRatio": 0.5277017395072957
+      }
+    ],
+    "note": "Exact random mask and starting positions reproduced with same PRNG. Seasonal component production ignores carry-over and is a diagnostic annual/quarter supply comparison, not strict instantaneous survival result. Cross-neighbour collection from active cells remains within connected component; no travel between disconnected active cells."
+  },
+  "assertionsPassed": 8
+}
