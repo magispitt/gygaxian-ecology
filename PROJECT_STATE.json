@@ -3047,5 +3047,29 @@
     },
     "reference_area_under_new_objective": 953709.0870859622,
     "permanent": true
+  },
+  "v119i_interactive_audit": {
+    "file": "research/reconciliation/v119i_predator_audit.json",
+    "status": "provisional overlay, canonical baseline remains V119g",
+    "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "image_inspected_printed_pages": [
+      94,
+      95,
+      108,
+      109,
+      149,
+      256,
+      300,
+      328,
+      357,
+      358,
+      359
+    ],
+    "reference_area_sq_mi": 1752749.866465783,
+    "geometry_candidate_area_sq_mi": 1667743.9188621403,
+    "arithmetic_assertions_passed": 15,
+    "canonical_validator_run": false,
+    "physical_placement_verified": 0,
+    "global_census": null
   }
 }
