@@ -1,0 +1,2283 @@
+{
+  "version": "V119l",
+  "parent_commit": "f7637b24396586b800099efbbe6748601207f303",
+  "scope": "Provisional integrated animal-only marine trophic energy and forest spatial sensitivity. All previous Option A, human regional reservation, wemic, mold, and plane obligations retained. No canonical CSV edits, global census, atlas repack or sustainability claim.",
+  "sources": {
+    "primary": "AD&D 2e MM 1994 printed pp358–359 freshly reviewed extracted text; inherited image verification V119i, no fresh image inspection.",
+    "external": [
+      {
+        "url": "https://academic.oup.com/icesjms/article/79/5/1583/6594656",
+        "note": "Northeast Atlantic modelled individual daily prey mass orca 93.1 kg, sperm whale 428.7 kg, narwhal 37.3 kg; estimates not fantasy values."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2602712/",
+        "note": "Global modeled fish biomass 2800 kg/km² and production 2460 kg/km²/year, not allocated catch, not local density."
+      },
+      {
+        "url": "https://repository.library.noaa.gov/view/noaa/57926/noaa_57926_DS1.pdf",
+        "note": "Search-index excerpt reports temperate trophic efficiency 7–12% zooplankton to fish; full PDF not inspected."
+      },
+      {
+        "url": "https://www.fisheries.noaa.gov/species/killer-whale",
+        "note": "Real fish-eating and mammal-eating ecotypes; not source of chosen shares."
+      },
+      {
+        "url": "https://cd3-www.fisheries.noaa.gov/species/sperm-whale/overview",
+        "note": "Deep-water squid and fish diet."
+      },
+      {
+        "url": "https://www.academia.edu/110580261/Daily_movements_and_territory_use_by_radio_collared_wolves_Canis_lupus_in_Bialowieza_Primeval_Forest_in_Poland",
+        "note": "Wolf daily path mean 22.8 km; not a gibberling movement rate."
+      }
+    ]
+  },
+  "marine": {
+    "ledger": [
+      {
+        "region": "ocean",
+        "base_rows": 54,
+        "extra_rows": 25,
+        "base_fish_kg": 15997204.030385654,
+        "base_plankton_kg": 105120000,
+        "extra_fish_kg": 62351652.27788291,
+        "extra_plankton_kg": 21060000,
+        "old_food_area_sq_mi": 39994.33661293159
+      },
+      {
+        "region": "cold_ocean",
+        "base_rows": 2,
+        "extra_rows": 1,
+        "base_fish_kg": 2635.2685004336604,
+        "base_plankton_kg": 0,
+        "extra_fish_kg": 656663.3743851209,
+        "extra_plankton_kg": 0,
+        "old_food_area_sq_mi": 363.65232734602534
+      }
+    ],
+    "old_ocean_area_sq_mi": 41749.00980890709,
+    "orca": {
+      "adults": 810,
+      "calves": 72,
+      "calf_equivalent": 0.5,
+      "annual_adult_only_kg": 27525015,
+      "annual_with_calves_kg": 28748348.999999996,
+      "reference_mammal_energy_share": 0.1,
+      "note": "Nine pods with eight calves each is illustrative 25% of pods with maximum litter, not mandatory global maximum; calf ration assumed. Warm-blooded animal prey restricted to nonhumanoid marine animals in model."
+    },
+    "common_whale": {
+      "encounter_groups": [
+        {
+          "size": 1,
+          "assigned_type": "baleen_whale_candidate"
+        },
+        {
+          "size": 2,
+          "assigned_type": "baleen_whale_candidate"
+        },
+        {
+          "size": 3,
+          "assigned_type": "baleen_whale_candidate"
+        },
+        {
+          "size": 4,
+          "assigned_type": "baleen_whale_candidate"
+        },
+        {
+          "size": 5,
+          "assigned_type": "baleen_whale_candidate"
+        },
+        {
+          "size": 6,
+          "assigned_type": "baleen_whale_candidate"
+        },
+        {
+          "size": 7,
+          "assigned_type": "baleen_whale_candidate"
+        },
+        {
+          "size": 8,
+          "assigned_type": "sperm_whale"
+        }
+      ],
+      "sperm_whale_slots": 8,
+      "annual_sperm_prey_kg": 1251804,
+      "retained_other_common_whale_and_association_food": true,
+      "note": "One size-8 group assigned sperm whales; other common and associated budgets retained. Blue and humpback distinction not resolved. No deletion or duplication of existing obligations. Giant whale and leviathan diet budgets retained although likely coarse."
+    },
+    "narwhal": {
+      "slots": 21,
+      "annual_food_kg": 285904.5,
+      "change": "Move inherited fish budget from ocean to cold ocean; benthic shellfish and fish shares unresolved."
+    },
+    "energy_MJ_kg": {
+      "fish": 5,
+      "squid": 4.5,
+      "plankton": 3,
+      "marine_mammal": 6
+    },
+    "reference_demand": {
+      "fish_kg": 76661811.70826855,
+      "squid_kg": 1001443.2000000001,
+      "plankton_kg": 120420000,
+      "cold_fish_kg": 945203.1428855546,
+      "orca_marine_mammal_energy_MJ": 14374174.5,
+      "orca_marine_mammal_kg_energy_equivalent": 2395695.75
+    },
+    "scenarios": [
+      {
+        "inputs": {
+          "name": "constrained",
+          "z": 20000,
+          "transfer": 0.07,
+          "fishCap": 1500,
+          "fishShare": 0.8,
+          "alloc": 0.25,
+          "planktonShare": 0.2,
+          "mammalTransfer": 0.07,
+          "coldYield": 200,
+          "season": 0.6
+        },
+        "demand": {
+          "fish_kg": 76661811.70826855,
+          "squid_kg": 1001443.2000000001,
+          "plankton_kg": 120420000,
+          "cold_fish_kg": 945203.1428855546,
+          "orca_marine_mammal_energy_MJ": 14374174.5,
+          "orca_marine_mammal_kg_energy_equivalent": 2395695.75
+        },
+        "upstream_fish_kg": 41069069.99999999,
+        "combined_fish_kg": 117730881.70826855,
+        "fish_squid_gross_energy_MJ_km2": 3360.0000000000005,
+        "yields": {
+          "fish": 134.40000000000003,
+          "squid": 37.33333333333333,
+          "plankton": 4000
+        },
+        "area_requirements_km2": {
+          "fish": 1459956.3703902347,
+          "squid": 44707.285714285725,
+          "plankton": 50175
+        },
+        "binding": "fish",
+        "warm_area_km2": 1459956.3703902347,
+        "cold_area_km2": 7876.692857379621,
+        "retained_legacy_area_sq_mi": 1391.0208686294718,
+        "marine_area_sq_mi": 568124.5349685038,
+        "fish_stock_kg_proxy": 4087877837.092657,
+        "warning": "Annual/season bottleneck screen only; fish/cephalopod energy production shared, reserve unallocated food; marine mammal upstream prey energy proxy not demographic verification. No area credit for actual named animal stocks; marine-mammal stock/recruitment, prey suitability, direct plankton species, deep ocean, migration and aquatic territorial incompatibility unresolved."
+      },
+      {
+        "inputs": {
+          "name": "reference",
+          "z": 40000,
+          "transfer": 0.1,
+          "fishCap": 2460,
+          "fishShare": 0.8,
+          "alloc": 0.4,
+          "planktonShare": 0.2,
+          "mammalTransfer": 0.1,
+          "coldYield": 700,
+          "season": 0.8
+        },
+        "demand": {
+          "fish_kg": 76661811.70826855,
+          "squid_kg": 1001443.2000000001,
+          "plankton_kg": 120420000,
+          "cold_fish_kg": 945203.1428855546,
+          "orca_marine_mammal_energy_MJ": 14374174.5,
+          "orca_marine_mammal_kg_energy_equivalent": 2395695.75
+        },
+        "upstream_fish_kg": 28748349,
+        "combined_fish_kg": 105410160.70826855,
+        "fish_squid_gross_energy_MJ_km2": 9600,
+        "yields": {
+          "fish": 614.4,
+          "squid": 170.66666666666663,
+          "plankton": 8000
+        },
+        "area_requirements_km2": {
+          "fish": 214457.52097222608,
+          "squid": 7334.789062500002,
+          "plankton": 18815.625
+        },
+        "binding": "fish",
+        "warm_area_km2": 214457.52097222608,
+        "cold_area_km2": 1687.8627551527761,
+        "retained_legacy_area_sq_mi": 1391.0208686294718,
+        "marine_area_sq_mi": 84845.22008475571,
+        "fish_stock_kg_proxy": 600481058.722233,
+        "warning": "Annual/season bottleneck screen only; fish/cephalopod energy production shared, reserve unallocated food; marine mammal upstream prey energy proxy not demographic verification. No area credit for actual named animal stocks; marine-mammal stock/recruitment, prey suitability, direct plankton species, deep ocean, migration and aquatic territorial incompatibility unresolved."
+      },
+      {
+        "inputs": {
+          "name": "productive",
+          "z": 80000,
+          "transfer": 0.12,
+          "fishCap": 4000,
+          "fishShare": 0.8,
+          "alloc": 0.5,
+          "planktonShare": 0.2,
+          "mammalTransfer": 0.15,
+          "coldYield": 1200,
+          "season": 0.9
+        },
+        "demand": {
+          "fish_kg": 76661811.70826855,
+          "squid_kg": 1001443.2000000001,
+          "plankton_kg": 120420000,
+          "cold_fish_kg": 945203.1428855546,
+          "orca_marine_mammal_energy_MJ": 14374174.5,
+          "orca_marine_mammal_kg_energy_equivalent": 2395695.75
+        },
+        "upstream_fish_kg": 19165566,
+        "combined_fish_kg": 95827377.70826855,
+        "fish_squid_gross_energy_MJ_km2": 20000,
+        "yields": {
+          "fish": 1600,
+          "squid": 444.44444444444434,
+          "plankton": 16000
+        },
+        "area_requirements_km2": {
+          "fish": 66546.7900751865,
+          "squid": 2503.6080000000006,
+          "plankton": 8362.5
+        },
+        "binding": "fish",
+        "warm_area_km2": 66546.7900751865,
+        "cold_area_km2": 875.1880952644024,
+        "retained_legacy_area_sq_mi": 1391.0208686294718,
+        "marine_area_sq_mi": 27422.792173442227,
+        "fish_stock_kg_proxy": 186331012.21052217,
+        "warning": "Annual/season bottleneck screen only; fish/cephalopod energy production shared, reserve unallocated food; marine mammal upstream prey energy proxy not demographic verification. No area credit for actual named animal stocks; marine-mammal stock/recruitment, prey suitability, direct plankton species, deep ocean, migration and aquatic territorial incompatibility unresolved."
+      }
+    ],
+    "orca_diet_sensitivity": [
+      {
+        "orca_mammal_energy_fraction": 0,
+        "inputs": {
+          "name": "reference",
+          "z": 40000,
+          "transfer": 0.1,
+          "fishCap": 2460,
+          "fishShare": 0.8,
+          "alloc": 0.4,
+          "planktonShare": 0.2,
+          "mammalTransfer": 0.1,
+          "coldYield": 700,
+          "season": 0.8
+        },
+        "demand": {
+          "fish_kg": 79536646.60826856,
+          "squid_kg": 1001443.2000000001,
+          "plankton_kg": 120420000,
+          "cold_fish_kg": 945203.1428855546,
+          "orca_marine_mammal_energy_MJ": 0,
+          "orca_marine_mammal_kg_energy_equivalent": 0
+        },
+        "upstream_fish_kg": 0,
+        "combined_fish_kg": 79536646.60826856,
+        "fish_squid_gross_energy_MJ_km2": 9600,
+        "yields": {
+          "fish": 614.4,
+          "squid": 170.66666666666663,
+          "plankton": 8000
+        },
+        "area_requirements_km2": {
+          "fish": 161817.72177789014,
+          "squid": 7334.789062500002,
+          "plankton": 18815.625
+        },
+        "binding": "fish",
+        "warm_area_km2": 161817.72177789014,
+        "cold_area_km2": 1687.8627551527761,
+        "retained_legacy_area_sq_mi": 1391.0208686294718,
+        "marine_area_sq_mi": 64520.87999058169,
+        "fish_stock_kg_proxy": 453089620.9780924,
+        "warning": "Annual/season bottleneck screen only; fish/cephalopod energy production shared, reserve unallocated food; marine mammal upstream prey energy proxy not demographic verification. No area credit for actual named animal stocks; marine-mammal stock/recruitment, prey suitability, direct plankton species, deep ocean, migration and aquatic territorial incompatibility unresolved."
+      },
+      {
+        "orca_mammal_energy_fraction": 0.1,
+        "inputs": {
+          "name": "reference",
+          "z": 40000,
+          "transfer": 0.1,
+          "fishCap": 2460,
+          "fishShare": 0.8,
+          "alloc": 0.4,
+          "planktonShare": 0.2,
+          "mammalTransfer": 0.1,
+          "coldYield": 700,
+          "season": 0.8
+        },
+        "demand": {
+          "fish_kg": 76661811.70826855,
+          "squid_kg": 1001443.2000000001,
+          "plankton_kg": 120420000,
+          "cold_fish_kg": 945203.1428855546,
+          "orca_marine_mammal_energy_MJ": 14374174.5,
+          "orca_marine_mammal_kg_energy_equivalent": 2395695.75
+        },
+        "upstream_fish_kg": 28748349,
+        "combined_fish_kg": 105410160.70826855,
+        "fish_squid_gross_energy_MJ_km2": 9600,
+        "yields": {
+          "fish": 614.4,
+          "squid": 170.66666666666663,
+          "plankton": 8000
+        },
+        "area_requirements_km2": {
+          "fish": 214457.52097222608,
+          "squid": 7334.789062500002,
+          "plankton": 18815.625
+        },
+        "binding": "fish",
+        "warm_area_km2": 214457.52097222608,
+        "cold_area_km2": 1687.8627551527761,
+        "retained_legacy_area_sq_mi": 1391.0208686294718,
+        "marine_area_sq_mi": 84845.22008475571,
+        "fish_stock_kg_proxy": 600481058.722233,
+        "warning": "Annual/season bottleneck screen only; fish/cephalopod energy production shared, reserve unallocated food; marine mammal upstream prey energy proxy not demographic verification. No area credit for actual named animal stocks; marine-mammal stock/recruitment, prey suitability, direct plankton species, deep ocean, migration and aquatic territorial incompatibility unresolved."
+      },
+      {
+        "orca_mammal_energy_fraction": 0.25,
+        "inputs": {
+          "name": "reference",
+          "z": 40000,
+          "transfer": 0.1,
+          "fishCap": 2460,
+          "fishShare": 0.8,
+          "alloc": 0.4,
+          "planktonShare": 0.2,
+          "mammalTransfer": 0.1,
+          "coldYield": 700,
+          "season": 0.8
+        },
+        "demand": {
+          "fish_kg": 72349559.35826856,
+          "squid_kg": 1001443.2000000001,
+          "plankton_kg": 120420000,
+          "cold_fish_kg": 945203.1428855546,
+          "orca_marine_mammal_energy_MJ": 35935436.24999999,
+          "orca_marine_mammal_kg_energy_equivalent": 5989239.374999999
+        },
+        "upstream_fish_kg": 71870872.49999999,
+        "combined_fish_kg": 144220431.85826856,
+        "fish_squid_gross_energy_MJ_km2": 9600,
+        "yields": {
+          "fish": 614.4,
+          "squid": 170.66666666666663,
+          "plankton": 8000
+        },
+        "area_requirements_km2": {
+          "fish": 293417.21976373,
+          "squid": 7334.789062500002,
+          "plankton": 18815.625
+        },
+        "binding": "fish",
+        "warm_area_km2": 293417.21976373,
+        "cold_area_km2": 1687.8627551527761,
+        "retained_legacy_area_sq_mi": 1391.0208686294718,
+        "marine_area_sq_mi": 115331.73022601675,
+        "fish_stock_kg_proxy": 821568215.338444,
+        "warning": "Annual/season bottleneck screen only; fish/cephalopod energy production shared, reserve unallocated food; marine mammal upstream prey energy proxy not demographic verification. No area credit for actual named animal stocks; marine-mammal stock/recruitment, prey suitability, direct plankton species, deep ocean, migration and aquatic territorial incompatibility unresolved."
+      }
+    ],
+    "limitations": "Plankton productivity, trophic efficiency, allocation fractions, fish/squid energy densities and seasonal availability are joint design assumptions, not observed. Transfer is modeled in energy, not mass. Separate cold region retained. No direct allocation to specific fish/squid/sea mammal taxa or coastal/deep geometry; no cross-habitat credits."
+  },
+  "forest": {
+    "coverage": [
+      {
+        "accessible_fraction": 1,
+        "normal_area_sq_mi": 900280.6648411909,
+        "shock_area_fixed_yield_sq_mi": 1663108.8101095378
+      },
+      {
+        "accessible_fraction": 0.9,
+        "normal_area_sq_mi": 1000311.8498235454,
+        "shock_area_fixed_yield_sq_mi": 1847898.6778994864
+      },
+      {
+        "accessible_fraction": 0.75,
+        "normal_area_sq_mi": 1200374.2197882545,
+        "shock_area_fixed_yield_sq_mi": 2217478.4134793836
+      },
+      {
+        "accessible_fraction": 0.5,
+        "normal_area_sq_mi": 1800561.3296823818,
+        "shock_area_fixed_yield_sq_mi": 3326217.6202190756
+      }
+    ],
+    "reference_min_quarter_kg_km2": 8.123643349999996,
+    "shock_min_quarter_kg_km2": 4.3975228749999955,
+    "worst_fraction": 0.5413239707279859,
+    "groups": [
+      {
+        "size": 40,
+        "catchment_km2": 1174.3723081863882,
+        "catchment_radius_km": 19.334278257959483
+      },
+      {
+        "size": 41,
+        "catchment_km2": 1203.731615891048,
+        "catchment_radius_km": 19.574464836876384
+      },
+      {
+        "size": 42,
+        "catchment_km2": 1233.0909235957074,
+        "catchment_radius_km": 19.81173974046739
+      },
+      {
+        "size": 43,
+        "catchment_km2": 1262.4502313003672,
+        "catchment_radius_km": 20.046206360254804
+      },
+      {
+        "size": 44,
+        "catchment_km2": 1291.8095390050269,
+        "catchment_radius_km": 20.27796210993169
+      },
+      {
+        "size": 45,
+        "catchment_km2": 1321.1688467096867,
+        "catchment_radius_km": 20.50709889832617
+      },
+      {
+        "size": 46,
+        "catchment_km2": 1350.5281544143463,
+        "catchment_radius_km": 20.73370355531388
+      },
+      {
+        "size": 47,
+        "catchment_km2": 1379.8874621190062,
+        "catchment_radius_km": 20.957858216276314
+      },
+      {
+        "size": 48,
+        "catchment_km2": 1409.2467698236658,
+        "catchment_radius_km": 21.17964066993219
+      },
+      {
+        "size": 49,
+        "catchment_km2": 1438.6060775283254,
+        "catchment_radius_km": 21.399124673718568
+      },
+      {
+        "size": 50,
+        "catchment_km2": 1467.9653852329852,
+        "catchment_radius_km": 21.61638024034681
+      },
+      {
+        "size": 51,
+        "catchment_km2": 1497.3246929376448,
+        "catchment_radius_km": 21.831473898689502
+      },
+      {
+        "size": 52,
+        "catchment_km2": 1526.6840006423047,
+        "catchment_radius_km": 22.044468931753975
+      },
+      {
+        "size": 53,
+        "catchment_km2": 1556.0433083469643,
+        "catchment_radius_km": 22.255425594155042
+      },
+      {
+        "size": 54,
+        "catchment_km2": 1585.4026160516241,
+        "catchment_radius_km": 22.46440131120517
+      },
+      {
+        "size": 55,
+        "catchment_km2": 1614.7619237562835,
+        "catchment_radius_km": 22.671450861486157
+      },
+      {
+        "size": 56,
+        "catchment_km2": 1644.1212314609434,
+        "catchment_radius_km": 22.87662654454731
+      },
+      {
+        "size": 57,
+        "catchment_km2": 1673.480539165603,
+        "catchment_radius_km": 23.079978335184627
+      },
+      {
+        "size": 58,
+        "catchment_km2": 1702.8398468702626,
+        "catchment_radius_km": 23.281554025590665
+      },
+      {
+        "size": 59,
+        "catchment_km2": 1732.1991545749227,
+        "catchment_radius_km": 23.481399356520516
+      },
+      {
+        "size": 60,
+        "catchment_km2": 1761.558462279582,
+        "catchment_radius_km": 23.679558138493782
+      },
+      {
+        "size": 61,
+        "catchment_km2": 1790.917769984242,
+        "catchment_radius_km": 23.876072363942363
+      },
+      {
+        "size": 62,
+        "catchment_km2": 1820.2770776889015,
+        "catchment_radius_km": 24.070982311117202
+      },
+      {
+        "size": 63,
+        "catchment_km2": 1849.6363853935616,
+        "catchment_radius_km": 24.264326640482373
+      },
+      {
+        "size": 64,
+        "catchment_km2": 1878.995693098221,
+        "catchment_radius_km": 24.456142484249792
+      },
+      {
+        "size": 65,
+        "catchment_km2": 1908.3550008028806,
+        "catchment_radius_km": 24.64646552964203
+      },
+      {
+        "size": 66,
+        "catchment_km2": 1937.7143085075404,
+        "catchment_radius_km": 24.835330096411802
+      },
+      {
+        "size": 67,
+        "catchment_km2": 1967.0736162122,
+        "catchment_radius_km": 25.022769209095202
+      },
+      {
+        "size": 68,
+        "catchment_km2": 1996.4329239168599,
+        "catchment_radius_km": 25.208814664429347
+      },
+      {
+        "size": 69,
+        "catchment_km2": 2025.7922316215195,
+        "catchment_radius_km": 25.393497094324232
+      },
+      {
+        "size": 70,
+        "catchment_km2": 2055.1515393261793,
+        "catchment_radius_km": 25.576846024741954
+      },
+      {
+        "size": 71,
+        "catchment_km2": 2084.510847030839,
+        "catchment_radius_km": 25.758889930803765
+      },
+      {
+        "size": 72,
+        "catchment_km2": 2113.8701547354985,
+        "catchment_radius_km": 25.93965628841617
+      },
+      {
+        "size": 73,
+        "catchment_km2": 2143.2294624401584,
+        "catchment_radius_km": 26.11917162268118
+      },
+      {
+        "size": 74,
+        "catchment_km2": 2172.5887701448178,
+        "catchment_radius_km": 26.297461553332077
+      },
+      {
+        "size": 75,
+        "catchment_km2": 2201.948077849478,
+        "catchment_radius_km": 26.47455083741524
+      },
+      {
+        "size": 76,
+        "catchment_km2": 2231.3073855541375,
+        "catchment_radius_km": 26.65046340941915
+      },
+      {
+        "size": 77,
+        "catchment_km2": 2260.666693258797,
+        "catchment_radius_km": 26.825222419034926
+      },
+      {
+        "size": 78,
+        "catchment_km2": 2290.0260009634567,
+        "catchment_radius_km": 26.9988502667169
+      },
+      {
+        "size": 79,
+        "catchment_km2": 2319.3853086681165,
+        "catchment_radius_km": 27.17136863719795
+      },
+      {
+        "size": 80,
+        "catchment_km2": 2348.7446163727764,
+        "catchment_radius_km": 27.342798531101558
+      },
+      {
+        "size": 81,
+        "catchment_km2": 2378.1039240774357,
+        "catchment_radius_km": 27.513160294781017
+      },
+      {
+        "size": 82,
+        "catchment_km2": 2407.463231782096,
+        "catchment_radius_km": 27.682473648505834
+      },
+      {
+        "size": 83,
+        "catchment_km2": 2436.8225394867554,
+        "catchment_radius_km": 27.850757713105846
+      },
+      {
+        "size": 84,
+        "catchment_km2": 2466.181847191415,
+        "catchment_radius_km": 28.018031035175007
+      },
+      {
+        "size": 85,
+        "catchment_km2": 2495.5411548960747,
+        "catchment_radius_km": 28.184311610928784
+      },
+      {
+        "size": 86,
+        "catchment_km2": 2524.9004626007345,
+        "catchment_radius_km": 28.34961690880214
+      },
+      {
+        "size": 87,
+        "catchment_km2": 2554.2597703053943,
+        "catchment_radius_km": 28.51396389086837
+      },
+      {
+        "size": 88,
+        "catchment_km2": 2583.6190780100537,
+        "catchment_radius_km": 28.677369033153134
+      },
+      {
+        "size": 89,
+        "catchment_km2": 2612.9783857147136,
+        "catchment_radius_km": 28.839848344912557
+      },
+      {
+        "size": 90,
+        "catchment_km2": 2642.3376934193734,
+        "catchment_radius_km": 29.001417386939224
+      },
+      {
+        "size": 91,
+        "catchment_km2": 2671.697001124033,
+        "catchment_radius_km": 29.162091288955356
+      },
+      {
+        "size": 92,
+        "catchment_km2": 2701.0563088286926,
+        "catchment_radius_km": 29.321884766148152
+      },
+      {
+        "size": 93,
+        "catchment_km2": 2730.4156165333525,
+        "catchment_radius_km": 29.480812134898457
+      },
+      {
+        "size": 94,
+        "catchment_km2": 2759.7749242380123,
+        "catchment_radius_km": 29.638887327750368
+      },
+      {
+        "size": 95,
+        "catchment_km2": 2789.1342319426717,
+        "catchment_radius_km": 29.796123907666015
+      },
+      {
+        "size": 96,
+        "catchment_km2": 2818.4935396473315,
+        "catchment_radius_km": 29.95253508160689
+      },
+      {
+        "size": 97,
+        "catchment_km2": 2847.8528473519914,
+        "catchment_radius_km": 30.108133713480093
+      },
+      {
+        "size": 98,
+        "catchment_km2": 2877.2121550566508,
+        "catchment_radius_km": 30.26293233648553
+      },
+      {
+        "size": 99,
+        "catchment_km2": 2906.5714627613106,
+        "catchment_radius_km": 30.416943164897535
+      },
+      {
+        "size": 100,
+        "catchment_km2": 2935.9307704659705,
+        "catchment_radius_km": 30.57017810531224
+      },
+      {
+        "size": 101,
+        "catchment_km2": 2965.2900781706303,
+        "catchment_radius_km": 30.722648767390112
+      },
+      {
+        "size": 102,
+        "catchment_km2": 2994.6493858752897,
+        "catchment_radius_km": 30.874366474120922
+      },
+      {
+        "size": 103,
+        "catchment_km2": 3024.008693579949,
+        "catchment_radius_km": 31.025342271637022
+      },
+      {
+        "size": 104,
+        "catchment_km2": 3053.3680012846094,
+        "catchment_radius_km": 31.175586938598805
+      },
+      {
+        "size": 105,
+        "catchment_km2": 3082.7273089892687,
+        "catchment_radius_km": 31.32511099517506
+      },
+      {
+        "size": 106,
+        "catchment_km2": 3112.0866166939286,
+        "catchment_radius_km": 31.47392471163936
+      },
+      {
+        "size": 107,
+        "catchment_km2": 3141.4459243985884,
+        "catchment_radius_km": 31.622038116602283
+      },
+      {
+        "size": 108,
+        "catchment_km2": 3170.8052321032483,
+        "catchment_radius_km": 31.76946100489829
+      },
+      {
+        "size": 109,
+        "catchment_km2": 3200.1645398079077,
+        "catchment_radius_km": 31.91620294514462
+      },
+      {
+        "size": 110,
+        "catchment_km2": 3229.523847512567,
+        "catchment_radius_km": 32.06227328698891
+      },
+      {
+        "size": 111,
+        "catchment_km2": 3258.8831552172273,
+        "catchment_radius_km": 32.20768116806096
+      },
+      {
+        "size": 112,
+        "catchment_km2": 3288.2424629218867,
+        "catchment_radius_km": 32.35243552064316
+      },
+      {
+        "size": 113,
+        "catchment_km2": 3317.6017706265466,
+        "catchment_radius_km": 32.49654507807374
+      },
+      {
+        "size": 114,
+        "catchment_km2": 3346.961078331206,
+        "catchment_radius_km": 32.640018380895306
+      },
+      {
+        "size": 115,
+        "catchment_km2": 3376.3203860358662,
+        "catchment_radius_km": 32.782863782761396
+      },
+      {
+        "size": 116,
+        "catchment_km2": 3405.679693740525,
+        "catchment_radius_km": 32.92508945611225
+      },
+      {
+        "size": 117,
+        "catchment_km2": 3435.039001445185,
+        "catchment_radius_km": 33.06670339763096
+      },
+      {
+        "size": 118,
+        "catchment_km2": 3464.3983091498453,
+        "catchment_radius_km": 33.20771343349018
+      },
+      {
+        "size": 119,
+        "catchment_km2": 3493.757616854505,
+        "catchment_radius_km": 33.348127224399114
+      },
+      {
+        "size": 120,
+        "catchment_km2": 3523.116924559164,
+        "catchment_radius_km": 33.487952270460106
+      },
+      {
+        "size": 121,
+        "catchment_km2": 3552.476232263824,
+        "catchment_radius_km": 33.627195915843465
+      },
+      {
+        "size": 122,
+        "catchment_km2": 3581.835539968484,
+        "catchment_radius_km": 33.76586535328874
+      },
+      {
+        "size": 123,
+        "catchment_km2": 3611.194847673143,
+        "catchment_radius_km": 33.90396762844033
+      },
+      {
+        "size": 124,
+        "catchment_km2": 3640.554155377803,
+        "catchment_radius_km": 34.04150964402481
+      },
+      {
+        "size": 125,
+        "catchment_km2": 3669.913463082463,
+        "catchment_radius_km": 34.178498163876945
+      },
+      {
+        "size": 126,
+        "catchment_km2": 3699.272770787123,
+        "catchment_radius_km": 34.314939816820974
+      },
+      {
+        "size": 127,
+        "catchment_km2": 3728.632078491782,
+        "catchment_radius_km": 34.45084110041365
+      },
+      {
+        "size": 128,
+        "catchment_km2": 3757.991386196442,
+        "catchment_radius_km": 34.586208384554894
+      },
+      {
+        "size": 129,
+        "catchment_km2": 3787.3506939011017,
+        "catchment_radius_km": 34.7210479149717
+      },
+      {
+        "size": 130,
+        "catchment_km2": 3816.710001605761,
+        "catchment_radius_km": 34.85536581658074
+      },
+      {
+        "size": 131,
+        "catchment_km2": 3846.069309310421,
+        "catchment_radius_km": 34.989168096734886
+      },
+      {
+        "size": 132,
+        "catchment_km2": 3875.428617015081,
+        "catchment_radius_km": 35.12246064835828
+      },
+      {
+        "size": 133,
+        "catchment_km2": 3904.787924719741,
+        "catchment_radius_km": 35.255249252974814
+      },
+      {
+        "size": 134,
+        "catchment_km2": 3934.1472324244,
+        "catchment_radius_km": 35.38753958363432
+      },
+      {
+        "size": 135,
+        "catchment_km2": 3963.50654012906,
+        "catchment_radius_km": 35.519337207740676
+      },
+      {
+        "size": 136,
+        "catchment_km2": 3992.8658478337197,
+        "catchment_radius_km": 35.65064758978574
+      },
+      {
+        "size": 137,
+        "catchment_km2": 4022.225155538379,
+        "catchment_radius_km": 35.78147609399312
+      },
+      {
+        "size": 138,
+        "catchment_km2": 4051.584463243039,
+        "catchment_radius_km": 35.91182798687511
+      },
+      {
+        "size": 139,
+        "catchment_km2": 4080.943770947699,
+        "catchment_radius_km": 36.04170843970651
+      },
+      {
+        "size": 140,
+        "catchment_km2": 4110.303078652359,
+        "catchment_radius_km": 36.17112253091845
+      },
+      {
+        "size": 141,
+        "catchment_km2": 4139.662386357018,
+        "catchment_radius_km": 36.30007524841542
+      },
+      {
+        "size": 142,
+        "catchment_km2": 4169.021694061678,
+        "catchment_radius_km": 36.42857149181844
+      },
+      {
+        "size": 143,
+        "catchment_km2": 4198.381001766338,
+        "catchment_radius_km": 36.556616074637326
+      },
+      {
+        "size": 144,
+        "catchment_km2": 4227.740309470997,
+        "catchment_radius_km": 36.684213726374686
+      },
+      {
+        "size": 145,
+        "catchment_km2": 4257.099617175657,
+        "catchment_radius_km": 36.81136909456428
+      },
+      {
+        "size": 146,
+        "catchment_km2": 4286.458924880317,
+        "catchment_radius_km": 36.9380867467462
+      },
+      {
+        "size": 147,
+        "catchment_km2": 4315.818232584977,
+        "catchment_radius_km": 37.064371172381335
+      },
+      {
+        "size": 148,
+        "catchment_km2": 4345.1775402896355,
+        "catchment_radius_km": 37.190226784707264
+      },
+      {
+        "size": 149,
+        "catchment_km2": 4374.536847994296,
+        "catchment_radius_km": 37.315657922537866
+      },
+      {
+        "size": 150,
+        "catchment_km2": 4403.896155698956,
+        "catchment_radius_km": 37.44066885200861
+      },
+      {
+        "size": 151,
+        "catchment_km2": 4433.255463403615,
+        "catchment_radius_km": 37.56526376826966
+      },
+      {
+        "size": 152,
+        "catchment_km2": 4462.614771108275,
+        "catchment_radius_km": 37.689446797128475
+      },
+      {
+        "size": 153,
+        "catchment_km2": 4491.974078812935,
+        "catchment_radius_km": 37.81322199664402
+      },
+      {
+        "size": 154,
+        "catchment_km2": 4521.333386517594,
+        "catchment_radius_km": 37.936593358673996
+      },
+      {
+        "size": 155,
+        "catchment_km2": 4550.6926942222535,
+        "catchment_radius_km": 38.05956481037708
+      },
+      {
+        "size": 156,
+        "catchment_km2": 4580.052001926913,
+        "catchment_radius_km": 38.182140215671495
+      },
+      {
+        "size": 157,
+        "catchment_km2": 4609.411309631574,
+        "catchment_radius_km": 38.30432337665167
+      },
+      {
+        "size": 158,
+        "catchment_km2": 4638.770617336233,
+        "catchment_radius_km": 38.426118034964304
+      },
+      {
+        "size": 159,
+        "catchment_km2": 4668.129925040893,
+        "catchment_radius_km": 38.5475278731453
+      },
+      {
+        "size": 160,
+        "catchment_km2": 4697.489232745553,
+        "catchment_radius_km": 38.668556515918965
+      },
+      {
+        "size": 161,
+        "catchment_km2": 4726.848540450212,
+        "catchment_radius_km": 38.789207531460654
+      },
+      {
+        "size": 162,
+        "catchment_km2": 4756.2078481548715,
+        "catchment_radius_km": 38.909484432624254
+      },
+      {
+        "size": 163,
+        "catchment_km2": 4785.567155859531,
+        "catchment_radius_km": 39.02939067813555
+      },
+      {
+        "size": 164,
+        "catchment_km2": 4814.926463564192,
+        "catchment_radius_km": 39.14892967375277
+      },
+      {
+        "size": 165,
+        "catchment_km2": 4844.285771268851,
+        "catchment_radius_km": 39.26810477339522
+      },
+      {
+        "size": 166,
+        "catchment_km2": 4873.645078973511,
+        "catchment_radius_km": 39.38691928024137
+      },
+      {
+        "size": 167,
+        "catchment_km2": 4903.004386678171,
+        "catchment_radius_km": 39.50537644779701
+      },
+      {
+        "size": 168,
+        "catchment_km2": 4932.36369438283,
+        "catchment_radius_km": 39.62347948093478
+      },
+      {
+        "size": 169,
+        "catchment_km2": 4961.7230020874895,
+        "catchment_radius_km": 39.741231536905914
+      },
+      {
+        "size": 170,
+        "catchment_km2": 4991.082309792149,
+        "catchment_radius_km": 39.85863572632498
+      },
+      {
+        "size": 171,
+        "catchment_km2": 5020.44161749681,
+        "catchment_radius_km": 39.97569511412873
+      },
+      {
+        "size": 172,
+        "catchment_km2": 5049.800925201469,
+        "catchment_radius_km": 40.09241272050961
+      },
+      {
+        "size": 173,
+        "catchment_km2": 5079.160232906129,
+        "catchment_radius_km": 40.208791521825
+      },
+      {
+        "size": 174,
+        "catchment_km2": 5108.519540610789,
+        "catchment_radius_km": 40.32483445148276
+      },
+      {
+        "size": 175,
+        "catchment_km2": 5137.878848315448,
+        "catchment_radius_km": 40.44054440080395
+      },
+      {
+        "size": 176,
+        "catchment_km2": 5167.238156020107,
+        "catchment_radius_km": 40.55592421986338
+      },
+      {
+        "size": 177,
+        "catchment_km2": 5196.597463724767,
+        "catchment_radius_km": 40.67097671830867
+      },
+      {
+        "size": 178,
+        "catchment_km2": 5225.956771429427,
+        "catchment_radius_km": 40.7857046661586
+      },
+      {
+        "size": 179,
+        "catchment_km2": 5255.316079134087,
+        "catchment_radius_km": 40.90011079458119
+      },
+      {
+        "size": 180,
+        "catchment_km2": 5284.675386838747,
+        "catchment_radius_km": 41.01419779665234
+      },
+      {
+        "size": 181,
+        "catchment_km2": 5314.034694543407,
+        "catchment_radius_km": 41.1279683280955
+      },
+      {
+        "size": 182,
+        "catchment_km2": 5343.394002248066,
+        "catchment_radius_km": 41.241425008002956
+      },
+      {
+        "size": 183,
+        "catchment_km2": 5372.753309952725,
+        "catchment_radius_km": 41.35457041953932
+      },
+      {
+        "size": 184,
+        "catchment_km2": 5402.112617657385,
+        "catchment_radius_km": 41.46740711062776
+      },
+      {
+        "size": 185,
+        "catchment_km2": 5431.471925362045,
+        "catchment_radius_km": 41.57993759461944
+      },
+      {
+        "size": 186,
+        "catchment_km2": 5460.831233066705,
+        "catchment_radius_km": 41.69216435094672
+      },
+      {
+        "size": 187,
+        "catchment_km2": 5490.190540771365,
+        "catchment_radius_km": 41.804089825760556
+      },
+      {
+        "size": 188,
+        "catchment_km2": 5519.549848476025,
+        "catchment_radius_km": 41.91571643255263
+      },
+      {
+        "size": 189,
+        "catchment_km2": 5548.909156180684,
+        "catchment_radius_km": 42.02704655276251
+      },
+      {
+        "size": 190,
+        "catchment_km2": 5578.268463885343,
+        "catchment_radius_km": 42.1380825363705
+      },
+      {
+        "size": 191,
+        "catchment_km2": 5607.627771590003,
+        "catchment_radius_km": 42.248826702476336
+      },
+      {
+        "size": 192,
+        "catchment_km2": 5636.987079294663,
+        "catchment_radius_km": 42.35928133986438
+      },
+      {
+        "size": 193,
+        "catchment_km2": 5666.346386999323,
+        "catchment_radius_km": 42.46944870755551
+      },
+      {
+        "size": 194,
+        "catchment_km2": 5695.705694703983,
+        "catchment_radius_km": 42.579331035346165
+      },
+      {
+        "size": 195,
+        "catchment_km2": 5725.065002408643,
+        "catchment_radius_km": 42.68893052433497
+      },
+      {
+        "size": 196,
+        "catchment_km2": 5754.4243101133015,
+        "catchment_radius_km": 42.798249347437135
+      },
+      {
+        "size": 197,
+        "catchment_km2": 5783.783617817961,
+        "catchment_radius_km": 42.9072896498871
+      },
+      {
+        "size": 198,
+        "catchment_km2": 5813.142925522621,
+        "catchment_radius_km": 43.016053549729705
+      },
+      {
+        "size": 199,
+        "catchment_km2": 5842.502233227281,
+        "catchment_radius_km": 43.12454313830025
+      },
+      {
+        "size": 200,
+        "catchment_km2": 5871.861540931941,
+        "catchment_radius_km": 43.23276048069362
+      },
+      {
+        "size": 201,
+        "catchment_km2": 5901.220848636601,
+        "catchment_radius_km": 43.340707616222986
+      },
+      {
+        "size": 202,
+        "catchment_km2": 5930.580156341261,
+        "catchment_radius_km": 43.448386558868144
+      },
+      {
+        "size": 203,
+        "catchment_km2": 5959.9394640459195,
+        "catchment_radius_km": 43.555799297713946
+      },
+      {
+        "size": 204,
+        "catchment_km2": 5989.298771750579,
+        "catchment_radius_km": 43.662947797379005
+      },
+      {
+        "size": 205,
+        "catchment_km2": 6018.658079455239,
+        "catchment_radius_km": 43.76983399843492
+      },
+      {
+        "size": 206,
+        "catchment_km2": 6048.017387159898,
+        "catchment_radius_km": 43.87645981781637
+      },
+      {
+        "size": 207,
+        "catchment_km2": 6077.376694864559,
+        "catchment_radius_km": 43.982827149222224
+      },
+      {
+        "size": 208,
+        "catchment_km2": 6106.736002569219,
+        "catchment_radius_km": 44.08893786350795
+      },
+      {
+        "size": 209,
+        "catchment_km2": 6136.095310273879,
+        "catchment_radius_km": 44.19479380906952
+      },
+      {
+        "size": 210,
+        "catchment_km2": 6165.4546179785375,
+        "catchment_radius_km": 44.300396812219134
+      },
+      {
+        "size": 211,
+        "catchment_km2": 6194.813925683197,
+        "catchment_radius_km": 44.40574867755278
+      },
+      {
+        "size": 212,
+        "catchment_km2": 6224.173233387857,
+        "catchment_radius_km": 44.510851188310085
+      },
+      {
+        "size": 213,
+        "catchment_km2": 6253.532541092516,
+        "catchment_radius_km": 44.61570610672648
+      },
+      {
+        "size": 214,
+        "catchment_km2": 6282.891848797177,
+        "catchment_radius_km": 44.720315174377916
+      },
+      {
+        "size": 215,
+        "catchment_km2": 6312.251156501837,
+        "catchment_radius_km": 44.82468011251838
+      },
+      {
+        "size": 216,
+        "catchment_km2": 6341.6104642064965,
+        "catchment_radius_km": 44.92880262241034
+      },
+      {
+        "size": 217,
+        "catchment_km2": 6370.9697719111555,
+        "catchment_radius_km": 45.03268438564828
+      },
+      {
+        "size": 218,
+        "catchment_km2": 6400.329079615815,
+        "catchment_radius_km": 45.13632706447564
+      },
+      {
+        "size": 219,
+        "catchment_km2": 6429.688387320475,
+        "catchment_radius_km": 45.239732302095035
+      },
+      {
+        "size": 220,
+        "catchment_km2": 6459.047695025134,
+        "catchment_radius_km": 45.342901722972314
+      },
+      {
+        "size": 221,
+        "catchment_km2": 6488.407002729795,
+        "catchment_radius_km": 45.445836933134274
+      },
+      {
+        "size": 222,
+        "catchment_km2": 6517.766310434455,
+        "catchment_radius_km": 45.54853952046033
+      },
+      {
+        "size": 223,
+        "catchment_km2": 6547.1256181391145,
+        "catchment_radius_km": 45.65101105496834
+      },
+      {
+        "size": 224,
+        "catchment_km2": 6576.484925843773,
+        "catchment_radius_km": 45.75325308909462
+      },
+      {
+        "size": 225,
+        "catchment_km2": 6605.844233548433,
+        "catchment_radius_km": 45.85526715796836
+      },
+      {
+        "size": 226,
+        "catchment_km2": 6635.203541253093,
+        "catchment_radius_km": 45.95705477968053
+      },
+      {
+        "size": 227,
+        "catchment_km2": 6664.562848957752,
+        "catchment_radius_km": 46.05861745554747
+      },
+      {
+        "size": 228,
+        "catchment_km2": 6693.922156662412,
+        "catchment_radius_km": 46.159956670369255
+      },
+      {
+        "size": 229,
+        "catchment_km2": 6723.281464367073,
+        "catchment_radius_km": 46.26107389268296
+      },
+      {
+        "size": 230,
+        "catchment_km2": 6752.6407720717325,
+        "catchment_radius_km": 46.36197057501091
+      },
+      {
+        "size": 231,
+        "catchment_km2": 6782.000079776392,
+        "catchment_radius_km": 46.4626481541042
+      },
+      {
+        "size": 232,
+        "catchment_km2": 6811.35938748105,
+        "catchment_radius_km": 46.56310805118133
+      },
+      {
+        "size": 233,
+        "catchment_km2": 6840.71869518571,
+        "catchment_radius_km": 46.66335167216231
+      },
+      {
+        "size": 234,
+        "catchment_km2": 6870.07800289037,
+        "catchment_radius_km": 46.763380407898204
+      },
+      {
+        "size": 235,
+        "catchment_km2": 6899.43731059503,
+        "catchment_radius_km": 46.86319563439633
+      },
+      {
+        "size": 236,
+        "catchment_km2": 6928.796618299691,
+        "catchment_radius_km": 46.96279871304103
+      },
+      {
+        "size": 237,
+        "catchment_km2": 6958.1559260043505,
+        "catchment_radius_km": 47.06219099081038
+      },
+      {
+        "size": 238,
+        "catchment_km2": 6987.51523370901,
+        "catchment_radius_km": 47.16137380048866
+      },
+      {
+        "size": 239,
+        "catchment_km2": 7016.874541413668,
+        "catchment_radius_km": 47.26034846087493
+      },
+      {
+        "size": 240,
+        "catchment_km2": 7046.233849118328,
+        "catchment_radius_km": 47.359116276987564
+      },
+      {
+        "size": 241,
+        "catchment_km2": 7075.593156822988,
+        "catchment_radius_km": 47.45767854026505
+      },
+      {
+        "size": 242,
+        "catchment_km2": 7104.952464527648,
+        "catchment_radius_km": 47.55603652876298
+      },
+      {
+        "size": 243,
+        "catchment_km2": 7134.311772232308,
+        "catchment_radius_km": 47.65419150734743
+      },
+      {
+        "size": 244,
+        "catchment_km2": 7163.671079936968,
+        "catchment_radius_km": 47.752144727884726
+      },
+      {
+        "size": 245,
+        "catchment_km2": 7193.030387641628,
+        "catchment_radius_km": 47.84989742942773
+      },
+      {
+        "size": 246,
+        "catchment_km2": 7222.389695346286,
+        "catchment_radius_km": 47.94745083839869
+      },
+      {
+        "size": 247,
+        "catchment_km2": 7251.749003050946,
+        "catchment_radius_km": 48.044806168768794
+      },
+      {
+        "size": 248,
+        "catchment_km2": 7281.108310755606,
+        "catchment_radius_km": 48.141964622234404
+      },
+      {
+        "size": 249,
+        "catchment_km2": 7310.467618460266,
+        "catchment_radius_km": 48.23892738839012
+      },
+      {
+        "size": 250,
+        "catchment_km2": 7339.826926164926,
+        "catchment_radius_km": 48.335695644898706
+      },
+      {
+        "size": 251,
+        "catchment_km2": 7369.186233869586,
+        "catchment_radius_km": 48.43227055765799
+      },
+      {
+        "size": 252,
+        "catchment_km2": 7398.545541574246,
+        "catchment_radius_km": 48.52865328096475
+      },
+      {
+        "size": 253,
+        "catchment_km2": 7427.904849278904,
+        "catchment_radius_km": 48.62484495767565
+      },
+      {
+        "size": 254,
+        "catchment_km2": 7457.264156983564,
+        "catchment_radius_km": 48.72084671936542
+      },
+      {
+        "size": 255,
+        "catchment_km2": 7486.623464688224,
+        "catchment_radius_km": 48.81665968648208
+      },
+      {
+        "size": 256,
+        "catchment_km2": 7515.982772392884,
+        "catchment_radius_km": 48.912284968499584
+      },
+      {
+        "size": 257,
+        "catchment_km2": 7545.342080097544,
+        "catchment_radius_km": 49.00772366406764
+      },
+      {
+        "size": 258,
+        "catchment_km2": 7574.7013878022035,
+        "catchment_radius_km": 49.10297686115905
+      },
+      {
+        "size": 259,
+        "catchment_km2": 7604.060695506864,
+        "catchment_radius_km": 49.19804563721435
+      },
+      {
+        "size": 260,
+        "catchment_km2": 7633.420003211522,
+        "catchment_radius_km": 49.29293105928406
+      },
+      {
+        "size": 261,
+        "catchment_km2": 7662.779310916182,
+        "catchment_radius_km": 49.38763418416837
+      },
+      {
+        "size": 262,
+        "catchment_km2": 7692.138618620842,
+        "catchment_radius_km": 49.482156058554494
+      },
+      {
+        "size": 263,
+        "catchment_km2": 7721.497926325502,
+        "catchment_radius_km": 49.576497719151625
+      },
+      {
+        "size": 264,
+        "catchment_km2": 7750.857234030162,
+        "catchment_radius_km": 49.670660192823604
+      },
+      {
+        "size": 265,
+        "catchment_km2": 7780.2165417348215,
+        "catchment_radius_km": 49.76464449671932
+      },
+      {
+        "size": 266,
+        "catchment_km2": 7809.575849439482,
+        "catchment_radius_km": 49.85845163840091
+      },
+      {
+        "size": 267,
+        "catchment_km2": 7838.93515714414,
+        "catchment_radius_km": 49.95208261596974
+      },
+      {
+        "size": 268,
+        "catchment_km2": 7868.2944648488,
+        "catchment_radius_km": 50.045538418190404
+      },
+      {
+        "size": 269,
+        "catchment_km2": 7897.65377255346,
+        "catchment_radius_km": 50.138820024612436
+      },
+      {
+        "size": 270,
+        "catchment_km2": 7927.01308025812,
+        "catchment_radius_km": 50.23192840569016
+      },
+      {
+        "size": 271,
+        "catchment_km2": 7956.37238796278,
+        "catchment_radius_km": 50.32486452290048
+      },
+      {
+        "size": 272,
+        "catchment_km2": 7985.731695667439,
+        "catchment_radius_km": 50.417629328858695
+      },
+      {
+        "size": 273,
+        "catchment_km2": 8015.091003372099,
+        "catchment_radius_km": 50.51022376743244
+      },
+      {
+        "size": 274,
+        "catchment_km2": 8044.450311076758,
+        "catchment_radius_km": 50.60264877385375
+      },
+      {
+        "size": 275,
+        "catchment_km2": 8073.809618781418,
+        "catchment_radius_km": 50.69490527482922
+      },
+      {
+        "size": 276,
+        "catchment_km2": 8103.168926486078,
+        "catchment_radius_km": 50.786994188648464
+      },
+      {
+        "size": 277,
+        "catchment_km2": 8132.528234190738,
+        "catchment_radius_km": 50.87891642529072
+      },
+      {
+        "size": 278,
+        "catchment_km2": 8161.887541895398,
+        "catchment_radius_km": 50.97067288652979
+      },
+      {
+        "size": 279,
+        "catchment_km2": 8191.246849600057,
+        "catchment_radius_km": 51.06226446603723
+      },
+      {
+        "size": 280,
+        "catchment_km2": 8220.606157304717,
+        "catchment_radius_km": 51.15369204948391
+      },
+      {
+        "size": 281,
+        "catchment_km2": 8249.965465009376,
+        "catchment_radius_km": 51.24495651463994
+      },
+      {
+        "size": 282,
+        "catchment_km2": 8279.324772714035,
+        "catchment_radius_km": 51.33605873147298
+      },
+      {
+        "size": 283,
+        "catchment_km2": 8308.684080418696,
+        "catchment_radius_km": 51.42699956224501
+      },
+      {
+        "size": 284,
+        "catchment_km2": 8338.043388123357,
+        "catchment_radius_km": 51.51777986160753
+      },
+      {
+        "size": 285,
+        "catchment_km2": 8367.402695828016,
+        "catchment_radius_km": 51.60840047669525
+      },
+      {
+        "size": 286,
+        "catchment_km2": 8396.762003532676,
+        "catchment_radius_km": 51.69886224721841
+      },
+      {
+        "size": 287,
+        "catchment_km2": 8426.121311237335,
+        "catchment_radius_km": 51.78916600555341
+      },
+      {
+        "size": 288,
+        "catchment_km2": 8455.480618941994,
+        "catchment_radius_km": 51.87931257683234
+      },
+      {
+        "size": 289,
+        "catchment_km2": 8484.839926646653,
+        "catchment_radius_km": 51.969302779030805
+      },
+      {
+        "size": 290,
+        "catchment_km2": 8514.199234351314,
+        "catchment_radius_km": 52.05913742305461
+      },
+      {
+        "size": 291,
+        "catchment_km2": 8543.558542055975,
+        "catchment_radius_km": 52.14881731282494
+      },
+      {
+        "size": 292,
+        "catchment_km2": 8572.917849760634,
+        "catchment_radius_km": 52.23834324536236
+      },
+      {
+        "size": 293,
+        "catchment_km2": 8602.277157465294,
+        "catchment_radius_km": 52.32771601086942
+      },
+      {
+        "size": 294,
+        "catchment_km2": 8631.636465169953,
+        "catchment_radius_km": 52.41693639281206
+      },
+      {
+        "size": 295,
+        "catchment_km2": 8660.995772874612,
+        "catchment_radius_km": 52.50600516799969
+      },
+      {
+        "size": 296,
+        "catchment_km2": 8690.355080579271,
+        "catchment_radius_km": 52.594923106664154
+      },
+      {
+        "size": 297,
+        "catchment_km2": 8719.714388283932,
+        "catchment_radius_km": 52.68369097253742
+      },
+      {
+        "size": 298,
+        "catchment_km2": 8749.073695988593,
+        "catchment_radius_km": 52.77230952292808
+      },
+      {
+        "size": 299,
+        "catchment_km2": 8778.433003693252,
+        "catchment_radius_km": 52.86077950879679
+      },
+      {
+        "size": 300,
+        "catchment_km2": 8807.792311397912,
+        "catchment_radius_km": 52.94910167483048
+      },
+      {
+        "size": 301,
+        "catchment_km2": 8837.15161910257,
+        "catchment_radius_km": 53.03727675951548
+      },
+      {
+        "size": 302,
+        "catchment_km2": 8866.51092680723,
+        "catchment_radius_km": 53.12530549520959
+      },
+      {
+        "size": 303,
+        "catchment_km2": 8895.870234511889,
+        "catchment_radius_km": 53.21318860821301
+      },
+      {
+        "size": 304,
+        "catchment_km2": 8925.22954221655,
+        "catchment_radius_km": 53.3009268188383
+      },
+      {
+        "size": 305,
+        "catchment_km2": 8954.58884992121,
+        "catchment_radius_km": 53.38852084147923
+      },
+      {
+        "size": 306,
+        "catchment_km2": 8983.94815762587,
+        "catchment_radius_km": 53.475971384678616
+      },
+      {
+        "size": 307,
+        "catchment_km2": 9013.30746533053,
+        "catchment_radius_km": 53.56327915119529
+      },
+      {
+        "size": 308,
+        "catchment_km2": 9042.666773035187,
+        "catchment_radius_km": 53.65044483806985
+      },
+      {
+        "size": 309,
+        "catchment_km2": 9072.026080739848,
+        "catchment_radius_km": 53.73746913668973
+      },
+      {
+        "size": 310,
+        "catchment_km2": 9101.385388444507,
+        "catchment_radius_km": 53.82435273285306
+      },
+      {
+        "size": 311,
+        "catchment_km2": 9130.744696149168,
+        "catchment_radius_km": 53.91109630683179
+      },
+      {
+        "size": 312,
+        "catchment_km2": 9160.104003853827,
+        "catchment_radius_km": 53.9977005334338
+      },
+      {
+        "size": 313,
+        "catchment_km2": 9189.463311558487,
+        "catchment_radius_km": 54.084166082064186
+      },
+      {
+        "size": 314,
+        "catchment_km2": 9218.822619263148,
+        "catchment_radius_km": 54.170493616785585
+      },
+      {
+        "size": 315,
+        "catchment_km2": 9248.181926967805,
+        "catchment_radius_km": 54.25668379637768
+      },
+      {
+        "size": 316,
+        "catchment_km2": 9277.541234672466,
+        "catchment_radius_km": 54.3427372743959
+      },
+      {
+        "size": 317,
+        "catchment_km2": 9306.900542377125,
+        "catchment_radius_km": 54.42865469922918
+      },
+      {
+        "size": 318,
+        "catchment_km2": 9336.259850081786,
+        "catchment_radius_km": 54.51443671415699
+      },
+      {
+        "size": 319,
+        "catchment_km2": 9365.619157786445,
+        "catchment_radius_km": 54.60008395740553
+      },
+      {
+        "size": 320,
+        "catchment_km2": 9394.978465491105,
+        "catchment_radius_km": 54.685597062203115
+      },
+      {
+        "size": 321,
+        "catchment_km2": 9424.337773195766,
+        "catchment_radius_km": 54.77097665683481
+      },
+      {
+        "size": 322,
+        "catchment_km2": 9453.697080900423,
+        "catchment_radius_km": 54.85622336469626
+      },
+      {
+        "size": 323,
+        "catchment_km2": 9483.056388605084,
+        "catchment_radius_km": 54.94133780434686
+      },
+      {
+        "size": 324,
+        "catchment_km2": 9512.415696309743,
+        "catchment_radius_km": 55.02632058956203
+      },
+      {
+        "size": 325,
+        "catchment_km2": 9541.775004014404,
+        "catchment_radius_km": 55.111172329384935
+      },
+      {
+        "size": 326,
+        "catchment_km2": 9571.134311719063,
+        "catchment_radius_km": 55.195893628177345
+      },
+      {
+        "size": 327,
+        "catchment_km2": 9600.493619423723,
+        "catchment_radius_km": 55.280485085669916
+      },
+      {
+        "size": 328,
+        "catchment_km2": 9629.852927128384,
+        "catchment_radius_km": 55.36494729701167
+      },
+      {
+        "size": 329,
+        "catchment_km2": 9659.212234833041,
+        "catchment_radius_km": 55.44928085281886
+      },
+      {
+        "size": 330,
+        "catchment_km2": 9688.571542537702,
+        "catchment_radius_km": 55.533486339223195
+      },
+      {
+        "size": 331,
+        "catchment_km2": 9717.930850242361,
+        "catchment_radius_km": 55.61756433791931
+      },
+      {
+        "size": 332,
+        "catchment_km2": 9747.290157947022,
+        "catchment_radius_km": 55.70151542621169
+      },
+      {
+        "size": 333,
+        "catchment_km2": 9776.64946565168,
+        "catchment_radius_km": 55.785340177060895
+      },
+      {
+        "size": 334,
+        "catchment_km2": 9806.008773356341,
+        "catchment_radius_km": 55.86903915912918
+      },
+      {
+        "size": 335,
+        "catchment_km2": 9835.368081061002,
+        "catchment_radius_km": 55.95261293682553
+      },
+      {
+        "size": 336,
+        "catchment_km2": 9864.72738876566,
+        "catchment_radius_km": 56.03606207035001
+      },
+      {
+        "size": 337,
+        "catchment_km2": 9894.08669647032,
+        "catchment_radius_km": 56.11938711573769
+      },
+      {
+        "size": 338,
+        "catchment_km2": 9923.446004174979,
+        "catchment_radius_km": 56.2025886249017
+      },
+      {
+        "size": 339,
+        "catchment_km2": 9952.80531187964,
+        "catchment_radius_km": 56.285667145676044
+      },
+      {
+        "size": 340,
+        "catchment_km2": 9982.164619584299,
+        "catchment_radius_km": 56.36862322185757
+      },
+      {
+        "size": 341,
+        "catchment_km2": 10011.52392728896,
+        "catchment_radius_km": 56.45145739324757
+      },
+      {
+        "size": 342,
+        "catchment_km2": 10040.88323499362,
+        "catchment_radius_km": 56.534170195692724
+      },
+      {
+        "size": 343,
+        "catchment_km2": 10070.242542698277,
+        "catchment_radius_km": 56.61676216112553
+      },
+      {
+        "size": 344,
+        "catchment_km2": 10099.601850402938,
+        "catchment_radius_km": 56.69923381760428
+      },
+      {
+        "size": 345,
+        "catchment_km2": 10128.961158107597,
+        "catchment_radius_km": 56.78158568935237
+      },
+      {
+        "size": 346,
+        "catchment_km2": 10158.320465812258,
+        "catchment_radius_km": 56.86381829679723
+      },
+      {
+        "size": 347,
+        "catchment_km2": 10187.679773516917,
+        "catchment_radius_km": 56.945932156608656
+      },
+      {
+        "size": 348,
+        "catchment_km2": 10217.039081221577,
+        "catchment_radius_km": 57.02792778173674
+      },
+      {
+        "size": 349,
+        "catchment_km2": 10246.398388926236,
+        "catchment_radius_km": 57.109805681449195
+      },
+      {
+        "size": 350,
+        "catchment_km2": 10275.757696630895,
+        "catchment_radius_km": 57.191566361368274
+      },
+      {
+        "size": 351,
+        "catchment_km2": 10305.117004335556,
+        "catchment_radius_km": 57.27321032350724
+      },
+      {
+        "size": 352,
+        "catchment_km2": 10334.476312040215,
+        "catchment_radius_km": 57.35473806630627
+      },
+      {
+        "size": 353,
+        "catchment_km2": 10363.835619744876,
+        "catchment_radius_km": 57.43615008466799
+      },
+      {
+        "size": 354,
+        "catchment_km2": 10393.194927449535,
+        "catchment_radius_km": 57.51744686999252
+      },
+      {
+        "size": 355,
+        "catchment_km2": 10422.554235154195,
+        "catchment_radius_km": 57.59862891021207
+      },
+      {
+        "size": 356,
+        "catchment_km2": 10451.913542858854,
+        "catchment_radius_km": 57.679696689825114
+      },
+      {
+        "size": 357,
+        "catchment_km2": 10481.272850563513,
+        "catchment_radius_km": 57.76065068993014
+      },
+      {
+        "size": 358,
+        "catchment_km2": 10510.632158268174,
+        "catchment_radius_km": 57.84149138825894
+      },
+      {
+        "size": 359,
+        "catchment_km2": 10539.991465972833,
+        "catchment_radius_km": 57.92221925920948
+      },
+      {
+        "size": 360,
+        "catchment_km2": 10569.350773677494,
+        "catchment_radius_km": 58.00283477387845
+      },
+      {
+        "size": 361,
+        "catchment_km2": 10598.710081382153,
+        "catchment_radius_km": 58.08333840009326
+      },
+      {
+        "size": 362,
+        "catchment_km2": 10628.069389086813,
+        "catchment_radius_km": 58.16373060244376
+      },
+      {
+        "size": 363,
+        "catchment_km2": 10657.428696791472,
+        "catchment_radius_km": 58.244011842313526
+      },
+      {
+        "size": 364,
+        "catchment_km2": 10686.788004496131,
+        "catchment_radius_km": 58.32418257791071
+      },
+      {
+        "size": 365,
+        "catchment_km2": 10716.147312200792,
+        "catchment_radius_km": 58.4042432642986
+      },
+      {
+        "size": 366,
+        "catchment_km2": 10745.50661990545,
+        "catchment_radius_km": 58.48419435342573
+      },
+      {
+        "size": 367,
+        "catchment_km2": 10774.865927610112,
+        "catchment_radius_km": 58.564036294155635
+      },
+      {
+        "size": 368,
+        "catchment_km2": 10804.22523531477,
+        "catchment_radius_km": 58.643769532296304
+      },
+      {
+        "size": 369,
+        "catchment_km2": 10833.584543019431,
+        "catchment_radius_km": 58.72339451062914
+      },
+      {
+        "size": 370,
+        "catchment_km2": 10862.94385072409,
+        "catchment_radius_km": 58.80291166893774
+      },
+      {
+        "size": 371,
+        "catchment_km2": 10892.30315842875,
+        "catchment_radius_km": 58.882321444036144
+      },
+      {
+        "size": 372,
+        "catchment_km2": 10921.66246613341,
+        "catchment_radius_km": 58.961624269796914
+      },
+      {
+        "size": 373,
+        "catchment_km2": 10951.021773838069,
+        "catchment_radius_km": 59.040820577178714
+      },
+      {
+        "size": 374,
+        "catchment_km2": 10980.38108154273,
+        "catchment_radius_km": 59.1199107942537
+      },
+      {
+        "size": 375,
+        "catchment_km2": 11009.740389247389,
+        "catchment_radius_km": 59.19889534623446
+      },
+      {
+        "size": 376,
+        "catchment_km2": 11039.09969695205,
+        "catchment_radius_km": 59.277774655500735
+      },
+      {
+        "size": 377,
+        "catchment_km2": 11068.459004656708,
+        "catchment_radius_km": 59.35654914162573
+      },
+      {
+        "size": 378,
+        "catchment_km2": 11097.818312361367,
+        "catchment_radius_km": 59.43521922140218
+      },
+      {
+        "size": 379,
+        "catchment_km2": 11127.177620066028,
+        "catchment_radius_km": 59.513785308868066
+      },
+      {
+        "size": 380,
+        "catchment_km2": 11156.536927770687,
+        "catchment_radius_km": 59.59224781533203
+      },
+      {
+        "size": 381,
+        "catchment_km2": 11185.896235475348,
+        "catchment_radius_km": 59.67060714939853
+      },
+      {
+        "size": 382,
+        "catchment_km2": 11215.255543180006,
+        "catchment_radius_km": 59.7488637169926
+      },
+      {
+        "size": 383,
+        "catchment_km2": 11244.614850884667,
+        "catchment_radius_km": 59.82701792138449
+      },
+      {
+        "size": 384,
+        "catchment_km2": 11273.974158589326,
+        "catchment_radius_km": 59.90507016321378
+      },
+      {
+        "size": 385,
+        "catchment_km2": 11303.333466293985,
+        "catchment_radius_km": 59.98302084051345
+      },
+      {
+        "size": 386,
+        "catchment_km2": 11332.692773998646,
+        "catchment_radius_km": 60.06087034873351
+      },
+      {
+        "size": 387,
+        "catchment_km2": 11362.052081703305,
+        "catchment_radius_km": 60.13861908076441
+      },
+      {
+        "size": 388,
+        "catchment_km2": 11391.411389407966,
+        "catchment_radius_km": 60.21626742696019
+      },
+      {
+        "size": 389,
+        "catchment_km2": 11420.770697112624,
+        "catchment_radius_km": 60.29381577516131
+      },
+      {
+        "size": 390,
+        "catchment_km2": 11450.130004817285,
+        "catchment_radius_km": 60.37126451071732
+      },
+      {
+        "size": 391,
+        "catchment_km2": 11479.489312521944,
+        "catchment_radius_km": 60.44861401650911
+      },
+      {
+        "size": 392,
+        "catchment_km2": 11508.848620226603,
+        "catchment_radius_km": 60.52586467297106
+      },
+      {
+        "size": 393,
+        "catchment_km2": 11538.207927931264,
+        "catchment_radius_km": 60.60301685811286
+      },
+      {
+        "size": 394,
+        "catchment_km2": 11567.567235635923,
+        "catchment_radius_km": 60.68007094754106
+      },
+      {
+        "size": 395,
+        "catchment_km2": 11596.926543340584,
+        "catchment_radius_km": 60.75702731448044
+      },
+      {
+        "size": 396,
+        "catchment_km2": 11626.285851045242,
+        "catchment_radius_km": 60.83388632979507
+      },
+      {
+        "size": 397,
+        "catchment_km2": 11655.645158749903,
+        "catchment_radius_km": 60.91064836200919
+      },
+      {
+        "size": 398,
+        "catchment_km2": 11685.004466454562,
+        "catchment_radius_km": 60.9873137773278
+      },
+      {
+        "size": 399,
+        "catchment_km2": 11714.363774159221,
+        "catchment_radius_km": 61.06388293965708
+      },
+      {
+        "size": 400,
+        "catchment_km2": 11743.723081863882,
+        "catchment_radius_km": 61.14035621062448
+      }
+    ],
+    "area_sum_km2": 2331716.2179040737,
+    "largest_group": {
+      "size": 400,
+      "catchment_km2": 11743.723081863882,
+      "catchment_radius_km": 61.14035621062448
+    },
+    "analogue_wolf_daily_route_km": 22.8,
+    "warning": "Accessibility fractions are sensitivity parameters, not observed gibberling ranges. Shock reserve scaling uses worst modeled adaptive yield as static spatial analogue; additional habitat does not itself prove that groups can find prey or recover. No credit for protected competitors."
+  },
+  "world_scenarios": [
+    {
+      "name": "marine_constrained",
+      "total_sq_mi": 2534315.703074158,
+      "land_sq_mi": 1965616.0114917902,
+      "marine_sq_mi": 568124.5349685038,
+      "freshwater_sq_mi": 575.1566138641688,
+      "forest_sq_mi": 900280.6648411909,
+      "radius_mi": 449.0817695585429,
+      "change_pct": 26.21470156079493
+    },
+    {
+      "name": "marine_reference",
+      "total_sq_mi": 2051036.3881904099,
+      "land_sq_mi": 1965616.01149179,
+      "marine_sq_mi": 84845.22008475571,
+      "freshwater_sq_mi": 575.1566138641688,
+      "forest_sq_mi": 900280.6648411909,
+      "radius_mi": 404.00035868910516,
+      "change_pct": 2.146289553337599
+    },
+    {
+      "name": "marine_productive",
+      "total_sq_mi": 1993613.9602790964,
+      "land_sq_mi": 1965616.01149179,
+      "marine_sq_mi": 27422.792173442227,
+      "freshwater_sq_mi": 575.1566138641688,
+      "forest_sq_mi": 900280.6648411909,
+      "radius_mi": 398.3048558550521,
+      "change_pct": -0.7134783094157715
+    },
+    {
+      "name": "reference_75pct_forest_access",
+      "total_sq_mi": 2351129.9431374734,
+      "land_sq_mi": 2265709.5664388537,
+      "marine_sq_mi": 84845.22008475571,
+      "freshwater_sq_mi": 575.1566138641688,
+      "forest_sq_mi": 1200374.2197882545,
+      "radius_mi": 432.5470796928906,
+      "change_pct": 17.091632957877657
+    },
+    {
+      "name": "reference_worst_shock_75pct_access",
+      "total_sq_mi": 3368234.1368286023,
+      "land_sq_mi": 3282813.7601299826,
+      "marine_sq_mi": 84845.22008475571,
+      "freshwater_sq_mi": 575.1566138641688,
+      "forest_sq_mi": 2217478.4134793836,
+      "radius_mi": 517.7215044631309,
+      "change_pct": 67.74574132616027
+    }
+  ],
+  "assertions_passed": 27,
+  "validation": "Arithmetic assertions run in JS connector isolate; standalone canonical validator and V119k script not executed. No new image verification. No physical placement verified."
+}
