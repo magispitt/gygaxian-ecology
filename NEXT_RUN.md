@@ -1,3 +1,12 @@
+# Next run — V119k (V119j provisional overlay)
+
+Read `research/reconciliation/v119j_forest_food_web.json` and V119i audit. Option A permanent. V119j animal-only stock/flow and season screens: reference 1939218 mi²; geometric candidate 1814099 mi²; productive 1310204 mi². These are conditional reservations, not feasible bounds. Canonical baseline V119g, old atlas V119f; no human demographic refinement.
+
+1. Resolve real forest prey species and age-structured recruitment, browse and seasonal access, movement/catchment, and assign competing predator allocations without double credit; test disturbance and multi-year recovery. Separate warm forest carrion/hunt allocations; price thornies and mold leaders after explicit memberships.
+2. Integrate confirmed rat scope and sprite provisional correction after catalogue validator; reconcile dwarf/elf camp and rank overlaps, aquatic predator/prey and whale diet/calves. Preserve all prior claims/planes; no atlas repack until capacity tested. Audit common agricultural and marine assumptions separately. No Twin Peaks data.
+
+Previous checkpoint:
+
 # Next run — V119j (provisional V119i overlay)
 
 Read `research/reconciliation/v119i_predator_audit.json`. Option A remains permanent. Canonical baseline and historical atlas remain V119g/V119f; V119i is an interactive arithmetic and source-image overlay, not a physical world. Prior interactive reference 1,761,013 mi²; revised rat+sprite screen 1752750 mi²; geometric mold candidate 1667744 mi²; both conditional. Do not treat any as feasible bound.

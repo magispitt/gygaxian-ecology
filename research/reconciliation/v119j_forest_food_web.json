@@ -1,0 +1,1222 @@
+{
+  "version": "V119j",
+  "parent_commit": "a92d587a602e9eb747833f078675077a541bb968",
+  "scope": "Provisional animal-only forest resource and seasonal balance; no changes to stipulated human regional reservation or reproductive modelling; prior V119i reference retained as comparator. Not a feasible world or global census. All prior Option A and maximum settlement obligations retained. No competitor area credits. No canonical catalogue edits, no atlas repack.",
+  "sources": {
+    "primary": "AD&D 2e MM 1994 third printing; fresh extracted text review pp149,243,256,293,295,300,108–109. Previous V119i image verification inherited, not fresh image inspection.",
+    "external": [
+      [
+        "forest_stock",
+        "https://www.britishecologicalsociety.org/applied-ecology-resources/document/19950601991/",
+        "Mean winter ungulate biomass 2286 pristine/1238 exploited kg/km²; not same-site/time as predator studies."
+      ],
+      [
+        "wolf",
+        "https://doi.org/10.1890/0012-9658%282002%29083%5B1341%3AKRAPBW%5D2.0.CO%3B2",
+        "Food intake 5.58 kg/day per wolf; seasonal/size variation."
+      ],
+      [
+        "forest_predation",
+        "https://www.academia.edu/27122606/The_Role_of_Scavenging_in_the_Predator_Community_of_Bia%C5%82owie%C5%BCa_Primeval_Forest_Poland_",
+        "Historical synthesis: wolves and lynx kill crude biomass 130 kg/km²/year, rodent removal 180 kg/km²/year, rodent standing crop variable 27–167 kg/km². No direct focal allocation inferred."
+      ],
+      [
+        "forest_regen",
+        "https://research.wur.nl/en/publications/effects-of-wild-ungulates-on-the-regeneration-structure-and-funct/",
+        "Review of 433 studies; browse impacts depend on metabolic-weight density, regeneration cannot be inferred from total forage."
+      ],
+      [
+        "warm_biomass",
+        "https://biodiversity.tamu.edu/files/2013/05/Peres2000EffectsHuntingAmazonConBio-1.pdf",
+        "Abstract reports nearly 1200 kg/km² nonhunted vertebrates, below 200 heavily hunted; not a direct carrion rate."
+      ],
+      [
+        "warm_harvest",
+        "https://pubmed.ncbi.nlm.nih.gov/19765039/",
+        "Estimated sustainable wild-meat supply 39 kg/km²/year primary, 22 secondary; human harvest not direct mold man yield."
+      ],
+      [
+        "warm_spatial",
+        "https://doi.org/10.1038/s41586-025-09743-z",
+        "Amazon wild-meat production spatial heterogeneity; no constant transferable supply."
+      ]
+    ]
+  },
+  "forest": {
+    "gibberling_slots": 79420,
+    "annual_food_kg": 75768123.79065429,
+    "body_mass_and_intake": "V119i retained",
+    "seasons": [
+      "winter",
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "scenarios": [
+      {
+        "name": "constrained",
+        "prey": [
+          {
+            "name": "ungulate",
+            "stock": 800,
+            "production": 144,
+            "predation": 80,
+            "other": 64,
+            "edible": 0.65,
+            "share": 0.3,
+            "quarters": [
+              0.3,
+              0.2,
+              0.2,
+              0.3
+            ],
+            "forage": 5840
+          },
+          {
+            "name": "rodent",
+            "stock": 50,
+            "production": 150,
+            "predation": 112.5,
+            "other": 37.5,
+            "edible": 0.8,
+            "share": 0.1,
+            "quarters": [
+              0.1,
+              0.2,
+              0.4,
+              0.3
+            ],
+            "forage": 1825
+          }
+        ],
+        "annual_allocated_kg_km2": 24.599999999999998,
+        "quarter_allocated_kg_km2": [
+          5.58,
+          4.92,
+          6.720000000000001,
+          7.379999999999999
+        ],
+        "effective_yield": 19.68,
+        "area_sq_mi": 1486495.7390387636,
+        "annual_only_area_sq_mi": 1189196.5912310109,
+        "area_km2": 3850006.2901755227,
+        "forage_kg_dry_km2_year": 7665,
+        "assumed_forage_cap": 15000,
+        "forage_annual_screen": true,
+        "stock_kg_km2": 850,
+        "standing_stock_kg": 3272505346.6491942,
+        "illustrative_ungulates": 38500062.90175523,
+        "illustrative_rodents": 3850006290.175523,
+        "other_predator_edible_kg_km2": 117.4,
+        "inedible_predation_mass_kg_km2": 50.5,
+        "stress_fixed_losses_25pct_production_cut": [
+          {
+            "name": "ungulate",
+            "closing_stock": 764,
+            "stock_shortfall": 36
+          },
+          {
+            "name": "rodent",
+            "closing_stock": 12.5,
+            "stock_shortfall": 37.5
+          }
+        ],
+        "stress_proportional_flow_cut_area_multiplier": 1.3333333333333333,
+        "note": "Annual biomass replacement only, not age/sex or species-specific demographic equilibrium. Rodent and ungulate food budgets distinct from one another; no natural carrion credit, no competing predator catalogue credit. Seasonal fractions assumed, equal quarter demand, no between-quarter storage assumed. Productive forage ceiling is higher design assumption, not measured."
+      },
+      {
+        "name": "reference",
+        "prey": [
+          {
+            "name": "ungulate",
+            "stock": 1200,
+            "production": 216,
+            "predation": 130,
+            "other": 86,
+            "edible": 0.65,
+            "share": 0.35,
+            "quarters": [
+              0.3,
+              0.2,
+              0.2,
+              0.3
+            ],
+            "forage": 8760
+          },
+          {
+            "name": "rodent",
+            "stock": 80,
+            "production": 240,
+            "predation": 180,
+            "other": 60,
+            "edible": 0.8,
+            "share": 0.1,
+            "quarters": [
+              0.1,
+              0.2,
+              0.4,
+              0.3
+            ],
+            "forage": 2920
+          }
+        ],
+        "annual_allocated_kg_km2": 43.974999999999994,
+        "quarter_allocated_kg_km2": [
+          10.312499999999998,
+          8.795,
+          11.675,
+          13.192499999999999
+        ],
+        "effective_yield": 35.18,
+        "area_sq_mi": 831558.730650451,
+        "annual_only_area_sq_mi": 665246.984520361,
+        "area_km2": 2153727.2254307643,
+        "forage_kg_dry_km2_year": 11680,
+        "assumed_forage_cap": 15000,
+        "forage_annual_screen": true,
+        "stock_kg_km2": 1280,
+        "standing_stock_kg": 2756770848.5513783,
+        "illustrative_ungulates": 32305908.381461464,
+        "illustrative_rodents": 3445963560.689223,
+        "other_predator_edible_kg_km2": 184.525,
+        "inedible_predation_mass_kg_km2": 81.5,
+        "stress_fixed_losses_25pct_production_cut": [
+          {
+            "name": "ungulate",
+            "closing_stock": 1146,
+            "stock_shortfall": 54
+          },
+          {
+            "name": "rodent",
+            "closing_stock": 20,
+            "stock_shortfall": 60
+          }
+        ],
+        "stress_proportional_flow_cut_area_multiplier": 1.3333333333333333,
+        "note": "Annual biomass replacement only, not age/sex or species-specific demographic equilibrium. Rodent and ungulate food budgets distinct from one another; no natural carrion credit, no competing predator catalogue credit. Seasonal fractions assumed, equal quarter demand, no between-quarter storage assumed. Productive forage ceiling is higher design assumption, not measured."
+      },
+      {
+        "name": "productive",
+        "prey": [
+          {
+            "name": "ungulate",
+            "stock": 1800,
+            "production": 324,
+            "predation": 195,
+            "other": 129,
+            "edible": 0.65,
+            "share": 0.45,
+            "quarters": [
+              0.3,
+              0.2,
+              0.2,
+              0.3
+            ],
+            "forage": 13140
+          },
+          {
+            "name": "rodent",
+            "stock": 100,
+            "production": 300,
+            "predation": 225,
+            "other": 75,
+            "edible": 0.8,
+            "share": 0.2,
+            "quarters": [
+              0.1,
+              0.2,
+              0.4,
+              0.3
+            ],
+            "forage": 3650
+          }
+        ],
+        "annual_allocated_kg_km2": 93.0375,
+        "quarter_allocated_kg_km2": [
+          20.71125,
+          18.6075,
+          25.8075,
+          27.911249999999995
+        ],
+        "effective_yield": 74.43,
+        "area_sq_mi": 393043.6133855013,
+        "annual_only_area_sq_mi": 314434.8907084011,
+        "area_km2": 1017978.2855119478,
+        "forage_kg_dry_km2_year": 16790,
+        "assumed_forage_cap": 30000,
+        "forage_annual_screen": true,
+        "stock_kg_km2": 1900,
+        "standing_stock_kg": 1934158742.472701,
+        "illustrative_ungulates": 22904511.424018826,
+        "illustrative_rodents": 2035956571.0238957,
+        "other_predator_edible_kg_km2": 213.7125,
+        "inedible_predation_mass_kg_km2": 113.25,
+        "stress_fixed_losses_25pct_production_cut": [
+          {
+            "name": "ungulate",
+            "closing_stock": 1719,
+            "stock_shortfall": 81
+          },
+          {
+            "name": "rodent",
+            "closing_stock": 25,
+            "stock_shortfall": 75
+          }
+        ],
+        "stress_proportional_flow_cut_area_multiplier": 1.3333333333333333,
+        "note": "Annual biomass replacement only, not age/sex or species-specific demographic equilibrium. Rodent and ungulate food budgets distinct from one another; no natural carrion credit, no competing predator catalogue credit. Seasonal fractions assumed, equal quarter demand, no between-quarter storage assumed. Productive forage ceiling is higher design assumption, not measured."
+      }
+    ],
+    "reference_catchment_400_member_sq_mi": 4188.1577972825535,
+    "reference_catchment_40_member_sq_mi": 418.8157797282554,
+    "warning": "Area balance not proof that randomly moving groups can access prey throughout catchments. Species replacement, crowding, competition, stochastic recruitment, vegetation and spatial connectivity unresolved."
+  },
+  "warm_forest": {
+    "mold_slots": 45000,
+    "annual_food_prior_kg": 18939006.055384688,
+    "annual_food_geometric_kg": 10132430.311333515,
+    "scenarios": [
+      {
+        "name": "constrained",
+        "stock_kg_km2": 400,
+        "annual_production_kg_km2": 100,
+        "predation_kg_km2": 60,
+        "natural_death_kg_km2": 25,
+        "other_losses_kg_km2": 15,
+        "edible_fraction": 0.7,
+        "primary_consumption_fraction": 0.55,
+        "mold_direct_hunt_share": 0.15,
+        "predation_leftovers_kg": 8.999999999999995,
+        "natural_edible_kg": 17.5,
+        "predation_access_fraction": 0.6,
+        "natural_access_fraction": 0.5,
+        "accessible_carrion_kg": 14.149999999999997,
+        "mold_carrion_share": 0.4,
+        "mold_direct_kg": 4.95,
+        "mold_carrion_kg": 5.659999999999999,
+        "other_direct_kg": 28.05,
+        "other_accessible_carrion_kg": 8.489999999999998,
+        "uncredited_edible_carrion_kg": 12.349999999999996,
+        "annual_allocated_kg_km2": 10.61,
+        "quarter_allocated_kg_km2": [
+          2.221,
+          2.801,
+          3.0839999999999996,
+          2.5039999999999996
+        ],
+        "effective_yield": 8.884,
+        "prior_mass_area_sq_mi": 823096.7040333725,
+        "geometric_mass_area_sq_mi": 440359.43431863765,
+        "geometric_annual_only_area_sq_mi": 368723.2058894229,
+        "stress_fixed_losses_25pct_production_cut_closing_stock": 375,
+        "note": "All rates and season shares assumed; empirical warm-forest biomass/harvest analogues only, no observed carrion allocation. Natural deaths and predation leftovers are distinct parts of the same biomass budget, never reallocated from primary consumption. No separate competitor credit or transformation food credit."
+      },
+      {
+        "name": "reference",
+        "stock_kg_km2": 800,
+        "annual_production_kg_km2": 200,
+        "predation_kg_km2": 120,
+        "natural_death_kg_km2": 50,
+        "other_losses_kg_km2": 30,
+        "edible_fraction": 0.7,
+        "primary_consumption_fraction": 0.55,
+        "mold_direct_hunt_share": 0.2,
+        "predation_leftovers_kg": 17.99999999999999,
+        "natural_edible_kg": 35,
+        "predation_access_fraction": 0.8,
+        "natural_access_fraction": 0.7,
+        "accessible_carrion_kg": 38.89999999999999,
+        "mold_carrion_share": 0.5,
+        "mold_direct_kg": 13.200000000000001,
+        "mold_carrion_kg": 19.449999999999996,
+        "other_direct_kg": 52.800000000000004,
+        "other_accessible_carrion_kg": 19.449999999999996,
+        "uncredited_edible_carrion_kg": 14.099999999999994,
+        "annual_allocated_kg_km2": 32.65,
+        "quarter_allocated_kg_km2": [
+          6.794,
+          8.558499999999999,
+          9.530999999999999,
+          7.766499999999999
+        ],
+        "effective_yield": 27.176,
+        "prior_mass_area_sq_mi": 269075.3281804711,
+        "geometric_mass_area_sq_mi": 143956.18245830058,
+        "geometric_annual_only_area_sq_mi": 119820.92540541431,
+        "stress_fixed_losses_25pct_production_cut_closing_stock": 750,
+        "note": "All rates and season shares assumed; empirical warm-forest biomass/harvest analogues only, no observed carrion allocation. Natural deaths and predation leftovers are distinct parts of the same biomass budget, never reallocated from primary consumption. No separate competitor credit or transformation food credit."
+      },
+      {
+        "name": "productive",
+        "stock_kg_km2": 1200,
+        "annual_production_kg_km2": 300,
+        "predation_kg_km2": 180,
+        "natural_death_kg_km2": 75,
+        "other_losses_kg_km2": 45,
+        "edible_fraction": 0.7,
+        "primary_consumption_fraction": 0.55,
+        "mold_direct_hunt_share": 0.25,
+        "predation_leftovers_kg": 26.999999999999986,
+        "natural_edible_kg": 52.5,
+        "predation_access_fraction": 0.8,
+        "natural_access_fraction": 0.7,
+        "accessible_carrion_kg": 58.349999999999994,
+        "mold_carrion_share": 0.6,
+        "mold_direct_kg": 24.750000000000004,
+        "mold_carrion_kg": 35.01,
+        "other_direct_kg": 74.25000000000001,
+        "other_accessible_carrion_kg": 23.34,
+        "uncredited_edible_carrion_kg": 21.14999999999999,
+        "annual_allocated_kg_km2": 59.760000000000005,
+        "quarter_allocated_kg_km2": [
+          12.447000000000001,
+          15.682500000000001,
+          17.433,
+          14.197500000000002
+        ],
+        "effective_yield": 49.788000000000004,
+        "prior_mass_area_sq_mi": 146870.5535195726,
+        "geometric_mass_area_sq_mi": 78576.22749431142,
+        "geometric_annual_only_area_sq_mi": 65464.41121965824,
+        "stress_fixed_losses_25pct_production_cut_closing_stock": 1125,
+        "note": "All rates and season shares assumed; empirical warm-forest biomass/harvest analogues only, no observed carrion allocation. Natural deaths and predation leftovers are distinct parts of the same biomass budget, never reallocated from primary consumption. No separate competitor credit or transformation food credit."
+      }
+    ],
+    "warning": "Use animal-only carrion; no body-conversion food credit, no free carrion, no direct overlap with temperate forest or other warm consumers."
+  },
+  "membership": {
+    "rat": [
+      {
+        "scope": "ordinary_rat",
+        "groups": [
+          {
+            "size": 1,
+            "member_start": 1,
+            "member_end": 1
+          },
+          {
+            "size": 2,
+            "member_start": 2,
+            "member_end": 3
+          },
+          {
+            "size": 3,
+            "member_start": 4,
+            "member_end": 6
+          },
+          {
+            "size": 4,
+            "member_start": 7,
+            "member_end": 10
+          },
+          {
+            "size": 5,
+            "member_start": 11,
+            "member_end": 15
+          },
+          {
+            "size": 6,
+            "member_start": 16,
+            "member_end": 21
+          },
+          {
+            "size": 7,
+            "member_start": 22,
+            "member_end": 28
+          },
+          {
+            "size": 8,
+            "member_start": 29,
+            "member_end": 36
+          },
+          {
+            "size": 9,
+            "member_start": 37,
+            "member_end": 45
+          },
+          {
+            "size": 10,
+            "member_start": 46,
+            "member_end": 55
+          },
+          {
+            "size": 11,
+            "member_start": 56,
+            "member_end": 66
+          },
+          {
+            "size": 12,
+            "member_start": 67,
+            "member_end": 78
+          },
+          {
+            "size": 13,
+            "member_start": 79,
+            "member_end": 91
+          },
+          {
+            "size": 14,
+            "member_start": 92,
+            "member_end": 105
+          },
+          {
+            "size": 15,
+            "member_start": 106,
+            "member_end": 120
+          },
+          {
+            "size": 16,
+            "member_start": 121,
+            "member_end": 136
+          },
+          {
+            "size": 17,
+            "member_start": 137,
+            "member_end": 153
+          },
+          {
+            "size": 18,
+            "member_start": 154,
+            "member_end": 171
+          },
+          {
+            "size": 19,
+            "member_start": 172,
+            "member_end": 190
+          },
+          {
+            "size": 20,
+            "member_start": 191,
+            "member_end": 210
+          },
+          {
+            "size": 21,
+            "member_start": 211,
+            "member_end": 231
+          },
+          {
+            "size": 22,
+            "member_start": 232,
+            "member_end": 253
+          },
+          {
+            "size": 23,
+            "member_start": 254,
+            "member_end": 276
+          },
+          {
+            "size": 24,
+            "member_start": 277,
+            "member_end": 300
+          },
+          {
+            "size": 25,
+            "member_start": 301,
+            "member_end": 325
+          },
+          {
+            "size": 26,
+            "member_start": 326,
+            "member_end": 351
+          },
+          {
+            "size": 27,
+            "member_start": 352,
+            "member_end": 378
+          },
+          {
+            "size": 28,
+            "member_start": 379,
+            "member_end": 406
+          },
+          {
+            "size": 29,
+            "member_start": 407,
+            "member_end": 435
+          },
+          {
+            "size": 30,
+            "member_start": 436,
+            "member_end": 465
+          },
+          {
+            "size": 31,
+            "member_start": 466,
+            "member_end": 496
+          },
+          {
+            "size": 32,
+            "member_start": 497,
+            "member_end": 528
+          },
+          {
+            "size": 33,
+            "member_start": 529,
+            "member_end": 561
+          },
+          {
+            "size": 34,
+            "member_start": 562,
+            "member_end": 595
+          },
+          {
+            "size": 35,
+            "member_start": 596,
+            "member_end": 630
+          },
+          {
+            "size": 36,
+            "member_start": 631,
+            "member_end": 666
+          },
+          {
+            "size": 37,
+            "member_start": 667,
+            "member_end": 703
+          },
+          {
+            "size": 38,
+            "member_start": 704,
+            "member_end": 741
+          },
+          {
+            "size": 39,
+            "member_start": 742,
+            "member_end": 780
+          },
+          {
+            "size": 40,
+            "member_start": 781,
+            "member_end": 820
+          },
+          {
+            "size": 41,
+            "member_start": 821,
+            "member_end": 861
+          },
+          {
+            "size": 42,
+            "member_start": 862,
+            "member_end": 903
+          },
+          {
+            "size": 43,
+            "member_start": 904,
+            "member_end": 946
+          },
+          {
+            "size": 44,
+            "member_start": 947,
+            "member_end": 990
+          },
+          {
+            "size": 45,
+            "member_start": 991,
+            "member_end": 1035
+          },
+          {
+            "size": 46,
+            "member_start": 1036,
+            "member_end": 1081
+          },
+          {
+            "size": 47,
+            "member_start": 1082,
+            "member_end": 1128
+          },
+          {
+            "size": 48,
+            "member_start": 1129,
+            "member_end": 1176
+          },
+          {
+            "size": 49,
+            "member_start": 1177,
+            "member_end": 1225
+          },
+          {
+            "size": 50,
+            "member_start": 1226,
+            "member_end": 1275
+          },
+          {
+            "size": 51,
+            "member_start": 1276,
+            "member_end": 1326
+          },
+          {
+            "size": 52,
+            "member_start": 1327,
+            "member_end": 1378
+          },
+          {
+            "size": 53,
+            "member_start": 1379,
+            "member_end": 1431
+          },
+          {
+            "size": 54,
+            "member_start": 1432,
+            "member_end": 1485
+          },
+          {
+            "size": 55,
+            "member_start": 1486,
+            "member_end": 1540
+          },
+          {
+            "size": 56,
+            "member_start": 1541,
+            "member_end": 1596
+          },
+          {
+            "size": 57,
+            "member_start": 1597,
+            "member_end": 1653
+          },
+          {
+            "size": 58,
+            "member_start": 1654,
+            "member_end": 1711
+          },
+          {
+            "size": 59,
+            "member_start": 1712,
+            "member_end": 1770
+          },
+          {
+            "size": 60,
+            "member_start": 1771,
+            "member_end": 1830
+          },
+          {
+            "size": 61,
+            "member_start": 1831,
+            "member_end": 1891
+          },
+          {
+            "size": 62,
+            "member_start": 1892,
+            "member_end": 1953
+          },
+          {
+            "size": 63,
+            "member_start": 1954,
+            "member_end": 2016
+          },
+          {
+            "size": 64,
+            "member_start": 2017,
+            "member_end": 2080
+          },
+          {
+            "size": 65,
+            "member_start": 2081,
+            "member_end": 2145
+          },
+          {
+            "size": 66,
+            "member_start": 2146,
+            "member_end": 2211
+          },
+          {
+            "size": 67,
+            "member_start": 2212,
+            "member_end": 2278
+          },
+          {
+            "size": 68,
+            "member_start": 2279,
+            "member_end": 2346
+          },
+          {
+            "size": 69,
+            "member_start": 2347,
+            "member_end": 2415
+          },
+          {
+            "size": 70,
+            "member_start": 2416,
+            "member_end": 2485
+          },
+          {
+            "size": 71,
+            "member_start": 2486,
+            "member_end": 2556
+          },
+          {
+            "size": 72,
+            "member_start": 2557,
+            "member_end": 2628
+          },
+          {
+            "size": 73,
+            "member_start": 2629,
+            "member_end": 2701
+          },
+          {
+            "size": 74,
+            "member_start": 2702,
+            "member_end": 2775
+          },
+          {
+            "size": 75,
+            "member_start": 2776,
+            "member_end": 2850
+          },
+          {
+            "size": 76,
+            "member_start": 2851,
+            "member_end": 2926
+          },
+          {
+            "size": 77,
+            "member_start": 2927,
+            "member_end": 3003
+          },
+          {
+            "size": 78,
+            "member_start": 3004,
+            "member_end": 3081
+          },
+          {
+            "size": 79,
+            "member_start": 3082,
+            "member_end": 3160
+          },
+          {
+            "size": 80,
+            "member_start": 3161,
+            "member_end": 3240
+          },
+          {
+            "size": 81,
+            "member_start": 3241,
+            "member_end": 3321
+          },
+          {
+            "size": 82,
+            "member_start": 3322,
+            "member_end": 3403
+          },
+          {
+            "size": 83,
+            "member_start": 3404,
+            "member_end": 3486
+          },
+          {
+            "size": 84,
+            "member_start": 3487,
+            "member_end": 3570
+          },
+          {
+            "size": 85,
+            "member_start": 3571,
+            "member_end": 3655
+          },
+          {
+            "size": 86,
+            "member_start": 3656,
+            "member_end": 3741
+          },
+          {
+            "size": 87,
+            "member_start": 3742,
+            "member_end": 3828
+          },
+          {
+            "size": 88,
+            "member_start": 3829,
+            "member_end": 3916
+          },
+          {
+            "size": 89,
+            "member_start": 3917,
+            "member_end": 4005
+          },
+          {
+            "size": 90,
+            "member_start": 4006,
+            "member_end": 4095
+          },
+          {
+            "size": 91,
+            "member_start": 4096,
+            "member_end": 4186
+          },
+          {
+            "size": 92,
+            "member_start": 4187,
+            "member_end": 4278
+          },
+          {
+            "size": 93,
+            "member_start": 4279,
+            "member_end": 4371
+          },
+          {
+            "size": 94,
+            "member_start": 4372,
+            "member_end": 4465
+          },
+          {
+            "size": 95,
+            "member_start": 4466,
+            "member_end": 4560
+          },
+          {
+            "size": 96,
+            "member_start": 4561,
+            "member_end": 4656
+          },
+          {
+            "size": 97,
+            "member_start": 4657,
+            "member_end": 4753
+          },
+          {
+            "size": 98,
+            "member_start": 4754,
+            "member_end": 4851
+          },
+          {
+            "size": 99,
+            "member_start": 4852,
+            "member_end": 4950
+          },
+          {
+            "size": 100,
+            "member_start": 4951,
+            "member_end": 5050
+          }
+        ],
+        "raw_profile": "V7A011",
+        "scope_note": "Unitalicized range, separate ordinary rat family obligation; no black/brown/brush all-species duplication."
+      },
+      {
+        "scope": "giant_rat",
+        "groups": [
+          {
+            "size": 5,
+            "member_start": 1,
+            "member_end": 5
+          },
+          {
+            "size": 6,
+            "member_start": 6,
+            "member_end": 11
+          },
+          {
+            "size": 7,
+            "member_start": 12,
+            "member_end": 18
+          },
+          {
+            "size": 8,
+            "member_start": 19,
+            "member_end": 26
+          },
+          {
+            "size": 9,
+            "member_start": 27,
+            "member_end": 35
+          },
+          {
+            "size": 10,
+            "member_start": 36,
+            "member_end": 45
+          },
+          {
+            "size": 11,
+            "member_start": 46,
+            "member_end": 56
+          },
+          {
+            "size": 12,
+            "member_start": 57,
+            "member_end": 68
+          },
+          {
+            "size": 13,
+            "member_start": 69,
+            "member_end": 81
+          },
+          {
+            "size": 14,
+            "member_start": 82,
+            "member_end": 95
+          },
+          {
+            "size": 15,
+            "member_start": 96,
+            "member_end": 110
+          },
+          {
+            "size": 16,
+            "member_start": 111,
+            "member_end": 126
+          },
+          {
+            "size": 17,
+            "member_start": 127,
+            "member_end": 143
+          },
+          {
+            "size": 18,
+            "member_start": 144,
+            "member_end": 161
+          },
+          {
+            "size": 19,
+            "member_start": 162,
+            "member_end": 180
+          },
+          {
+            "size": 20,
+            "member_start": 181,
+            "member_end": 200
+          },
+          {
+            "size": 21,
+            "member_start": 201,
+            "member_end": 221
+          },
+          {
+            "size": 22,
+            "member_start": 222,
+            "member_end": 243
+          },
+          {
+            "size": 23,
+            "member_start": 244,
+            "member_end": 266
+          },
+          {
+            "size": 24,
+            "member_start": 267,
+            "member_end": 290
+          },
+          {
+            "size": 25,
+            "member_start": 291,
+            "member_end": 315
+          },
+          {
+            "size": 26,
+            "member_start": 316,
+            "member_end": 341
+          },
+          {
+            "size": 27,
+            "member_start": 342,
+            "member_end": 368
+          },
+          {
+            "size": 28,
+            "member_start": 369,
+            "member_end": 396
+          },
+          {
+            "size": 29,
+            "member_start": 397,
+            "member_end": 425
+          },
+          {
+            "size": 30,
+            "member_start": 426,
+            "member_end": 455
+          },
+          {
+            "size": 31,
+            "member_start": 456,
+            "member_end": 486
+          },
+          {
+            "size": 32,
+            "member_start": 487,
+            "member_end": 518
+          },
+          {
+            "size": 33,
+            "member_start": 519,
+            "member_end": 551
+          },
+          {
+            "size": 34,
+            "member_start": 552,
+            "member_end": 585
+          },
+          {
+            "size": 35,
+            "member_start": 586,
+            "member_end": 620
+          },
+          {
+            "size": 36,
+            "member_start": 621,
+            "member_end": 656
+          },
+          {
+            "size": 37,
+            "member_start": 657,
+            "member_end": 693
+          },
+          {
+            "size": 38,
+            "member_start": 694,
+            "member_end": 731
+          },
+          {
+            "size": 39,
+            "member_start": 732,
+            "member_end": 770
+          },
+          {
+            "size": 40,
+            "member_start": 771,
+            "member_end": 810
+          },
+          {
+            "size": 41,
+            "member_start": 811,
+            "member_end": 851
+          },
+          {
+            "size": 42,
+            "member_start": 852,
+            "member_end": 893
+          },
+          {
+            "size": 43,
+            "member_start": 894,
+            "member_end": 936
+          },
+          {
+            "size": 44,
+            "member_start": 937,
+            "member_end": 980
+          },
+          {
+            "size": 45,
+            "member_start": 981,
+            "member_end": 1025
+          },
+          {
+            "size": 46,
+            "member_start": 1026,
+            "member_end": 1071
+          },
+          {
+            "size": 47,
+            "member_start": 1072,
+            "member_end": 1118
+          },
+          {
+            "size": 48,
+            "member_start": 1119,
+            "member_end": 1166
+          },
+          {
+            "size": 49,
+            "member_start": 1167,
+            "member_end": 1215
+          },
+          {
+            "size": 50,
+            "member_start": 1216,
+            "member_end": 1265
+          }
+        ],
+        "raw_profile": "V7A011",
+        "scope_note": "Italicized range, independent giant-rat allocation."
+      }
+    ],
+    "dwarf_max_home_example": {
+      "ordinary": 400,
+      "leadership_roles_if_additive": 18,
+      "additional_home_roles": 20,
+      "conditional_all_male": 438,
+      "females": 219,
+      "children_rounded_up": 110,
+      "total": 767,
+      "note": "One max household example, not 361 additional cities. Leadership overlaps unresolved; not booked."
+    },
+    "elf_max_camp_example": {
+      "ordinary": 200,
+      "explicit_encounter_leaders": 25,
+      "additional_camp_leaders": 19,
+      "conditional_all_male": 244,
+      "females": 244,
+      "children": 122,
+      "total": 610,
+      "note": "Conditional largest camp membership if all ordinary and leaders male; female fighters and other bands may overlap only with explicit membership. Not booked."
+    },
+    "mold_thornies": {
+      "ordinary_encounter_groups": 19,
+      "ordinary_encounter_slots": 209,
+      "max_packs_in_one_settlement": 4,
+      "max_pack_members": 20,
+      "max_settlement_members": 80,
+      "additional_members_if_4_disjoint_max_packs_and_existing_20_group_reused": 60,
+      "conditional_extra_max_chief": 1,
+      "conditional_extra_max_chief_guards": 8,
+      "note": "Largest settlement only, no multiplier by every encounter group; no extra area booked yet. Hunting-party association probability not a universal simultaneous requirement."
+    }
+  },
+  "world_scenarios": [
+    {
+      "name": "constrained",
+      "forest_area_sq_mi": 1486495.7390387636,
+      "warm_forest_area_sq_mi": 823096.7040333725,
+      "mold_mass_model": "V119g_prior",
+      "other_reservations_sq_mi": 838584.1848928992,
+      "area_sq_mi": 3148176.6279650354,
+      "radius_mi": 500.52366181181196,
+      "land_sq_mi": 3105852.461542264,
+      "marine_sq_mi": 41749.00980890709,
+      "freshwater_sq_mi": 575.1566138641688,
+      "change_vs_v119i_reference_pct": 79.6135711202745
+    },
+    {
+      "name": "reference",
+      "forest_area_sq_mi": 831558.730650451,
+      "warm_forest_area_sq_mi": 269075.3281804711,
+      "mold_mass_model": "V119g_prior",
+      "other_reservations_sq_mi": 838584.1848928992,
+      "area_sq_mi": 1939218.2437238214,
+      "radius_mi": 392.83340567130364,
+      "land_sq_mi": 1896894.07730105,
+      "marine_sq_mi": 41749.00980890709,
+      "freshwater_sq_mi": 575.1566138641688,
+      "change_vs_v119i_reference_pct": 10.638618825516177
+    },
+    {
+      "name": "reference_geometric_mold",
+      "forest_area_sq_mi": 831558.730650451,
+      "warm_forest_area_sq_mi": 143956.18245830058,
+      "mold_mass_model": "geometric_included_rank_candidate",
+      "other_reservations_sq_mi": 838584.1848928992,
+      "area_sq_mi": 1814099.098001651,
+      "radius_mi": 379.9492325992457,
+      "land_sq_mi": 1771774.9315788797,
+      "marine_sq_mi": 41749.00980890709,
+      "freshwater_sq_mi": 575.1566138641688,
+      "change_vs_v119i_reference_pct": 3.5001703728308797
+    },
+    {
+      "name": "productive_geometric_mold",
+      "forest_area_sq_mi": 393043.6133855013,
+      "warm_forest_area_sq_mi": 78576.22749431142,
+      "mold_mass_model": "geometric_included_rank_candidate",
+      "other_reservations_sq_mi": 838584.1848928992,
+      "area_sq_mi": 1310204.0257727122,
+      "radius_mi": 322.89738862417903,
+      "land_sq_mi": 1267879.859349941,
+      "marine_sq_mi": 41749.00980890709,
+      "freshwater_sq_mi": 575.1566138641688,
+      "change_vs_v119i_reference_pct": -25.248659216013138
+    }
+  ],
+  "arithmetic_assertions_passed": 62,
+  "validation": "JS arithmetic and explicit rat group partitions only; canonical catalogue validator not executed, new source images not inspected, global census and physical placement null."
+}
