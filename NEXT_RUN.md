@@ -1,8 +1,6 @@
-# Next run — V119m (V119l provisional overlay)
+# Next run — V119n (V119m spatial overlay)
 
-Read `research/reconciliation/v119l_marine_spatial.json`, V119k species forest and V119j warm forest. Option A permanent. V119l reference 2051036 mi²; marine 84845 mi²; forest accessibility/shock scenarios conditional, not feasible bounds. Canonical V119g; historical atlas V119f; no human demographic refinements.
+Read `research/reconciliation/v119m_spatial_forest.json` and `scripts/v119m_spatial_forest.mjs`; V119l marine and V119k species models inherited. Option A permanent. V119l reference remains 2051036 mi², conditional only. V119m tests 10 explicit patch/movement scenarios; none is verified placement or persistence. No human demographic refinement. Canonical V119g; historical atlas V119f.
 
-1. Marine: reconcile named animal prey stocks, coastal/deep/cold habitats, giant whale/leviathan and squid diets, fish/cephalopod production, marine mammal replacement and migration. Forest: convert accessible fractions into explicit landscape patches and movement simulation; retain competing predators, test stochastic recovery. No unverified overlaps.
-2. Integrate rat and sprite overlay, dwarf/elf membership, thornies and owlbear claims only after standalone catalogue validation. Audit generic agricultural assumptions separately; preserve all plane and scoped requirements. Repack geometry after capacity tests. No Twin Peaks data.
-
-Previous checkpoint: V119k species-level forest model and script, V119j biomass model and V119i source audit remain unchanged in history.
+1. Prioritize area-driving structural assumptions: inspect V119m group-level deficits and derive a local prey-stock/renewal model or source-compatible alternatives. Compare spatial accessibility, diet and group movement; do not claim area alone fixes local access. Marine: resolve actual prey species, coastal/deep/cold habitat and giant/leviathan diet, marine mammal replacement. 
+2. Catalogue: rat scope, sprite, elf/dwarf/associated obligations, thornies, owlbear; run standalone validator before canonical edits. Generic agricultural and water/underground capacity audits independent of captive demographic optimization. Preserve all source obligations and plane constraints. No Twin Peaks data.
