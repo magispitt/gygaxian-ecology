@@ -95,3 +95,18 @@ unbounded/presence obligations, settlements, collective bodies, insects per
 swarm, patches and host-controlled capacities. Do not turn uncertain source
 scope into an invented finite solution or apply new area credit. V119s
 geography unchanged; no member identities or physical capacity asserted.
+
+## V119u settlement census and membership (M2 Prompt 6)
+
+Use `research/reconciliation/v119u_settlement_census.json` and its four
+hash-linked membership case partitions alongside V119t. Reproduce with
+`node scripts/compile_settlement_census_v119u.mjs`; see
+`docs/SETTLEMENT_CENSUS_V119U.md` and
+`data/settlement_source_review_v119u.json`. Explicit intervals are local
+to case and phase; group_layout_ref repeats a layout only, not identities.
+Do not combine mutually exclusive local cases, mistake a title/role for
+a distinct person, or grant global stock/area credit. All 44 numeric
+own-settlement references have local certificates; four unquantified
+contexts and 74 claims of all types without case remain. Keep V119t
+unbounded/conditional supports and unresolved site/age/sex/plane/phase
+compatibility. V119p.1 inherited area and fixed user decisions unchanged.

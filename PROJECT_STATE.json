@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M2 Prompt 5 delivered: active encounter obligation register covers 693 profiles; incomplete and conditional source scopes remain; no membership or census allocated; await next specified prompt",
+  "phase": "M2 Prompt 6 delivered: provisional local settlement census and identity membership certificates; all numeric own-settlement claims locally witnessed; scope and global census unresolved; await next specified prompt",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -410,7 +410,8 @@
       362,
       364
     ],
-    "v119t_scope": "Authorized 391-page MM2E_1994 PDF checksum matched; fresh original cell review for 24 held profiles (16 printed pages), accompanying extracted prose, 22 additional targeted text-reviewed profiles, 21 generic dragon interpretations from p63 with inherited individual tables; all other provenance inherited."
+    "v119t_scope": "Authorized 391-page MM2E_1994 PDF checksum matched; fresh original cell review for 24 held profiles (16 printed pages), accompanying extracted prose, 22 additional targeted text-reviewed profiles, 21 generic dragon interpretations from p63 with inherited individual tables; all other provenance inherited.",
+    "v119u_scope": "Authorized MM2E_1994 PDF (391 pages) checksum matched; fresh extracted prose at printed pp95,108–109,209,256,295,358–359, no fresh statistical image verification. Original field provenance and older evidence IDs intact."
   },
   "confirmed_missing_profiles": [],
   "resolved_missing_profiles": [
@@ -3174,14 +3175,14 @@
     "regional_assertions_passed": 21
   },
   "active_baseline": {
-    "version": "V119t",
+    "version": "V119u",
     "legacy_canonical_baseline": "V119g",
     "scoped_register": "data/scoped_requirements_v119o.json",
     "integrated": "research/reconciliation/v119p_integrated_world.json",
     "regional_bridge": "research/reconciliation/v119p_regional_bridge.json",
     "candidate": "explicit_elf_ranks",
     "area_sq_mi": 2052523.656462338,
-    "status": "active encounter obligation index over unchanged conditional V119s/V119r/V119q geography; no actual population, capacity or feasible bound",
+    "status": "conditional local settlement membership certificates over unchanged V119t encounter obligations and V119s geography; no global identity, placement, population or resource credit",
     "regional_atlas": "research/reconciliation/v119q_regional_atlas.json",
     "regional_atlas_visual": "research/reconciliation/v119q_regional_atlas.svg",
     "geographic_constraints": "research/reconciliation/v119r_geographic_constraints.json",
@@ -3198,7 +3199,10 @@
     "capacity_habitat_coverage": "research/reconciliation/v119s_habitat_coverage.json",
     "encounter_register": "research/reconciliation/v119t_encounter_register.json",
     "encounter_source_audit": "data/encounter_source_audit_v119t.json",
-    "geography_version": "V119s"
+    "geography_version": "V119s",
+    "settlement_census": "research/reconciliation/v119u_settlement_census.json",
+    "settlement_source_review": "data/settlement_source_review_v119u.json",
+    "encounter_version": "V119t"
   },
   "m0_verification": {
     "date": "2026-12-24",
@@ -3630,6 +3634,450 @@
       "physical_placement_verified": 0
     },
     "status": "register coverage passes; unresolved source support and scope retained; no census or physical placement",
+    "unchanged_geographic_reference_sq_mi": 2052523.656462338
+  },
+  "v119u_settlement_census": {
+    "date": "2026-12-24",
+    "parent_commit": "799a3460f2929ed4aaf1db178db00200ff5e4a3c",
+    "file": "research/reconciliation/v119u_settlement_census.json",
+    "parts": [
+      {
+        "path": "research/reconciliation/v119u_membership_cases_1.json",
+        "cases": 99,
+        "sha256": "272b8747d0d2f41f0655ee2a7fc3aa3624d9f26ef89d64cf1716747012301911"
+      },
+      {
+        "path": "research/reconciliation/v119u_membership_cases_2.json",
+        "cases": 35,
+        "sha256": "a02e3ca9cb920185c405281e0ab196dbb24c7b23990872e405363f49b0fa6ad9"
+      },
+      {
+        "path": "research/reconciliation/v119u_membership_cases_3.json",
+        "cases": 10,
+        "sha256": "3e05eafaedcf33fa5effd3d73f6c8b84c1def30b9fab20c3614fbb707e6fff53"
+      },
+      {
+        "path": "research/reconciliation/v119u_membership_cases_4.json",
+        "cases": 18,
+        "sha256": "92e6e7a7fcab72fa41be1077099380fb19578fc4294744f67770ce6442b3ae6e"
+      }
+    ],
+    "source_review": "data/settlement_source_review_v119u.json",
+    "script": "scripts/compile_settlement_census_v119u.mjs",
+    "report": "docs/SETTLEMENT_CENSUS_V119U.md",
+    "summary": {
+      "catalogue_profiles": 693,
+      "v113_claims": 271,
+      "own_settlement_claims": 48,
+      "numeric_own_settlement_claims": 44,
+      "numeric_settlement_with_local_certificate": 44,
+      "unquantified_settlements": [
+        "CEN-0063",
+        "CEN-0101",
+        "CEN-0102",
+        "CEN-0103"
+      ],
+      "inherited_reference_cases": 99,
+      "new_membership_cases": 63,
+      "conditional_inherited_case_overlays": 35,
+      "overlay_distinct_profiles": 25,
+      "claims_with_new_membership": 93,
+      "claims_with_historical_case": 194,
+      "claims_without_local_case": 74,
+      "overlay_distinct_encounter_scopes": 25,
+      "negative_fixtures": 5,
+      "population_credit_authorized": 0,
+      "resource_credit_authorized": 0,
+      "global_census": null,
+      "physical_placement_verified": 0,
+      "feasibility": "not_demonstrated"
+    },
+    "priority": [
+      {
+        "id": "V119u/elf_balanced",
+        "family": "elf",
+        "branch": "balanced",
+        "census": {
+          "independent_band_group": "S0141:encounter:178",
+          "independent_band_total": 200,
+          "ordinary": 19910,
+          "encounter_ranks": 1959,
+          "encounter_total": 21869,
+          "max_camp": 305,
+          "adult_males": 122,
+          "adult_females": 122,
+          "children": 61,
+          "camp_additional_members": 80,
+          "elf_union": 21949,
+          "unicorns": 30,
+          "giant_eagles": 12
+        }
+      },
+      {
+        "id": "V119u/elf_all_male",
+        "family": "elf",
+        "branch": "all_male",
+        "census": {
+          "independent_band_group": "S0141:encounter:178",
+          "independent_band_total": 200,
+          "ordinary": 19910,
+          "encounter_ranks": 1959,
+          "encounter_total": 21869,
+          "max_camp": 610,
+          "adult_males": 244,
+          "adult_females": 244,
+          "children": 122,
+          "camp_additional_members": 385,
+          "elf_union": 22254,
+          "unicorns": 30,
+          "giant_eagles": 12
+        }
+      },
+      {
+        "id": "V119u/S0121_nested_balanced",
+        "family": "S0121",
+        "branch": "nested_balanced",
+        "census": {
+          "ordinary": 79420,
+          "rank_roles": 2898,
+          "additional_encounter_members": 0,
+          "home": 490,
+          "adult_males": 280,
+          "adult_females": 140,
+          "children": 70,
+          "additional_home_members": 90,
+          "dwarf_union": 79510
+        }
+      },
+      {
+        "id": "V119u/S0121_nested_all_male",
+        "family": "S0121",
+        "branch": "nested_all_male",
+        "census": {
+          "ordinary": 79420,
+          "rank_roles": 2898,
+          "additional_encounter_members": 0,
+          "home": 735,
+          "adult_males": 420,
+          "adult_females": 210,
+          "children": 105,
+          "additional_home_members": 335,
+          "dwarf_union": 79755
+        }
+      },
+      {
+        "id": "V119u/S0121_additive_balanced",
+        "family": "S0121",
+        "branch": "additive_balanced",
+        "census": {
+          "ordinary": 79420,
+          "rank_roles": 2898,
+          "additional_encounter_members": 2898,
+          "home": 511,
+          "adult_males": 292,
+          "adult_females": 146,
+          "children": 73,
+          "additional_home_members": 93,
+          "dwarf_union": 82411
+        }
+      },
+      {
+        "id": "V119u/S0121_additive_all_male",
+        "family": "S0121",
+        "branch": "additive_all_male",
+        "census": {
+          "ordinary": 79420,
+          "rank_roles": 2898,
+          "additional_encounter_members": 2898,
+          "home": 767,
+          "adult_males": 438,
+          "adult_females": 219,
+          "children": 110,
+          "additional_home_members": 349,
+          "dwarf_union": 82667
+        }
+      },
+      {
+        "id": "V119u/S0122_nested_balanced",
+        "family": "S0122",
+        "branch": "nested_balanced",
+        "census": {
+          "ordinary": 79420,
+          "rank_roles": 2898,
+          "additional_encounter_members": 0,
+          "home": 490,
+          "adult_males": 280,
+          "adult_females": 140,
+          "children": 70,
+          "additional_home_members": 90,
+          "dwarf_union": 79510
+        }
+      },
+      {
+        "id": "V119u/S0122_nested_all_male",
+        "family": "S0122",
+        "branch": "nested_all_male",
+        "census": {
+          "ordinary": 79420,
+          "rank_roles": 2898,
+          "additional_encounter_members": 0,
+          "home": 735,
+          "adult_males": 420,
+          "adult_females": 210,
+          "children": 105,
+          "additional_home_members": 335,
+          "dwarf_union": 79755
+        }
+      },
+      {
+        "id": "V119u/S0122_additive_balanced",
+        "family": "S0122",
+        "branch": "additive_balanced",
+        "census": {
+          "ordinary": 79420,
+          "rank_roles": 2898,
+          "additional_encounter_members": 2898,
+          "home": 511,
+          "adult_males": 292,
+          "adult_females": 146,
+          "children": 73,
+          "additional_home_members": 93,
+          "dwarf_union": 82411
+        }
+      },
+      {
+        "id": "V119u/S0122_additive_all_male",
+        "family": "S0122",
+        "branch": "additive_all_male",
+        "census": {
+          "ordinary": 79420,
+          "rank_roles": 2898,
+          "additional_encounter_members": 2898,
+          "home": 767,
+          "adult_males": 438,
+          "adult_females": 219,
+          "children": 110,
+          "additional_home_members": 349,
+          "dwarf_union": 82667
+        }
+      },
+      {
+        "id": "V119u/S0121_guard_brown_bear",
+        "family": "S0121_guard_alternative",
+        "branch": "brown_bear",
+        "census": {
+          "home_profile": "S0121",
+          "guard_profile": "S0022",
+          "guard_members": 8
+        }
+      },
+      {
+        "id": "V119u/S0121_guard_wolf",
+        "family": "S0121_guard_alternative",
+        "branch": "wolf",
+        "census": {
+          "home_profile": "S0121",
+          "guard_profile": "S0478",
+          "guard_members": 20
+        }
+      },
+      {
+        "id": "V119u/S0122_guard_brown_bear",
+        "family": "S0122_guard_alternative",
+        "branch": "brown_bear",
+        "census": {
+          "home_profile": "S0122",
+          "guard_profile": "S0022",
+          "guard_members": 8
+        }
+      },
+      {
+        "id": "V119u/S0122_guard_wolf",
+        "family": "S0122_guard_alternative",
+        "branch": "wolf",
+        "census": {
+          "home_profile": "S0122",
+          "guard_profile": "S0478",
+          "guard_members": 20
+        }
+      },
+      {
+        "id": "V119u/duergar_candidate_settlement",
+        "family": "duergar_scope",
+        "branch": "large_range_as_settlement",
+        "census": {
+          "candidate_settlement": 300,
+          "small_encounter_slots": 44,
+          "unallocated_ordinary_residents": 256
+        }
+      },
+      {
+        "id": "V119u/duergar_both_encounters",
+        "family": "duergar_scope",
+        "branch": "both_ranges_as_encounters",
+        "census": {
+          "ordinary_slots": 25094,
+          "candidate_settlement": null
+        }
+      },
+      {
+        "id": "V119u/mold_tribe_300_total",
+        "family": "mold_scope",
+        "branch": "tribe_300_total",
+        "census": {
+          "ordinary": 293,
+          "subchiefs": 6,
+          "chief": 1,
+          "subchief_guards": 30,
+          "chief_guards": 8,
+          "total": 300,
+          "small_group_slots": 285
+        }
+      },
+      {
+        "id": "V119u/mold_tribe_300_base_plus_roles",
+        "family": "mold_scope",
+        "branch": "tribe_300_base_plus_roles",
+        "census": {
+          "ordinary": 300,
+          "subchiefs": 6,
+          "chief": 1,
+          "subchief_guards": 30,
+          "chief_guards": 8,
+          "total": 345,
+          "small_group_slots": 285
+        }
+      },
+      {
+        "id": "V119u/mold_both_ranges_additive_roles",
+        "family": "mold_scope",
+        "branch": "both_ranges_as_encounters",
+        "census": {
+          "ordinary": 45000,
+          "group_subchiefs": 756,
+          "group_guards": 3780,
+          "union_excluding_tribe_chiefs": 49536
+        }
+      },
+      {
+        "id": "V119u/mold_both_ranges_nested_roles",
+        "family": "mold_scope",
+        "branch": "both_ranges_as_encounters_nested_roles",
+        "census": {
+          "group_member_union_excluding_tribe_chiefs": 45000,
+          "group_subchiefs": 756,
+          "group_guards": 3780
+        }
+      },
+      {
+        "id": "V119u/thorny_subgroups",
+        "family": "thorny",
+        "branch": "subgroups",
+        "census": {
+          "ordinary_slots": 209,
+          "resident_packs": 4,
+          "resident_pack_members": 80,
+          "union": 209
+        }
+      },
+      {
+        "id": "V119u/thorny_whole_packs",
+        "family": "thorny",
+        "branch": "whole_packs",
+        "census": {
+          "ordinary_slots": 209,
+          "resident_packs": 4,
+          "resident_pack_members": 80,
+          "union": 269
+        }
+      },
+      {
+        "id": "V119u/whales_1_nested_phase_reuse",
+        "family": "whales",
+        "branch": "nested_phase_reuse_1",
+        "census": {
+          "leviathans": 1,
+          "giant_whales": 20,
+          "common_whales": 160,
+          "unassigned_other_whales": 0,
+          "union": 181,
+          "common_attendant_positions": 160,
+          "other_attendant_positions": 100,
+          "multiple_leviathans_in_gathering_candidate": false
+        }
+      },
+      {
+        "id": "V119u/whales_1_distinct_contexts",
+        "family": "whales",
+        "branch": "distinct_contexts_1",
+        "census": {
+          "leviathans": 1,
+          "giant_whales": 23,
+          "common_whales": 220,
+          "unassigned_other_whales": 100,
+          "union": 344,
+          "common_attendant_positions": 184,
+          "other_attendant_positions": 100,
+          "multiple_leviathans_in_gathering_candidate": false
+        }
+      },
+      {
+        "id": "V119u/whales_2_nested_phase_reuse",
+        "family": "whales",
+        "branch": "nested_phase_reuse_2",
+        "census": {
+          "leviathans": 2,
+          "giant_whales": 40,
+          "common_whales": 320,
+          "unassigned_other_whales": 0,
+          "union": 362,
+          "common_attendant_positions": 320,
+          "other_attendant_positions": 200,
+          "multiple_leviathans_in_gathering_candidate": true
+        }
+      },
+      {
+        "id": "V119u/whales_2_distinct_contexts",
+        "family": "whales",
+        "branch": "distinct_contexts_2",
+        "census": {
+          "leviathans": 2,
+          "giant_whales": 43,
+          "common_whales": 380,
+          "unassigned_other_whales": 200,
+          "union": 625,
+          "common_attendant_positions": 344,
+          "other_attendant_positions": 200,
+          "multiple_leviathans_in_gathering_candidate": true
+        }
+      },
+      {
+        "id": "V119u/killer_whale_pods",
+        "family": "killer_whale",
+        "branch": "V119i_conditional_9_of_36_pods",
+        "census": {
+          "adults": 810,
+          "calves": 72,
+          "total": 882
+        }
+      }
+    ],
+    "checks": 82056,
+    "validation": {
+      "python_node_entrypoints": 92,
+      "passed": 92,
+      "failed": 0,
+      "historical_artifact_groups_reproduced": 7,
+      "historical_artifact_groups_total": 7,
+      "source_checksum_matched": true,
+      "register_exact_parity": true,
+      "negative_fixtures": 5,
+      "forest_feasibility_failed": 10,
+      "forest_feasibility_total": 10,
+      "global_census": null,
+      "physical_placement_verified": 0
+    },
+    "status": "provisional case-local membership (no additive cases or global identity merge); sources/denominators/physical compatibility remain conditional",
     "unchanged_geographic_reference_sq_mi": 2052523.656462338
   }
 }

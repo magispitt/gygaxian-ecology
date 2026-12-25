@@ -34,6 +34,7 @@ ACTIVE = {
     "compile_geographic_constraints_v119r.mjs",
     "compile_capacity_ledgers_v119s.mjs",
     "compile_encounter_register_v119t.mjs",
+    "compile_settlement_census_v119u.mjs",
 }
 # Some old compiler entrypoints print the complete artifact while Git stores
 # their output in several files. Compare the original partitions, not totals alone.
