@@ -57,3 +57,13 @@ ledger and historical anchor index. See `docs/REGIONAL_ATLAS_V119Q.md`.
 The V119q schematic rectangles are equal-area diagram units only, not
 geographic terrain or site coordinates. Retain the separate unassigned
 marine reserve, occupied territory unknown, and previous feasibility holds.
+
+## V119r geographic constraints (M1 Prompt 3)
+
+Use `research/reconciliation/v119r_geographic_constraints.json`, reproduced by
+`node scripts/compile_geographic_constraints_v119r.mjs`, with
+`docs/GEOGRAPHIC_CONSTRAINTS_V119R.md`. This is a constructive horizontal
+area-conserving graph, not natural or spherical geography. Preserve the 65
+historical IDs, V119q ledger and reserve, unknowns and explicit S0392
+compatibility conflict; none of the placement or access capacities is verified.
+No physical feasibility, new census or ecological credit follows from these tests.

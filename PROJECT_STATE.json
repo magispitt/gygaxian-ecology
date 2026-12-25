@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M1 Prompt 2 regional accounting atlas complete; ready for Prompt 3 geographic constraints and connectivity",
+  "phase": "M1 Prompt 3 provisional geographic graph complete with compatibility holds; ready for Prompt 4 only when requested",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -3155,16 +3155,18 @@
     "regional_assertions_passed": 21
   },
   "active_baseline": {
-    "version": "V119q",
+    "version": "V119r",
     "legacy_canonical_baseline": "V119g",
     "scoped_register": "data/scoped_requirements_v119o.json",
     "integrated": "research/reconciliation/v119p_integrated_world.json",
     "regional_bridge": "research/reconciliation/v119p_regional_bridge.json",
     "candidate": "explicit_elf_ranks",
     "area_sq_mi": 2052523.656462338,
-    "status": "conditional area-equivalent atlas from reproduced V119p.1; no physical or ecological feasibility demonstrated",
+    "status": "conditional planar geographic arrangement over V119q; horizontal checks passed, profile conflict and physical/biological feasibility unresolved",
     "regional_atlas": "research/reconciliation/v119q_regional_atlas.json",
-    "regional_atlas_visual": "research/reconciliation/v119q_regional_atlas.svg"
+    "regional_atlas_visual": "research/reconciliation/v119q_regional_atlas.svg",
+    "geographic_constraints": "research/reconciliation/v119r_geographic_constraints.json",
+    "geographic_constraints_visual": "research/reconciliation/v119r_geographic_constraints.svg"
   },
   "m0_verification": {
     "date": "2026-12-24",
@@ -3256,6 +3258,84 @@
     "historical_source_and_model_data_changed": false,
     "next_checkpoint": "M1 Prompt 3: geographic constraints and connectivity",
     "full_regression_entrypoints_passed": 88,
+    "full_regression_entrypoints_failed": 0,
+    "historical_artifact_groups_exactly_reproduced": 7,
+    "python_catalogue_validator_passed": true
+  },
+  "v119r_geographic_constraints": {
+    "date": "2026-12-24",
+    "parent_commit": "e14aa8d5b07c3ca4faef2a0f4dba90ef22cfcd83",
+    "status": "M1 Prompt 3 delivered; provisional geometry and topology checked, universal compatibility not established",
+    "file": "research/reconciliation/v119r_geographic_constraints.json",
+    "visual": "research/reconciliation/v119r_geographic_constraints.svg",
+    "report": "docs/GEOGRAPHIC_CONSTRAINTS_V119R.md",
+    "script": "scripts/compile_geographic_constraints_v119r.mjs",
+    "reference_area_sq_mi": 2052523.6564623385,
+    "land_sq_mi": 1966994.4714861638,
+    "marine_sq_mi": 84954.02836231046,
+    "freshwater_sq_mi": 575.1566138641688,
+    "radius_mi": 404.14680856035,
+    "change_from_v119q_sq_mi": 0,
+    "arranged_surface_sq_mi": 2051132.6355937098,
+    "marine_unassigned_reserve_sq_mi": 1391.0208686294718,
+    "summary": {
+      "face_count": 46,
+      "adjacency_edges": 104,
+      "coast_edges": 22,
+      "freshwater_shore_edges": 18,
+      "river_mouth_edges": 2,
+      "anchor_count": 65,
+      "anchor_statuses": {
+        "all_template_literals_match": 17,
+        "partial_unknown": 48,
+        "conflict": 0
+      },
+      "anchor_horizontal_points": 65,
+      "layer_capacity_holds": 36,
+      "historical_profile_clause_results": {
+        "match": 344,
+        "unknown": 310,
+        "nonplanetary_deferred": 35,
+        "unrouted": 3,
+        "no_match": 1
+      },
+      "geographic_witnesses_fit": 5,
+      "geographic_witnesses_fail": 0,
+      "geographic_witnesses_unresolved": 2,
+      "inherited_flow_routes_found": 4,
+      "resource_routes_verified": 0,
+      "territorial_rules": 34,
+      "spatial_evidence_refs": 248
+    },
+    "medium_connected_components": {
+      "land": 2,
+      "marine": 1,
+      "freshwater": 3
+    },
+    "arithmetic_geometry_and_reference_assertions_passed": 2226,
+    "negative_regressions_passed": 7,
+    "standalone_node_exact_json_svg_parity": true,
+    "svg_rendered_and_inspected": true,
+    "physical_placement_verified": 0,
+    "inhabited_territory_area_sq_mi": null,
+    "global_census": null,
+    "forest_spatial_feasibility": {
+      "prior_cases": 10,
+      "failed": 10,
+      "exact_reference": "not tested"
+    },
+    "explicit_profile_no_match": {
+      "id": "S0392",
+      "name": "Sahuagin",
+      "printed_page": 306,
+      "habitat_id": "HAB-0216",
+      "historical_anchor": "sahuagin_capital",
+      "status": "temperate salt water clause conflicts with inherited subtropical anchor; not automatically reassigned"
+    },
+    "fresh_source_review": false,
+    "historical_source_and_model_data_changed": false,
+    "next_checkpoint": "M1 Prompt 4: 3D and planar capacity",
+    "full_regression_entrypoints_passed": 89,
     "full_regression_entrypoints_failed": 0,
     "historical_artifact_groups_exactly_reproduced": 7,
     "python_catalogue_validator_passed": true
