@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M1 Prompt 4 capacity ledgers delivered; conditional known habitat-type representation passes, full geographic and physical capacity holds remain; await next specified prompt",
+  "phase": "M2 Prompt 5 delivered: active encounter obligation register covers 693 profiles; incomplete and conditional source scopes remain; no membership or census allocated; await next specified prompt",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -391,7 +391,26 @@
       306,
       307,
       331
-    ]
+    ],
+    "v119t_printed_cell_pages": [
+      57,
+      96,
+      131,
+      152,
+      194,
+      202,
+      206,
+      236,
+      245,
+      255,
+      256,
+      274,
+      291,
+      300,
+      362,
+      364
+    ],
+    "v119t_scope": "Authorized 391-page MM2E_1994 PDF checksum matched; fresh original cell review for 24 held profiles (16 printed pages), accompanying extracted prose, 22 additional targeted text-reviewed profiles, 21 generic dragon interpretations from p63 with inherited individual tables; all other provenance inherited."
   },
   "confirmed_missing_profiles": [],
   "resolved_missing_profiles": [
@@ -3155,14 +3174,14 @@
     "regional_assertions_passed": 21
   },
   "active_baseline": {
-    "version": "V119s",
+    "version": "V119t",
     "legacy_canonical_baseline": "V119g",
     "scoped_register": "data/scoped_requirements_v119o.json",
     "integrated": "research/reconciliation/v119p_integrated_world.json",
     "regional_bridge": "research/reconciliation/v119p_regional_bridge.json",
     "candidate": "explicit_elf_ranks",
     "area_sq_mi": 2052523.656462338,
-    "status": "conditional separate 3D and nonplanetary capacity ledgers over V119r/V119q; known-type representation passes, actual capacity unproven and cold freshwater unallocated",
+    "status": "active encounter obligation index over unchanged conditional V119s/V119r/V119q geography; no actual population, capacity or feasible bound",
     "regional_atlas": "research/reconciliation/v119q_regional_atlas.json",
     "regional_atlas_visual": "research/reconciliation/v119q_regional_atlas.svg",
     "geographic_constraints": "research/reconciliation/v119r_geographic_constraints.json",
@@ -3176,7 +3195,10 @@
       "planar": "research/reconciliation/v119s_planar_ledger.json"
     },
     "capacity_legacy_scenarios": "research/reconciliation/v119s_legacy_capacity_scenarios.json",
-    "capacity_habitat_coverage": "research/reconciliation/v119s_habitat_coverage.json"
+    "capacity_habitat_coverage": "research/reconciliation/v119s_habitat_coverage.json",
+    "encounter_register": "research/reconciliation/v119t_encounter_register.json",
+    "encounter_source_audit": "data/encounter_source_audit_v119t.json",
+    "geography_version": "V119s"
   },
   "m0_verification": {
     "date": "2026-12-24",
@@ -3481,5 +3503,133 @@
     "new_depth_or_volume_assumptions": false,
     "new_surface_area_sq_mi": 0,
     "next_checkpoint": "await owner-specified next prompt after M1 conditional representation gate"
+  },
+  "v119t_encounter_register": {
+    "date": "2026-12-24",
+    "parent_commit": "bd9675e9eaabc1207bd5104c2a740bfc7b92b005",
+    "file": "research/reconciliation/v119t_encounter_register.json",
+    "parts": [
+      {
+        "path": "research/reconciliation/v119t_encounter_register_1.json",
+        "profiles": 180,
+        "sha256": "53d2114b032417c56f3362e61fc1903ad55d28891df5b5a9361d177daba49728"
+      },
+      {
+        "path": "research/reconciliation/v119t_encounter_register_2.json",
+        "profiles": 180,
+        "sha256": "297487fe006c20e251d452c7653b53d156c65cc869ae232b95f06f45a6539df5"
+      },
+      {
+        "path": "research/reconciliation/v119t_encounter_register_3.json",
+        "profiles": 180,
+        "sha256": "9e3db5502a7e7ee828b142e13dcc7661366fac3444e7f107ccc11090cb1deec0"
+      },
+      {
+        "path": "research/reconciliation/v119t_encounter_register_4.json",
+        "profiles": 153,
+        "sha256": "deafd55242a86925361c49b2fc2bad69f5c8b61732c76758c12f00711a155dd3"
+      }
+    ],
+    "source_audit": "data/encounter_source_audit_v119t.json",
+    "script": "scripts/compile_encounter_register_v119t.mjs",
+    "report": "docs/ENCOUNTER_REGISTER_V119T.md",
+    "summary": {
+      "profiles": 693,
+      "claims": 271,
+      "by_status": {
+        "finite": 608,
+        "qualified_inherited": 15,
+        "finite_and_settlement": 3,
+        "variable": 1,
+        "finite_qualified": 36,
+        "scope_ambiguous": 2,
+        "malformed": 1,
+        "finite_plus_variable": 1,
+        "reference_only": 3,
+        "contradictory": 1,
+        "context_presence": 6,
+        "collective": 2,
+        "unbounded": 1,
+        "patch": 3,
+        "qualified_scope_unresolved": 3,
+        "host_capacity": 1,
+        "finite_entity": 4,
+        "v119o_scoped": 2
+      },
+      "legacy_held": 24,
+      "fresh_held_cell_reviews": 24,
+      "additional_text_reviewed": 22,
+      "generic_prose_reviewed": 21,
+      "active_finite_individual_groups": 10529,
+      "active_finite_individual_slots": 795651,
+      "conditional_profile_count": 28,
+      "conditional_scope_count": 30,
+      "legacy_raw_encounter_slots": 868202,
+      "legacy_raw_encounter_groups": 11133,
+      "swarm_group_obligations": 300,
+      "swarm_member_slots_by_form": {
+        "S0267:velvet_ant": 5050000,
+        "S0268:grasshopper": 50500000,
+        "S0268:locust": 101000000
+      },
+      "patches": 3,
+      "pudding_body_groups": 16,
+      "pudding_bodies": 40,
+      "not_finite_complete": [
+        "S0087",
+        "S0124",
+        "S0170",
+        "S0190",
+        "S0253",
+        "S0261",
+        "S0262",
+        "S0263",
+        "S0264",
+        "S0265",
+        "S0266",
+        "S0311",
+        "S0324"
+      ],
+      "qualified_scope_unresolved": [
+        "S0004",
+        "C0010",
+        "S0053",
+        "S0054",
+        "S0072",
+        "S0090",
+        "S0114",
+        "S0124",
+        "S0144",
+        "S0179",
+        "S0183",
+        "S0185",
+        "S0296",
+        "S0324",
+        "S0344",
+        "S0356",
+        "V7A007",
+        "S0439",
+        "S0462",
+        "V49A007"
+      ],
+      "global_census": null,
+      "placement_verified": 0,
+      "feasibility": "not_demonstrated"
+    },
+    "validation": {
+      "python_node_entrypoints": 91,
+      "passed": 91,
+      "failed": 0,
+      "historical_artifact_groups_reproduced": 7,
+      "historical_artifact_groups_total": 7,
+      "source_checksum_matched": true,
+      "register_exact_parity": true,
+      "forest_feasibility_failed": 10,
+      "forest_feasibility_total": 10,
+      "global_census": null,
+      "physical_placement_verified": 0
+    },
+    "status": "register coverage passes; unresolved source support and scope retained; no census or physical placement",
+    "unchanged_geographic_reference_sq_mi": 2052523.656462338
   }
 }

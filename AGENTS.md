@@ -80,3 +80,18 @@ numeric V105–V109 engineering examples separate from actual dimensions.
 No new area charge, measured volume, planet closure, planar portal or
 independent stock is implied; cold freshwater is unallocated and the S0392
 conflict remains. Keep the previous V119m forest feasibility failure.
+
+## V119t encounter obligation register (M2 Prompt 5)
+
+For subsequent census work use the one logical
+`research/reconciliation/v119t_encounter_register.json` manifest and its
+four hash-linked partitions. Reproduce with
+`node scripts/compile_encounter_register_v119t.mjs`; see
+`docs/ENCOUNTER_REGISTER_V119T.md` and `data/encounter_source_audit_v119t.json`.
+Retain all V113 claims, identity/scope links, V119o rank/associated/rat/wolf
+rules and historical V119f conditional credits as references, not additive
+census. Separate active finite individual groups, alternative readings,
+unbounded/presence obligations, settlements, collective bodies, insects per
+swarm, patches and host-controlled capacities. Do not turn uncertain source
+scope into an invented finite solution or apply new area credit. V119s
+geography unchanged; no member identities or physical capacity asserted.

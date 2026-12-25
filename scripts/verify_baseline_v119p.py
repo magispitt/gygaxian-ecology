@@ -30,6 +30,10 @@ ACTIVE = {
     "validate_scoped_requirements_v119o.mjs",
     "compile_integrated_world_v119p.mjs",
     "compile_regional_bridge_v119p.mjs",
+    "compile_regional_atlas_v119q.mjs",
+    "compile_geographic_constraints_v119r.mjs",
+    "compile_capacity_ledgers_v119s.mjs",
+    "compile_encounter_register_v119t.mjs",
 }
 # Some old compiler entrypoints print the complete artifact while Git stores
 # their output in several files. Compare the original partitions, not totals alone.
@@ -93,7 +97,7 @@ def source_checksum(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--active-only", action="store_true", help="Run only the V119p dependency regression subset")
+    parser.add_argument("--active-only", action="store_true", help="Run only the current active dependency regression subset")
     parser.add_argument("--source-pdf", type=Path, help="Optional externally supplied primary PDF; checksum only")
     args = parser.parse_args()
     print(f"Python {sys.version.split()[0]}; {subprocess.check_output(['node', '--version'], text=True).strip()}", flush=True)

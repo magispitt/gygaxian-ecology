@@ -1,0 +1,153 @@
+{
+  "version": "V119t",
+  "authority": "active obligation register (not an allocated population)",
+  "source_id": "MM2E_1994",
+  "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "policy": "Permanent Option A: one distinct simultaneous group per attainable finite encounter size, plus maximum applicable settlement and demographic obligations. Scope-specific units; conditional interpretations not additive. Within each scope, group ID is scope ID + colon + size; sizes ordered ascending partition abstract slots contiguously from one. No member identity allocated.",
+  "inputs": {
+    "research/reconciliation/v113_unified_claim_ledger.json": "746b3e52ca3590a8a177f8573bfce3532ec621fb7adecae9bdad002d0dd3c9da",
+    "research/reconciliation/v119f_encounter_groups.json": "806102bf1cbe16469193aab188682326286664cd9916d3e3aec6d5278404fb3a",
+    "research/reconciliation/encounter_field_inventory_v78.json": "1e2926fdc79f1103dfb2932fe87c7382d136b60f4a2d9f17bd463a1c50960274",
+    "data/scoped_requirements_v119o.json": "00c3e7e7db48828158e6866470f6e033171c9aa2351b528462a1fb29c0027ccf",
+    "data/encounter_source_audit_v119t.json": "d04b63b6e467a0862ad61c919e94ab1f1ae47c0635c5a159fd465b8e7cb5ab52",
+    "research/reconciliation/v113_profile_ledger_1.json": "b2d643d1327a1ac43f7e0db69ac848b699b76d239e8bf34f33d13c1ef1d28378",
+    "research/reconciliation/v113_profile_ledger_2.json": "2b0db8e678d5cc5bc94eb9df1dad12b91811d03ae0c2b38ca83a302b22bccca5",
+    "research/reconciliation/v113_profile_ledger_3.json": "5e12f9c92b99863d917ffacf49be5947bdedf92baa5413c9389c3ff6553a4fd2",
+    "research/reconciliation/v113_profile_ledger_4.json": "5d2083ffd3d93659d81c79885359c224d96873abf92da00587327d3ec7b64534"
+  },
+  "claim_register": {
+    "source": "research/reconciliation/v113_unified_claim_ledger.json",
+    "claims": 271,
+    "scope_relationships": 37,
+    "alternative_groups": 8,
+    "identity_relationships": 220,
+    "variant_obligations": 137,
+    "authority": "all stable V113 claims, relationship, identity, alternative and variant records retained; no automatic addition or deletion"
+  },
+  "scoped_register": {
+    "source": "data/scoped_requirements_v119o.json",
+    "encounter_scope_ids": [
+      "V7A011:giant",
+      "V7A011:ordinary",
+      "S0478:lone_and_pack"
+    ],
+    "rank_keys": [
+      "dwarf",
+      "elf"
+    ],
+    "associated_keys": [
+      "thorny",
+      "whales"
+    ],
+    "other_keys": [
+      "resource_mapping",
+      "holds"
+    ],
+    "authority": "V119o scope/rank/associated rules and holds remain unchanged, not additive to groups without membership proof"
+  },
+  "summary": {
+    "profiles": 693,
+    "claims": 271,
+    "by_status": {
+      "finite": 608,
+      "qualified_inherited": 15,
+      "finite_and_settlement": 3,
+      "variable": 1,
+      "finite_qualified": 36,
+      "scope_ambiguous": 2,
+      "malformed": 1,
+      "finite_plus_variable": 1,
+      "reference_only": 3,
+      "contradictory": 1,
+      "context_presence": 6,
+      "collective": 2,
+      "unbounded": 1,
+      "patch": 3,
+      "qualified_scope_unresolved": 3,
+      "host_capacity": 1,
+      "finite_entity": 4,
+      "v119o_scoped": 2
+    },
+    "legacy_held": 24,
+    "fresh_held_cell_reviews": 24,
+    "additional_text_reviewed": 22,
+    "generic_prose_reviewed": 21,
+    "active_finite_individual_groups": 10529,
+    "active_finite_individual_slots": 795651,
+    "conditional_profile_count": 28,
+    "conditional_scope_count": 30,
+    "legacy_raw_encounter_slots": 868202,
+    "legacy_raw_encounter_groups": 11133,
+    "swarm_group_obligations": 300,
+    "swarm_member_slots_by_form": {
+      "S0267:velvet_ant": 5050000,
+      "S0268:grasshopper": 50500000,
+      "S0268:locust": 101000000
+    },
+    "patches": 3,
+    "pudding_body_groups": 16,
+    "pudding_bodies": 40,
+    "not_finite_complete": [
+      "S0087",
+      "S0124",
+      "S0170",
+      "S0190",
+      "S0253",
+      "S0261",
+      "S0262",
+      "S0263",
+      "S0264",
+      "S0265",
+      "S0266",
+      "S0311",
+      "S0324"
+    ],
+    "qualified_scope_unresolved": [
+      "S0004",
+      "C0010",
+      "S0053",
+      "S0054",
+      "S0072",
+      "S0090",
+      "S0114",
+      "S0124",
+      "S0144",
+      "S0179",
+      "S0183",
+      "S0185",
+      "S0296",
+      "S0324",
+      "S0344",
+      "S0356",
+      "V7A007",
+      "S0439",
+      "S0462",
+      "V49A007"
+    ],
+    "global_census": null,
+    "placement_verified": 0,
+    "feasibility": "not_demonstrated"
+  },
+  "parts": [
+    {
+      "path": "research/reconciliation/v119t_encounter_register_1.json",
+      "profiles": 180,
+      "sha256": "53d2114b032417c56f3362e61fc1903ad55d28891df5b5a9361d177daba49728"
+    },
+    {
+      "path": "research/reconciliation/v119t_encounter_register_2.json",
+      "profiles": 180,
+      "sha256": "297487fe006c20e251d452c7653b53d156c65cc869ae232b95f06f45a6539df5"
+    },
+    {
+      "path": "research/reconciliation/v119t_encounter_register_3.json",
+      "profiles": 180,
+      "sha256": "9e3db5502a7e7ee828b142e13dcc7661366fac3444e7f107ccc11090cb1deec0"
+    },
+    {
+      "path": "research/reconciliation/v119t_encounter_register_4.json",
+      "profiles": 153,
+      "sha256": "deafd55242a86925361c49b2fc2bad69f5c8b61732c76758c12f00711a155dd3"
+    }
+  ]
+}

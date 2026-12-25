@@ -1,0 +1,1175 @@
+{
+  "version": "V119t",
+  "source_id": "MM2E_1994",
+  "sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "method": "All 24 V119f held Number Appearing cells visually checked against authorized third-printing pages; accompanying extract reviewed for context. Additional selected qualified cases reviewed in extracted text only. Interpretations marked conditional where the source does not specify a mapping. No canonical transcription edits. Additional individual and generic dragon prose checks retain finite qualified group sizes without asserting age or identity allocation.",
+  "printed_to_pdf_page": 3,
+  "records": [
+    {
+      "profiles": [
+        "S0087"
+      ],
+      "pages": [
+        57
+      ],
+      "raw": "Variable",
+      "status": "variable",
+      "note": "War dog table says variable; organization solitary and trained-dog context do not establish exhaustive number appearing. Presence required, no finite endpoint."
+    },
+    {
+      "profiles": [
+        "S0124"
+      ],
+      "pages": [
+        96,
+        97
+      ],
+      "raw": "2-9 or 201-300",
+      "status": "scope_ambiguous",
+      "note": "Small bands outside the lair are described in prose; the 201–300 alternative is not explicitly named a settlement in the count field or accompanying text. Candidate settlement maximum 300; retain alternative encounter interpretation rather than certify it. Leaders and mounts remain separate scope questions.",
+      "support": [
+        [
+          2,
+          9
+        ]
+      ],
+      "alternative": [
+        [
+          201,
+          300
+        ]
+      ],
+      "candidate_settlement_max": 300
+    },
+    {
+      "profiles": [
+        "S0170"
+      ],
+      "pages": [
+        131
+      ],
+      "raw": "2-24(2d12)1-6",
+      "status": "malformed",
+      "note": "Printed cell runs the two apparent counts together; prose gives shipwreck habitat but no clarification. Neither deletion nor a union is confirmed.",
+      "candidate_supports": [
+        [
+          [
+            2,
+            24
+          ]
+        ],
+        [
+          [
+            1,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "profiles": [
+        "S0190"
+      ],
+      "pages": [
+        152
+      ],
+      "raw": "20-40/As ship crew",
+      "status": "finite_plus_variable",
+      "note": "Table has a numerical range and crew qualification; prose explicitly says crew complement varies and lists captain, mate and chief spelljammer/warlock. No universal finite crew maximum.",
+      "support": [
+        [
+          20,
+          40
+        ]
+      ]
+    },
+    {
+      "profiles": [
+        "S0253"
+      ],
+      "pages": [
+        194
+      ],
+      "raw": "5-50 (5d6)",
+      "status": "contradictory",
+      "note": "Printed range reaches 50, while five six-sided dice reach 30. Horse prose does not resolve discrepancy; both readings preserved as alternatives, not added.",
+      "candidate_supports": [
+        [
+          [
+            5,
+            50
+          ]
+        ],
+        [
+          [
+            5,
+            30
+          ]
+        ]
+      ]
+    },
+    {
+      "profiles": [
+        "S0261",
+        "S0262",
+        "S0263",
+        "S0264",
+        "S0265",
+        "S0266"
+      ],
+      "pages": [
+        202,
+        203
+      ],
+      "raw": "See below",
+      "status": "context_presence",
+      "note": "All six tables say solitary organization and refer to prose for number appearing. Messenger missions and combat gating do not establish an exhaustive initial group support. One is a presence candidate, not a finite upper bound or proof that gated allies are additional residents.",
+      "support": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "profiles": [
+        "S0267"
+      ],
+      "pages": [
+        206
+      ],
+      "raw": "See below",
+      "status": "collective",
+      "note": "Velvet ant swarm member count is one hundred-sided die times 1,000. Every attainable member-count outcome requires a swarm; no intermediate outcomes.",
+      "swarms": [
+        {
+          "scope": "velvet_ant",
+          "step": 1000,
+          "outcomes": 100,
+          "claim": "CEN-0022"
+        }
+      ]
+    },
+    {
+      "profiles": [
+        "S0268"
+      ],
+      "pages": [
+        206
+      ],
+      "raw": "See below",
+      "status": "collective",
+      "note": "Grasshoppers use one hundred-sided die times 10,000; locusts double that result. Source describes locusts as a kind of grasshopper; two form-specific support obligations do not assert disjoint breeding populations or independent species.",
+      "swarms": [
+        {
+          "scope": "grasshopper",
+          "step": 10000,
+          "outcomes": 100,
+          "claim": "CEN-0023"
+        },
+        {
+          "scope": "locust",
+          "step": 20000,
+          "outcomes": 100,
+          "claim": "CEN-0024"
+        }
+      ]
+    },
+    {
+      "profiles": [
+        "S0304"
+      ],
+      "pages": [
+        236
+      ],
+      "raw": "1 (see below)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          1
+        ]
+      ],
+      "note": "Solitary with respect to own kind; 1d4+1 charmed male companions (2–5), and 10% chance of an adopted/infected daughter. Adult encounter size one; companion and daughter are associated/age-dependent obligations, not adult group sizes.",
+      "associated": [
+        {
+          "id": "S0304:companions",
+          "unit": "charmed humanoid companions",
+          "range": [
+            2,
+            5
+          ],
+          "maximum": 5,
+          "membership": "unresolved",
+          "condition": "always"
+        },
+        {
+          "id": "S0304:daughter",
+          "unit": "infected adopted child",
+          "range": [
+            0,
+            1
+          ],
+          "maximum": 1,
+          "condition": "10% chance; age may change combatant status",
+          "membership": "unresolved"
+        }
+      ]
+    },
+    {
+      "profiles": [
+        "S0311"
+      ],
+      "pages": [
+        245
+      ],
+      "raw": "8 or more",
+      "status": "unbounded",
+      "note": "Lower bound eight; prose specifies squads, swarms and cities (40–400) but no cap on encounter number. City maximum and formation/role claims already retained; they do not close the open encounter support.",
+      "lower_bound": 8
+    },
+    {
+      "profiles": [
+        "V6A005",
+        "V6A006",
+        "V6A007"
+      ],
+      "pages": [
+        255
+      ],
+      "raw": "1 patch",
+      "status": "patch",
+      "note": "One mold patch per encounter; individuality and patch area unknown."
+    },
+    {
+      "profiles": [
+        "S0324"
+      ],
+      "pages": [
+        256
+      ],
+      "raw": "6-24 or 30-300",
+      "status": "scope_ambiguous",
+      "support": [
+        [
+          6,
+          24
+        ]
+      ],
+      "alternative": [
+        [
+          30,
+          300
+        ]
+      ],
+      "candidate_settlement_max": 300,
+      "note": "Prose distinguishes hunting parties and settled tribes, but never expressly assigns the two table ranges to them. Candidate settlement maximum 300, not a resolved tribe membership; retain alternative encounter interpretation and V119o chief/bodyguard hold."
+    },
+    {
+      "profiles": [
+        "S0344"
+      ],
+      "pages": [
+        274,
+        275
+      ],
+      "raw": "1-4 (5-30)",
+      "status": "qualified_scope_unresolved",
+      "support": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          30
+        ]
+      ],
+      "note": "Both ranges printed; tribal organization and orc alliance in continuation do not define the parenthetical scope. Preserve conditional union, not a proven settlement or independent membership."
+    },
+    {
+      "profiles": [
+        "S0371"
+      ],
+      "pages": [
+        291,
+        292
+      ],
+      "raw": "1 per 2 flowers",
+      "status": "host_capacity",
+      "note": "Creeper has 2d6 flowers; controls one zombie per two flowers. Maximum control capacity six per host, not independent encounter support; CEN-0251 already records it.",
+      "host_profile": "S0370",
+      "maximum": 6,
+      "claim": "CEN-0251"
+    },
+    {
+      "profiles": [
+        "V7A011"
+      ],
+      "pages": [
+        300
+      ],
+      "raw": "1-100 (5-50)",
+      "status": "v119o_scoped",
+      "note": "Table title and italic giant-specific parenthesis confirmed visually. Preserve both V119o scopes and ordinary aggregate; no new rat profile."
+    },
+    {
+      "profiles": [
+        "S0478"
+      ],
+      "pages": [
+        362
+      ],
+      "raw": "2-12 (1/1%)",
+      "status": "v119o_scoped",
+      "note": "Prose explicitly recognizes a lone wolf; parenthetical chance is not a group size. Preserve active V119o support 1–12."
+    },
+    {
+      "profiles": [
+        "V49A007"
+      ],
+      "pages": [
+        364
+      ],
+      "raw": "1-2 (10-40)",
+      "status": "qualified_scope_unresolved",
+      "support": [
+        [
+          1,
+          2
+        ],
+        [
+          10,
+          40
+        ]
+      ],
+      "note": "Table has both ranges, solitary organization and library habitat; prose offers no mapping of large parenthetical group. Preserve conditional union with no invented settlement."
+    },
+    {
+      "profiles": [
+        "V7A006"
+      ],
+      "pages": [
+        147
+      ],
+      "raw": "1-6 or 5-30",
+      "status": "finite_and_settlement",
+      "support": [
+        [
+          1,
+          6
+        ]
+      ],
+      "note": "Prose separates wandering verbeeg and lair with 5d6 males, equal females and 2d6 young. The 5–30 component is the lair male count, not extra independent encounter groups; CEN-0116 retains 72 maximum base residents and associated guard claims remain.",
+      "settlement": {
+        "range": [
+          5,
+          30
+        ],
+        "unit": "lair males",
+        "claim": "CEN-0116",
+        "maximum_total": 72
+      },
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0019"
+      ],
+      "pages": [
+        15
+      ],
+      "raw": "1-12 (1-30 in lair)",
+      "status": "finite_and_settlement",
+      "support": [
+        [
+          1,
+          12
+        ]
+      ],
+      "note": "Explicit lair qualifier; preserve CEN-0082 maximum 30.",
+      "settlement": {
+        "range": [
+          1,
+          30
+        ],
+        "unit": "lair individuals",
+        "claim": "CEN-0082",
+        "maximum_total": 30
+      },
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0330"
+      ],
+      "pages": [
+        264
+      ],
+      "raw": "1-12; 20-200 in lair",
+      "status": "finite_and_settlement",
+      "support": [
+        [
+          1,
+          12
+        ]
+      ],
+      "note": "Explicit lair qualifier; retain 200 maximum and circles/role relationships.",
+      "settlement": {
+        "range": [
+          20,
+          200
+        ],
+        "unit": "lair individuals",
+        "claim": "CEN-0012",
+        "maximum_total": 200
+      },
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0177"
+      ],
+      "pages": [
+        136
+      ],
+      "raw": "1-4 or 4-16",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          16
+        ]
+      ],
+      "note": "Prose explicitly identifies large traveling groups (4d4; 10% of encounters) and clans of the same range. Union counts size four once; clan maximum retained via existing claims, not separate automatic stock.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "V7A007"
+      ],
+      "pages": [
+        311
+      ],
+      "raw": "1 or 12-30",
+      "status": "qualified_scope_unresolved",
+      "support": [
+        [
+          1,
+          1
+        ],
+        [
+          12,
+          30
+        ]
+      ],
+      "note": "Prose describes communities in underwater lairs, but does not directly assign 12–30 to a settlement vs encounter. Retain conditional union rather than omit attainable encounter sizes.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0118"
+      ],
+      "pages": [
+        91
+      ],
+      "raw": "1 (50% chance of 1-8 in nests)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          8
+        ]
+      ],
+      "note": "Table specifically qualifies nest groups; prose describes solitude, offspring and seasonal gatherings. Do not infer all eight are adults or that dozens at seasonal mating are a new exact encounter range.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0094"
+      ],
+      "pages": [
+        65,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0095"
+      ],
+      "pages": [
+        66,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0096"
+      ],
+      "pages": [
+        67,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0097"
+      ],
+      "pages": [
+        68,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "V32A001"
+      ],
+      "pages": [
+        69,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0098"
+      ],
+      "pages": [
+        70,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0099"
+      ],
+      "pages": [
+        71,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0100"
+      ],
+      "pages": [
+        72,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "V32A002"
+      ],
+      "pages": [
+        73,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0101"
+      ],
+      "pages": [
+        74,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0102"
+      ],
+      "pages": [
+        75,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0103"
+      ],
+      "pages": [
+        76,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0104"
+      ],
+      "pages": [
+        77,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0105"
+      ],
+      "pages": [
+        78,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0106"
+      ],
+      "pages": [
+        79,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0107"
+      ],
+      "pages": [
+        80,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0108"
+      ],
+      "pages": [
+        81,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0109"
+      ],
+      "pages": [
+        82,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0110"
+      ],
+      "pages": [
+        83,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0111"
+      ],
+      "pages": [
+        84,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0112"
+      ],
+      "pages": [
+        85,
+        63
+      ],
+      "raw": "1 (2-5)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Inherited individual table; generic dragon prose on p63 describes multiple encounters as generally a mated pair and young. Preserve group sizes 1–5; age structure and species-specific family composition unallocated.",
+      "review": "inherited_table_fresh_generic_prose"
+    },
+    {
+      "profiles": [
+        "S0120"
+      ],
+      "pages": [
+        93
+      ],
+      "raw": "1 or 1-6",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          6
+        ]
+      ],
+      "note": "Prose explicitly says up to six dryads may rarely be encountered together, despite mostly solitary lives.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0171"
+      ],
+      "pages": [
+        131
+      ],
+      "raw": "1-4 (with Ghoul packs)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          4
+        ]
+      ],
+      "note": "Ghasts normally accompany ghoul packs. Counts 1–4 apply to ghasts, not entire mixed pack; retain associated relationship to S0169 subject to membership and location reconciliation.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0176"
+      ],
+      "pages": [
+        135
+      ],
+      "raw": "1 or 1-4",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          4
+        ]
+      ],
+      "note": "Prose notes mostly solitary ettins and an occasional small band. Retain printed sizes without resolving leader inclusion.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "V7A005"
+      ],
+      "pages": [
+        146
+      ],
+      "raw": "1 (2-4)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          4
+        ]
+      ],
+      "note": "Multiple storm giants in a lair are a couple and children; finite family group, not an independent city or tribe count.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0191"
+      ],
+      "pages": [
+        153
+      ],
+      "raw": "2-8 (away from lair)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          2,
+          8
+        ]
+      ],
+      "note": "Table specifically states away from lair; retain regional/planar distinction and separate V113 lair obligations.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0192"
+      ],
+      "pages": [
+        155
+      ],
+      "raw": "2-8 (away from lair)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          2,
+          8
+        ]
+      ],
+      "note": "Table and prose specifically distinguish away-from-lair encounter; preserve V113 city and planar obligations.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0237"
+      ],
+      "pages": [
+        185
+      ],
+      "raw": "1 or 2-5",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          5
+        ]
+      ],
+      "note": "Adult hatori are solitary; prose recognizes female-with-young group encounters. Do not count all as adults.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0334"
+      ],
+      "pages": [
+        267
+      ],
+      "raw": "1-3 (usually 1)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          3
+        ]
+      ],
+      "note": "Prose confirms stable family groups of two or three, with solitary individuals also possible.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0358"
+      ],
+      "pages": [
+        284
+      ],
+      "raw": "1 (2-8)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          8
+        ]
+      ],
+      "note": "Prose specifies paired adults with conditional eggs or young in lair; preserve qualified body count, not all adults or simultaneous independent offspring.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0375"
+      ],
+      "pages": [
+        293
+      ],
+      "raw": "1 (90%) or 2-4 (10%)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          4
+        ]
+      ],
+      "note": "Printed probabilities qualify solitary versus group sizes; preserve attainable 1–4, not 90 or 10 as sizes.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0399"
+      ],
+      "pages": [
+        314
+      ],
+      "raw": "1 (2d4)",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          8
+        ]
+      ],
+      "note": "Table specifies solitary or 2d4; younger sirines live with sisters, older ones typically alone. Preserve 1–8, not 2d4 as a settlement.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0477"
+      ],
+      "pages": [
+        361
+      ],
+      "raw": "1 or 1-3",
+      "status": "finite_qualified",
+      "support": [
+        [
+          1,
+          3
+        ]
+      ],
+      "note": "Prose explicitly allows rare groups of up to three; retain solitary and small-group outcome support.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0381"
+      ],
+      "pages": [
+        297
+      ],
+      "raw": "1 (1-4)",
+      "status": "finite_entity",
+      "support": [
+        [
+          1,
+          4
+        ]
+      ],
+      "note": "Printed 1 (1–4); prose describes pudding bodies made of cell colonies that can split into smaller bodies. Count encounter bodies, not individual cells or established independent biological identities.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0382"
+      ],
+      "pages": [
+        297
+      ],
+      "raw": "1 (1-4)",
+      "status": "finite_entity",
+      "support": [
+        [
+          1,
+          4
+        ]
+      ],
+      "note": "Printed 1 (1–4); prose describes pudding bodies made of cell colonies that can split into smaller bodies. Count encounter bodies, not individual cells or established independent biological identities.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0383"
+      ],
+      "pages": [
+        297
+      ],
+      "raw": "1 (1-4)",
+      "status": "finite_entity",
+      "support": [
+        [
+          1,
+          4
+        ]
+      ],
+      "note": "Printed 1 (1–4); prose describes pudding bodies made of cell colonies that can split into smaller bodies. Count encounter bodies, not individual cells or established independent biological identities.",
+      "review": "fresh_extracted_text_only"
+    },
+    {
+      "profiles": [
+        "S0384"
+      ],
+      "pages": [
+        297
+      ],
+      "raw": "1 (1-4)",
+      "status": "finite_entity",
+      "support": [
+        [
+          1,
+          4
+        ]
+      ],
+      "note": "Printed 1 (1–4); prose describes pudding bodies made of cell colonies that can split into smaller bodies. Count encounter bodies, not individual cells or established independent biological identities.",
+      "review": "fresh_extracted_text_only"
+    }
+  ]
+}
