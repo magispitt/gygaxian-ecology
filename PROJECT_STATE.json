@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "high-impact ecological and humanoid-prey audit",
+  "phase": "M0 recovered baseline; ready for M1 regional atlas (V119q)",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -3015,7 +3015,7 @@
     "rules": [
       "Treat largest finite published applicable population as initial design floor, not species-wide census cap.",
       "Include named settlements and distinct setting/plane contexts as scoped obligations, do not silently merge or sum overlapping groups. Resolve whether each distinct settlement category needs separate instantiation before final census.",
-      "When only encounter size is available, use finite upper as design fallback, not resident density. Presence-only if no finite numeric basis; unique known one unless contradictory evidence. Unbounded counts remain unresolved, preserve finite lower/reference.",
+      "Encounter obligations follow permanent V119f Option A: disjoint groups for each attainable published Number Appearing outcome plus maximum applicable demographic/settlement obligations; scoped units and identity conditions preserved. Presence-only if no finite numeric basis; unique known one unless contradictory evidence. Unbounded counts remain unresolved, preserve finite lower/reference.",
       "Profiles, states, variants and templates are not independent species; enforce membership/identity constraints, separate eggs, hosts, dependents and resources.",
       "Use feasible long-run persistence where biology permits; finite lifespan and nonbreeding/unique creatures handled by appropriate model; do not require all profiles independently reproduce.",
       "Keep source evidence distinct from design assumptions. No default placement, planetary size, or actual census claim until constraints evaluated.",
@@ -3153,5 +3153,55 @@
     "regional_file": "research/reconciliation/v119p_regional_bridge.json",
     "regional_script": "scripts/compile_regional_bridge_v119p.mjs",
     "regional_assertions_passed": 21
+  },
+  "active_baseline": {
+    "version": "V119p.1",
+    "legacy_canonical_baseline": "V119g",
+    "scoped_register": "data/scoped_requirements_v119o.json",
+    "integrated": "research/reconciliation/v119p_integrated_world.json",
+    "regional_bridge": "research/reconciliation/v119p_regional_bridge.json",
+    "candidate": "explicit_elf_ranks",
+    "area_sq_mi": 2052523.656462338,
+    "status": "conditional accounting reproduced; physical and ecological feasibility not demonstrated"
+  },
+  "m0_verification": {
+    "date": "2026-12-24",
+    "recovered_commit": "9cac7dd12d50213fbd7fe5d2968a4c67f13155e2",
+    "status": "baseline reproduced; M0 complete, M1 not started",
+    "command": "python scripts/verify_baseline_v119p.py",
+    "active_only_command": "python scripts/verify_baseline_v119p.py --active-only",
+    "report": "docs/BASELINE_V119P1.md",
+    "runtime": {
+      "python": "3.12.16",
+      "node": "24.24.0"
+    },
+    "primary_source_checksum_matched": true,
+    "fresh_image_review": false,
+    "python_catalogue_validator_passed": true,
+    "scoped_node_validator_passed": true,
+    "integrated_node_exact_parity": true,
+    "regional_node_exact_parity": true,
+    "integrated_assertions_passed": 24,
+    "regional_assertions_passed": 21,
+    "historical_artifact_groups_exactly_reproduced": 7,
+    "historical_original_flags_preserved": true,
+    "active_entrypoints_passed": 14,
+    "full_entrypoints_passed": 87,
+    "full_entrypoints_failed": 0,
+    "initial_node_failures": [
+      "V78: frozen fixture mismatch following documented V96 correction; synthetic Poisson endpoint parity",
+      "V80: duplicate path prefix; synthetic interval endpoint parity",
+      "V84: missing fixture event helper",
+      "V89: floating-point-only synthetic interval endpoint parity"
+    ],
+    "repairs": "test-only compatibility repairs; no ecological assumptions, raw data, historical artifacts, or fixtures changed",
+    "forest_spatial_feasibility": {
+      "scenarios_tested": 10,
+      "scenarios_failed": 10
+    },
+    "physical_placement_verified": 0,
+    "global_census": null,
+    "optional_workbook_export": "not tested; artifact_tool unavailable",
+    "next_checkpoint": "M1 Prompt 2 / V119q regional atlas"
   }
 }

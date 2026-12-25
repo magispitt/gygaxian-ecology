@@ -39,3 +39,12 @@ For new encounter and resource work read `data/scoped_requirements_v119o.json` b
 
 ## V119p integrated conditional compiler
 Use `scripts/compile_integrated_world_v119p.mjs` and its output as the reproducible area-bridge/scenario layer for new work. Do not reapply prior corrections, add mutually exclusive alternatives or treat the residual land aggregate as an actual atlas. Preserve Option A and all outstanding source/plane constraints. No automatic feasible bound or census.
+
+## M0 recovered baseline (2026-12-24)
+
+Use `python scripts/verify_baseline_v119p.py` for the consolidated Python
+and Node regression gate; `--active-only` is a targeted dependency replay.
+See `docs/BASELINE_V119P1.md` and the current `m0_verification` and
+`active_baseline` state keys. V119p.1 is the active conditional regional
+bridge, not a physical world. V119g remains the historical canonical base.
+Keep historical flags and outputs frozen; no new feasible bound implied.

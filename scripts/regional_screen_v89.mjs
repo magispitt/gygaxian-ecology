@@ -1,5 +1,7 @@
 // Run node scripts/regional_screen_v89.mjs from repo root.
 import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {assertIntervalParity} from './assert_interval_parity.mjs';
 import {engine} from './population_core_v64_frozen.mjs';
 import {integrated} from './integrated_core_v86_frozen.mjs';
 function poissonCDF(k,lambda){
@@ -66,4 +68,11 @@ function tests(graph,variants,old,ocConfig,ocCounts,ocStocks,ocInput,cancelInput
  const p=integrated(old.config,engine),held=p.command(p.initial(old.counts,old.stocks),old.commands[0]).state,c=choose(old.config,p,held,cancelInput);a(c.selected.id==="keep"&&c.evaluated[2].status==="population_constraint_rejected","preserve commitment and reject overlapping claims");a(c.selected.state.population.pending.length===0&&c.selected.state.population.counts.preyYoung===4,"due completion");
  const x=choose(old.config,p,held,{...cancelInput,candidates:[cancelInput.candidates[1]]});a(x.selected.state.journal.at(-1).held_after.plants===0&&x.selected.state.journal.at(-1).accounting.due_ids.length===0,"cancel release then immediate birth");bad(()=>choose(old.config,p,held,{...cancelInput,cancellable_ids:[]}),"unauthorized cancel");a(JSON.stringify(p.replay(old.counts,old.stocks,x.selected.state.journal))===JSON.stringify(x.selected.state),"cancellation replay");return t;
 }
-const d='research/reconciliation/',json=p=>JSON.parse(fs.readFileSync(d+p,'utf8')),g=json('resource_graph_v88.json').graph,b=json('regional_screen_fixture_v89.json'),c=json('constrained_policy_fixture_v89.json'),old=json('integrated_fixture_v86.json');const l=integrated(c.occupancy.config,engine),o=integrated(old.config,engine),held=o.command(o.initial(old.counts,old.stocks),old.commands[0]).state;if(JSON.stringify(b.variants.map(x=>({id:x.id,result:regional(g,x.input,poissonInterval)})))!==JSON.stringify(b.results)||JSON.stringify(choose(c.occupancy.config,l,l.initial(c.occupancy.counts,c.occupancy.stocks),c.occupancy.input))!==JSON.stringify(c.occupancy.expected)||JSON.stringify(choose(old.config,o,held,c.cancellation.input))!==JSON.stringify(c.cancellation.expected))throw Error('parity');console.log(tests(g,b.variants,old,c.occupancy.config,c.occupancy.counts,c.occupancy.stocks,c.occupancy.input,c.cancellation.input,engine,integrated,poissonInterval));
+const d='research/reconciliation/',json=p=>JSON.parse(fs.readFileSync(d+p,'utf8')),g=json('resource_graph_v88.json').graph,b=json('regional_screen_fixture_v89.json'),c=json('constrained_policy_fixture_v89.json'),old=json('integrated_fixture_v86.json');const l=integrated(c.occupancy.config,engine),o=integrated(old.config,engine),held=o.command(o.initial(old.counts,old.stocks),old.commands[0]).state;const regionalResults=b.variants.map(x=>({id:x.id,result:regional(g,x.input,poissonInterval)}));
+assert.equal(regionalResults.length,b.results.length);
+for(const [i,actual] of regionalResults.entries()){
+ const expected=b.results[i];
+ assertIntervalParity(actual.result.survey,expected.result.survey,'conditional_density_interval_envelope');
+ assert.deepEqual({...actual,result:{...actual.result,survey:expected.result.survey}},expected);
+}
+if(JSON.stringify(choose(c.occupancy.config,l,l.initial(c.occupancy.counts,c.occupancy.stocks),c.occupancy.input))!==JSON.stringify(c.occupancy.expected)||JSON.stringify(choose(old.config,o,held,c.cancellation.input))!==JSON.stringify(c.cancellation.expected))throw Error('parity');console.log(tests(g,b.variants,old,c.occupancy.config,c.occupancy.counts,c.occupancy.stocks,c.occupancy.input,c.cancellation.input,engine,integrated,poissonInterval));

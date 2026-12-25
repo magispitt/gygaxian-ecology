@@ -47,6 +47,7 @@ function coupled(config,engine){
 }
 function runFixture(config,counts,resources,commands,engine){const c=coupled(config,engine);let s=c.initial(counts,resources);for(const cmd of commands){const o=c.step(s,cmd);if(!o.state)throw Error("fixture not feasible");s=o.state;}return s;}
 function runTests(prior,diet,add,config,counts,resources,commands,engine){
+ const ev=(rule,count,id)=>({rule,count,id,authority:"SYNTHETIC:"+rule});
  const tests=[],a=(v,n)=>{if(!v)throw Error(n);tests.push(n)},bad=(fn,n)=>{let v=false;try{fn()}catch{v=true}a(v,n)},c=coupled(config,engine),s=c.initial(counts,resources),first=c.step(s,commands[0]).state,last=runFixture(config,counts,resources,commands,engine);
  a(extend(prior,diet,add).edges.length===72,"evidence edge count");
  a(first.population.counts.preyMale===1&&first.population.counts.preyYoung===4,"prey death and natal output separate");

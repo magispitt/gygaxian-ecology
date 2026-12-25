@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Read-only V119p.1 baseline and historical regression runner (not feasibility)."""
+import argparse
+import csv
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+REC = ROOT / "research/reconciliation"
+# Library modules are exercised by their callers, not counted as test entrypoints.
+LIBRARIES = {
+    "assert_interval_parity.mjs",
+    "population_core_v64_frozen.mjs",
+    "integrated_core_v86_frozen.mjs",
+}
+ACTIVE = {
+    "validate_minimum_census_v96.mjs",
+    "compile_world_screen_v119a.mjs",
+    "compile_world_food_v119b.mjs",
+    "compile_wemic_prey_v119c.mjs",
+    "compile_shared_prey_v119d.mjs",
+    "compile_world_atlas_v119e.mjs",
+    "compile_encounter_world_v119f.mjs",
+    "compile_ecological_audit_v119g.mjs",
+    "v119k_forest_model.mjs",
+    "v119m_spatial_forest.mjs",
+    "validate_scoped_requirements_v119o.mjs",
+    "compile_integrated_world_v119p.mjs",
+    "compile_regional_bridge_v119p.mjs",
+}
+# Some old compiler entrypoints print the complete artifact while Git stores
+# their output in several files. Compare the original partitions, not totals alone.
+ARTIFACTS = {
+    "compile_world_screen_v119a": ("v119a_world_screen_summary", {
+        "roster": "v119a_world_roster", "claims": "v119a_claim_dispositions"}),
+    "compile_world_food_v119b": ("v119b_world_food_summary", {
+        "assigned": "v119b_nutrition_assignments"}),
+    "compile_wemic_prey_v119c": ("v119c_wemic_prey", {}),
+    "compile_shared_prey_v119d": ("v119d_shared_prey", {}),
+    "compile_world_atlas_v119e": ("v119e_world_atlas", {
+        "assignments": "v119e_profile_placements", "claims": "v119e_claim_placements",
+        "prides": "v119e_wemic_prides"}),
+    "compile_encounter_world_v119f": ("v119f_encounter_world", {
+        "rows": "v119f_encounter_groups"}),
+    "compile_ecological_audit_v119g": ("v119g_ecological_audit", {}),
+}
+
+
+def read(name):
+    return json.loads((REC / (name + ".json")).read_text(encoding="utf-8"))
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def compare(actual, filename):
+    require(actual == read(filename), f"Committed artifact discrepancy: {filename}.json")
+
+
+def check_artifacts(script, output):
+    key = script.removesuffix(".mjs")
+    if key not in ARTIFACTS:
+        return
+    summary, partitions = ARTIFACTS[key]
+    actual = json.loads(output)
+    for field, filename in partitions.items():
+        compare(actual.pop(field), filename)
+    if key == "compile_world_food_v119b":
+        ref = [s for s in actual["scenarios"] if s["name"] == "reference"]
+        require(len(ref) == 1, "Expected one reference food scenario")
+        for scenario in actual["scenarios"]:
+            detail = scenario.pop("detail")
+            if scenario is ref[0]:
+                compare(detail, "v119b_reference_food_detail")
+            else:
+                require(detail == [], "Unexpected non-reference detail")
+    compare(actual, summary)
+
+
+def source_checksum(path):
+    with (ROOT / "research/source_registry.csv").open(newline="", encoding="utf-8") as f:
+        source = next(r for r in csv.DictReader(f) if r["source_id"] == "MM2E_1994")
+    with path.open("rb") as stream:
+        actual = hashlib.file_digest(stream, "sha256").hexdigest()
+    require(actual == source["sha256"], "Primary PDF SHA-256 differs from source registry")
+    print(f"PASS primary PDF checksum: {actual} (no image/transcription recheck)")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--active-only", action="store_true", help="Run only the V119p dependency regression subset")
+    parser.add_argument("--source-pdf", type=Path, help="Optional externally supplied primary PDF; checksum only")
+    args = parser.parse_args()
+    print(f"Python {sys.version.split()[0]}; {subprocess.check_output(['node', '--version'], text=True).strip()}", flush=True)
+    failures = []
+    if args.source_pdf is not None:
+        try:
+            source_checksum(args.source_pdf.resolve())
+        except (OSError, ValueError) as exc:
+            failures.append(str(exc))
+    else:
+        print("Primary PDF checksum not requested; no source inspection claimed.")
+
+    available = {p.name for p in (ROOT / "scripts").glob("*.mjs")} - LIBRARIES
+    require(ACTIVE <= available, f"Missing active scripts: {ACTIVE - available}")
+    scripts = sorted(ACTIVE if args.active_only else available)
+    commands = [("validate_catalogue.py", [sys.executable, "scripts/validate_catalogue.py"])]
+    commands += [(s, ["node", "scripts/" + s]) for s in scripts]
+    passed = 0
+    artifact_groups = 0
+    for name, command in commands:
+        try:
+            result = subprocess.run(command, cwd=ROOT, text=True, capture_output=True, timeout=120)
+            if result.returncode:
+                raise ValueError(f"exit {result.returncode}\n{result.stderr[-4000:]}\n{result.stdout[-1000:]}")
+            check_artifacts(name, result.stdout)
+            artifact_groups += name.removesuffix(".mjs") in ARTIFACTS
+            passed += 1
+            print(f"PASS {name}", flush=True)
+        except (ValueError, OSError, subprocess.TimeoutExpired) as exc:
+            msg = f"{name}: {exc}"
+            failures.append(msg)
+            print(f"FAIL {msg}", flush=True)
+
+    # Results stay deliberately tagged conditional. Do not turn regression
+    # success (including reproducible failures of a feasibility test) into a world pass.
+    try:
+        state = json.loads((ROOT / "PROJECT_STATE.json").read_text(encoding="utf-8"))
+        amendment = state["objective_amendment"]
+        require(amendment["permanent"] is True and
+                amendment["mode"] == "every_attainable_encounter_size_plus_maximum_demographic_obligations",
+                "Permanent Option A missing")
+        p, r, m = map(read, ("v119p_integrated_world", "v119p_regional_bridge", "v119m_spatial_forest"))
+        ref = next(x for x in p["scenarios"] if x["name"] == "explicit_elf_ranks")
+        regional = next(x for x in r["scenarios"] if x["name"] == "V119p_explicit_elf_ranks")
+        require(ref["area_sq_mi"] == state["v119p_integrated"]["reference_area_sq_mi"],
+                "V119p reference differs from state")
+        require(p["validation"]["physical_placement_verified"] == r["validation"]["physical_placement_verified"] == 0
+                and p["validation"]["global_census"] is None and r["validation"]["global_census"] is None,
+                "Unexpected placement or census claim")
+        require(all(x["feasibility"] == "not_demonstrated" for x in p["scenarios"]), "Unexpected feasibility claim")
+        failed_forest = sum(not x["passes_all_group_quarters"] for x in m["world_scenarios"])
+        print(f"Conditional reference: {ref['area_sq_mi']:,.9f} sq mi; "
+              f"regional reserve: {regional['regions']['marine_unassigned_reserve']:,.6f} sq mi")
+        print(f"Forest feasibility: {failed_forest}/{len(m['world_scenarios'])} scenarios failed; "
+              "physical placements verified: 0; global census: unknown.")
+    except (ValueError, OSError, KeyError, StopIteration) as exc:
+        failures.append(f"Baseline status: {exc}")
+    print(f"Executed {len(commands)} entrypoints: {passed} passed, {len(commands)-passed} failed; "
+          f"{artifact_groups}/{len(ARTIFACTS)} historical artifact groups exactly reproduced.")
+    if failures:
+        print("BASELINE REGRESSION FAILED:", *failures, sep="\n", file=sys.stderr)
+        return 1
+    print("BASELINE REGRESSION PASSED — not a source-fidelity, accommodation, sustainability or minimum-area certificate.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

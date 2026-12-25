@@ -15,3 +15,13 @@ The canonical baseline uses V32 full profiles, V5 compact profiles, V38 populati
 
 ## Roadmap (V90 user-confirmed refocus)
 See docs/MINIMUM_WORLD_OBJECTIVE.md. Census and identity scope first, then native planes/habitats, spatial and resource constraints, minimum area bounds, optimization and geography, then persistence testing. Previous V64–V89 tools remain available.
+
+## Current execution baseline (M0, 2026-12-24)
+
+The V119f permanent Option A amendment supersedes maximum-only encounter
+fallbacks in earlier versioned studies. Use V119o scoped interpretations
+and the V119p/V119p.1 scenario and regional bridges, retaining V119g as
+the historical canonical base. See [baseline report](BASELINE_V119P1.md).
+Run `python scripts/verify_baseline_v119p.py` for reproducibility; no
+structural or arithmetic test constitutes source accuracy, placement,
+ecological feasibility or a global census.
