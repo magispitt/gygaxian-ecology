@@ -48,3 +48,12 @@ See `docs/BASELINE_V119P1.md` and the current `m0_verification` and
 `active_baseline` state keys. V119p.1 is the active conditional regional
 bridge, not a physical world. V119g remains the historical canonical base.
 Keep historical flags and outputs frozen; no new feasible bound implied.
+
+## V119q regional accounting atlas (M1 Prompt 2)
+
+Use `research/reconciliation/v119q_regional_atlas.json`, reproduced by
+`node scripts/compile_regional_atlas_v119q.mjs`, for the regional area
+ledger and historical anchor index. See `docs/REGIONAL_ATLAS_V119Q.md`.
+The V119q schematic rectangles are equal-area diagram units only, not
+geographic terrain or site coordinates. Retain the separate unassigned
+marine reserve, occupied territory unknown, and previous feasibility holds.

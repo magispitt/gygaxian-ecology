@@ -1,13 +1,33 @@
-# Next run — V119q / M1 Prompt 2 (provisional integrated regional atlas)
+# Next run — M1 Prompt 3 (geographic constraints and connectivity)
 
-M0 baseline recovery completed on 2026-12-24; see
-[docs/BASELINE_V119P1.md](docs/BASELINE_V119P1.md) and PROJECT_STATE.json
-(`m0_verification`). Run `python scripts/verify_baseline_v119p.py` before
-changing the active layer. V119p and V119p.1 exactly reproduce in standalone
-Node; structural Python and historical regressions pass after narrow test
-compatibility repairs. Physical and ecological feasibility remain unproven.
+V119q / M1 Prompt 2 completed on 2026-12-24. Read
+[docs/REGIONAL_ATLAS_V119Q.md](docs/REGIONAL_ATLAS_V119Q.md),
+`research/reconciliation/v119q_regional_atlas.json` and its SVG,
+`scripts/compile_regional_atlas_v119q.mjs`, and PROJECT_STATE.json.
+Run `node scripts/compile_regional_atlas_v119q.mjs` and
+`python scripts/verify_baseline_v119p.py` to reproduce the current layer.
+Permanent Option A and V119o scope register remain active.
 
-Read `research/reconciliation/v119p_regional_bridge.json`, `scripts/compile_regional_bridge_v119p.mjs`, `research/reconciliation/v119p_integrated_world.json` and `scripts/compile_integrated_world_v119p.mjs`. Option A permanent. Reproduces V119o and adds explicitly priced elf-rank candidate 2,052,524 sq mi; balanced camps/whole thorny packs/seasonal owlbear 2,054,288 sq mi. All are conditional. Human-region reservation unchanged. Historical V119g baseline and V119f atlas retained.
+V119q inherits exactly the V119p.1 reference (2,052,523.656 mi²).
+The regional accounting atlas has 13 regions, 65 historical anchors,
+18 separate nonplanetary contexts, an explicit residual-land
+reconciliation, and 1,391.021 mi² unassigned marine reserve. It does not
+assign actual geographic coordinates, inhabited territory or accessible
+habitat. V119f diagram coordinates (including 240 pride boxes) are retired;
+historical IDs, template literals and profile/claim/encounter associations
+are retained as references, not new placements.
 
-1. Prioritize provisional integrated atlas: use the now-reconciled regional accounting parcels, preserve unassigned marine capacity and refine actual geographical constraints, retain unverified placement/access statuses and separately track subsurface/plane capacity. Audit free-settlement agricultural productivity and transport separately from stipulated human region; no new captive demographic calculations. For M1 Prompt 2, restrict work to the regional atlas and accounting/anchor reconciliation; later geography and ecology belong to later prompts.
-2. Retained follow-up holds (not part of M0 or Prompt 2): reconcile whale attendant scope, mold leaders/tribe, elves' animal companions and conditional rank/camp membership with explicit identities. Audit aquatic habitat and food production. No unverified overlap credits, no Twin Peaks data.
+**Prompt 3 scope only:** audit climate, elevation, adjacency, coasts/islands/
+waterways, territorial exclusions and settlement-to-resource access;
+validate historical anchors and develop a constraint graph/provisional
+geographic arrangement. Use the new accounting parcels as starting area
+constraints, not their schematic boxes or old coordinates as geography.
+Preserve unassigned reserve and unknown capacities. Do not start Prompt 4
+(3D and planar capacity), census, ecology or optimization. No new
+demographic recalculations or overlap credits, no Twin Peaks data.
+
+Retained unresolved issues: V119m spatial food feasibility failed 10/10
+prior cases; exact reference forest scenario untested. Whale attendant
+scope, mold leaders/tribe, elven companions and rank/camp membership,
+aquatic food and free-settlement agriculture/transport remain future
+ecology/census tasks. Fixed human-region reservation remains unchanged.

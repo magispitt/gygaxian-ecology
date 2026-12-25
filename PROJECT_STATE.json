@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M0 recovered baseline; ready for M1 regional atlas (V119q)",
+  "phase": "M1 Prompt 2 regional accounting atlas complete; ready for Prompt 3 geographic constraints and connectivity",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -3155,14 +3155,16 @@
     "regional_assertions_passed": 21
   },
   "active_baseline": {
-    "version": "V119p.1",
+    "version": "V119q",
     "legacy_canonical_baseline": "V119g",
     "scoped_register": "data/scoped_requirements_v119o.json",
     "integrated": "research/reconciliation/v119p_integrated_world.json",
     "regional_bridge": "research/reconciliation/v119p_regional_bridge.json",
     "candidate": "explicit_elf_ranks",
     "area_sq_mi": 2052523.656462338,
-    "status": "conditional accounting reproduced; physical and ecological feasibility not demonstrated"
+    "status": "conditional area-equivalent atlas from reproduced V119p.1; no physical or ecological feasibility demonstrated",
+    "regional_atlas": "research/reconciliation/v119q_regional_atlas.json",
+    "regional_atlas_visual": "research/reconciliation/v119q_regional_atlas.svg"
   },
   "m0_verification": {
     "date": "2026-12-24",
@@ -3203,5 +3205,59 @@
     "global_census": null,
     "optional_workbook_export": "not tested; artifact_tool unavailable",
     "next_checkpoint": "M1 Prompt 2 / V119q regional atlas"
+  },
+  "v119q_regional_atlas": {
+    "date": "2026-12-24",
+    "parent_commit": "1817a91346a90d26d3b0de81417e4de13061bd4b",
+    "status": "M1 Prompt 2 complete: regional accounting atlas; no actual placement",
+    "file": "research/reconciliation/v119q_regional_atlas.json",
+    "visual": "research/reconciliation/v119q_regional_atlas.svg",
+    "report": "docs/REGIONAL_ATLAS_V119Q.md",
+    "script": "scripts/compile_regional_atlas_v119q.mjs",
+    "reference_area_sq_mi": 2052523.6564623385,
+    "land_sq_mi": 1966994.4714861638,
+    "marine_sq_mi": 84954.02836231046,
+    "freshwater_sq_mi": 575.1566138641688,
+    "radius_mi": 404.14680856035,
+    "change_from_v119p1_sq_mi": 0,
+    "integrated_other_land_sq_mi": 795994.0700837196,
+    "marine_unassigned_reserve_sq_mi": 1391.0208686294718,
+    "summary": {
+      "regions": 13,
+      "anchors": 65,
+      "named_anchors": 23,
+      "template_anchors": 42,
+      "anchor_layers": {
+        "surface": 29,
+        "water_or_shore": 16,
+        "subsurface": 19,
+        "air": 1
+      },
+      "plane_contexts": 18,
+      "historical_profile_refs": 693,
+      "historical_claim_refs": 271,
+      "historical_encounter_profile_refs": 693,
+      "historical_wemic_pride_refs": 240,
+      "historical_flow_refs": 4
+    },
+    "arithmetic_and_reference_assertions_passed": 461,
+    "negative_regressions_passed": 7,
+    "standalone_node_exact_json_svg_parity": true,
+    "svg_rendered_and_inspected": true,
+    "physical_placement_verified": 0,
+    "inhabited_territory_area_sq_mi": null,
+    "global_census": null,
+    "forest_spatial_feasibility": {
+      "prior_cases": 10,
+      "failed": 10,
+      "exact_reference": "not tested"
+    },
+    "fresh_source_review": false,
+    "historical_source_and_model_data_changed": false,
+    "next_checkpoint": "M1 Prompt 3: geographic constraints and connectivity",
+    "full_regression_entrypoints_passed": 88,
+    "full_regression_entrypoints_failed": 0,
+    "historical_artifact_groups_exactly_reproduced": 7,
+    "python_catalogue_validator_passed": true
   }
 }
