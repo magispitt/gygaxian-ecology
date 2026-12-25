@@ -1,0 +1,3776 @@
+{
+  "version": "V119s",
+  "parent_commit": "97d8c6e668e9b37b4abbb3fcd0cb5e7b9e9cee18",
+  "scope": "M1 Prompt 4: separate geographical capacity ledgers; symbolic vertical and nonplanetary representations with inherited conditional historical envelopes only; no new numerical volume assumption and no census, capacity or sustainability certificate",
+  "provenance": {
+    "atlas": {
+      "path": "research/reconciliation/v119q_regional_atlas.json",
+      "sha256": "a8bee02d1f263633b7dc1d4c04a79f56b3d38c8d8d3045b5bf0935bafb9b61de"
+    },
+    "geo": {
+      "path": "research/reconciliation/v119r_geographic_constraints.json",
+      "sha256": "02310d7d68cce4d7544a431b5ec5f74c032a623ba87715f44b7f90cc4e371417"
+    },
+    "habitat": {
+      "path": "research/reconciliation/habitat_clauses_v72.json",
+      "sha256": "a5fbb84195918f9fc6d7350c3a2322a33b6bacfde4f331f58761bc46e165a867"
+    },
+    "gaps": {
+      "path": "research/reconciliation/v101_habitat_gap_review.json",
+      "sha256": "ed06309a6b9a5ba3c3bf352ff2b9922d69dc48f106fcb1159c3febf82c36a187"
+    },
+    "context": {
+      "path": "research/reconciliation/v101_physical_context_graph.json",
+      "sha256": "99d67682ed9fb2f5d7697a25dcddd4cadbed390563f9cd47ad5255b6a2162820"
+    },
+    "sites": {
+      "path": "research/reconciliation/v97_context.json",
+      "sha256": "965ae1967c97fb9dd5795a4e08d88c30ae6b85b75021971a33016cee45abc4ab"
+    },
+    "spatial": {
+      "path": "research/reconciliation/v97_spatial.json",
+      "sha256": "d60683bd0cae8845ca095204b920ca0c3ae77cc3f7b1de0b430a43c1eba1be8e"
+    },
+    "scope": {
+      "path": "research/reconciliation/v99_spatial_resource_constraints.json",
+      "sha256": "2310fc73e983ca696c5d683f4e6a084fe2f8b946b5e56c6472c1402fa0ce1db8"
+    },
+    "assignment": {
+      "path": "research/reconciliation/v105_context_assignment.json",
+      "sha256": "821a37ce827d01508c6eda21016f89c0bd04617cda069a52796983759adf9938"
+    },
+    "integrated": {
+      "path": "research/reconciliation/v105_integrated_subsets.json",
+      "sha256": "02a4c540207e39d0a9e8c0b8f5ebb15a670c62dc1107b5a37af07a4a07312985"
+    },
+    "integratedPolicy": {
+      "path": "research/reconciliation/v105_integrated_policy.json",
+      "sha256": "c1e8e0caccc26a463b3bebbe9880d709c9671afeb88cca204779540e7418152f"
+    },
+    "phase": {
+      "path": "research/reconciliation/v107_site_phase_constraints.json",
+      "sha256": "c48f87a33d33b25f0002ac053ba5d008958d723be408ca066c97c9c9b4b38ef2"
+    },
+    "cert": {
+      "path": "research/reconciliation/v106_population_certificates.json",
+      "sha256": "11717f6a839b73a53d5f19fcaa7a3843c0bb94776e030ba8ef0e1e9382064bd7"
+    },
+    "effective": {
+      "path": "research/reconciliation/v100_effective_summary.json",
+      "sha256": "de2c79b78072e773dea260d37293137eb01a645e5b9d1bfc97ede3cbdc0a858e"
+    },
+    "geography": {
+      "path": "research/reconciliation/v108_geography_policy.json",
+      "sha256": "69bc197e5b0655b10b541e64a81bba124bc18681a722a1d79c3bd82e8ca4cb7d"
+    },
+    "witness": {
+      "path": "research/reconciliation/v108_geography_witnesses.json",
+      "sha256": "a689ccc60396baba735906f539c3ed39c447ab716b43243a0efb16b6573118be"
+    },
+    "compact": {
+      "path": "research/reconciliation/v109_compact_integration.json",
+      "sha256": "d4f237d48bf7add1566966b385f164c67be632401af798e3bd00ce9835b756e4"
+    },
+    "compactPolicy": {
+      "path": "research/reconciliation/v109_compact_integration_policy.json",
+      "sha256": "efd00a108a38ece8c54e8b067fa0cf78f96ce3bc7b07aa6b960ee3cf756f75db"
+    },
+    "scoped": {
+      "path": "data/scoped_requirements_v119o.json",
+      "sha256": "00c3e7e7db48828158e6866470f6e033171c9aa2351b528462a1fb29c0027ccf"
+    }
+  },
+  "source_authority": "MM2E_1994 via retained qualified evidence and historical models; no fresh page review",
+  "objective": {
+    "option_a_permanent": true,
+    "scoped_register": "data/scoped_requirements_v119o.json",
+    "unchanged": true
+  },
+  "reference": {
+    "name": "V119p_explicit_elf_ranks",
+    "area_sq_mi": 2052523.6564623385,
+    "land_sq_mi": 1966994.4714861638,
+    "marine_sq_mi": 84954.02836231046,
+    "freshwater_sq_mi": 575.1566138641688,
+    "radius_mi": 404.14680856035,
+    "delta_from_integrated_sq_mi": 4.656612873077393e-10,
+    "change_from_V119p1_sq_mi": 0,
+    "historical_V119f_area_sq_mi": 953709.0870859622,
+    "change_from_V119f_pct": 115.21485789065729,
+    "status": "conditional accounting only",
+    "change_from_V119q_sq_mi": 0,
+    "arranged_surface_sq_mi": 2051132.6355937098,
+    "unassigned_marine_reserve_sq_mi": 1391.0208686294718,
+    "actual_territorial_occupancy_sq_mi": null,
+    "change_from_V119r_sq_mi": 0,
+    "actual_prime_subsurface_volume_ft3": null,
+    "actual_prime_water_volume_ft3": null,
+    "actual_prime_airspace_volume_ft3": null,
+    "actual_nonplanetary_area_sq_mi": null,
+    "actual_nonplanetary_volume_ft3": null,
+    "global_census": null
+  },
+  "anchor_index": [
+    {
+      "id": "temperate_forest",
+      "layer": "surface",
+      "primarily": "surface:anchor:temperate_forest",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "other_forest",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_forest"
+    },
+    {
+      "id": "temperate_mountains",
+      "layer": "surface",
+      "primarily": "surface:anchor:temperate_mountains",
+      "secondary_cavity": "subsurface:temperate_mountains",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_mountains"
+    },
+    {
+      "id": "temperate_plains",
+      "layer": "surface",
+      "primarily": "surface:anchor:temperate_plains",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "wemic_range",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_plains"
+    },
+    {
+      "id": "temperate_settlement",
+      "layer": "surface",
+      "primarily": "surface:anchor:temperate_settlement",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "temperate_mixed",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_settlement"
+    },
+    {
+      "id": "temperate_farm",
+      "layer": "surface",
+      "primarily": "surface:anchor:temperate_farm",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "temperate_mixed",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_farm"
+    },
+    {
+      "id": "temperate_wetland",
+      "layer": "surface",
+      "primarily": "surface:anchor:temperate_wetland",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "temperate_wetland_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_wetland"
+    },
+    {
+      "id": "temperate_freshwater",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:temperate_freshwater",
+      "secondary_cavity": null,
+      "secondary_aquatic": "aquatic:anchor:temperate_freshwater",
+      "host_face": "temperate_wetland_lake",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_freshwater"
+    },
+    {
+      "id": "temperate_freshwater_deep",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:temperate_freshwater_deep",
+      "secondary_cavity": "subsurface:temperate_freshwater_deep",
+      "secondary_aquatic": "aquatic:anchor:temperate_freshwater_deep",
+      "host_face": "temperate_wetland_lake",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_freshwater_deep"
+    },
+    {
+      "id": "temperate_coast",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:temperate_coast",
+      "secondary_cavity": null,
+      "secondary_aquatic": "aquatic:anchor:temperate_coast",
+      "host_face": "temperate_sea",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_coast"
+    },
+    {
+      "id": "temperate_marine",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:temperate_marine",
+      "secondary_cavity": null,
+      "secondary_aquatic": "aquatic:anchor:temperate_marine",
+      "host_face": "temperate_sea",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_marine"
+    },
+    {
+      "id": "warm_marine",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:warm_marine",
+      "secondary_cavity": null,
+      "secondary_aquatic": "aquatic:anchor:warm_marine",
+      "host_face": "subtropical_sea",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:warm_marine"
+    },
+    {
+      "id": "warm_coast",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:warm_coast",
+      "secondary_cavity": null,
+      "secondary_aquatic": "aquatic:anchor:warm_coast",
+      "host_face": "subtropical_sea",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:warm_coast"
+    },
+    {
+      "id": "tropical_forest",
+      "layer": "surface",
+      "primarily": "surface:anchor:tropical_forest",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "mold_wood",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tropical_forest"
+    },
+    {
+      "id": "tropical_plain",
+      "layer": "surface",
+      "primarily": "surface:anchor:tropical_plain",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "tropical_plain",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tropical_plain"
+    },
+    {
+      "id": "tropical_freshwater",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:tropical_freshwater",
+      "secondary_cavity": null,
+      "secondary_aquatic": "aquatic:anchor:tropical_freshwater",
+      "host_face": "tropical_lake",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tropical_freshwater"
+    },
+    {
+      "id": "desert",
+      "layer": "surface",
+      "primarily": "surface:anchor:desert",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "subtropical_desert",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:desert"
+    },
+    {
+      "id": "subarctic_forest",
+      "layer": "surface",
+      "primarily": "surface:anchor:subarctic_forest",
+      "secondary_cavity": "subsurface:subarctic_forest",
+      "secondary_aquatic": null,
+      "host_face": "subarctic_wood",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:subarctic_forest"
+    },
+    {
+      "id": "arctic_land",
+      "layer": "surface",
+      "primarily": "surface:anchor:arctic_land",
+      "secondary_cavity": "subsurface:arctic_land",
+      "secondary_aquatic": null,
+      "host_face": "arctic_land",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:arctic_land"
+    },
+    {
+      "id": "arctic_marine",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:arctic_marine",
+      "secondary_cavity": null,
+      "secondary_aquatic": "aquatic:anchor:arctic_marine",
+      "host_face": "arctic_sea",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:arctic_marine"
+    },
+    {
+      "id": "underground",
+      "layer": "subsurface",
+      "primarily": "subsurface:underground",
+      "secondary_cavity": "subsurface:underground",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:underground"
+    },
+    {
+      "id": "underground_city",
+      "layer": "subsurface",
+      "primarily": "subsurface:underground_city",
+      "secondary_cavity": "subsurface:underground_city",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:underground_city"
+    },
+    {
+      "id": "cloud_island",
+      "layer": "air",
+      "primarily": "aerial:cloud_island",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:cloud_island"
+    },
+    {
+      "id": "ruin_crypt",
+      "layer": "subsurface",
+      "primarily": "subsurface:ruin_crypt",
+      "secondary_cavity": "subsurface:ruin_crypt",
+      "secondary_aquatic": null,
+      "host_face": "banshee_buffer",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:ruin_crypt"
+    },
+    {
+      "id": "volcanic_region",
+      "layer": "surface",
+      "primarily": "surface:anchor:volcanic_region",
+      "secondary_cavity": "subsurface:volcanic_region",
+      "secondary_aquatic": null,
+      "host_face": "subtropical_volcanic",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:volcanic_region"
+    },
+    {
+      "id": "mountain_lake",
+      "layer": "surface",
+      "primarily": "surface:anchor:mountain_lake",
+      "secondary_cavity": "subsurface:mountain_lake",
+      "secondary_aquatic": "aquatic:anchor:mountain_lake",
+      "host_face": "mountain_south",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:mountain_lake"
+    },
+    {
+      "id": "extinct_volcano",
+      "layer": "surface",
+      "primarily": "surface:anchor:extinct_volcano",
+      "secondary_cavity": "subsurface:extinct_volcano",
+      "secondary_aquatic": null,
+      "host_face": "subtropical_volcanic",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:extinct_volcano"
+    },
+    {
+      "id": "dry_temperate_hills",
+      "layer": "surface",
+      "primarily": "surface:anchor:dry_temperate_hills",
+      "secondary_cavity": "subsurface:dry_temperate_hills",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:dry_temperate_hills"
+    },
+    {
+      "id": "subarctic_plain",
+      "layer": "surface",
+      "primarily": "surface:anchor:subarctic_plain",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "subarctic_plain",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:subarctic_plain"
+    },
+    {
+      "id": "temperate_shallow_sea",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:temperate_shallow_sea",
+      "secondary_cavity": null,
+      "secondary_aquatic": "aquatic:anchor:temperate_shallow_sea",
+      "host_face": "temperate_sea",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_shallow_sea"
+    },
+    {
+      "id": "remote_tropical_island",
+      "layer": "surface",
+      "primarily": "surface:anchor:remote_tropical_island",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "tropical_island",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:remote_tropical_island"
+    },
+    {
+      "id": "unpopulated_rolling_hill",
+      "layer": "surface",
+      "primarily": "surface:anchor:unpopulated_rolling_hill",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "legacy_other",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:unpopulated_rolling_hill"
+    },
+    {
+      "id": "dark_moist_underground",
+      "layer": "subsurface",
+      "primarily": "subsurface:dark_moist_underground",
+      "secondary_cavity": "subsurface:dark_moist_underground",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:dark_moist_underground"
+    },
+    {
+      "id": "forested_ridge",
+      "layer": "surface",
+      "primarily": "surface:anchor:forested_ridge",
+      "secondary_cavity": "subsurface:forested_ridge",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:forested_ridge"
+    },
+    {
+      "id": "broken_temperate_land",
+      "layer": "surface",
+      "primarily": "surface:anchor:broken_temperate_land",
+      "secondary_cavity": "subsurface:broken_temperate_land",
+      "secondary_aquatic": null,
+      "host_face": "legacy_other",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:broken_temperate_land"
+    },
+    {
+      "id": "desert_crypt",
+      "layer": "subsurface",
+      "primarily": "subsurface:desert_crypt",
+      "secondary_cavity": "subsurface:desert_crypt",
+      "secondary_aquatic": null,
+      "host_face": "subtropical_desert",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:desert_crypt"
+    },
+    {
+      "id": "dim_aquatic",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:dim_aquatic",
+      "secondary_cavity": "subsurface:dim_aquatic",
+      "secondary_aquatic": "aquatic:anchor:dim_aquatic",
+      "host_face": "temperate_wetland_lake",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:dim_aquatic"
+    },
+    {
+      "id": "wild_temperate_shore",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:wild_temperate_shore",
+      "secondary_cavity": null,
+      "secondary_aquatic": "aquatic:anchor:wild_temperate_shore",
+      "host_face": "temperate_sea",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:wild_temperate_shore"
+    },
+    {
+      "id": "tropical_reef",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:tropical_reef",
+      "secondary_cavity": null,
+      "secondary_aquatic": "aquatic:anchor:tropical_reef",
+      "host_face": "tropical_sea_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tropical_reef"
+    },
+    {
+      "id": "warm_hill",
+      "layer": "surface",
+      "primarily": "surface:anchor:warm_hill",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "subtropical_volcanic",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:warm_hill"
+    },
+    {
+      "id": "deep_marine_cavern",
+      "layer": "subsurface",
+      "primarily": "subsurface:deep_marine_cavern",
+      "secondary_cavity": "subsurface:deep_marine_cavern",
+      "secondary_aquatic": "aquatic:anchor:deep_marine_cavern",
+      "host_face": "temperate_sea",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:deep_marine_cavern"
+    },
+    {
+      "id": "arid_land",
+      "layer": "surface",
+      "primarily": "surface:anchor:arid_land",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "tropical_desert",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:arid_land"
+    },
+    {
+      "id": "underground_pool",
+      "layer": "subsurface",
+      "primarily": "subsurface:underground_pool",
+      "secondary_cavity": "subsurface:underground_pool",
+      "secondary_aquatic": "aquatic:anchor:underground_pool",
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:underground_pool"
+    },
+    {
+      "id": "aarakocra_territory",
+      "layer": "surface",
+      "primarily": "surface:anchor:aarakocra_territory",
+      "secondary_cavity": "subsurface:aarakocra_territory",
+      "secondary_aquatic": "aquatic:anchor:aarakocra_territory",
+      "host_face": "mountain_south",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:aarakocra_territory"
+    },
+    {
+      "id": "mount_nevermind",
+      "layer": "surface",
+      "primarily": "surface:anchor:mount_nevermind",
+      "secondary_cavity": "subsurface:mount_nevermind",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:mount_nevermind"
+    },
+    {
+      "id": "illithid_city",
+      "layer": "subsurface",
+      "primarily": "subsurface:illithid_city",
+      "secondary_cavity": "subsurface:illithid_city",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:illithid_city"
+    },
+    {
+      "id": "svirfneblin_city",
+      "layer": "subsurface",
+      "primarily": "subsurface:svirfneblin_city",
+      "secondary_cavity": "subsurface:svirfneblin_city",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:svirfneblin_city"
+    },
+    {
+      "id": "orc_city",
+      "layer": "surface",
+      "primarily": "surface:anchor:orc_city",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "temperate_mixed",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:orc_city"
+    },
+    {
+      "id": "orc_mine",
+      "layer": "subsurface",
+      "primarily": "subsurface:orc_mine",
+      "secondary_cavity": "subsurface:orc_mine",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:orc_mine"
+    },
+    {
+      "id": "orc_fort",
+      "layer": "surface",
+      "primarily": "surface:anchor:orc_fort",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "temperate_mixed",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:orc_fort"
+    },
+    {
+      "id": "wemic_nation",
+      "layer": "surface",
+      "primarily": "surface:anchor:wemic_nation",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "wemic_range",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:wemic_nation"
+    },
+    {
+      "id": "sahuagin_capital",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:sahuagin_capital",
+      "secondary_cavity": null,
+      "secondary_aquatic": "aquatic:anchor:sahuagin_capital",
+      "host_face": "subtropical_sea",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:sahuagin_capital"
+    },
+    {
+      "id": "githyanki_prime",
+      "layer": "subsurface",
+      "primarily": "subsurface:githyanki_prime",
+      "secondary_cavity": "subsurface:githyanki_prime",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:githyanki_prime"
+    },
+    {
+      "id": "githzerai_prime",
+      "layer": "subsurface",
+      "primarily": "subsurface:githzerai_prime",
+      "secondary_cavity": "subsurface:githzerai_prime",
+      "secondary_aquatic": null,
+      "host_face": "githzerai_buffer",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:githzerai_prime"
+    },
+    {
+      "id": "kraken_trench",
+      "layer": "subsurface",
+      "primarily": "subsurface:kraken_trench",
+      "secondary_cavity": "subsurface:kraken_trench",
+      "secondary_aquatic": "aquatic:anchor:kraken_trench",
+      "host_face": "temperate_sea",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:kraken_trench"
+    },
+    {
+      "id": "kuo_toa_lair",
+      "layer": "subsurface",
+      "primarily": "subsurface:kuo_toa_lair",
+      "secondary_cavity": "subsurface:kuo_toa_lair",
+      "secondary_aquatic": "aquatic:anchor:kuo_toa_lair",
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:kuo_toa_lair"
+    },
+    {
+      "id": "merfolk_community",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:merfolk_community",
+      "secondary_cavity": null,
+      "secondary_aquatic": "aquatic:anchor:merfolk_community",
+      "host_face": "temperate_sea",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:merfolk_community"
+    },
+    {
+      "id": "nixie_lake",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:nixie_lake",
+      "secondary_cavity": null,
+      "secondary_aquatic": "aquatic:anchor:nixie_lake",
+      "host_face": "temperate_wetland_lake",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:nixie_lake"
+    },
+    {
+      "id": "goblin_lair",
+      "layer": "subsurface",
+      "primarily": "subsurface:goblin_lair",
+      "secondary_cavity": "subsurface:goblin_lair",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:goblin_lair"
+    },
+    {
+      "id": "gnoll_lair",
+      "layer": "surface",
+      "primarily": "surface:anchor:gnoll_lair",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "temperate_mixed",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:gnoll_lair"
+    },
+    {
+      "id": "hobgoblin_lair",
+      "layer": "subsurface",
+      "primarily": "subsurface:hobgoblin_lair",
+      "secondary_cavity": "subsurface:hobgoblin_lair",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:hobgoblin_lair"
+    },
+    {
+      "id": "kobold_lair",
+      "layer": "subsurface",
+      "primarily": "subsurface:kobold_lair",
+      "secondary_cavity": "subsurface:kobold_lair",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:kobold_lair"
+    },
+    {
+      "id": "myconid_colony",
+      "layer": "subsurface",
+      "primarily": "subsurface:myconid_colony",
+      "secondary_cavity": "subsurface:myconid_colony",
+      "secondary_aquatic": null,
+      "host_face": "mountain_north",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:myconid_colony"
+    },
+    {
+      "id": "manscorpion_city",
+      "layer": "subsurface",
+      "primarily": "subsurface:manscorpion_city",
+      "secondary_cavity": "subsurface:manscorpion_city",
+      "secondary_aquatic": null,
+      "host_face": "subtropical_desert",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:manscorpion_city"
+    },
+    {
+      "id": "tako_tribe",
+      "layer": "water_or_shore",
+      "primarily": "aquatic:anchor:tako_tribe",
+      "secondary_cavity": null,
+      "secondary_aquatic": "aquatic:anchor:tako_tribe",
+      "host_face": "subtropical_sea",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tako_tribe"
+    },
+    {
+      "id": "wemic_prey",
+      "layer": "surface",
+      "primarily": "surface:anchor:wemic_prey",
+      "secondary_cavity": null,
+      "secondary_aquatic": null,
+      "host_face": "wemic_range",
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:wemic_prey"
+    }
+  ],
+  "connections": {
+    "layer_links": [
+      {
+        "id": "host:surface:anchor:temperate_forest",
+        "from": "surface:face:other_forest",
+        "to": "surface:anchor:temperate_forest",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_forest",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:temperate_mountains",
+        "from": "surface:face:mountain_north",
+        "to": "surface:anchor:temperate_mountains",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_mountains",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:temperate_mountains",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:temperate_mountains",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:temperate_plains",
+        "from": "surface:face:wemic_range",
+        "to": "surface:anchor:temperate_plains",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_plains",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:temperate_settlement",
+        "from": "surface:face:temperate_mixed",
+        "to": "surface:anchor:temperate_settlement",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_settlement",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:temperate_farm",
+        "from": "surface:face:temperate_mixed",
+        "to": "surface:anchor:temperate_farm",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_farm",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:temperate_wetland",
+        "from": "surface:face:temperate_wetland_north",
+        "to": "surface:anchor:temperate_wetland",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_wetland",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:temperate_freshwater:temperate_wetland_lake",
+        "from": "aquatic:face:temperate_wetland_lake",
+        "to": "aquatic:anchor:temperate_freshwater",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_freshwater",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:temperate_freshwater:temperate_wetland_river",
+        "from": "aquatic:face:temperate_wetland_river",
+        "to": "aquatic:anchor:temperate_freshwater",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_freshwater",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:temperate_freshwater_deep",
+        "from": "aquatic:face:temperate_wetland_lake",
+        "to": "subsurface:temperate_freshwater_deep",
+        "kind": "water/bed-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:temperate_freshwater_deep:temperate_wetland_lake",
+        "from": "aquatic:face:temperate_wetland_lake",
+        "to": "aquatic:anchor:temperate_freshwater_deep",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_freshwater_deep",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "coupled:aquatic:anchor:temperate_freshwater_deep",
+        "from": "subsurface:temperate_freshwater_deep",
+        "to": "aquatic:anchor:temperate_freshwater_deep",
+        "kind": "same physical cavity / aquatic component; not additive",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:aquatic caves",
+        "missing": [
+          "water/air fraction, connectivity, salinity and occupied volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:temperate_coast:temperate_sea",
+        "from": "aquatic:face:temperate_sea",
+        "to": "aquatic:anchor:temperate_coast",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_coast",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "shore:aquatic:anchor:temperate_coast",
+        "from": "surface:face:mountain_north",
+        "to": "aquatic:anchor:temperate_coast",
+        "kind": "shore connection",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_coast",
+        "missing": [
+          "actual tidal or bank access"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:temperate_marine:temperate_sea",
+        "from": "aquatic:face:temperate_sea",
+        "to": "aquatic:anchor:temperate_marine",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_marine",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:warm_marine:subtropical_sea",
+        "from": "aquatic:face:subtropical_sea",
+        "to": "aquatic:anchor:warm_marine",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:warm_marine",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:warm_coast:subtropical_sea",
+        "from": "aquatic:face:subtropical_sea",
+        "to": "aquatic:anchor:warm_coast",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:warm_coast",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "shore:aquatic:anchor:warm_coast",
+        "from": "surface:face:subtropical_volcanic",
+        "to": "aquatic:anchor:warm_coast",
+        "kind": "shore connection",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:warm_coast",
+        "missing": [
+          "actual tidal or bank access"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:tropical_forest",
+        "from": "surface:face:mold_wood",
+        "to": "surface:anchor:tropical_forest",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tropical_forest",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:tropical_plain",
+        "from": "surface:face:tropical_plain",
+        "to": "surface:anchor:tropical_plain",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tropical_plain",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:tropical_freshwater:tropical_lake",
+        "from": "aquatic:face:tropical_lake",
+        "to": "aquatic:anchor:tropical_freshwater",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tropical_freshwater",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:tropical_freshwater:tropical_river",
+        "from": "aquatic:face:tropical_river",
+        "to": "aquatic:anchor:tropical_freshwater",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tropical_freshwater",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:desert",
+        "from": "surface:face:subtropical_desert",
+        "to": "surface:anchor:desert",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:desert",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:subarctic_forest",
+        "from": "surface:face:subarctic_wood",
+        "to": "surface:anchor:subarctic_forest",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:subarctic_forest",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:subarctic_forest",
+        "from": "surface:face:subarctic_wood",
+        "to": "subsurface:subarctic_forest",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:arctic_land",
+        "from": "surface:face:arctic_land",
+        "to": "surface:anchor:arctic_land",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:arctic_land",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:arctic_land",
+        "from": "surface:face:arctic_land",
+        "to": "subsurface:arctic_land",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:arctic_marine:arctic_sea",
+        "from": "aquatic:face:arctic_sea",
+        "to": "aquatic:anchor:arctic_marine",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:arctic_marine",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:underground",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:underground",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:underground_city",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:underground_city",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:aerial:cloud_island",
+        "from": "surface:face:mountain_north",
+        "to": "aerial:cloud_island",
+        "kind": "flight or magical access",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:land/aerial",
+        "missing": [
+          "altitude, flight path, landing and support"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:ruin_crypt",
+        "from": "surface:face:banshee_buffer",
+        "to": "subsurface:ruin_crypt",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:volcanic_region",
+        "from": "surface:face:subtropical_volcanic",
+        "to": "surface:anchor:volcanic_region",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:volcanic_region",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:volcanic_region",
+        "from": "surface:face:subtropical_volcanic",
+        "to": "subsurface:volcanic_region",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:mountain_lake",
+        "from": "surface:face:mountain_south",
+        "to": "surface:anchor:mountain_lake",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:mountain_lake",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:mountain_lake",
+        "from": "surface:face:mountain_south",
+        "to": "subsurface:mountain_lake",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:mountain_lake:mountain_lake_water",
+        "from": "aquatic:face:mountain_lake_water",
+        "to": "aquatic:anchor:mountain_lake",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:mountain_lake",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:extinct_volcano",
+        "from": "surface:face:subtropical_volcanic",
+        "to": "surface:anchor:extinct_volcano",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:extinct_volcano",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:extinct_volcano",
+        "from": "surface:face:subtropical_volcanic",
+        "to": "subsurface:extinct_volcano",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:dry_temperate_hills",
+        "from": "surface:face:mountain_north",
+        "to": "surface:anchor:dry_temperate_hills",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:dry_temperate_hills",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:dry_temperate_hills",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:dry_temperate_hills",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:subarctic_plain",
+        "from": "surface:face:subarctic_plain",
+        "to": "surface:anchor:subarctic_plain",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:subarctic_plain",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:temperate_shallow_sea:temperate_sea",
+        "from": "aquatic:face:temperate_sea",
+        "to": "aquatic:anchor:temperate_shallow_sea",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_shallow_sea",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:remote_tropical_island",
+        "from": "surface:face:tropical_island",
+        "to": "surface:anchor:remote_tropical_island",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:remote_tropical_island",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:unpopulated_rolling_hill",
+        "from": "surface:face:legacy_other",
+        "to": "surface:anchor:unpopulated_rolling_hill",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:unpopulated_rolling_hill",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:dark_moist_underground",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:dark_moist_underground",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:forested_ridge",
+        "from": "surface:face:mountain_north",
+        "to": "surface:anchor:forested_ridge",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:forested_ridge",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:forested_ridge",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:forested_ridge",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:broken_temperate_land",
+        "from": "surface:face:legacy_other",
+        "to": "surface:anchor:broken_temperate_land",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:broken_temperate_land",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:broken_temperate_land",
+        "from": "surface:face:legacy_other",
+        "to": "subsurface:broken_temperate_land",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:desert_crypt",
+        "from": "surface:face:subtropical_desert",
+        "to": "subsurface:desert_crypt",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:dim_aquatic",
+        "from": "aquatic:face:temperate_wetland_lake",
+        "to": "subsurface:dim_aquatic",
+        "kind": "water/bed-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:dim_aquatic:temperate_wetland_lake",
+        "from": "aquatic:face:temperate_wetland_lake",
+        "to": "aquatic:anchor:dim_aquatic",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:dim_aquatic",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "coupled:aquatic:anchor:dim_aquatic",
+        "from": "subsurface:dim_aquatic",
+        "to": "aquatic:anchor:dim_aquatic",
+        "kind": "same physical cavity / aquatic component; not additive",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:aquatic caves",
+        "missing": [
+          "water/air fraction, connectivity, salinity and occupied volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:wild_temperate_shore:temperate_sea",
+        "from": "aquatic:face:temperate_sea",
+        "to": "aquatic:anchor:wild_temperate_shore",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:wild_temperate_shore",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:wild_temperate_shore:temperate_wetland_river",
+        "from": "aquatic:face:temperate_wetland_river",
+        "to": "aquatic:anchor:wild_temperate_shore",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:wild_temperate_shore",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:tropical_reef:tropical_sea_north",
+        "from": "aquatic:face:tropical_sea_north",
+        "to": "aquatic:anchor:tropical_reef",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tropical_reef",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:warm_hill",
+        "from": "surface:face:subtropical_volcanic",
+        "to": "surface:anchor:warm_hill",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:warm_hill",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:deep_marine_cavern",
+        "from": "aquatic:face:temperate_sea",
+        "to": "subsurface:deep_marine_cavern",
+        "kind": "water/bed-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:deep_marine_cavern:temperate_sea",
+        "from": "aquatic:face:temperate_sea",
+        "to": "aquatic:anchor:deep_marine_cavern",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:deep_marine_cavern",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "coupled:aquatic:anchor:deep_marine_cavern",
+        "from": "subsurface:deep_marine_cavern",
+        "to": "aquatic:anchor:deep_marine_cavern",
+        "kind": "same physical cavity / aquatic component; not additive",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:aquatic caves",
+        "missing": [
+          "water/air fraction, connectivity, salinity and occupied volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:arid_land",
+        "from": "surface:face:tropical_desert",
+        "to": "surface:anchor:arid_land",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:arid_land",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:underground_pool",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:underground_pool",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "coupled:aquatic:anchor:underground_pool",
+        "from": "subsurface:underground_pool",
+        "to": "aquatic:anchor:underground_pool",
+        "kind": "same physical cavity / aquatic component; not additive",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:aquatic caves",
+        "missing": [
+          "water/air fraction, connectivity, salinity and occupied volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:aarakocra_territory",
+        "from": "surface:face:mountain_south",
+        "to": "surface:anchor:aarakocra_territory",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:aarakocra_territory",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:aarakocra_territory",
+        "from": "surface:face:mountain_south",
+        "to": "subsurface:aarakocra_territory",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:aarakocra_territory:mountain_lake_water",
+        "from": "aquatic:face:mountain_lake_water",
+        "to": "aquatic:anchor:aarakocra_territory",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:aarakocra_territory",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:mount_nevermind",
+        "from": "surface:face:mountain_north",
+        "to": "surface:anchor:mount_nevermind",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:mount_nevermind",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:mount_nevermind",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:mount_nevermind",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:illithid_city",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:illithid_city",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:svirfneblin_city",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:svirfneblin_city",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:orc_city",
+        "from": "surface:face:temperate_mixed",
+        "to": "surface:anchor:orc_city",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:orc_city",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:orc_mine",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:orc_mine",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:orc_fort",
+        "from": "surface:face:temperate_mixed",
+        "to": "surface:anchor:orc_fort",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:orc_fort",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:wemic_nation",
+        "from": "surface:face:wemic_range",
+        "to": "surface:anchor:wemic_nation",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:wemic_nation",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:sahuagin_capital:subtropical_sea",
+        "from": "aquatic:face:subtropical_sea",
+        "to": "aquatic:anchor:sahuagin_capital",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:sahuagin_capital",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:githyanki_prime",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:githyanki_prime",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:githzerai_prime",
+        "from": "surface:face:githzerai_buffer",
+        "to": "subsurface:githzerai_prime",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:kraken_trench",
+        "from": "aquatic:face:temperate_sea",
+        "to": "subsurface:kraken_trench",
+        "kind": "water/bed-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:kraken_trench:temperate_sea",
+        "from": "aquatic:face:temperate_sea",
+        "to": "aquatic:anchor:kraken_trench",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:kraken_trench",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "coupled:aquatic:anchor:kraken_trench",
+        "from": "subsurface:kraken_trench",
+        "to": "aquatic:anchor:kraken_trench",
+        "kind": "same physical cavity / aquatic component; not additive",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:aquatic caves",
+        "missing": [
+          "water/air fraction, connectivity, salinity and occupied volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:kuo_toa_lair",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:kuo_toa_lair",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "coupled:aquatic:anchor:kuo_toa_lair",
+        "from": "subsurface:kuo_toa_lair",
+        "to": "aquatic:anchor:kuo_toa_lair",
+        "kind": "same physical cavity / aquatic component; not additive",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:aquatic caves",
+        "missing": [
+          "water/air fraction, connectivity, salinity and occupied volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:merfolk_community:temperate_sea",
+        "from": "aquatic:face:temperate_sea",
+        "to": "aquatic:anchor:merfolk_community",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:merfolk_community",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:nixie_lake:temperate_wetland_lake",
+        "from": "aquatic:face:temperate_wetland_lake",
+        "to": "aquatic:anchor:nixie_lake",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:nixie_lake",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:nixie_lake:temperate_wetland_river",
+        "from": "aquatic:face:temperate_wetland_river",
+        "to": "aquatic:anchor:nixie_lake",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:nixie_lake",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:goblin_lair",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:goblin_lair",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:gnoll_lair",
+        "from": "surface:face:temperate_mixed",
+        "to": "surface:anchor:gnoll_lair",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:gnoll_lair",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:hobgoblin_lair",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:hobgoblin_lair",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:kobold_lair",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:kobold_lair",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:myconid_colony",
+        "from": "surface:face:mountain_north",
+        "to": "subsurface:myconid_colony",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "access:subsurface:manscorpion_city",
+        "from": "surface:face:subtropical_desert",
+        "to": "subsurface:manscorpion_city",
+        "kind": "surface-to-cavity",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:vertical/flooded access",
+        "missing": [
+          "entrance location and depth",
+          "clearance, gradient and passage",
+          "air/water exchange and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "water:aquatic:anchor:tako_tribe:subtropical_sea",
+        "from": "aquatic:face:subtropical_sea",
+        "to": "aquatic:anchor:tako_tribe",
+        "kind": "candidate water/shore host",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tako_tribe",
+        "missing": [
+          "depth, salinity, substrate, tidal/flow conditions",
+          "usable water volume"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "host:surface:anchor:wemic_prey",
+        "from": "surface:face:wemic_range",
+        "to": "surface:anchor:wemic_prey",
+        "kind": "horizontal surface candidate",
+        "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:wemic_prey",
+        "missing": [
+          "actual site footprint, relief and accessibility"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "tableland-host",
+        "from": "surface:anchor:dry_temperate_hills",
+        "to": "surface:feature:arid_tableland",
+        "kind": "provisional relief feature",
+        "source": "research/reconciliation/habitat_clauses_v72.json#HAB-0085",
+        "missing": [
+          "extent, elevation, slope and aridity"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "extreme-heat-host",
+        "from": "surface:anchor:volcanic_region",
+        "to": "surface:feature:extreme_heat",
+        "kind": "candidate thermal feature",
+        "source": "research/reconciliation/v107_site_phase_constraints.json#separate_context_profiles:V6A034/V6A035",
+        "missing": [
+          "heat source, temperature scale, extent and persistence"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "cold_freshwater:host",
+        "from": "surface:anchor:subarctic_plain",
+        "to": "aquatic:feature:cold_freshwater",
+        "kind": "potential catchment only",
+        "source": "research/reconciliation/v101_habitat_gap_review.json#cold_freshwater",
+        "missing": [
+          "cold freshwater surface budget and hydrology"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "mountain-flight",
+        "from": "surface:anchor:temperate_mountains",
+        "to": "aerial:mountain_access",
+        "kind": "flight and mountain landing",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:land/aerial",
+        "missing": [
+          "elevation, safe approach, landing capacity"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "cloud-flight",
+        "from": "aerial:mountain_access",
+        "to": "aerial:cloud_island",
+        "kind": "conditional air connection; no floating support proved",
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:aerial/settlement",
+        "missing": [
+          "flight range, altitude, cloud support"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "brown:access",
+        "from": "surface:anchor:desert",
+        "to": "subsurface:source:brown_dragon_burrow",
+        "kind": "burrow access",
+        "source": "research/reconciliation/v97_spatial.json#GEO-003",
+        "missing": [
+          "shaft, substrate and chamber cross-section"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "weed:water",
+        "from": "subsurface:source:weed_eel_chamber",
+        "to": "aquatic:source:weed_eel_chamber",
+        "kind": "same chamber, not additive",
+        "source": "research/reconciliation/v97_spatial.json#GEO-002",
+        "missing": [
+          "water fraction, depth, salinity and connection to water body"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "weed:host",
+        "from": "aquatic:anchor:temperate_freshwater_deep",
+        "to": "subsurface:source:weed_eel_chamber",
+        "kind": "candidate cave access",
+        "source": "research/reconciliation/v105_context_assignment.json#siteBindings:C0026",
+        "missing": [
+          "host medium, entrance and depth"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "planarSite:Shra'kt'lor",
+        "from": "plane:Limbo",
+        "to": "planar:site:Shra'kt'lor",
+        "kind": "named place in separate context",
+        "source": "research/reconciliation/v97_context.json#site_obligations:1",
+        "missing": [
+          "local geometry, access and capacity"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "planarSite:Great Dismal Delve",
+        "from": "plane:Elemental Plane of Earth",
+        "to": "planar:site:Great Dismal Delve",
+        "kind": "named place in separate context",
+        "source": "research/reconciliation/v97_context.json#site_obligations:2",
+        "missing": [
+          "local geometry, access and capacity"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "planarSite:City of Brass",
+        "from": "plane:Elemental Plane of Fire",
+        "to": "planar:site:City of Brass",
+        "kind": "named place in separate context",
+        "source": "research/reconciliation/v97_context.json#site_obligations:3",
+        "missing": [
+          "local geometry, access and capacity"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "bound-site:Astral stronghold",
+        "from": "plane:Astral Plane",
+        "to": "planar:binding:Astral stronghold",
+        "kind": "qualified site within planar context",
+        "source": "research/reconciliation/v105_context_assignment.json#siteBindings:0",
+        "missing": [
+          "local footprint, geometry, access and resource support"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "bound-site:Limbo fortress",
+        "from": "plane:Limbo",
+        "to": "planar:binding:Limbo fortress",
+        "kind": "qualified site within planar context",
+        "source": "research/reconciliation/v105_context_assignment.json#siteBindings:3",
+        "missing": [
+          "local footprint, geometry, access and resource support"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "bound-site:Air landhold",
+        "from": "plane:Elemental Plane of Air",
+        "to": "planar:binding:Air landhold",
+        "kind": "qualified site within planar context",
+        "source": "research/reconciliation/v105_context_assignment.json#siteBindings:7",
+        "missing": [
+          "local footprint, geometry, access and resource support"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "bound-site:Earth mazework",
+        "from": "plane:Elemental Plane of Earth",
+        "to": "planar:binding:Earth mazework",
+        "kind": "qualified site within planar context",
+        "source": "research/reconciliation/v105_context_assignment.json#siteBindings:8",
+        "missing": [
+          "local footprint, geometry, access and resource support"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "bound-site:Fire outpost",
+        "from": "plane:Elemental Plane of Fire",
+        "to": "planar:binding:Fire outpost",
+        "kind": "qualified site within planar context",
+        "source": "research/reconciliation/v105_context_assignment.json#siteBindings:9",
+        "missing": [
+          "local footprint, geometry, access and resource support"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "bound-site:Water household",
+        "from": "plane:Elemental Plane of Water",
+        "to": "planar:binding:Water household",
+        "kind": "qualified site within planar context",
+        "source": "research/reconciliation/v105_context_assignment.json#siteBindings:10",
+        "missing": [
+          "local footprint, geometry, access and resource support"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "bound-site:derro lair",
+        "from": "subsurface:underground",
+        "to": "subsurface:binding:derro lair",
+        "kind": "candidate independent site access",
+        "source": "research/reconciliation/v105_context_assignment.json#siteBindings:13",
+        "missing": [
+          "disjoint geometry, entrance, route, chamber capacity"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "bound-site:neogi hive",
+        "from": "subsurface:underground",
+        "to": "subsurface:binding:neogi hive",
+        "kind": "candidate independent site access",
+        "source": "research/reconciliation/v105_context_assignment.json#siteBindings:20",
+        "missing": [
+          "disjoint geometry, entrance, route, chamber capacity"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      },
+      {
+        "id": "astral-wildspace",
+        "from": "plane:Astral Plane",
+        "to": "plane:Prime Wildspace",
+        "kind": "source travel/return, no portal or throughput",
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:Astral Plane to Prime Material; S0190 p152",
+        "missing": [
+          "route mechanism, endpoint location, ship access"
+        ],
+        "physical_connection_verified": false,
+        "capacity": null,
+        "distance": null
+      }
+    ],
+    "physical_context_families": [
+      {
+        "id": "V101:medium-link:0",
+        "original": {
+          "from": "land",
+          "to": "freshwater",
+          "relation": "shore and mixed-medium foraging",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "surface:anchor:temperate_plains",
+          "surface:anchor:temperate_wetland",
+          "surface:anchor:temperate_forest",
+          "surface:anchor:desert",
+          "surface:anchor:arctic_land",
+          "surface:anchor:subarctic_forest",
+          "subsurface:githzerai_prime",
+          "subsurface:ruin_crypt",
+          "surface:anchor:tropical_plain",
+          "surface:anchor:tropical_forest",
+          "surface:anchor:temperate_mountains",
+          "surface:anchor:remote_tropical_island"
+        ],
+        "to_candidates": [
+          "aquatic:anchor:temperate_freshwater",
+          "aquatic:anchor:tropical_freshwater",
+          "aquatic:feature:cold_freshwater"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:0",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:1",
+        "original": {
+          "from": "land",
+          "to": "marine",
+          "relation": "coast and raids",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "surface:anchor:temperate_plains",
+          "surface:anchor:temperate_wetland",
+          "surface:anchor:temperate_forest",
+          "surface:anchor:desert",
+          "surface:anchor:arctic_land",
+          "surface:anchor:subarctic_forest",
+          "subsurface:githzerai_prime",
+          "subsurface:ruin_crypt",
+          "surface:anchor:tropical_plain",
+          "surface:anchor:tropical_forest",
+          "surface:anchor:temperate_mountains",
+          "surface:anchor:remote_tropical_island"
+        ],
+        "to_candidates": [
+          "aquatic:anchor:temperate_marine",
+          "aquatic:anchor:warm_marine",
+          "aquatic:anchor:arctic_marine"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:1",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:2",
+        "original": {
+          "from": "freshwater",
+          "to": "interface",
+          "relation": "shore/river/wetland nesting",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "aquatic:anchor:temperate_freshwater",
+          "aquatic:anchor:tropical_freshwater",
+          "aquatic:feature:cold_freshwater"
+        ],
+        "to_candidates": [
+          "surface:anchor:temperate_settlement",
+          "surface:anchor:temperate_farm"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:2",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:3",
+        "original": {
+          "from": "marine",
+          "to": "interface",
+          "relation": "coast/tidal nesting",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "aquatic:anchor:temperate_marine",
+          "aquatic:anchor:warm_marine",
+          "aquatic:anchor:arctic_marine"
+        ],
+        "to_candidates": [
+          "surface:anchor:temperate_settlement",
+          "surface:anchor:temperate_farm"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:3",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:4",
+        "original": {
+          "from": "land",
+          "to": "subsurface",
+          "relation": "vertical cave access",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "surface:anchor:temperate_plains",
+          "surface:anchor:temperate_wetland",
+          "surface:anchor:temperate_forest",
+          "surface:anchor:desert",
+          "surface:anchor:arctic_land",
+          "surface:anchor:subarctic_forest",
+          "subsurface:githzerai_prime",
+          "subsurface:ruin_crypt",
+          "surface:anchor:tropical_plain",
+          "surface:anchor:tropical_forest",
+          "surface:anchor:temperate_mountains",
+          "surface:anchor:remote_tropical_island"
+        ],
+        "to_candidates": [
+          "subsurface:underground",
+          "subsurface:dark_moist_underground",
+          "subsurface:source:brown_dragon_burrow",
+          "subsurface:ruin_crypt",
+          "subsurface:desert_crypt",
+          "subsurface:deep_marine_cavern",
+          "subsurface:underground_pool",
+          "subsurface:source:weed_eel_chamber"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:4",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:5",
+        "original": {
+          "from": "freshwater",
+          "to": "subsurface",
+          "relation": "aquatic caves",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "aquatic:anchor:temperate_freshwater",
+          "aquatic:anchor:tropical_freshwater",
+          "aquatic:feature:cold_freshwater"
+        ],
+        "to_candidates": [
+          "subsurface:underground",
+          "subsurface:dark_moist_underground",
+          "subsurface:source:brown_dragon_burrow",
+          "subsurface:ruin_crypt",
+          "subsurface:desert_crypt",
+          "subsurface:deep_marine_cavern",
+          "subsurface:underground_pool",
+          "subsurface:source:weed_eel_chamber"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:5",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:6",
+        "original": {
+          "from": "marine",
+          "to": "subsurface",
+          "relation": "flooded/dry cave interfaces",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "aquatic:anchor:temperate_marine",
+          "aquatic:anchor:warm_marine",
+          "aquatic:anchor:arctic_marine"
+        ],
+        "to_candidates": [
+          "subsurface:underground",
+          "subsurface:dark_moist_underground",
+          "subsurface:source:brown_dragon_burrow",
+          "subsurface:ruin_crypt",
+          "subsurface:desert_crypt",
+          "subsurface:deep_marine_cavern",
+          "subsurface:underground_pool",
+          "subsurface:source:weed_eel_chamber"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:6",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:7",
+        "original": {
+          "from": "land",
+          "to": "aerial",
+          "relation": "flight and nesting",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "surface:anchor:temperate_plains",
+          "surface:anchor:temperate_wetland",
+          "surface:anchor:temperate_forest",
+          "surface:anchor:desert",
+          "surface:anchor:arctic_land",
+          "surface:anchor:subarctic_forest",
+          "subsurface:githzerai_prime",
+          "subsurface:ruin_crypt",
+          "surface:anchor:tropical_plain",
+          "surface:anchor:tropical_forest",
+          "surface:anchor:temperate_mountains",
+          "surface:anchor:remote_tropical_island"
+        ],
+        "to_candidates": [
+          "aerial:flight_space",
+          "aerial:cloud_island"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:7",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:8",
+        "original": {
+          "from": "land",
+          "to": "settlement",
+          "relation": "nested towns/farms",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "surface:anchor:temperate_plains",
+          "surface:anchor:temperate_wetland",
+          "surface:anchor:temperate_forest",
+          "surface:anchor:desert",
+          "surface:anchor:arctic_land",
+          "surface:anchor:subarctic_forest",
+          "subsurface:githzerai_prime",
+          "subsurface:ruin_crypt",
+          "surface:anchor:tropical_plain",
+          "surface:anchor:tropical_forest",
+          "surface:anchor:temperate_mountains",
+          "surface:anchor:remote_tropical_island"
+        ],
+        "to_candidates": [
+          "surface:anchor:temperate_settlement",
+          "subsurface:underground_city",
+          "surface:anchor:orc_fort",
+          "subsurface:githzerai_prime",
+          "subsurface:ruin_crypt",
+          "surface:anchor:temperate_farm",
+          "subsurface:githyanki_prime",
+          "context:guarded site (plane unspecified)",
+          "surface:anchor:temperate_plains"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:8",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:9",
+        "original": {
+          "from": "marine",
+          "to": "settlement",
+          "relation": "underwater cities",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "aquatic:anchor:temperate_marine",
+          "aquatic:anchor:warm_marine",
+          "aquatic:anchor:arctic_marine"
+        ],
+        "to_candidates": [
+          "surface:anchor:temperate_settlement",
+          "subsurface:underground_city",
+          "surface:anchor:orc_fort",
+          "subsurface:githzerai_prime",
+          "subsurface:ruin_crypt",
+          "surface:anchor:temperate_farm",
+          "subsurface:githyanki_prime",
+          "context:guarded site (plane unspecified)",
+          "surface:anchor:temperate_plains"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:9",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:10",
+        "original": {
+          "from": "subsurface",
+          "to": "settlement",
+          "relation": "tunnels/underground cities",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "subsurface:underground",
+          "subsurface:dark_moist_underground",
+          "subsurface:source:brown_dragon_burrow",
+          "subsurface:ruin_crypt",
+          "subsurface:desert_crypt",
+          "subsurface:deep_marine_cavern",
+          "subsurface:underground_pool",
+          "subsurface:source:weed_eel_chamber"
+        ],
+        "to_candidates": [
+          "surface:anchor:temperate_settlement",
+          "subsurface:underground_city",
+          "surface:anchor:orc_fort",
+          "subsurface:githzerai_prime",
+          "subsurface:ruin_crypt",
+          "surface:anchor:temperate_farm",
+          "subsurface:githyanki_prime",
+          "context:guarded site (plane unspecified)",
+          "surface:anchor:temperate_plains"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:10",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:11",
+        "original": {
+          "from": "aerial",
+          "to": "settlement",
+          "relation": "cloud castle; support unresolved",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "aerial:flight_space",
+          "aerial:cloud_island"
+        ],
+        "to_candidates": [
+          "surface:anchor:temperate_settlement",
+          "subsurface:underground_city",
+          "surface:anchor:orc_fort",
+          "subsurface:githzerai_prime",
+          "subsurface:ruin_crypt",
+          "surface:anchor:temperate_farm",
+          "subsurface:githyanki_prime",
+          "context:guarded site (plane unspecified)",
+          "surface:anchor:temperate_plains"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:11",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:12",
+        "original": {
+          "from": "settlement",
+          "to": "route",
+          "relation": "shared transport and occupations",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "surface:anchor:temperate_settlement",
+          "subsurface:underground_city",
+          "surface:anchor:orc_fort",
+          "subsurface:githzerai_prime",
+          "subsurface:ruin_crypt",
+          "surface:anchor:temperate_farm",
+          "subsurface:githyanki_prime",
+          "context:guarded site (plane unspecified)",
+          "surface:anchor:temperate_plains"
+        ],
+        "to_candidates": [
+          "aquatic:anchor:temperate_coast",
+          "aquatic:anchor:warm_coast",
+          "plane:Prime Wildspace",
+          "context:Prime Material",
+          "surface:anchor:temperate_settlement"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:12",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:13",
+        "original": {
+          "from": "settlement",
+          "to": "dependency",
+          "relation": "host, creator and stock access",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "surface:anchor:temperate_settlement",
+          "subsurface:underground_city",
+          "surface:anchor:orc_fort",
+          "subsurface:githzerai_prime",
+          "subsurface:ruin_crypt",
+          "surface:anchor:temperate_farm",
+          "subsurface:githyanki_prime",
+          "context:guarded site (plane unspecified)",
+          "surface:anchor:temperate_plains"
+        ],
+        "to_candidates": [
+          "aerial:mountain_access",
+          "surface:anchor:temperate_forest",
+          "surface:anchor:temperate_wetland",
+          "surface:anchor:temperate_settlement",
+          "subsurface:underground_city",
+          "surface:anchor:temperate_plains",
+          "surface:anchor:temperate_farm",
+          "context:Prime Material",
+          "subsurface:ruin_crypt",
+          "surface:anchor:desert",
+          "surface:anchor:temperate_mountains",
+          "subsurface:source:brown_dragon_burrow",
+          "subsurface:underground"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:13",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:14",
+        "original": {
+          "from": "planar",
+          "to": "dependency",
+          "relation": "summoning or resource linkage",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "plane:Lower Planes (unspecified)",
+          "context:Evil planes (unspecified)",
+          "context:unknown_planes",
+          "plane:Ethereal Plane",
+          "plane:Border Ethereal",
+          "context:Negative Material"
+        ],
+        "to_candidates": [
+          "aerial:mountain_access",
+          "surface:anchor:temperate_forest",
+          "surface:anchor:temperate_wetland",
+          "surface:anchor:temperate_settlement",
+          "subsurface:underground_city",
+          "surface:anchor:temperate_plains",
+          "surface:anchor:temperate_farm",
+          "context:Prime Material",
+          "subsurface:ruin_crypt",
+          "surface:anchor:desert",
+          "surface:anchor:temperate_mountains",
+          "subsurface:source:brown_dragon_burrow",
+          "subsurface:underground"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:14",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      },
+      {
+        "id": "V101:medium-link:15",
+        "original": {
+          "from": "route",
+          "to": "offworld",
+          "relation": "ship travel",
+          "instantiated": false
+        },
+        "from_candidates": [
+          "aquatic:anchor:temperate_coast",
+          "aquatic:anchor:warm_coast",
+          "plane:Prime Wildspace",
+          "context:Prime Material",
+          "surface:anchor:temperate_settlement"
+        ],
+        "to_candidates": [
+          "plane:Prime Wildspace"
+        ],
+        "source": "research/reconciliation/v101_physical_context_graph.json#edges:15",
+        "kind": "interface family; alternatives not Cartesian links",
+        "missing": [
+          "specific endpoints",
+          "physical route geometry",
+          "clearance and throughput"
+        ],
+        "verified": false
+      }
+    ],
+    "planar_connections": [
+      {
+        "id": "V101:plane-link:0",
+        "from_options": [
+          "plane:Elemental Plane of Air"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Elemental Plane of Air",
+          "to": "Prime Material",
+          "mechanism": "summoning; invisible stalker return",
+          "profiles": [
+            "S0125",
+            "S0271"
+          ],
+          "source": "pp99,208",
+          "direction": "both; distinct mechanisms"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:0",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:0",
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:1",
+        "from_options": [
+          "plane:Elemental Plane of Earth"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Elemental Plane of Earth",
+          "to": "Prime Material",
+          "mechanism": "summoning, dao visits/settlement, pech migration",
+          "profiles": [
+            "S0126",
+            "S0164",
+            "S0131"
+          ],
+          "source": "pp99,102,127",
+          "direction": "both contexts; route details unresolved"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:1",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:1",
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:2",
+        "from_options": [
+          "plane:Elemental Plane of Fire"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Elemental Plane of Fire",
+          "to": "Prime Material",
+          "mechanism": "summoning, genie travel",
+          "profiles": [
+            "S0127",
+            "S0165"
+          ],
+          "source": "pp100,126,128",
+          "direction": "both contexts"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:2",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:2",
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:3",
+        "from_options": [
+          "plane:Elemental Plane of Water"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Elemental Plane of Water",
+          "to": "Prime Material",
+          "mechanism": "summoning, genie travel",
+          "profiles": [
+            "S0128",
+            "S0166"
+          ],
+          "source": "pp100,126,128",
+          "direction": "both contexts"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:3",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:3",
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:4",
+        "from_options": [
+          "plane:Limbo"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Limbo",
+          "to": "Prime Material",
+          "mechanism": "githzerai native fortresses and Prime fortresses",
+          "profiles": [
+            "S0192"
+          ],
+          "source": "p156",
+          "direction": "connection required; direct route not proved"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:4",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:4",
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:5",
+        "from_options": [
+          "plane:Limbo"
+        ],
+        "to_options": [
+          "context:Outer/Inner Planes (unspecified)"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Limbo",
+          "to": "Outer/Inner Planes (unspecified)",
+          "mechanism": "rrakkma expeditions",
+          "profiles": [
+            "S0192"
+          ],
+          "source": "p156",
+          "direction": "outbound and return context; paths unresolved"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:5",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:5",
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:6",
+        "from_options": [
+          "plane:Elysium"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Elysium",
+          "to": "Prime Material",
+          "mechanism": "moon dog travel; phoenix alternate lairs",
+          "profiles": [
+            "S0090",
+            "S0362"
+          ],
+          "source": "pp58,289",
+          "direction": "both contexts; no direct portal asserted"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:6",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:6",
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:7",
+        "from_options": [
+          "plane:Astral Plane"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Astral Plane",
+          "to": "Prime Material",
+          "mechanism": "githyanki underground bases; pirate ship return to wildspace",
+          "profiles": [
+            "S0191",
+            "S0190"
+          ],
+          "source": "pp152–154",
+          "direction": "travel, not permanent portal"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:7",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:7",
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:8",
+        "from_options": [
+          "plane:Border Ethereal"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Border Ethereal",
+          "to": "Prime Material",
+          "mechanism": "thought eater transplanar psionic sensing and feeding",
+          "profiles": [
+            "S0449"
+          ],
+          "source": "p341",
+          "direction": "resource interaction only; Prime residence fatal"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:8",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:8",
+        "kind": "resource_link_not_travel",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:9",
+        "from_options": [
+          "plane:Elemental Plane of Water"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Elemental Plane of Water",
+          "to": "Prime Material",
+          "mechanism": "nereid exile/escape; water weird captivity",
+          "profiles": [
+            "S0133",
+            "S0134"
+          ],
+          "source": "p104",
+          "direction": "migration/binding, not permanent portal"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:9",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:9",
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:10",
+        "from_options": [
+          "plane:Lower Planes (unspecified)"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Lower Planes (unspecified)",
+          "to": "Prime Material",
+          "mechanism": "mephit dispatch by creators",
+          "profiles": [
+            "S0261",
+            "S0262",
+            "S0263",
+            "S0264",
+            "S0265",
+            "S0266"
+          ],
+          "source": "p202",
+          "direction": "missions, not mandatory breeding habitat"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:10",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:10",
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:11",
+        "from_options": [
+          "plane:Lower Planes (unspecified)"
+        ],
+        "to_options": [
+          "context:Hades"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Lower Planes (unspecified)",
+          "to": "Hades",
+          "mechanism": "nightmare gathering-related service at Gloom Meet",
+          "profiles": [
+            "S0337"
+          ],
+          "source": "p269",
+          "direction": "periodic event; native Lower Plane not specified"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:11",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:11",
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:12",
+        "from_options": [
+          "plane:Elemental Plane of Fire"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Elemental Plane of Fire",
+          "to": "Prime Material",
+          "mechanism": "salamander visits; short summons rumored",
+          "profiles": [
+            "V6A034"
+          ],
+          "source": "p103",
+          "direction": "visit; summoning qualified"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:12",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:12",
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:13",
+        "from_options": [
+          "plane:Elemental Plane of Air"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Elemental Plane of Air",
+          "to": "Prime Material",
+          "mechanism": "historical skriaxit summoning/fusion; current Prime home",
+          "profiles": [
+            "S0136"
+          ],
+          "source": "p106",
+          "direction": "historical origin, not ongoing connectivity requirement"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:13",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:13",
+        "kind": "historical_not_current_route",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:14",
+        "from_options": [
+          "plane:Astral Plane",
+          "plane:Ethereal Plane",
+          "plane:Elemental Plane of Air"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": true,
+        "original": {
+          "from": "Astral/Ethereal/Elemental Air",
+          "to": "Prime Material",
+          "mechanism": "clerical aerial servant summons; monthly native winds",
+          "profiles": [
+            "S0130"
+          ],
+          "source": "p101",
+          "direction": "service and resource access, alternative native locations"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:14",
+        "inherited_v97_ref": "research/reconciliation/v97_context.json#connection_candidates:14",
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:15",
+        "from_options": [
+          "context:Nirvana"
+        ],
+        "to_options": [
+          "context:guarded site (plane unspecified)"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Nirvana",
+          "to": "guarded site (plane unspecified)",
+          "mechanism": "spectator summons and return",
+          "profiles": [
+            "V5005"
+          ],
+          "source": "pp23–24"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:15",
+        "inherited_v97_ref": null,
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:16",
+        "from_options": [
+          "context:Evil planes (unspecified)"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Evil planes (unspecified)",
+          "to": "Prime Material",
+          "mechanism": "imp familiar summons and spirit return",
+          "profiles": [
+            "S0259"
+          ],
+          "source": "p201"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:16",
+        "inherited_v97_ref": null,
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:17",
+        "from_options": [
+          "context:Prime Material"
+        ],
+        "to_options": [
+          "plane:Ethereal Plane"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Prime Material",
+          "to": "Ethereal",
+          "mechanism": "phase spider attack/retreat, native origin unresolved",
+          "profiles": [
+            "S0426"
+          ],
+          "source": "p327"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:17",
+        "inherited_v97_ref": null,
+        "kind": "qualified connection requirement; no direct portal inferred",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      },
+      {
+        "id": "V101:plane-link:18",
+        "from_options": [
+          "context:Negative Material"
+        ],
+        "to_options": [
+          "context:Prime Material"
+        ],
+        "alternatives_not_joint": false,
+        "original": {
+          "from": "Negative Material",
+          "to": "Prime Material",
+          "mechanism": "wraith existence/juju animation linkage; not direct travel",
+          "profiles": [
+            "S0482",
+            "S0493"
+          ],
+          "source": "pp365,373"
+        },
+        "source": "research/reconciliation/v101_physical_context_graph.json#planes:18",
+        "inherited_v97_ref": null,
+        "kind": "resource_link_not_travel",
+        "portal_count": null,
+        "travel_capacity": null,
+        "frequency": null,
+        "connection_verified": false
+      }
+    ],
+    "resource_flows": [
+      {
+        "id": "V119r:flow:0",
+        "from": "surface:anchor:wemic_prey",
+        "to": "surface:anchor:wemic_nation",
+        "original": {
+          "id": "FLOW:0",
+          "from": "wemic_prey",
+          "to": "wemic_nation",
+          "source": "research/reconciliation/v119q_regional_atlas.json#historical_flows:0",
+          "from_face": "wemic_range",
+          "to_face": "wemic_range",
+          "face_path": [
+            "wemic_range"
+          ],
+          "status": "horizontal_graph_reachable",
+          "actual_distance_mi": null,
+          "transport_capacity_kg_year": null,
+          "resource_access_verified": false,
+          "quantity_recalculated": false
+        },
+        "vertical_access_required": false,
+        "capacity": null,
+        "physical_connection_verified": false
+      },
+      {
+        "id": "V119r:flow:1",
+        "from": "surface:anchor:wemic_prey",
+        "to": "surface:anchor:orc_city",
+        "original": {
+          "id": "FLOW:1",
+          "from": "wemic_prey",
+          "to": "orc_city",
+          "source": "research/reconciliation/v119q_regional_atlas.json#historical_flows:1",
+          "from_face": "wemic_range",
+          "to_face": "temperate_mixed",
+          "face_path": [
+            "wemic_range",
+            "temperate_mixed"
+          ],
+          "status": "horizontal_graph_reachable",
+          "actual_distance_mi": null,
+          "transport_capacity_kg_year": null,
+          "resource_access_verified": false,
+          "quantity_recalculated": false
+        },
+        "vertical_access_required": false,
+        "capacity": null,
+        "physical_connection_verified": false
+      },
+      {
+        "id": "V119r:flow:2",
+        "from": "surface:anchor:wemic_prey",
+        "to": "surface:anchor:mount_nevermind",
+        "original": {
+          "id": "FLOW:2",
+          "from": "wemic_prey",
+          "to": "mount_nevermind",
+          "source": "research/reconciliation/v119q_regional_atlas.json#historical_flows:2",
+          "from_face": "wemic_range",
+          "to_face": "mountain_north",
+          "face_path": [
+            "wemic_range",
+            "mountain_north"
+          ],
+          "status": "horizontal_graph_reachable",
+          "actual_distance_mi": null,
+          "transport_capacity_kg_year": null,
+          "resource_access_verified": false,
+          "quantity_recalculated": false
+        },
+        "vertical_access_required": false,
+        "capacity": null,
+        "physical_connection_verified": false
+      },
+      {
+        "id": "V119r:flow:3",
+        "from": "surface:face:temperate_mixed",
+        "to": "subsurface:illithid_city",
+        "original": {
+          "id": "FLOW:3",
+          "from": "temperate_land",
+          "to": "illithid_city",
+          "source": "research/reconciliation/v119q_regional_atlas.json#historical_flows:3",
+          "from_face": "temperate_mixed",
+          "to_face": "mountain_north",
+          "face_path": [
+            "temperate_mixed",
+            "wemic_range",
+            "mountain_north"
+          ],
+          "status": "horizontal_only_vertical_access_unresolved",
+          "actual_distance_mi": null,
+          "transport_capacity_kg_year": null,
+          "resource_access_verified": false,
+          "quantity_recalculated": false
+        },
+        "vertical_access_required": true,
+        "capacity": null,
+        "physical_connection_verified": false
+      }
+    ],
+    "other_candidate_links": [
+      {
+        "id": "V119r:proposal:0",
+        "from": "surface:anchor:temperate_farm",
+        "to": "surface:anchor:temperate_settlement",
+        "original": {
+          "id": "farm_to_settlement",
+          "from": "temperate_farm",
+          "to": "temperate_settlement",
+          "source": "V101 land→settlement / settlement→route; farming and city support inferred",
+          "from_face": "temperate_mixed",
+          "to_face": "temperate_mixed",
+          "face_path": [
+            "temperate_mixed"
+          ],
+          "status": "candidate connectivity; no physical route/throughput",
+          "actual_distance_mi": null,
+          "transport_capacity_kg_year": null,
+          "resource_access_verified": false
+        },
+        "capacity": null,
+        "physical_connection_verified": false,
+        "vertical_access_required": false
+      },
+      {
+        "id": "V119r:proposal:1",
+        "from": "subsurface:orc_mine",
+        "to": "surface:anchor:orc_fort",
+        "original": {
+          "id": "mine_to_fort",
+          "from": "orc_mine",
+          "to": "orc_fort",
+          "source": "V101 subsurface→settlement; surface connection only",
+          "from_face": "mountain_north",
+          "to_face": "temperate_mixed",
+          "face_path": [
+            "mountain_north",
+            "wemic_range",
+            "temperate_mixed"
+          ],
+          "status": "candidate connectivity; no physical route/throughput",
+          "actual_distance_mi": null,
+          "transport_capacity_kg_year": null,
+          "resource_access_verified": false
+        },
+        "capacity": null,
+        "physical_connection_verified": false,
+        "vertical_access_required": true
+      },
+      {
+        "id": "V119r:proposal:2",
+        "from": "aquatic:anchor:warm_marine",
+        "to": "aquatic:anchor:arctic_marine",
+        "original": {
+          "id": "marine_gathering",
+          "from": "warm_marine",
+          "to": "arctic_marine",
+          "source": "OBS-00852/OBS-00853; connectivity only, not viable migration",
+          "from_face": "subtropical_sea",
+          "to_face": "arctic_sea",
+          "face_path": [
+            "subtropical_sea",
+            "temperate_sea",
+            "subarctic_sea",
+            "arctic_sea"
+          ],
+          "status": "candidate connectivity; no physical route/throughput",
+          "actual_distance_mi": null,
+          "transport_capacity_kg_year": null,
+          "resource_access_verified": false
+        },
+        "capacity": null,
+        "physical_connection_verified": false,
+        "vertical_access_required": false
+      }
+    ],
+    "geographic_shared_edges": {
+      "source": "research/reconciliation/v119r_geographic_constraints.json#geographic_graph.geometric_shared_edges",
+      "count": 104,
+      "physical_connection_verified": false
+    },
+    "known_wildspace_note": "Prime offworld ship/crew context; not a new plane or surface settlement; launch/return and Astral travel unmeasured"
+  },
+  "known_source_geometry": [
+    {
+      "id": "GEO-001",
+      "subject": "City of Brass",
+      "plane": "Elemental Plane of Fire",
+      "diameter_miles": 40,
+      "projected_area_sq_miles": 1256.6370614359173,
+      "source": "V95 site obligation",
+      "authority": "circular support projection only; excluded from Prime area"
+    },
+    {
+      "id": "GEO-002",
+      "subject": "Weed eel central cave",
+      "dimensions_feet": [
+        30,
+        20,
+        20
+      ],
+      "rectangular_envelope_cubic_feet": 12000,
+      "source": "OBS-00242",
+      "authority": "bounding box, not actual volume or surface area"
+    },
+    {
+      "id": "GEO-003",
+      "subject": "Brown dragon burrow",
+      "approx_depth_feet": 1000,
+      "source": "OBS-00175",
+      "authority": "depth reference, not area"
+    },
+    {
+      "id": "GEO-004",
+      "subject": "Naga foraging area",
+      "conditional_side_miles": 0.25,
+      "conditional_area_sq_miles": 0.0625,
+      "source": "OBS-00629",
+      "authority": "wording interpretation, not verified exclusive area"
+    },
+    {
+      "id": "GEO-005",
+      "subject": "Leviathan oceans",
+      "conditional_ordinary_ocean_contexts": 2,
+      "source": "OBS-00852, OBS-00853",
+      "authority": "pair mating and ordinary one-per-ocean scenario; no ocean area established"
+    },
+    {
+      "id": "GEO-006",
+      "subject": "Githzerai fortress wasteland",
+      "radius_miles": null,
+      "source": "V96 p156",
+      "authority": "qualitative, no numerical area"
+    }
+  ],
+  "named_site_obligations": [
+    {
+      "id": "V97:site:0",
+      "site": "Mount Nevermind",
+      "host": "surface:anchor:mount_nevermind",
+      "source": "research/reconciliation/v97_context.json#site_obligations:0",
+      "original": {
+        "site": "Mount Nevermind",
+        "setting": "Krynn",
+        "plane": "Prime Material",
+        "source_page": 161,
+        "reported_population": 59000,
+        "policy": "preserve named setting-specific source requirement; generic analogue vs literal site unresolved"
+      },
+      "site_capacity": null,
+      "site_volume_ft3": null,
+      "planetary_surface_additive": false,
+      "status": "historical named-site obligation, no numeric capacity proof"
+    },
+    {
+      "id": "V97:site:1",
+      "site": "Shra'kt'lor",
+      "host": "plane:Limbo",
+      "source": "research/reconciliation/v97_context.json#site_obligations:1",
+      "original": {
+        "site": "Shra'kt'lor",
+        "setting": "not specified beyond plane",
+        "plane": "Limbo",
+        "source_page": 156,
+        "reported_population": 2000000,
+        "policy": "separate native capital; not Prime population"
+      },
+      "site_capacity": null,
+      "site_volume_ft3": null,
+      "planetary_surface_additive": false,
+      "status": "historical named-site obligation, no numeric capacity proof"
+    },
+    {
+      "id": "V97:site:2",
+      "site": "Great Dismal Delve",
+      "host": "plane:Elemental Plane of Earth",
+      "source": "research/reconciliation/v97_context.json#site_obligations:2",
+      "original": {
+        "site": "Great Dismal Delve",
+        "plane": "Elemental Plane of Earth",
+        "source_page": 127,
+        "reported_population": null,
+        "policy": "explicit site and elemental-pocket links; extent compared to continents but no numerical area"
+      },
+      "site_capacity": null,
+      "site_volume_ft3": null,
+      "planetary_surface_additive": false,
+      "status": "historical named-site obligation, no numeric capacity proof"
+    },
+    {
+      "id": "V97:site:3",
+      "site": "City of Brass",
+      "host": "plane:Elemental Plane of Fire",
+      "source": "research/reconciliation/v97_context.json#site_obligations:3",
+      "original": {
+        "site": "City of Brass",
+        "plane": "Elemental Plane of Fire",
+        "source_page": 128,
+        "reported_population": null,
+        "spatial": {
+          "diameter_miles": 40,
+          "shape": "supporting hemisphere",
+          "conditional_projected_area_square_miles": 1256.6370614359173
+        },
+        "policy": "reported support diameter, separate extraplanar spatial datum, not Prime area or total city floor area"
+      },
+      "site_capacity": null,
+      "site_volume_ft3": null,
+      "planetary_surface_additive": false,
+      "status": "historical named-site obligation, no numeric capacity proof"
+    },
+    {
+      "id": "V97:site:4",
+      "site": "Sahuagin capital",
+      "host": "aquatic:anchor:sahuagin_capital",
+      "source": "research/reconciliation/v97_context.json#site_obligations:4",
+      "original": {
+        "site": "Sahuagin capital",
+        "plane": "Prime Material",
+        "source_page": 307,
+        "reported_population_floor": 6000,
+        "policy": "reported capital plus retinue, province role holders may overlap; administrative sites not automatically added"
+      },
+      "site_capacity": null,
+      "site_volume_ft3": null,
+      "planetary_surface_additive": false,
+      "status": "historical named-site obligation, no numeric capacity proof"
+    }
+  ],
+  "summary": {
+    "land_faces": 33,
+    "water_faces": 13,
+    "marine_reserve_rows": 1,
+    "primary_anchor_count": 65,
+    "surface_anchors": 29,
+    "subsurface_chambers": 36,
+    "aquatic_habitats": 25,
+    "aerial_habitats": 3,
+    "historic_planar_contexts": 18,
+    "additional_nonplanetary_or_unresolved_endpoints": 7,
+    "prime_endpoint": 1,
+    "planar_named_sites": 9,
+    "layer_links": 114,
+    "planar_connections": 19,
+    "physical_context_edges": 16,
+    "context_labels": 67,
+    "gap_routes": 220,
+    "gap_routes_without_candidates": 55,
+    "habitat_vocabulary_terms": 108,
+    "positive_habitat_terms": 104,
+    "unrepresented_positive_terms": [],
+    "profile_routes": 693,
+    "explicit_context_profiles": 51,
+    "site_bindings": 32,
+    "v108_cases": 288,
+    "v108_unique_site_envelopes": 90,
+    "v108_individual_plot_checks": 6336,
+    "v108_individual_plot_failures": 0,
+    "v105_depth_cases": 192,
+    "v105_unique_depth_envelopes": 4,
+    "v105_depth_fit_failures": 0,
+    "v109_representative_plot_checks": 44,
+    "v109_representative_plot_failures": 0,
+    "verified_physical_capacities": 0
+  },
+  "gate": {
+    "known_habitat_type_representation": "PASS",
+    "universal_habitat_specificity": "unresolved where source lacks environment; no invented assignments",
+    "integrated_geography": "conditional known-type representation only; cold freshwater footprint, profile conflicts and unknown dimensions remain holds",
+    "historical_individual_horizontal_fit_screen": "PASS",
+    "simultaneous_placement": "NOT TESTED",
+    "actual_capacity": "NOT ESTABLISHED",
+    "assertions_passed": 27533,
+    "forest_spatial_feasibility": {
+      "prior_cases": 10,
+      "failed": 10,
+      "exact_reference": "not tested"
+    },
+    "prior_profile_conflict": "S0392 Sahuagin remains unresolved",
+    "no_new_depth_or_volume_assumptions": true
+  },
+  "holds": [
+    "Cold freshwater has an explicit unallocated representation only; no cold freshwater footprint charged or transferred. Water salinity unspecified where source is unspecified.",
+    "All actual layer heights, depth/clearance, water/air fractions, void floor/volume, entrances, structural viability, light, pressure, salinity, oxygen, and routes remain unverified. Neither overlapping representations nor nested domains are additive.",
+    "Historic engineering scenarios use old selected population certificates, not permanent Option A complete stock or current illithid/human reservation; no reapplication of former area or food totals.",
+    "Planar sites, alternative native contexts, visits, event-only contexts, historic origins and resource links are distinct; no permanent portals or resident populations inferred. Prime Wildspace is offworld, not an independent plane.",
+    "S0392 habitat conflict, prior forest spatial failure, leviathan basin/attendant and water-food capacities, actual occupancy and all unresolved demographic/resource constraints remain open."
+  ],
+  "ledger_files": {
+    "surface": {
+      "path": "research/reconciliation/v119s_surface_ledger.json",
+      "sha256": "e4db9f001c8a376aeb3a1c687442c274f3861b1888524defb9f4bca2ecd599e8"
+    },
+    "subsurface": {
+      "path": "research/reconciliation/v119s_subsurface_ledger.json",
+      "sha256": "7a7feb71b85e83992ba9223798436be613ece3631c5d1261e044a32cc403d087"
+    },
+    "aquatic": {
+      "path": "research/reconciliation/v119s_aquatic_ledger.json",
+      "sha256": "365078e7ace09fcb1d051b0eb8daae639229671b0c7465ad92280ffa2eb33b8f"
+    },
+    "aerial": {
+      "path": "research/reconciliation/v119s_aerial_ledger.json",
+      "sha256": "cc90abb93297fc5752d7093572c85726e1178c824eafad7a92b633da16b57dc8"
+    },
+    "planar": {
+      "path": "research/reconciliation/v119s_planar_ledger.json",
+      "sha256": "d49fac55e2bec9da7421b6cd3a95a0e4959cbd718b3f7c7e663517cbdf13b5a6"
+    }
+  },
+  "legacy_geometry_file": {
+    "path": "research/reconciliation/v119s_legacy_capacity_scenarios.json",
+    "sha256": "800f8c2cffc5bfa4347c8914520ed315f8a7bab90625d95c334e67bc1abcde8a"
+  },
+  "source_coverage_file": {
+    "path": "research/reconciliation/v119s_habitat_coverage.json",
+    "sha256": "64e54c4704fb921273d1bdaf263ed6bf0e210ff2c4ea6a0a631eadc2806c204f"
+  }
+}

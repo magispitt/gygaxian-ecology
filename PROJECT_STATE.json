@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M1 Prompt 3 provisional geographic graph complete with compatibility holds; ready for Prompt 4 only when requested",
+  "phase": "M1 Prompt 4 capacity ledgers delivered; conditional known habitat-type representation passes, full geographic and physical capacity holds remain; await next specified prompt",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -3155,18 +3155,28 @@
     "regional_assertions_passed": 21
   },
   "active_baseline": {
-    "version": "V119r",
+    "version": "V119s",
     "legacy_canonical_baseline": "V119g",
     "scoped_register": "data/scoped_requirements_v119o.json",
     "integrated": "research/reconciliation/v119p_integrated_world.json",
     "regional_bridge": "research/reconciliation/v119p_regional_bridge.json",
     "candidate": "explicit_elf_ranks",
     "area_sq_mi": 2052523.656462338,
-    "status": "conditional planar geographic arrangement over V119q; horizontal checks passed, profile conflict and physical/biological feasibility unresolved",
+    "status": "conditional separate 3D and nonplanetary capacity ledgers over V119r/V119q; known-type representation passes, actual capacity unproven and cold freshwater unallocated",
     "regional_atlas": "research/reconciliation/v119q_regional_atlas.json",
     "regional_atlas_visual": "research/reconciliation/v119q_regional_atlas.svg",
     "geographic_constraints": "research/reconciliation/v119r_geographic_constraints.json",
-    "geographic_constraints_visual": "research/reconciliation/v119r_geographic_constraints.svg"
+    "geographic_constraints_visual": "research/reconciliation/v119r_geographic_constraints.svg",
+    "capacity_ledgers": "research/reconciliation/v119s_capacity_ledgers.json",
+    "capacity_ledger_files": {
+      "surface": "research/reconciliation/v119s_surface_ledger.json",
+      "subsurface": "research/reconciliation/v119s_subsurface_ledger.json",
+      "aquatic": "research/reconciliation/v119s_aquatic_ledger.json",
+      "aerial": "research/reconciliation/v119s_aerial_ledger.json",
+      "planar": "research/reconciliation/v119s_planar_ledger.json"
+    },
+    "capacity_legacy_scenarios": "research/reconciliation/v119s_legacy_capacity_scenarios.json",
+    "capacity_habitat_coverage": "research/reconciliation/v119s_habitat_coverage.json"
   },
   "m0_verification": {
     "date": "2026-12-24",
@@ -3339,5 +3349,137 @@
     "full_regression_entrypoints_failed": 0,
     "historical_artifact_groups_exactly_reproduced": 7,
     "python_catalogue_validator_passed": true
+  },
+  "v119s_capacity_ledgers": {
+    "date": "2026-12-24",
+    "parent_commit": "97d8c6e668e9b37b4abbb3fcd0cb5e7b9e9cee18",
+    "status": "M1 Prompt 4 delivered; conditional known-type representation pass; unresolved physical geography and source-specific capacity",
+    "file": "research/reconciliation/v119s_capacity_ledgers.json",
+    "ledger_files": {
+      "surface": {
+        "path": "research/reconciliation/v119s_surface_ledger.json",
+        "sha256": "e4db9f001c8a376aeb3a1c687442c274f3861b1888524defb9f4bca2ecd599e8"
+      },
+      "subsurface": {
+        "path": "research/reconciliation/v119s_subsurface_ledger.json",
+        "sha256": "7a7feb71b85e83992ba9223798436be613ece3631c5d1261e044a32cc403d087"
+      },
+      "aquatic": {
+        "path": "research/reconciliation/v119s_aquatic_ledger.json",
+        "sha256": "365078e7ace09fcb1d051b0eb8daae639229671b0c7465ad92280ffa2eb33b8f"
+      },
+      "aerial": {
+        "path": "research/reconciliation/v119s_aerial_ledger.json",
+        "sha256": "cc90abb93297fc5752d7093572c85726e1178c824eafad7a92b633da16b57dc8"
+      },
+      "planar": {
+        "path": "research/reconciliation/v119s_planar_ledger.json",
+        "sha256": "d49fac55e2bec9da7421b6cd3a95a0e4959cbd718b3f7c7e663517cbdf13b5a6"
+      }
+    },
+    "legacy_geometry_file": {
+      "path": "research/reconciliation/v119s_legacy_capacity_scenarios.json",
+      "sha256": "800f8c2cffc5bfa4347c8914520ed315f8a7bab90625d95c334e67bc1abcde8a"
+    },
+    "source_coverage_file": {
+      "path": "research/reconciliation/v119s_habitat_coverage.json",
+      "sha256": "64e54c4704fb921273d1bdaf263ed6bf0e210ff2c4ea6a0a631eadc2806c204f"
+    },
+    "report": "docs/CAPACITY_LEDGERS_V119S.md",
+    "script": "scripts/compile_capacity_ledgers_v119s.mjs",
+    "reference": {
+      "name": "V119p_explicit_elf_ranks",
+      "area_sq_mi": 2052523.6564623385,
+      "land_sq_mi": 1966994.4714861638,
+      "marine_sq_mi": 84954.02836231046,
+      "freshwater_sq_mi": 575.1566138641688,
+      "radius_mi": 404.14680856035,
+      "delta_from_integrated_sq_mi": 4.656612873077393e-10,
+      "change_from_V119p1_sq_mi": 0,
+      "historical_V119f_area_sq_mi": 953709.0870859622,
+      "change_from_V119f_pct": 115.21485789065729,
+      "status": "conditional accounting only",
+      "change_from_V119q_sq_mi": 0,
+      "arranged_surface_sq_mi": 2051132.6355937098,
+      "unassigned_marine_reserve_sq_mi": 1391.0208686294718,
+      "actual_territorial_occupancy_sq_mi": null,
+      "change_from_V119r_sq_mi": 0,
+      "actual_prime_subsurface_volume_ft3": null,
+      "actual_prime_water_volume_ft3": null,
+      "actual_prime_airspace_volume_ft3": null,
+      "actual_nonplanetary_area_sq_mi": null,
+      "actual_nonplanetary_volume_ft3": null,
+      "global_census": null
+    },
+    "summary": {
+      "land_faces": 33,
+      "water_faces": 13,
+      "marine_reserve_rows": 1,
+      "primary_anchor_count": 65,
+      "surface_anchors": 29,
+      "subsurface_chambers": 36,
+      "aquatic_habitats": 25,
+      "aerial_habitats": 3,
+      "historic_planar_contexts": 18,
+      "additional_nonplanetary_or_unresolved_endpoints": 7,
+      "prime_endpoint": 1,
+      "planar_named_sites": 9,
+      "layer_links": 114,
+      "planar_connections": 19,
+      "physical_context_edges": 16,
+      "context_labels": 67,
+      "gap_routes": 220,
+      "gap_routes_without_candidates": 55,
+      "habitat_vocabulary_terms": 108,
+      "positive_habitat_terms": 104,
+      "unrepresented_positive_terms": [],
+      "profile_routes": 693,
+      "explicit_context_profiles": 51,
+      "site_bindings": 32,
+      "v108_cases": 288,
+      "v108_unique_site_envelopes": 90,
+      "v108_individual_plot_checks": 6336,
+      "v108_individual_plot_failures": 0,
+      "v105_depth_cases": 192,
+      "v105_unique_depth_envelopes": 4,
+      "v105_depth_fit_failures": 0,
+      "v109_representative_plot_checks": 44,
+      "v109_representative_plot_failures": 0,
+      "verified_physical_capacities": 0
+    },
+    "gate": {
+      "known_habitat_type_representation": "PASS",
+      "universal_habitat_specificity": "unresolved where source lacks environment; no invented assignments",
+      "integrated_geography": "conditional known-type representation only; cold freshwater footprint, profile conflicts and unknown dimensions remain holds",
+      "historical_individual_horizontal_fit_screen": "PASS",
+      "simultaneous_placement": "NOT TESTED",
+      "actual_capacity": "NOT ESTABLISHED",
+      "assertions_passed": 27533,
+      "forest_spatial_feasibility": {
+        "prior_cases": 10,
+        "failed": 10,
+        "exact_reference": "not tested"
+      },
+      "prior_profile_conflict": "S0392 Sahuagin remains unresolved",
+      "no_new_depth_or_volume_assumptions": true
+    },
+    "arithmetic_geometry_and_reference_assertions_passed": 27533,
+    "negative_regressions_passed": 10,
+    "standalone_node_exact_json_parity": true,
+    "separate_ledger_records": 177,
+    "independent_python_output_integrity_passed": true,
+    "full_regression_entrypoints_passed": 90,
+    "full_regression_entrypoints_failed": 0,
+    "historical_artifact_groups_exactly_reproduced": 7,
+    "python_catalogue_validator_passed": true,
+    "primary_source_checksum_matched": true,
+    "fresh_source_review": false,
+    "historical_source_and_model_data_changed": false,
+    "physical_placement_verified": 0,
+    "global_census": null,
+    "inhabited_territory_area_sq_mi": null,
+    "new_depth_or_volume_assumptions": false,
+    "new_surface_area_sq_mi": 0,
+    "next_checkpoint": "await owner-specified next prompt after M1 conditional representation gate"
   }
 }

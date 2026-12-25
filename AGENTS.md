@@ -67,3 +67,16 @@ area-conserving graph, not natural or spherical geography. Preserve the 65
 historical IDs, V119q ledger and reserve, unknowns and explicit S0392
 compatibility conflict; none of the placement or access capacities is verified.
 No physical feasibility, new census or ecological credit follows from these tests.
+
+## V119s capacity ledgers (M1 Prompt 4)
+
+Use `research/reconciliation/v119s_capacity_ledgers.json` and its five
+linked surface/subsurface/aquatic/aerial/planar ledgers, source-coverage
+and legacy-scenario registers. Reproduce with
+`node scripts/compile_capacity_ledgers_v119s.mjs`; see
+`docs/CAPACITY_LEDGERS_V119S.md`. Known habitat-type representation is
+conditional, not physical capacity or universal habitat specificity. Keep
+numeric V105–V109 engineering examples separate from actual dimensions.
+No new area charge, measured volume, planet closure, planar portal or
+independent stock is implied; cold freshwater is unallocated and the S0392
+conflict remains. Keep the previous V119m forest feasibility failure.

@@ -1,0 +1,986 @@
+{
+  "version": "V119s",
+  "ledger": "aquatic",
+  "water_columns": [
+    {
+      "id": "aquatic:face:arctic_sea",
+      "face_id": "arctic_sea",
+      "region": "cold_ocean",
+      "climate": "arctic",
+      "horizontal_box_mi": [
+        0,
+        0,
+        6.516874530878866,
+        60
+      ],
+      "surface_area_sq_mi": 391.01247185273195,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:arctic_sea",
+      "surface_area_accounted_once": true,
+      "medium": "marine",
+      "water_surface_elevation_ft": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "bottom_relief": null,
+      "depth_layers": [
+        "surface/shore",
+        "shallow",
+        "deep",
+        "very_deep"
+      ],
+      "depth_layer_boundaries_ft": null,
+      "status": "candidate column; depth labels describe possible constraints, not actual bathymetry",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:face:subarctic_sea",
+      "face_id": "subarctic_sea",
+      "region": "cold_ocean",
+      "climate": "subarctic",
+      "horizontal_box_mi": [
+        0,
+        60,
+        4.344583020585912,
+        120
+      ],
+      "surface_area_sq_mi": 260.6749812351547,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:subarctic_sea",
+      "surface_area_accounted_once": true,
+      "medium": "marine",
+      "water_surface_elevation_ft": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "bottom_relief": null,
+      "depth_layers": [
+        "surface/shore",
+        "shallow",
+        "deep",
+        "very_deep"
+      ],
+      "depth_layer_boundaries_ft": null,
+      "status": "candidate column; depth labels describe possible constraints, not actual bathymetry",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:face:mountain_lake_water",
+      "face_id": "mountain_lake_water",
+      "region": "freshwater",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -49.92390200201796,
+        747.7439486430137,
+        -37.932690492498075,
+        759.7351601525336
+      ],
+      "surface_area_sq_mi": 143.789153466042,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:mountain_lake_water",
+      "surface_area_accounted_once": true,
+      "medium": "freshwater",
+      "water_surface_elevation_ft": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "bottom_relief": null,
+      "depth_layers": [
+        "surface/shore",
+        "shallow",
+        "deep",
+        "very_deep"
+      ],
+      "depth_layer_boundaries_ft": null,
+      "status": "candidate column; depth labels describe possible constraints, not actual bathymetry",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:face:temperate_wetland_lake",
+      "face_id": "temperate_wetland_lake",
+      "region": "freshwater",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -73.84244218182664,
+        1018.9400830815869,
+        -56.056601250757545,
+        1036.725924012656
+      ],
+      "surface_area_sq_mi": 316.33613762529217,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:temperate_wetland_lake",
+      "surface_area_accounted_once": true,
+      "medium": "freshwater",
+      "water_surface_elevation_ft": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "bottom_relief": null,
+      "depth_layers": [
+        "surface/shore",
+        "shallow",
+        "deep",
+        "very_deep"
+      ],
+      "depth_layer_boundaries_ft": null,
+      "status": "candidate column; depth labels describe possible constraints, not actual bathymetry",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:face:temperate_wetland_river",
+      "face_id": "temperate_wetland_river",
+      "region": "freshwater",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -56.056601250757545,
+        1027.7304007133728,
+        0,
+        1027.93560638087
+      ],
+      "surface_area_sq_mi": 11.503132277288271,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:temperate_wetland_river",
+      "surface_area_accounted_once": true,
+      "medium": "freshwater",
+      "water_surface_elevation_ft": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "bottom_relief": null,
+      "depth_layers": [
+        "surface/shore",
+        "shallow",
+        "deep",
+        "very_deep"
+      ],
+      "depth_layer_boundaries_ft": null,
+      "status": "candidate column; depth labels describe possible constraints, not actual bathymetry",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:face:temperate_sea",
+      "face_id": "temperate_sea",
+      "region": "ocean",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        0,
+        120,
+        31.50630161542538,
+        1120
+      ],
+      "surface_area_sq_mi": 31506.30161542538,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:temperate_sea",
+      "surface_area_accounted_once": true,
+      "medium": "marine",
+      "water_surface_elevation_ft": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "bottom_relief": null,
+      "depth_layers": [
+        "surface/shore",
+        "shallow",
+        "deep",
+        "very_deep"
+      ],
+      "depth_layer_boundaries_ft": null,
+      "status": "candidate column; depth labels describe possible constraints, not actual bathymetry",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:face:subtropical_sea",
+      "face_id": "subtropical_sea",
+      "region": "ocean",
+      "climate": "subtropical",
+      "horizontal_box_mi": [
+        0,
+        1120,
+        115.15461116749042,
+        1300
+      ],
+      "surface_area_sq_mi": 20727.830010148275,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:subtropical_sea",
+      "surface_area_accounted_once": true,
+      "medium": "marine",
+      "water_surface_elevation_ft": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "bottom_relief": null,
+      "depth_layers": [
+        "surface/shore",
+        "shallow",
+        "deep",
+        "very_deep"
+      ],
+      "depth_layer_boundaries_ft": null,
+      "status": "candidate column; depth labels describe possible constraints, not actual bathymetry",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:face:tropical_lake",
+      "face_id": "tropical_lake",
+      "region": "freshwater",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        -2.443591398913509,
+        1379.0804836236587,
+        -0.862444023145944,
+        1440.9195163763413
+      ],
+      "surface_area_sq_mi": 97.7766243569087,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:tropical_lake",
+      "surface_area_accounted_once": true,
+      "medium": "freshwater",
+      "water_surface_elevation_ft": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "bottom_relief": null,
+      "depth_layers": [
+        "surface/shore",
+        "shallow",
+        "deep",
+        "very_deep"
+      ],
+      "depth_layer_boundaries_ft": null,
+      "status": "candidate column; depth labels describe possible constraints, not actual bathymetry",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:face:tropical_river",
+      "face_id": "tropical_river",
+      "region": "freshwater",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        -0.862444023145944,
+        1406.665542351571,
+        0,
+        1413.334457648429
+      ],
+      "surface_area_sq_mi": 5.7515661386416586,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:tropical_river",
+      "surface_area_accounted_once": true,
+      "medium": "freshwater",
+      "water_surface_elevation_ft": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "bottom_relief": null,
+      "depth_layers": [
+        "surface/shore",
+        "shallow",
+        "deep",
+        "very_deep"
+      ],
+      "depth_layer_boundaries_ft": null,
+      "status": "candidate column; depth labels describe possible constraints, not actual bathymetry",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:face:tropical_sea_north",
+      "face_id": "tropical_sea_north",
+      "region": "ocean",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        0,
+        1300,
+        143.9872200682702,
+        1394.1886116991582
+      ],
+      "surface_area_sq_mi": 13561.956360651537,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:tropical_sea_north",
+      "surface_area_accounted_once": true,
+      "medium": "marine",
+      "water_surface_elevation_ft": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "bottom_relief": null,
+      "depth_layers": [
+        "surface/shore",
+        "shallow",
+        "deep",
+        "very_deep"
+      ],
+      "depth_layer_boundaries_ft": null,
+      "status": "candidate column; depth labels describe possible constraints, not actual bathymetry",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:face:tropical_sea_south",
+      "face_id": "tropical_sea_south",
+      "region": "ocean",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        0,
+        1425.8113883008418,
+        143.9872200682702,
+        1520
+      ],
+      "surface_area_sq_mi": 13561.956360651537,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:tropical_sea_south",
+      "surface_area_accounted_once": true,
+      "medium": "marine",
+      "water_surface_elevation_ft": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "bottom_relief": null,
+      "depth_layers": [
+        "surface/shore",
+        "shallow",
+        "deep",
+        "very_deep"
+      ],
+      "depth_layer_boundaries_ft": null,
+      "status": "candidate column; depth labels describe possible constraints, not actual bathymetry",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:face:tropical_sea_west",
+      "face_id": "tropical_sea_west",
+      "region": "ocean",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        0,
+        1394.1886116991582,
+        77.78030474353373,
+        1425.8113883008418
+      ],
+      "surface_area_sq_mi": 2459.6292009156427,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:tropical_sea_west",
+      "surface_area_accounted_once": true,
+      "medium": "marine",
+      "water_surface_elevation_ft": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "bottom_relief": null,
+      "depth_layers": [
+        "surface/shore",
+        "shallow",
+        "deep",
+        "very_deep"
+      ],
+      "depth_layer_boundaries_ft": null,
+      "status": "candidate column; depth labels describe possible constraints, not actual bathymetry",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:face:tropical_sea_east",
+      "face_id": "tropical_sea_east",
+      "region": "ocean",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        109.40308134521753,
+        1394.1886116991582,
+        143.9872200682702,
+        1425.8113883008418
+      ],
+      "surface_area_sq_mi": 1093.6464928007317,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:tropical_sea_east",
+      "surface_area_accounted_once": true,
+      "medium": "marine",
+      "water_surface_elevation_ft": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "bottom_relief": null,
+      "depth_layers": [
+        "surface/shore",
+        "shallow",
+        "deep",
+        "very_deep"
+      ],
+      "depth_layer_boundaries_ft": null,
+      "status": "candidate column; depth labels describe possible constraints, not actual bathymetry",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:reserve:marine_unassigned_reserve",
+      "face_id": null,
+      "region": "marine_unassigned_reserve",
+      "medium": "marine",
+      "surface_area_sq_mi": 1391.0208686294718,
+      "horizontal_box_mi": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "surface_area_accounted_once": true,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#unlocated_reserve",
+      "status": "unassigned; no depth, climate, adjacency or access assigned",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    }
+  ],
+  "habitats": [
+    {
+      "id": "aquatic:anchor:temperate_freshwater",
+      "anchor_id": "temperate_freshwater",
+      "host_columns": [
+        "aquatic:face:temperate_wetland_lake",
+        "aquatic:face:temperate_wetland_river"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        -62.8152208045638,
+        1025.1651274074611
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [
+        "shallow"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "freshwater candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_freshwater",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:temperate_freshwater_deep",
+      "anchor_id": "temperate_freshwater_deep",
+      "host_columns": [
+        "aquatic:face:temperate_wetland_lake"
+      ],
+      "cavity_ref": "subsurface:temperate_freshwater_deep",
+      "horizontal_projection_mi": [
+        -67.61739785595246,
+        1025.9654902493592
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [
+        "deep"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "freshwater candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_freshwater_deep",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:temperate_coast",
+      "anchor_id": "temperate_coast",
+      "host_columns": [
+        "aquatic:face:temperate_sea"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        0,
+        367.95885971399036
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "marine candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_coast",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:temperate_marine",
+      "anchor_id": "temperate_marine",
+      "host_columns": [
+        "aquatic:face:temperate_sea"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        13.862772710787166,
+        515
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [
+        "deep"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "marine candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_marine",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:warm_marine",
+      "anchor_id": "warm_marine",
+      "host_columns": [
+        "aquatic:face:subtropical_sea"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        55.84998641623285,
+        1191.1
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [
+        "deep"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "marine candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:warm_marine",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:warm_coast",
+      "anchor_id": "warm_coast",
+      "host_columns": [
+        "aquatic:face:subtropical_sea"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        0,
+        1215.4
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "marine candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:warm_coast",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:tropical_freshwater",
+      "anchor_id": "tropical_freshwater",
+      "host_columns": [
+        "aquatic:face:tropical_lake",
+        "aquatic:face:tropical_river"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        -1.8901898173948612,
+        1406.289658034839
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [
+        "shallow"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "freshwater candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tropical_freshwater",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:arctic_marine",
+      "anchor_id": "arctic_marine",
+      "host_columns": [
+        "aquatic:face:arctic_sea"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        3.453943501365799,
+        26.4
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [
+        "deep"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "marine candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:arctic_marine",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:mountain_lake",
+      "anchor_id": "mountain_lake",
+      "host_columns": [
+        "aquatic:face:mountain_lake_water"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        -44.10816441990082,
+        759.7351601525336
+      ],
+      "kind": "associated shore/lake feature",
+      "required_depth_labels": [
+        "deep"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "freshwater candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:mountain_lake",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:temperate_shallow_sea",
+      "anchor_id": "temperate_shallow_sea",
+      "host_columns": [
+        "aquatic:face:temperate_sea"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        11.027205565398882,
+        650
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [
+        "shallow"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "marine candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_shallow_sea",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:dim_aquatic",
+      "anchor_id": "dim_aquatic",
+      "host_columns": [
+        "aquatic:face:temperate_wetland_lake"
+      ],
+      "cavity_ref": "subsurface:dim_aquatic",
+      "horizontal_projection_mi": [
+        -67.61739785595246,
+        1029.1669416169516
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "freshwater candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:dim_aquatic",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:wild_temperate_shore",
+      "anchor_id": "wild_temperate_shore",
+      "host_columns": [
+        "aquatic:face:temperate_sea",
+        "aquatic:face:temperate_wetland_river"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        0,
+        1027.8114569520342
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "unresolved or mixed",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:wild_temperate_shore",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:tropical_reef",
+      "anchor_id": "tropical_reef",
+      "host_columns": [
+        "aquatic:face:tropical_sea_north"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        63.35437683003888,
+        1354.158451727016
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [
+        "shallow"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "marine candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tropical_reef",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:deep_marine_cavern",
+      "anchor_id": "deep_marine_cavern",
+      "host_columns": [
+        "aquatic:face:temperate_sea"
+      ],
+      "cavity_ref": "subsurface:deep_marine_cavern",
+      "horizontal_projection_mi": [
+        16.69833985617545,
+        695
+      ],
+      "kind": "subsurface aquatic component",
+      "required_depth_labels": [
+        "very_deep"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "marine candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:deep_marine_cavern",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:underground_pool",
+      "anchor_id": "underground_pool",
+      "host_columns": [],
+      "cavity_ref": "subsurface:underground_pool",
+      "horizontal_projection_mi": [
+        -33.38550514791609,
+        480.95277046973285
+      ],
+      "kind": "subsurface aquatic component",
+      "required_depth_labels": [],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "unresolved or mixed",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:underground_pool",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:aarakocra_territory",
+      "anchor_id": "aarakocra_territory",
+      "host_columns": [
+        "aquatic:face:mountain_lake_water"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        -45.726977973686004,
+        759.7351601525336
+      ],
+      "kind": "associated shore/lake feature",
+      "required_depth_labels": [
+        "deep"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "freshwater candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:aarakocra_territory",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:sahuagin_capital",
+      "anchor_id": "sahuagin_capital",
+      "host_columns": [
+        "aquatic:face:subtropical_sea"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        45.48607141115871,
+        1183
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [
+        "deep"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "marine candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:sahuagin_capital",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:kraken_trench",
+      "anchor_id": "kraken_trench",
+      "host_columns": [
+        "aquatic:face:temperate_sea"
+      ],
+      "cavity_ref": "subsurface:kraken_trench",
+      "horizontal_projection_mi": [
+        16.69833985617545,
+        470
+      ],
+      "kind": "subsurface aquatic component",
+      "required_depth_labels": [
+        "very_deep"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "marine candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:kraken_trench",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:kuo_toa_lair",
+      "anchor_id": "kuo_toa_lair",
+      "host_columns": [],
+      "cavity_ref": "subsurface:kuo_toa_lair",
+      "horizontal_projection_mi": [
+        -37.339051810169316,
+        339.7103820250548
+      ],
+      "kind": "subsurface aquatic component",
+      "required_depth_labels": [],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "unresolved or mixed",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:kuo_toa_lair",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:merfolk_community",
+      "anchor_id": "merfolk_community",
+      "host_columns": [
+        "aquatic:face:temperate_sea"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        19.533907001563733,
+        470
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [
+        "shallow"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "marine candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:merfolk_community",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:nixie_lake",
+      "anchor_id": "nixie_lake",
+      "host_columns": [
+        "aquatic:face:temperate_wetland_lake",
+        "aquatic:face:temperate_wetland_river"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        -67.61739785595246,
+        1025.9654902493592
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [
+        "shallow"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "freshwater candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:nixie_lake",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:anchor:tako_tribe",
+      "anchor_id": "tako_tribe",
+      "host_columns": [
+        "aquatic:face:subtropical_sea"
+      ],
+      "cavity_ref": null,
+      "horizontal_projection_mi": [
+        40.304113908621645,
+        1199.2
+      ],
+      "kind": "water or shore habitat",
+      "required_depth_labels": [
+        "deep"
+      ],
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "marine candidate; salinity unmeasured",
+      "separate_water_volume_additive": false,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tako_tribe",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:feature:cold_freshwater",
+      "kind": "cold freshwater candidate; no cold freshwater face in V119r",
+      "host_columns": [],
+      "candidate_host": "surface:anchor:subarctic_plain",
+      "horizontal_projection_mi": null,
+      "surface_area_sq_mi": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "freshwater candidate",
+      "source": "research/reconciliation/v101_habitat_gap_review.json#context_candidates:cold_freshwater",
+      "status": "unallocated; requires explicit transfer within surface ledger or revised area, not new acreage here",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:feature:unspecified",
+      "kind": "water medium unspecified / underwater structure",
+      "host_columns": [
+        "aquatic:face:arctic_sea",
+        "aquatic:face:subarctic_sea",
+        "aquatic:face:mountain_lake_water",
+        "aquatic:face:temperate_wetland_lake",
+        "aquatic:face:temperate_wetland_river",
+        "aquatic:face:temperate_sea",
+        "aquatic:face:subtropical_sea",
+        "aquatic:face:tropical_lake",
+        "aquatic:face:tropical_river",
+        "aquatic:face:tropical_sea_north",
+        "aquatic:face:tropical_sea_south",
+        "aquatic:face:tropical_sea_west",
+        "aquatic:face:tropical_sea_east"
+      ],
+      "surface_area_sq_mi": null,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "salinity": "unresolved; alternatives not simultaneous assignments",
+      "source": "research/reconciliation/v101_physical_context_graph.json#nodes:water_unspecified",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "aquatic:source:weed_eel_chamber",
+      "kind": "aquatic component of same source chamber",
+      "host_columns": [
+        "aquatic:face:temperate_wetland_lake"
+      ],
+      "cavity_ref": "subsurface:source:weed_eel_chamber",
+      "separate_water_volume_additive": false,
+      "depth_ft": null,
+      "water_volume_ft3": null,
+      "source": "research/reconciliation/v105_context_assignment.json#siteBindings:C0026",
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    }
+  ]
+}

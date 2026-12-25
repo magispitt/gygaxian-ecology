@@ -1,35 +1,39 @@
-# Next run — M1 Prompt 4 (3D and planar capacity)
+# Next run — await next specified milestone after M1 Prompt 4
 
-V119r / M1 Prompt 3 completed as a provisional geography checkpoint on
-2026-12-24. Read [docs/GEOGRAPHIC_CONSTRAINTS_V119R.md](docs/GEOGRAPHIC_CONSTRAINTS_V119R.md),
-the V119r graph and visual, and PROJECT_STATE.json. Reproduce using
-`node scripts/compile_geographic_constraints_v119r.mjs` and
-`python scripts/verify_baseline_v119p.py`.
+V119s / M1 Prompt 4 delivered on 2026-12-24. See
+[docs/CAPACITY_LEDGERS_V119S.md](docs/CAPACITY_LEDGERS_V119S.md),
+`research/reconciliation/v119s_capacity_ledgers.json` and its linked five
+separate ledgers, legacy scenario and source coverage registers, PROJECT_STATE.json.
+Run `node scripts/compile_capacity_ledgers_v119s.mjs` and
+`python scripts/verify_baseline_v119p.py`. All 90 actual regression
+entrypoints passed, 7 historical artifact groups exactly reproduced; the
+source PDF registry checksum matched (no fresh page review).
 
-Permanent Option A and V119o scope remain active. The V119q accounting
-reference is unchanged (2,052,523.656 mi², 1,391.021 mi² unassigned marine
-reserve, no inhabited area estimate). V119r builds 46 non-overlapping
-planar faces and 104 positive-length adjacency edges, with five candidate
-climate bands, categorical elevation, lake outlets, coastlines, and island.
-All 65 anchor projections are contained; 17 match all historic template
-literals, 48 partial, 36 have separate layer holds. V72 profile checks:
-344 match, 310 unknown, 35 nonplanetary, 3 unrouted, 1 explicit no-match
-(S0392 Sahuagin, temperate salt-water table vs inherited subtropical
-capital). Do not silently reassign it. Five local conditional footprints
-fit; two are unresolved. Four historical resource links have horizontal
-paths only, no verified access capacity.
+V119q/r reference unchanged 2,052,523.656 mi² including 1,391.021 mi²
+unassigned marine reserve. Permanent Option A and V119o scope remain active.
+V119s has 177 ledger records, 65 historical anchors with explicit primary
+references, all 104 positively used habitat terms represented, 67 context
+labels, 19 planar links, 114 layer/site links. The 18 original nonplanetary
+IDs remain distinct; seven additional qualified endpoints and Prime endpoint
+are not new independent resident planes. 36 cavity/site records, 25 aquatic
+habitat records, three aerial records, nine planar named/bound site records.
+Actual depths, volumes, occupied capacity, connections and census unknown.
 
-**Prompt 4 only when requested:** carry these conditional geographic
-constraints into the separate 3D and planar capacity milestone. No physical
-capacity, spherical closure, underwater/cavern/air placement, extraplanar
-capacity, usable transport, sustainable ecology, or global census is proven.
-Treat historical layer and context requirements as obligations, not measured
-capacities; keep stable IDs and all historical evidence. Do not infer
-actual occupied area, additional resource credit or new demographic totals
-merely from projections. Do not mix Twin Peaks data.
+**M1 gate:** conditional known-type representation pass only. 55 historical
+V101 gap records lack any candidate context; three profiles remain unrouted.
+Cold freshwater requires an explicitly allocated surface footprint; currently
+its candidate catchment is unallocated. S0392 Sahuagin retains the warm
+capital vs temperate saltwater conflict. Historical V105 four depth proxies,
+V108 6,336 individual plot checks in 288 cases, and V109 44 representative
+plot checks fit horizontally; simultaneous placement untested. Historical
+dimensions/volumes are scenario references, not actual capacity. Do not
+sum nested domains or alternative scenarios, add acreage, or use old stock
+as current Option A census. No arbitrary numerical additions.
 
-Remaining: prior V119m spatial food tests failed 10/10 cases; exact
-reference untested. Whale attendant scope, mold leaders/tribe, elven
-companions and rank/camp membership, aquatic food, free-settlement
-agriculture/transport remain future work. Fixed human-region reservation
-unchanged. Do not begin later milestones without user instruction.
+Await the owner's next specified prompt; do not start a new milestone
+automatically. Preserve M1 outputs and unresolved questions in later work.
+Prior V119m spatial food feasibility failed 10/10 cases; exact reference
+untested. Whale attendant scope, mold leader/tribe, elven companion and
+rank/camp membership, aquatic food, free-settlement agriculture/transport,
+cavern/air/water/planar usability remain open. Fixed human-region reservation
+unchanged. Keep Gygaxian Ecology independent of Twin Peaks.

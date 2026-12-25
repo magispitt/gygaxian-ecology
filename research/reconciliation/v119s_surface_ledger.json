@@ -1,0 +1,1672 @@
+{
+  "version": "V119s",
+  "ledger": "surface",
+  "faces": [
+    {
+      "id": "surface:face:arctic_land",
+      "face_id": "arctic_land",
+      "region": "cold_land",
+      "climate": "arctic",
+      "horizontal_box_mi": [
+        -98.68160939592622,
+        0,
+        0,
+        60
+      ],
+      "surface_area_sq_mi": 5920.896563755573,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:arctic_land",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "tundra",
+        "hill",
+        "plain",
+        "mountain",
+        "cave"
+      ],
+      "relief": "mixed polar rocky upland",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:subarctic_wood",
+      "face_id": "subarctic_wood",
+      "region": "cold_land",
+      "climate": "subarctic",
+      "horizontal_box_mi": [
+        -80.73949859666689,
+        60,
+        -32.295799438666755,
+        120
+      ],
+      "surface_area_sq_mi": 2906.621949480008,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:subarctic_wood",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "forest",
+        "mountain",
+        "cave"
+      ],
+      "relief": "rocky upland",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:subarctic_plain",
+      "face_id": "subarctic_plain",
+      "region": "cold_land",
+      "climate": "subarctic",
+      "horizontal_box_mi": [
+        -32.295799438666755,
+        60,
+        0,
+        120
+      ],
+      "surface_area_sq_mi": 1937.7479663200054,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:subarctic_plain",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "plain",
+        "grassland",
+        "open_region"
+      ],
+      "relief": "low plain",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:gibberling_forest",
+      "face_id": "gibberling_forest",
+      "region": "forest",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -1670.4024617329203,
+        120,
+        -770.1217968917294,
+        1120
+      ],
+      "surface_area_sq_mi": 900280.6648411909,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:gibberling_forest",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "forest",
+        "hill",
+        "meadow",
+        "treetop",
+        "wilderness"
+      ],
+      "relief": "wooded rolling terrain",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:sprite_wood",
+      "face_id": "sprite_wood",
+      "region": "forest",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -770.1217968917294,
+        120,
+        -768.1764147281125,
+        1120
+      ],
+      "surface_area_sq_mi": 1945.382163616955,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:sprite_wood",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "forest",
+        "hill",
+        "meadow",
+        "treetop",
+        "wilderness"
+      ],
+      "relief": "wooded rolling terrain",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:elf_support_wood",
+      "face_id": "elf_support_wood",
+      "region": "forest",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -768.1764147281125,
+        120,
+        -766.5320063473306,
+        1120
+      ],
+      "surface_area_sq_mi": 1644.408380781897,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:elf_support_wood",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "forest",
+        "hill",
+        "meadow",
+        "treetop",
+        "wilderness"
+      ],
+      "relief": "wooded rolling terrain",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:other_forest",
+      "face_id": "other_forest",
+      "region": "forest",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -766.5320063473306,
+        120,
+        -747.5279607297658,
+        1120
+      ],
+      "surface_area_sq_mi": 19004.04561756477,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:other_forest",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "forest",
+        "hill",
+        "meadow",
+        "treetop",
+        "wilderness"
+      ],
+      "relief": "wooded rolling terrain",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:temperate_mixed",
+      "face_id": "temperate_mixed",
+      "region": "temperate_land",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -747.5279607297658,
+        120,
+        -234.03288018889077,
+        1120
+      ],
+      "surface_area_sq_mi": 513495.08054087503,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:temperate_mixed",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "plain",
+        "grassland",
+        "meadow",
+        "open_region"
+      ],
+      "relief": "low plain",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:wemic_range",
+      "face_id": "wemic_range",
+      "region": "wemic_steppe",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -234.03288018889077,
+        120,
+        -87.85659249451604,
+        1120
+      ],
+      "surface_area_sq_mi": 146176.28769437474,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:wemic_range",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "plain",
+        "grassland",
+        "meadow",
+        "open_region"
+      ],
+      "relief": "low plain",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:mountain_north",
+      "face_id": "mountain_north",
+      "region": "mountain",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -87.85659249451604,
+        120,
+        0,
+        747.7439486430137
+      ],
+      "surface_area_sq_mi": 55151.44428682766,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:mountain_north",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "mountain",
+        "hill",
+        "ridge",
+        "cave",
+        "forest"
+      ],
+      "relief": "mountain/high relief candidate",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:mountain_south",
+      "face_id": "mountain_south",
+      "region": "mountain",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -87.85659249451604,
+        759.7351601525336,
+        0,
+        794.1910153167805
+      ],
+      "surface_area_sq_mi": 3027.1740262153094,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:mountain_south",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "mountain",
+        "hill",
+        "ridge",
+        "cave",
+        "forest"
+      ],
+      "relief": "mountain/high relief candidate",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:mountain_west",
+      "face_id": "mountain_west",
+      "region": "mountain",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -87.85659249451604,
+        747.7439486430137,
+        -49.92390200201796,
+        759.7351601525336
+      ],
+      "surface_area_sq_mi": 454.8589148206979,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:mountain_west",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "mountain",
+        "hill",
+        "ridge",
+        "cave",
+        "forest"
+      ],
+      "relief": "mountain/high relief candidate",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:mountain_east",
+      "face_id": "mountain_east",
+      "region": "mountain",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -37.932690492498075,
+        747.7439486430137,
+        0,
+        759.7351601525336
+      ],
+      "surface_area_sq_mi": 454.8589148206979,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:mountain_east",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "mountain",
+        "hill",
+        "ridge",
+        "cave",
+        "forest"
+      ],
+      "relief": "mountain/high relief candidate",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:aarakocra_hunt",
+      "face_id": "aarakocra_hunt",
+      "region": "legacy_core",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -87.85659249451604,
+        794.1910153167805,
+        0,
+        908.012866541254
+      ],
+      "surface_area_sq_mi": 9999.999999999995,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:aarakocra_hunt",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "plain",
+        "hill",
+        "wilderness"
+      ],
+      "relief": "rolling terrain",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:banshee_buffer",
+      "face_id": "banshee_buffer",
+      "region": "legacy_core",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -87.85659249451604,
+        908.012866541254,
+        -73.39168934062246,
+        935.6660070942435
+      ],
+      "surface_area_sq_mi": 400.00000000000006,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:banshee_buffer",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "ruin",
+        "grave_area",
+        "tomb",
+        "wasteland"
+      ],
+      "relief": "desolate rolling land",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:githzerai_buffer",
+      "face_id": "githzerai_buffer",
+      "region": "legacy_core",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -73.39168934062246,
+        908.012866541254,
+        -29.99697987894175,
+        935.6660070942435
+      ],
+      "surface_area_sq_mi": 1200,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:githzerai_buffer",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "wasteland",
+        "broken_terrain",
+        "ravine",
+        "cave"
+      ],
+      "relief": "barren broken land",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:legacy_other",
+      "face_id": "legacy_other",
+      "region": "legacy_core",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -29.99697987894175,
+        908.012866541254,
+        3.907985046680551e-14,
+        935.6660070942435
+      ],
+      "surface_area_sq_mi": 829.5107007575753,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:legacy_other",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "hill",
+        "plain",
+        "broken_terrain",
+        "ravine",
+        "cave"
+      ],
+      "relief": "rolling/broken terrain",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:temperate_wetland_north",
+      "face_id": "temperate_wetland_north",
+      "region": "wetland",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -87.85659249451604,
+        935.6660070942435,
+        0,
+        1018.9400830815869
+      ],
+      "surface_area_sq_mi": 7316.176559377392,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:temperate_wetland_north",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "wetland",
+        "bog",
+        "marsh",
+        "swamp",
+        "river_bank"
+      ],
+      "relief": "low wetland",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:temperate_wetland_south",
+      "face_id": "temperate_wetland_south",
+      "region": "wetland",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -87.85659249451604,
+        1036.725924012656,
+        0,
+        1119.9999999999993
+      ],
+      "surface_area_sq_mi": 7316.176559377392,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:temperate_wetland_south",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "wetland",
+        "bog",
+        "marsh",
+        "swamp",
+        "river_bank"
+      ],
+      "relief": "low wetland",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:temperate_wetland_west",
+      "face_id": "temperate_wetland_west",
+      "region": "wetland",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -87.85659249451604,
+        1018.9400830815869,
+        -73.84244218182664,
+        1036.725924012656
+      ],
+      "surface_area_sq_mi": 249.2534482455853,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:temperate_wetland_west",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "wetland",
+        "bog",
+        "marsh",
+        "swamp",
+        "river_bank"
+      ],
+      "relief": "low wetland",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:temperate_wetland_east_upper",
+      "face_id": "temperate_wetland_east_upper",
+      "region": "wetland",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -56.056601250757545,
+        1018.9400830815869,
+        0,
+        1027.7304007133728
+      ],
+      "surface_area_sq_mi": 492.7553303525262,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:temperate_wetland_east_upper",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "wetland",
+        "bog",
+        "marsh",
+        "swamp",
+        "river_bank"
+      ],
+      "relief": "low wetland",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:temperate_wetland_east_lower",
+      "face_id": "temperate_wetland_east_lower",
+      "region": "wetland",
+      "climate": "temperate",
+      "horizontal_box_mi": [
+        -56.056601250757545,
+        1027.93560638087,
+        0,
+        1036.725924012656
+      ],
+      "surface_area_sq_mi": 492.7553303525262,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:temperate_wetland_east_lower",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "wetland",
+        "bog",
+        "marsh",
+        "swamp",
+        "river_bank"
+      ],
+      "relief": "low wetland",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:subtropical_desert",
+      "face_id": "subtropical_desert",
+      "region": "desert",
+      "climate": "subtropical",
+      "horizontal_box_mi": [
+        -54.3137091892465,
+        1120,
+        -9.999999999999993,
+        1300
+      ],
+      "surface_area_sq_mi": 7976.467654064371,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:subtropical_desert",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "desert",
+        "plain",
+        "oasis"
+      ],
+      "relief": "dry plain",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:subtropical_volcanic",
+      "face_id": "subtropical_volcanic",
+      "region": "warm_land",
+      "climate": "subtropical",
+      "horizontal_box_mi": [
+        -9.999999999999993,
+        1120,
+        7.105427357601002e-15,
+        1300
+      ],
+      "surface_area_sq_mi": 1800,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:subtropical_volcanic",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "volcano",
+        "hill",
+        "mountain",
+        "cave"
+      ],
+      "relief": "volcanic/highland candidate",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:mold_wood",
+      "face_id": "mold_wood",
+      "region": "warm_land",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        -1252.8428737885804,
+        1300,
+        -29.77320024098458,
+        1520
+      ],
+      "surface_area_sq_mi": 269075.3281804711,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:mold_wood",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "forest",
+        "jungle",
+        "land",
+        "treetop",
+        "wilderness"
+      ],
+      "relief": "wooded lowlands",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:tropical_desert",
+      "face_id": "tropical_desert",
+      "region": "desert",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        -29.77320024098458,
+        1300,
+        -5.602086137759208,
+        1520
+      ],
+      "surface_area_sq_mi": 5317.645102709582,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:tropical_desert",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "desert",
+        "plain"
+      ],
+      "relief": "arid lowland",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:tropical_plain",
+      "face_id": "tropical_plain",
+      "region": "warm_land",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        -5.602086137759208,
+        1300,
+        -2.8748134104864813,
+        1520
+      ],
+      "surface_area_sq_mi": 600,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:tropical_plain",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "grassland",
+        "plain",
+        "open_region"
+      ],
+      "relief": "low plain",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:tropical_shore_north",
+      "face_id": "tropical_shore_north",
+      "region": "warm_land",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        -2.8748134104864813,
+        1300,
+        0,
+        1379.0804836236587
+      ],
+      "surface_area_sq_mi": 227.3416348290505,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:tropical_shore_north",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "jungle",
+        "river_bank",
+        "wetland"
+      ],
+      "relief": "low shore",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:tropical_shore_south",
+      "face_id": "tropical_shore_south",
+      "region": "warm_land",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        -2.8748134104864813,
+        1440.9195163763413,
+        0,
+        1520
+      ],
+      "surface_area_sq_mi": 227.3416348290505,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:tropical_shore_south",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "jungle",
+        "river_bank",
+        "wetland"
+      ],
+      "relief": "low shore",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:tropical_shore_west",
+      "face_id": "tropical_shore_west",
+      "region": "warm_land",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        -2.8748134104864813,
+        1379.0804836236587,
+        -2.443591398913509,
+        1440.9195163763413
+      ],
+      "surface_area_sq_mi": 26.66635209733874,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:tropical_shore_west",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "jungle",
+        "river_bank",
+        "wetland"
+      ],
+      "relief": "low shore",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:tropical_shore_east_upper",
+      "face_id": "tropical_shore_east_upper",
+      "region": "warm_land",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        -0.862444023145944,
+        1379.0804836236587,
+        0,
+        1406.665542351571
+      ],
+      "surface_area_sq_mi": 23.79056902801789,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:tropical_shore_east_upper",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "jungle",
+        "river_bank",
+        "wetland"
+      ],
+      "relief": "low shore",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:tropical_shore_east_lower",
+      "face_id": "tropical_shore_east_lower",
+      "region": "warm_land",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        -0.862444023145944,
+        1413.334457648429,
+        0,
+        1440.9195163763413
+      ],
+      "surface_area_sq_mi": 23.79056902801789,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:tropical_shore_east_lower",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "land",
+        "jungle",
+        "river_bank",
+        "wetland"
+      ],
+      "relief": "low shore",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:face:tropical_island",
+      "face_id": "tropical_island",
+      "region": "warm_land",
+      "climate": "tropical",
+      "horizontal_box_mi": [
+        77.78030474353373,
+        1394.1886116991582,
+        109.40308134521753,
+        1425.8113883008418
+      ],
+      "surface_area_sq_mi": 999.9999999999957,
+      "source": "research/reconciliation/v119r_geographic_constraints.json#faces:tropical_island",
+      "surface_area_accounted_once": true,
+      "terrain": [
+        "island",
+        "land",
+        "jungle",
+        "mountain"
+      ],
+      "relief": "isolated mountainous island candidate",
+      "elevation_m": null,
+      "usable_floor_area_sq_mi": null,
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    }
+  ],
+  "anchors": [
+    {
+      "id": "surface:anchor:temperate_forest",
+      "anchor_id": "temperate_forest",
+      "host": "surface:face:other_forest",
+      "horizontal_projection_mi": [
+        -759.880590381183,
+        470
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_forest",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:remote"
+      ],
+      "feature_tags": [
+        "forest",
+        "hill",
+        "meadow",
+        "treetop",
+        "wilderness"
+      ],
+      "relief": "wooded rolling terrain",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:temperate_mountains",
+      "anchor_id": "temperate_mountains",
+      "host": "surface:face:mountain_north",
+      "horizontal_projection_mi": [
+        -53.153238459182205,
+        339.7103820250548
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_mountains",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:dark",
+        "condition:remote",
+        "terrain:underground"
+      ],
+      "feature_tags": [
+        "mountain",
+        "ridge",
+        "hill",
+        "cave"
+      ],
+      "relief": "mountain/high relief candidate",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:temperate_plains",
+      "anchor_id": "temperate_plains",
+      "host": "surface:face:wemic_range",
+      "horizontal_projection_mi": [
+        -169.7153136033659,
+        470
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_plains",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:pastoral"
+      ],
+      "feature_tags": [
+        "grassland",
+        "plain",
+        "open_region",
+        "meadow"
+      ],
+      "relief": "low plain",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:temperate_settlement",
+      "anchor_id": "temperate_settlement",
+      "host": "surface:face:temperate_mixed",
+      "horizontal_projection_mi": [
+        -498.48284666744144,
+        470
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_settlement",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:books_present",
+        "condition:human_presence",
+        "condition:inhabited",
+        "condition:refuse_present",
+        "condition:urban"
+      ],
+      "feature_tags": [
+        "city",
+        "land"
+      ],
+      "relief": "low plain",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:temperate_farm",
+      "anchor_id": "temperate_farm",
+      "host": "surface:face:temperate_mixed",
+      "horizontal_projection_mi": [
+        -475.375568043102,
+        470
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_farm",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:human_presence",
+        "condition:inhabited",
+        "condition:pastoral",
+        "condition:rural"
+      ],
+      "feature_tags": [
+        "grassland",
+        "meadow",
+        "plain",
+        "land"
+      ],
+      "relief": "low plain",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:temperate_wetland",
+      "anchor_id": "temperate_wetland",
+      "host": "surface:face:temperate_wetland_north",
+      "horizontal_projection_mi": [
+        -37.339051810169316,
+        964.8119336898136
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:temperate_wetland",
+      "template_compatibility": "all_template_literals_match",
+      "unknown_literals": [],
+      "feature_tags": [
+        "bog",
+        "marsh",
+        "swamp",
+        "wetland",
+        "river_bank"
+      ],
+      "relief": "low wetland",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:tropical_forest",
+      "anchor_id": "tropical_forest",
+      "host": "surface:face:mold_wood",
+      "horizontal_projection_mi": [
+        -549.5778114987129,
+        1386.9
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tropical_forest",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:remote"
+      ],
+      "feature_tags": [
+        "jungle",
+        "forest",
+        "treetop",
+        "wilderness"
+      ],
+      "relief": "wooded lowlands",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:tropical_plain",
+      "anchor_id": "tropical_plain",
+      "host": "surface:face:tropical_plain",
+      "horizontal_projection_mi": [
+        -3.911177046850118,
+        1386.9
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:tropical_plain",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:remote"
+      ],
+      "feature_tags": [
+        "grassland",
+        "plain",
+        "open_region"
+      ],
+      "relief": "low plain",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:desert",
+      "anchor_id": "desert",
+      "host": "surface:face:subtropical_desert",
+      "horizontal_projection_mi": [
+        -36.80979405949414,
+        1199.2
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:desert",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:remote"
+      ],
+      "feature_tags": [
+        "oasis",
+        "plain",
+        "desert"
+      ],
+      "relief": "dry plain",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:subarctic_forest",
+      "anchor_id": "subarctic_forest",
+      "host": "surface:face:subarctic_wood",
+      "horizontal_projection_mi": [
+        -59.42427096714684,
+        86.4
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:subarctic_forest",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:dark",
+        "condition:remote"
+      ],
+      "feature_tags": [
+        "forest",
+        "mountain",
+        "cave"
+      ],
+      "relief": "rocky upland",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:arctic_land",
+      "anchor_id": "arctic_land",
+      "host": "surface:face:arctic_land",
+      "horizontal_projection_mi": [
+        -50.821028838902,
+        26.4
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:arctic_land",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:remote"
+      ],
+      "feature_tags": [
+        "tundra",
+        "hill",
+        "plain",
+        "mountain",
+        "cave"
+      ],
+      "relief": "mixed polar rocky upland",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:volcanic_region",
+      "anchor_id": "volcanic_region",
+      "host": "surface:face:subtropical_volcanic",
+      "horizontal_projection_mi": [
+        -5.599999999999993,
+        1207.3
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:volcanic_region",
+      "template_compatibility": "all_template_literals_match",
+      "unknown_literals": [],
+      "feature_tags": [
+        "cave",
+        "mountain",
+        "volcano"
+      ],
+      "relief": "volcanic/highland candidate",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:mountain_lake",
+      "anchor_id": "mountain_lake",
+      "host": "surface:face:mountain_south",
+      "horizontal_projection_mi": [
+        -44.10816441990082,
+        759.7351601525336
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:mountain_lake",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:remote",
+        "condition:deep"
+      ],
+      "feature_tags": [
+        "mountain",
+        "lake_shore",
+        "cave"
+      ],
+      "relief": "mountain/high relief candidate",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:extinct_volcano",
+      "anchor_id": "extinct_volcano",
+      "host": "surface:face:subtropical_volcanic",
+      "horizontal_projection_mi": [
+        -4.699999999999992,
+        1207.3
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:extinct_volcano",
+      "template_compatibility": "all_template_literals_match",
+      "unknown_literals": [],
+      "feature_tags": [
+        "volcano",
+        "mountain",
+        "cave"
+      ],
+      "relief": "volcanic/highland candidate",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:dry_temperate_hills",
+      "anchor_id": "dry_temperate_hills",
+      "host": "surface:face:mountain_north",
+      "horizontal_projection_mi": [
+        -37.339051810169316,
+        424.45581509186167
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:dry_temperate_hills",
+      "template_compatibility": "all_template_literals_match",
+      "unknown_literals": [],
+      "feature_tags": [
+        "hill",
+        "mountain",
+        "cave",
+        "land"
+      ],
+      "relief": "mountain/high relief candidate",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:subarctic_plain",
+      "anchor_id": "subarctic_plain",
+      "host": "surface:face:subarctic_plain",
+      "horizontal_projection_mi": [
+        -12.272403786693367,
+        89.1
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:subarctic_plain",
+      "template_compatibility": "all_template_literals_match",
+      "unknown_literals": [],
+      "feature_tags": [
+        "plain",
+        "grassland",
+        "land"
+      ],
+      "relief": "low plain",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:remote_tropical_island",
+      "anchor_id": "remote_tropical_island",
+      "host": "surface:face:tropical_island",
+      "horizontal_projection_mi": [
+        90.27130150119883,
+        1410.9486832980506
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:remote_tropical_island",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:remote"
+      ],
+      "feature_tags": [
+        "island",
+        "jungle",
+        "land",
+        "mountain"
+      ],
+      "relief": "isolated mountainous island candidate",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:unpopulated_rolling_hill",
+      "anchor_id": "unpopulated_rolling_hill",
+      "host": "surface:face:legacy_other",
+      "horizontal_projection_mi": [
+        -16.798308732207367,
+        922.6690310343384
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:unpopulated_rolling_hill",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:unpopulated",
+        "condition:remote"
+      ],
+      "feature_tags": [
+        "hill",
+        "plain",
+        "land"
+      ],
+      "relief": "rolling/broken terrain",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:forested_ridge",
+      "anchor_id": "forested_ridge",
+      "host": "surface:face:mountain_north",
+      "horizontal_projection_mi": [
+        -41.29259847242253,
+        452.7042927807973
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:forested_ridge",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:remote"
+      ],
+      "feature_tags": [
+        "forest",
+        "ridge",
+        "mountain",
+        "cave"
+      ],
+      "relief": "mountain/high relief candidate",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:broken_temperate_land",
+      "anchor_id": "broken_temperate_land",
+      "host": "surface:face:legacy_other",
+      "horizontal_projection_mi": [
+        -12.748716448550223,
+        922.6690310343384
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:broken_temperate_land",
+      "template_compatibility": "all_template_literals_match",
+      "unknown_literals": [],
+      "feature_tags": [
+        "wasteland",
+        "broken_terrain",
+        "ravine",
+        "land",
+        "cave"
+      ],
+      "relief": "rolling/broken terrain",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:warm_hill",
+      "anchor_id": "warm_hill",
+      "host": "surface:face:subtropical_volcanic",
+      "horizontal_projection_mi": [
+        -5.149999999999993,
+        1223.5
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:warm_hill",
+      "template_compatibility": "all_template_literals_match",
+      "unknown_literals": [],
+      "feature_tags": [
+        "hill",
+        "land"
+      ],
+      "relief": "volcanic/highland candidate",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:arid_land",
+      "anchor_id": "arid_land",
+      "host": "surface:face:tropical_desert",
+      "horizontal_projection_mi": [
+        -15.874809631629992,
+        1426.5
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:arid_land",
+      "template_compatibility": "all_template_literals_match",
+      "unknown_literals": [],
+      "feature_tags": [
+        "land",
+        "desert",
+        "plain"
+      ],
+      "relief": "arid lowland",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:aarakocra_territory",
+      "anchor_id": "aarakocra_territory",
+      "host": "surface:face:mountain_south",
+      "horizontal_projection_mi": [
+        -45.726977973686004,
+        759.7351601525336
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:aarakocra_territory",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:remote",
+        "condition:deep"
+      ],
+      "feature_tags": [
+        "mountain",
+        "lake_shore",
+        "cave"
+      ],
+      "relief": "mountain/high relief candidate",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:mount_nevermind",
+      "anchor_id": "mount_nevermind",
+      "host": "surface:face:mountain_north",
+      "horizontal_projection_mi": [
+        -53.153238459182205,
+        509.2012481586685
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:mount_nevermind",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:dark",
+        "condition:remote",
+        "terrain:underground"
+      ],
+      "feature_tags": [
+        "mountain",
+        "ridge",
+        "hill",
+        "cave"
+      ],
+      "relief": "mountain/high relief candidate",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:orc_city",
+      "anchor_id": "orc_city",
+      "host": "surface:face:temperate_mixed",
+      "horizontal_projection_mi": [
+        -475.375568043102,
+        740
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:orc_city",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:books_present",
+        "condition:human_presence",
+        "condition:inhabited",
+        "condition:refuse_present",
+        "condition:urban"
+      ],
+      "feature_tags": [
+        "city",
+        "land"
+      ],
+      "relief": "low plain",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:orc_fort",
+      "anchor_id": "orc_fort",
+      "host": "surface:face:temperate_mixed",
+      "horizontal_projection_mi": [
+        -429.1610107944233,
+        740
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:orc_fort",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:books_present",
+        "condition:human_presence",
+        "condition:inhabited",
+        "condition:refuse_present",
+        "condition:urban"
+      ],
+      "feature_tags": [
+        "city",
+        "land"
+      ],
+      "relief": "low plain",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:wemic_nation",
+      "anchor_id": "wemic_nation",
+      "host": "surface:face:wemic_range",
+      "horizontal_projection_mi": [
+        -182.87117949585962,
+        470
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:wemic_nation",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:pastoral"
+      ],
+      "feature_tags": [
+        "grassland",
+        "plain",
+        "open_region",
+        "meadow"
+      ],
+      "relief": "low plain",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:gnoll_lair",
+      "anchor_id": "gnoll_lair",
+      "host": "surface:face:temperate_mixed",
+      "horizontal_projection_mi": [
+        -521.5901252917809,
+        515
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:gnoll_lair",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:pastoral"
+      ],
+      "feature_tags": [
+        "plain",
+        "grassland",
+        "open_region",
+        "meadow"
+      ],
+      "relief": "low plain",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:anchor:wemic_prey",
+      "anchor_id": "wemic_prey",
+      "host": "surface:face:wemic_range",
+      "horizontal_projection_mi": [
+        -176.29324654961275,
+        560
+      ],
+      "source": "research/reconciliation/v119r_geographic_constraints.json#historical_anchors:wemic_prey",
+      "template_compatibility": "partial_unknown",
+      "unknown_literals": [
+        "condition:pastoral"
+      ],
+      "feature_tags": [
+        "grassland",
+        "plain",
+        "open_region",
+        "meadow"
+      ],
+      "relief": "low plain",
+      "elevation_m": null,
+      "site_footprint_sq_mi": null,
+      "status": "unmeasured; no capacity proven",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    }
+  ],
+  "feature_candidates": [
+    {
+      "id": "surface:feature:arid_tableland",
+      "host": "surface:anchor:dry_temperate_hills",
+      "kind": "arid tableland/plateau",
+      "site_footprint_sq_mi": null,
+      "elevation_ft": null,
+      "source": "research/reconciliation/habitat_clauses_v72.json#HAB-0085",
+      "status": "unmeasured design candidate on inherited host; no new area",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    },
+    {
+      "id": "surface:feature:extreme_heat",
+      "host": "surface:anchor:volcanic_region",
+      "kind": "extreme heat/fire context; temperature and scale not assigned",
+      "site_footprint_sq_mi": null,
+      "elevation_ft": null,
+      "source": "research/reconciliation/v107_site_phase_constraints.json#separate_context_profiles:V6A034/V6A035",
+      "status": "unmeasured design candidate on inherited host; no new area",
+      "physical_capacity_verified": false,
+      "occupied_capacity": null
+    }
+  ]
+}
