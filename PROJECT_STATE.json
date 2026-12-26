@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3 Prompt 11 delivered: V119z mold men/forest/warm-land ecological infeasibility diagnosis, 10/10 conditional screens fail; V119w census, V119x/V119y failures and V119p.1 geography unchanged; await owner Prompt 12, full M3 gate deferred",
+  "phase": "M3 Prompt 12 delivered: V120a grassland/free-settlement agriculture infeasibility diagnosis, 13/13 conditional screens fail; V119w census, historical V119m/x/y/z failures and V119p.1 geography unchanged; await owner Prompt 13; full M3 gate deferred",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -5081,5 +5081,245 @@
     "area_credit_authorized": false,
     "global_census_changed": false,
     "stop_before_prompt_12": true
+  },
+  "v120a_agriculture": {
+    "manifest": "research/reconciliation/v120a_agriculture.json",
+    "schema": "GE-RESOURCE-1",
+    "reference_pools": 462,
+    "reference_living_candidates": 476375,
+    "prior_scope_candidates_excluded": 18,
+    "inherited_obligations": 212,
+    "reference_wemic_prides": 240,
+    "reference_wemics": 12480,
+    "reference_protected_mandatory_prey": 588,
+    "reference_workers": 3535,
+    "land_km2": {
+      "face": 1329946.153316893,
+      "human_ringfence": 1151591.5934749162,
+      "free": 178354.55984197673,
+      "crop": 902.8526408317256,
+      "pasture": 62424.09594469184,
+      "wild": 115027.61125645316,
+      "wemic": 378594.8471414851
+    },
+    "reference_support_expected_opening": {
+      "wemic_prey": 4543138.1656978205,
+      "mixed_wild_prey": 345082.8337693595,
+      "managed_cattle": 624240.9594469185
+    },
+    "reference_year1_totals": {
+      "crop_dry": {
+        "required": 63291959.48291318,
+        "satisfied": 5966028.723447586,
+        "unmet": 57325930.7594656,
+        "unknown": 0
+      },
+      "animal_edible": {
+        "required": 64949835.14833783,
+        "satisfied": 23894332.856511325,
+        "unmet": 41055502.29182651,
+        "unknown": 0
+      },
+      "managed_animal_edible": {
+        "required": 31424267.623329885,
+        "satisfied": 0,
+        "unmet": 31424267.623329885,
+        "unknown": 0
+      },
+      "forage_dry": {
+        "required": 9669889667.2296,
+        "satisfied": 7318933621.844414,
+        "unmet": 2350956045.385187,
+        "unknown": 0
+      },
+      "ag_worker_day": {
+        "required": 6992962.572558623,
+        "satisfied": 350854.53023165005,
+        "unmet": 6642108.042326973,
+        "unknown": 0
+      }
+    },
+    "reference_bounds": {
+      "wemic_required_kg": 30139200,
+      "wemic_delivered_kg": 21351285.99820165,
+      "wemic_potential_kg": 33537775.827823684,
+      "wemic_worst_tribe_quarter": 0.2261447802205202,
+      "wemic_ideal_area_km2": 340229.65254303487,
+      "wemic_ideal_seasonal_area_km2": 425287.0656787937,
+      "grain_net_ideal_ha": 50158.48004620698,
+      "grain_ideal_rotational_arable_ha": 75237.72006931047,
+      "grain_planned_ha": 90285.26408317256,
+      "worker_sow_needed": 32831.00512115366,
+      "worker_harvest_needed": 96304.2816887174,
+      "ideal_managed_support_cattle": 705559.4320654615,
+      "ideal_managed_pasture_km2": 70555.94320654616,
+      "herd_workers_needed_peak": 148234.62686050314,
+      "minimum_remote_haul_days": 596464.3274853805,
+      "actual_haul_days": 48329.02310274383,
+      "crop_gross_kg": 1535834.9487304685,
+      "crop_seed_sown_kg": 245733.59179687497,
+      "wemic_opening_biomass_kg_km2": 2582.3999999999996,
+      "wemic_peak_closing_biomass_kg_km2": 2783.241158140681,
+      "wemic_historical_biomass_cap_kg_km2": 3000,
+      "geographic_production_bounds": {
+        "conditional:free_farm": {
+          "crop_kg": 994397.4291103947,
+          "ideal_rotational_arable_ha": 2367.6129264533206,
+          "managed_kg": 384944.5687384146,
+          "ideal_cattle": 14385.073570194869,
+          "ideal_pasture_km2": 1438.5073570194868
+        },
+        "conditional:free_urban": {
+          "crop_kg": 30604275,
+          "ideal_rotational_arable_ha": 72867.32142857143,
+          "managed_kg": 11518704.166666668,
+          "ideal_cattle": 430444.84927752876,
+          "ideal_pasture_km2": 43044.48492775288
+        },
+        "conditional:orc_city": {
+          "crop_kg": 0,
+          "ideal_rotational_arable_ha": 0,
+          "managed_kg": 6794666.666666667,
+          "ideal_cattle": 253911.31041355262,
+          "ideal_pasture_km2": 25391.131041355264
+        },
+        "conditional:free_wild": {
+          "crop_kg": 1170,
+          "ideal_rotational_arable_ha": 2.7857142857142856,
+          "managed_kg": 182455,
+          "ideal_cattle": 6818.198804185353,
+          "ideal_pasture_km2": 681.8198804185353
+        },
+        "conditional:mountain_settlements": {
+          "crop_kg": 19830243.563347347,
+          "ideal_rotational_arable_ha": 47214.86562701749,
+          "managed_kg": 7934077.504578935,
+          "ideal_cattle": 296490.1907540709,
+          "ideal_pasture_km2": 29649.019075407086
+        },
+        "conditional:cold_settlements": {
+          "crop_kg": 11861873.490455449,
+          "ideal_rotational_arable_ha": 28242.55592965583,
+          "managed_kg": 4609419.716679196,
+          "ideal_cattle": 172250.36310460378,
+          "ideal_pasture_km2": 17225.03631046038
+        },
+        "conditional:wetland_settlements": {
+          "crop_kg": 0,
+          "ideal_rotational_arable_ha": 0,
+          "managed_kg": 0,
+          "ideal_cattle": 0,
+          "ideal_pasture_km2": 0
+        },
+        "conditional:ag_unassigned": {
+          "crop_kg": 0,
+          "ideal_rotational_arable_ha": 0,
+          "managed_kg": 0,
+          "ideal_cattle": 0,
+          "ideal_pasture_km2": 0
+        }
+      },
+      "grain_open_assessment_kg": 5142044.736731056,
+      "grain_close_assessment_kg": 3.268496584496461e-12
+    },
+    "scenario_count": 13,
+    "conditional_passes": 0,
+    "scenario_files": [
+      {
+        "id": "reference",
+        "path": "research/reconciliation/v120a_ledger_reference.json.gz",
+        "sha256": "c5143029d686f67e648c4b9ac98391cf8cfb888c560632c03e97ff462e7e3b95",
+        "conditional_pass": false
+      },
+      {
+        "id": "better_access",
+        "path": "research/reconciliation/v120a_ledger_better_access.json.gz",
+        "sha256": "ec46a66adcbcc3816dbf5ac489923bf3f7432fb462a52c5f1b089e0df0d3fa08",
+        "conditional_pass": false
+      },
+      {
+        "id": "higher_agriculture",
+        "path": "research/reconciliation/v120a_ledger_higher_agriculture.json.gz",
+        "sha256": "ebe5a89ffc105c7aa6fdb0c2f3c49b43370eccab5f1ef296591672c039b50199",
+        "conditional_pass": false
+      },
+      {
+        "id": "expanded_seasonal_labour",
+        "path": "research/reconciliation/v120a_ledger_expanded_seasonal_labour.json.gz",
+        "sha256": "879625897f730817fad73e21f2bd2be9e104d8ec9e77376b2286eadaa9217cf6",
+        "conditional_pass": false
+      },
+      {
+        "id": "grain_forward",
+        "path": "research/reconciliation/v120a_ledger_grain_forward.json.gz",
+        "sha256": "9accefbdd840c92497c17b26285a7d767befbba819709ad69cf0ef97563e8c4f",
+        "conditional_pass": false
+      },
+      {
+        "id": "staffed_livestock",
+        "path": "research/reconciliation/v120a_ledger_staffed_livestock.json.gz",
+        "sha256": "64fb342cb59229a1e31960572ff2c9fc116c3435bbc351573e0aa44fc91971c8",
+        "conditional_pass": false
+      },
+      {
+        "id": "trade_and_shared_prey",
+        "path": "research/reconciliation/v120a_ledger_trade_and_shared_prey.json.gz",
+        "sha256": "5461036a88ddbee724a194b0150aed902e9debfe3f450c6825e368c6bf0d1e51",
+        "conditional_pass": false
+      },
+      {
+        "id": "recruitment_harvest_shock",
+        "path": "research/reconciliation/v120a_ledger_recruitment_harvest_shock.json.gz",
+        "sha256": "26a3b3430dc6fada3800041ab08ee1ffb1c8387f53eaefa16ee7d3a4a157909d",
+        "conditional_pass": false
+      },
+      {
+        "id": "lion_ration",
+        "path": "research/reconciliation/v120a_ledger_lion_ration.json.gz",
+        "sha256": "34d4891bdd4adf00269eaaeacfada46d5ae62a78b459b1f245d41d797c7b1c25",
+        "conditional_pass": false
+      },
+      {
+        "id": "productive_wemic",
+        "path": "research/reconciliation/v120a_ledger_productive_wemic.json.gz",
+        "sha256": "6963bf24ef05c4c4abaa65df0c6a2210a5403c04f951004b9308a90f0209a5ff",
+        "conditional_pass": false
+      },
+      {
+        "id": "human_disjoint",
+        "path": "research/reconciliation/v120a_ledger_human_disjoint.json.gz",
+        "sha256": "2e2066afdcde0ef9c2c5c99e70ce701d9b27048bcd406ce09caec36b6353154a",
+        "conditional_pass": false
+      },
+      {
+        "id": "ranks_additive",
+        "path": "research/reconciliation/v120a_ledger_ranks_additive.json.gz",
+        "sha256": "71f2691a4e33ef907357943b3eeee2b21d555b675567741e8698b655c47f1e92",
+        "conditional_pass": false
+      },
+      {
+        "id": "tinker_distinct",
+        "path": "research/reconciliation/v120a_ledger_tinker_distinct.json.gz",
+        "sha256": "73e68a8fec8132fdb951deda81788bca9befd775cfe1090053bdf2eadef5cb24",
+        "conditional_pass": false
+      }
+    ],
+    "validation": {
+      "targeted_entrypoints": 16,
+      "targeted_passed": 16,
+      "seasonal_ledgers": 104,
+      "demand_rows": 69010,
+      "allocations": 51553,
+      "transfers": 329,
+      "conversions": 1984,
+      "full_M3_gate": "deferred by owner"
+    },
+    "source_verification": "MM 1994 SHA matched; fresh extracted relevant prose pp94–95,159–161,183,196–198,243,281,357; no fresh page-image check",
+    "unresolved_obligations": "Wemic physiology, seasonal prey/territory accessibility, reproductive survival and stage population, actual land tenure/soil/water, crop harvest workers, draft animals, seed and food storage, managed livestock feed and recruitment, transportation capacities and external settlements; no verified site or route; prior ecosystem failures and all M2 owner decisions retained. Productive wemic meets quantified food only but exceeds historical biomass cap.",
+    "physical_placement_verified": false,
+    "resource_credit_authorized": false,
+    "area_credit_authorized": false,
+    "global_census_changed": false,
+    "stop_before_prompt_13": true
   }
 }

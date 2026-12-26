@@ -44,6 +44,8 @@ ACTIVE = {
     "compile_aquatic_ecology_v119y.mjs",
     "test_forest_ecology_v119z.mjs",
     "compile_forest_ecology_v119z.mjs",
+    "test_agriculture_v120a.mjs",
+    "compile_agriculture_v120a.mjs",
 }
 # Some old compiler entrypoints print the complete artifact while Git stores
 # their output in several files. Compare the original partitions, not totals alone.
@@ -126,7 +128,8 @@ def main():
     commands = [("validate_catalogue.py", [sys.executable, "scripts/validate_catalogue.py"]),
                 ("validate_gibberling_v119x.py", [sys.executable, "scripts/validate_gibberling_v119x.py"]),
                 ("validate_aquatic_v119y.py", [sys.executable, "scripts/validate_aquatic_v119y.py"]),
-                ("validate_forest_ecology_v119z.py", [sys.executable, "scripts/validate_forest_ecology_v119z.py"])]
+                ("validate_forest_ecology_v119z.py", [sys.executable, "scripts/validate_forest_ecology_v119z.py"]),
+                ("validate_agriculture_v120a.py", [sys.executable, "scripts/validate_agriculture_v120a.py"])]
     commands += [(s, ["node", "scripts/" + s]) for s in scripts]
     passed = 0
     artifact_groups = 0
@@ -184,6 +187,13 @@ def main():
         require(all(not s["conditional_pass"] for s in z["scenarios"]),
                 "V119z forest/warm-land failure status changed")
         print(f"V119z forest/warm-land feasibility: {len(z['scenarios'])}/{len(z['scenarios'])} failed; no verified feasible accommodation.")
+        ag = read("v120a_agriculture")
+        require(not ag["area_credit_authorized"] and not ag["resource_credit_authorized"]
+                and not ag["physical_placement_verified"] and not ag["global_census_changed"],
+                "Unexpected V120a ecology credit")
+        require(len(ag["scenarios"]) == 13 and all(not x["conditional_pass"] for x in ag["scenarios"]),
+                "V120a conditional failure status changed")
+        print(f"V120a grassland/agriculture feasibility: {len(ag['scenarios'])}/{len(ag['scenarios'])} failed; no verified feasible accommodation.")
     except (ValueError, OSError, KeyError, StopIteration) as exc:
         failures.append(f"Baseline status: {exc}")
     print(f"Executed {len(commands)} entrypoints: {passed} passed, {len(commands)-passed} failed; "

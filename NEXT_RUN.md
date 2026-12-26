@@ -1,4 +1,56 @@
-# Next run — M3 Prompt 11 complete (forest/warm-land infeasibility); await owner’s specified Prompt 12
+# Next run — M3 Prompt 12 complete (grassland/agriculture infeasibility); await owner's specified Prompt 13
+
+V120a delivered 2026-12-26. Read [docs/AGRICULTURE_V120A.md](docs/AGRICULTURE_V120A.md),
+[docs/RESOURCE_LEDGER_SCHEMA.md](docs/RESOURCE_LEDGER_SCHEMA.md), AGENTS.md and relevant
+PROJECT_STATE fields. Manifest `research/reconciliation/v120a_agriculture.json` plus 13
+hash-linked gzip GE-RESOURCE-1 ledgers (model_diagnostics included); exact
+read-only `node scripts/compile_agriculture_v120a.mjs`, explicit `--write`.
+462 scoped pools, 476,375 living candidates, 18 prior V119y/z pools excluded,
+212 inherited obligation records indexed. V119w exact; no M2 modification.
+240 disjoint pride pools (12,480 wemics), 588 mandatory buffalo/antelope
+protected, no slaughter or automatic identity credit. 13 M2 alternatives
+remain exclusive; three relevant tested, two others indexed. Source PDF
+checksum matched, relevant extracted prose; no fresh page-image check.
+
+Reference 30,139 t/year wemic wet food, 21,351 t supplied (70.84%),
+8,788 t unmet; weak tribe-quarter 22.61%; year 1 ideal direct quota 33,538 t,
+conditional annual/seasonal direct area 340,230/425,287 km² vs inherited
+378,595. Eight equal modeled tribal parcels, not actual territory. V119c
+7.5 kg/day reference, 5.8 lion sensitivity separate. Productive wemic
+100% fed but peak biomass 4,772 kg/km² exceeds historical 4,500 cap,
+not sustainable. Shock zero authorized renewable harvest under stage
+replacement failure. Conditional trade only, 5,723 t wemic export
+dispatch, measured transport loss; preserve competition and unresolved route.
+
+Ring-fence historical 444,632 mi² human reservation inside mixed face.
+Free conditional residual 178,354.56 km², split rotational arable
+902.85 / pasture 62,424.10 / wild 115,027.61 km², not actual occupied land.
+Human/illithid/grimlock owner stocks unchanged and no owner labour/food.
+Reference all scoped meat demand 64,950 t wild vs 23,894 fed, managed
+31,424 t vs zero; crop 63,292 t vs 5,966; forage 9.670 Mt vs 7.319 Mt.
+Local crop 31,600 t/yr, preloss 50,158 cropped ha, 75,238 rotating arable
+ha, planned 90,285. Only 2,048 ha harvested, 1,536 t gross, Y1 opening
+5,142 t farm grain vs zero closing; stock drawdown not renewable.
+3,535 workers from 5,050 peasant/serf candidates; theoretical local
+harvest minimum ~48,152 devoted workers or ~80,254 at 60% share.
+One worker_day service account shared by crop/livestock/haulage;
+actual 48,329 haul days vs conditional minimum 596,464. Managed
+reference 624,241 expected support cattle, ideal ~705,559 before
+season/feed/transport, 1.636 Mt dry forage vs 260,127 t delivered,
+juvenile replacement fails. Staffed smaller herd only 1,047 t managed
+meat, no full solution. Mountain/cold settlement demands held or
+conditional trade only; unknown actual agriculture, caves and routes.
+No verified area/resource or census credit. All 13 scenarios fail.
+
+16/16 targeted tests: Python catalogue, Node GE-RESOURCE fixture,
+agriculture fixture, V119o, V119w exact, V119c/d exact historical artifacts,
+V119z fixture/exact/independent Python, V119x exact/independent,
+V119y exact/independent, V120a exact/independent (104 ledgers,
+69,010 demands, 51,553 allocations, 329 transfers, 1,984 conversions).
+Previous forest/aquatic deficits retained. Full M3 ownership reconciliation
+and regression deferred to Prompt 13; do not start until authorized.
+
+## Prior V119z handoff (historical; diagnosis remains active)
 
 V119z delivered 2026-12-26. Read [docs/FOREST_ECOLOGY_V119Z.md](docs/FOREST_ECOLOGY_V119Z.md),
 [docs/RESOURCE_LEDGER_SCHEMA.md](docs/RESOURCE_LEDGER_SCHEMA.md), AGENTS.md and relevant

@@ -1,7 +1,7 @@
 // GE-RESOURCE-1: reusable conditional resource accounting, not ecological proof.
 import assert from 'node:assert/strict';
 export const SCHEMA='GE-RESOURCE-1';
-export const UNITS=['kg_live_wet','kg_edible_wet','kg_dry','kg_edible_opportunity','MJ','individual','m3','km2','gp','creator_day','litre','unit'];
+export const UNITS=['kg_live_wet','kg_edible_wet','kg_dry','kg_edible_opportunity','MJ','individual','m3','km2','gp','creator_day','worker_day','litre','unit'];
 const n=(x,label)=>assert.ok(Number.isFinite(x)&&x>=0,label);
 const near=(a,b,label)=>assert.ok(Math.abs(a-b)<=1e-8*Math.max(1,Math.abs(a),Math.abs(b)),label+': '+a+' != '+b);
 function index(rows,name){assert.ok(Array.isArray(rows),name);const m=new Map();for(const x of rows){assert.ok(typeof x.id==='string'&&x.id.length&&!m.has(x.id),name+' duplicate/missing id '+x.id);m.set(x.id,x);}return m;}

@@ -202,3 +202,19 @@ No verified ecological or physical placement, no resource/area credit.
 All ten V119z, seven V119x, ten V119m and twelve V119y failures retained.
 Prompt 11 complete as infeasibility diagnosis; await owner's Prompt 12,
 full M3 gate deferred.
+
+## V120a grassland and free-settlement agriculture (M3 Prompt 12)
+
+Use [docs/AGRICULTURE_V120A.md](docs/AGRICULTURE_V120A.md), the V120a
+manifest and 13 GE-RESOURCE-1 gzip ledgers (model diagnostics embedded).
+Replay `node scripts/test_agriculture_v120a.mjs`,
+`node scripts/compile_agriculture_v120a.mjs`, and
+`python scripts/validate_agriculture_v120a.py`. Preserve V119w IDs,
+588 protected mandatory prey, 240 wemic pride pools, human-region
+444,632 mi² ring-fence and exclusive M2 branches. Separate live
+biomass, dry forage/crop, wet meat, opening grain and `worker_day`
+service (worker subsets from existing pools); no duplicated land,
+labour, prey or prior ecosystem supply. All 13 screens fail; productive
+wemic conditionally meets food but breaches historical biomass cap.
+No census/area/resource/physical credits. V119m/x/y/z failures retained.
+Stop before Prompt 13; full M3 regression and integration deferred.

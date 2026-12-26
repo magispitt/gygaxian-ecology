@@ -45,7 +45,7 @@ cross-prompt merge and full M3 gate are deliberately deferred.
 ## Units and balances
 
 Explicit supported units: kg_live_wet, kg_edible_wet, kg_dry,
-kg_edible_opportunity, MJ, individual, m3, km2, gp, creator_day, litre,
+kg_edible_opportunity, MJ, individual, m3, km2, gp, creator_day, worker_day, litre,
 unit. Record physical quantities, time, unit basis and regional scale;
 do not sum unlike units or interpret opportunities as stored food.
 Each ordered, contiguous period has id, ordinal, season and days.
@@ -125,3 +125,14 @@ and tests. At the end of M3 reconcile competing uses across ledgers,
 time periods, habitat and scenario selections, prove source/identity
 compatibility, run the full regression gate, and do not treat a passing
 structural ledger as verified ecological persistence.
+
+
+## V120a seasonal work service (Prompt 12)
+
+`worker_day` is a noncarryable service unit, distinct from construct
+`creator_day`. V120a uses one conditional seasonal stock from explicit
+disjoint census-pool worker subsets. Cropping, husbandry and food transport
+allocate against it once; unused time expires. Opening food/seed stocks
+and actual harvest production remain separate. Do not create a second
+worker service for the same person-period or add historical human-region
+land/reserve into free agriculture. See [AGRICULTURE_V120A.md](AGRICULTURE_V120A.md).
