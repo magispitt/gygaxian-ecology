@@ -1,4 +1,45 @@
-# Next run — await the owner's next specified prompt after M2 Prompt 6
+# Next run — await the owner's next specified prompt after M2 Prompt 7
+
+V119v delivered 2026-12-25. Read
+[docs/POPULATION_IDENTITIES_V119V.md](docs/POPULATION_IDENTITIES_V119V.md),
+`research/reconciliation/v119v_identity_ledger.json` (hash-linked
+profile, candidate, claim, settlement, membership, dependency, hold and
+production partitions), AGENTS.md and the current PROJECT_STATE fields.
+Reproduce with `node scripts/compile_population_identity_v119v.mjs`
+and `python scripts/verify_baseline_v119p.py`. Actual targeted
+Python/10 Node entrypoints passed; full gate 93/93, 7/7 historical
+artifact groups exactly reproduced, source checksum matched (no fresh
+image or prose adjudication). V119v 5,066 explicit checks plus nine
+invalid fixtures rejected; exact artifact parity. Permanent Option A.
+
+All 693 profiles, 137 variants, 220 relationship IDs, 271 claims and
+162 V119u cases preserved. 50 conditional identity cases (30 historical
+phase extensions, seven new relationship/settlement branches incl two
+occupation alternatives, 13 construct cases), 62 profiles. 51 of 112
+V118 dependent routes have new local cases; 61 held. Typed graph
+2,168 nodes, 991 edges; 629 indexed overlapping hold records. Do not
+treat these counts as independent populations/defects. Case/pool/half-open
+interval and phase required. No global joins, resource/area credits or
+placement. Preserve V119u family/branch and layout refs; Option A scope
+groups remain disjoint unless a compatible cross-profile role subset is
+explicitly witnessed. The nested and independent human occupation
+branches are alternatives, not additive. Tako tribe sex membership,
+bee colony caste partition, neogi brood phases, managed/feral pig and
+lizard king roles explicitly witnessed; source scope and actual
+compatibility remain conditional. Rakshasa, dragon age distributions,
+illithid/elder-brain and unresolved host/variant relations remain held.
+
+V118a standard construct schedule reused with active V119t slots:
+27 -> 99, Caryatid Column 12 -> 78, Stone Guardian 4 -> 10.
+Conditional 8,663,100 gp, 10,501 serial creator-days, four two-creator
+schedules 10,080/10,090/10,260/10,270 days; no material or resource debit,
+qualified creators/inventory/alternative manuals unresolved.
+Do not grant current living-stock credit for past hosts, remains, eggs,
+precursors, manufacture events or native/summoned alternate phases.
+No fresh source adjudication or owner decision revisions. No support
+population or global census compiled. Stop before Prompt 8.
+
+## Prior V119u handoff (still applicable)
 
 V119u delivered 2026-12-24. Read
 [docs/SETTLEMENT_CENSUS_V119U.md](docs/SETTLEMENT_CENSUS_V119U.md),

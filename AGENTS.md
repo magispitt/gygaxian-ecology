@@ -110,3 +110,23 @@ own-settlement references have local certificates; four unquantified
 contexts and 74 claims of all types without case remain. Keep V119t
 unbounded/conditional supports and unresolved site/age/sex/plane/phase
 compatibility. V119p.1 inherited area and fixed user decisions unchanged.
+
+## V119v biological identities and dependent creatures (M2 Prompt 7)
+
+Use `research/reconciliation/v119v_identity_ledger.json` (hash-linked
+profile/variant/claim/settlement/case/edge/hold/production partitions)
+alongside V119t and V119u. Reproduce with
+`node scripts/compile_population_identity_v119v.mjs`; see
+`docs/POPULATION_IDENTITIES_V119V.md`. 50 local conditional cases (30
+V118 phase extensions, seven relationship/settlement branches, 13 construct
+cases), 62 catalogue profiles covered; 51/112 V118 dependent routes have
+a case, 61 held. Original 693 profiles, 137 variants, 220 REL IDs, 271
+claims and 162 V119u cases preserved. No cross-case allocation or population
+credit. Always use case/pool/half-open interval plus phase, and explicit group
+parent for compatible nested occupational branches only; alternatives never
+additive. Historical precursor and production/event requirements are not
+current residents. Use 99 conditional standard construct slots rather than
+the V118a maximum-only 27; actual qualified creators, inventory and
+material availability unresolved. Owner human/illithid/grimlock decisions
+and V119p.1 geography unchanged. Do not proceed to the global census until
+the owner gives the next prompt.

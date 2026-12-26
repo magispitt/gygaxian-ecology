@@ -8,6 +8,8 @@ A private, independent research and software project. The primary source is AD&D
 
 Read [AGENTS.md](AGENTS.md), [PROJECT_STATE.json](PROJECT_STATE.json), and [NEXT_RUN.md](NEXT_RUN.md). Follow the [minimum-world objective](docs/MINIMUM_WORLD_OBJECTIVE.md), [methodology](docs/METHODOLOGY.md), and [source registry](research/source_registry.csv).
 
+**Active biological identity ledger: V119v** — [M2 Prompt 7 report](docs/POPULATION_IDENTITIES_V119V.md). All original obligations and stable IDs retained; 50 local phase, relationship/settlement and construct identity cases, explicit dependency links and unresolved-case register. Not a global census or credit.
+
 **Active settlement membership: V119u** — [M2 Prompt 6 report](docs/SETTLEMENT_CENSUS_V119U.md). All 44 numerical own-settlement references have case-local certificates; 63 new conditional membership cases (including 35 inherited-case overlays), four unquantified settlement contexts. Alternative cases are not additive; no global census, credit or recalculated area.
 
 **Active encounter register: V119t** — [M2 Prompt 5 report](docs/ENCOUNTER_REGISTER_V119T.md). All 693 profiles and 271 V113 claims indexed; source review resolves typed obligations where possible and retains incomplete/conditional readings. No census or recalculated area.
@@ -24,7 +26,7 @@ From the repo root (Python 3.11+ and modern Node, no external packages):
 python scripts/verify_baseline_v119p.py
 ```
 
-Run `node scripts/compile_settlement_census_v119u.mjs` for the settlement manifest and cases, `node scripts/compile_encounter_register_v119t.mjs` for the current encounter register and `node scripts/compile_capacity_ledgers_v119s.mjs` for exact ledger/manifest parity, `node scripts/compile_geographic_constraints_v119r.mjs` for exact current graph JSON/SVG parity and `node scripts/compile_regional_atlas_v119q.mjs` for the inherited area ledger. Use `--active-only` for the targeted current dependency regression set; optionally add `--source-pdf PATH` to check the authorized external PDF checksum. This runs the existing Python and Node validators and compares versioned outputs; regression success does not establish ecological feasibility. The V119m spatial food feasibility cases remain failed.
+Run `node scripts/compile_population_identity_v119v.mjs` for the identity ledger and dependency graph, `node scripts/compile_settlement_census_v119u.mjs` for the settlement manifest and cases, `node scripts/compile_encounter_register_v119t.mjs` for the current encounter register and `node scripts/compile_capacity_ledgers_v119s.mjs` for exact ledger/manifest parity, `node scripts/compile_geographic_constraints_v119r.mjs` for exact current graph JSON/SVG parity and `node scripts/compile_regional_atlas_v119q.mjs` for the inherited area ledger. Use `--active-only` for the targeted current dependency regression set; optionally add `--source-pdf PATH` to check the authorized external PDF checksum. This runs the existing Python and Node validators and compares versioned outputs; regression success does not establish ecological feasibility. The V119m spatial food feasibility cases remain failed.
 
 For the standalone catalogue structural check, run `python scripts/validate_catalogue.py`. For an optional working Excel export, install artifact_tool in a supported environment and run `python scripts/export_workbook.py`. Git-tracked data are authoritative; Excel is a generated view and not required by the baseline gate.
 

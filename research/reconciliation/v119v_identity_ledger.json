@@ -1,0 +1,372 @@
+{
+  "version": "V119v",
+  "scope": "M2 Prompt 7 only. Conditional identity membership and dependencies; no global census or placement.",
+  "source_id": "MM2E_1994",
+  "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "source_verification": "Inherited V113/V118/V119t/V119u; no fresh primary image or text adjudication.",
+  "policy": "Permanent Option A; explicit case/pool/interval identities, phase-exclusive states, role subset only with compatibility, mutually exclusive alternative cases never additive. No global identity merges. Historical quantities are not current residents.",
+  "inputs": {
+    "research/reconciliation/v119t_encounter_register.json": "699608c6f9cbf2c33f18b5f8987b7e7b475e65b64229948cbb067a38a99f42b6",
+    "research/reconciliation/v119u_settlement_census.json": "6a9ba7a47927660f9f53221405d6ac49df87cf4f2a74e1827e6a349b4f6589d5",
+    "research/reconciliation/v113_unified_claim_ledger.json": "746b3e52ca3590a8a177f8573bfce3532ec621fb7adecae9bdad002d0dd3c9da",
+    "research/reconciliation/v118a_dependent_stocks.json": "9353bc4e733f409a069b8e8e0c915d58d73324c51fa243a97eb77ad66677d645",
+    "research/reconciliation/v116b_pool_links.json": "817acf241b71c80caa331d7bab83458c626b89a2768c6195ed6a3aa43acbf9ba",
+    "research/reconciliation/v119t_encounter_register_1.json": "53d2114b032417c56f3362e61fc1903ad55d28891df5b5a9361d177daba49728",
+    "research/reconciliation/v119t_encounter_register_2.json": "297487fe006c20e251d452c7653b53d156c65cc869ae232b95f06f45a6539df5",
+    "research/reconciliation/v119t_encounter_register_3.json": "9e3db5502a7e7ee828b142e13dcc7661366fac3444e7f107ccc11090cb1deec0",
+    "research/reconciliation/v119t_encounter_register_4.json": "deafd55242a86925361c49b2fc2bad69f5c8b61732c76758c12f00711a155dd3",
+    "research/reconciliation/v119u_membership_cases_1.json": "272b8747d0d2f41f0655ee2a7fc3aa3624d9f26ef89d64cf1716747012301911",
+    "research/reconciliation/v119u_membership_cases_2.json": "a02e3ca9cb920185c405281e0ab196dbb24c7b23990872e405363f49b0fa6ad9",
+    "research/reconciliation/v119u_membership_cases_3.json": "3e05eafaedcf33fa5effd3d73f6c8b84c1def30b9fab20c3614fbb707e6fff53",
+    "research/reconciliation/v119u_membership_cases_4.json": "92e6e7a7fcab72fa41be1077099380fb19578fc4294744f67770ce6442b3ae6e",
+    "research/reconciliation/v113_profile_ledger_1.json": "b2d643d1327a1ac43f7e0db69ac848b699b76d239e8bf34f33d13c1ef1d28378",
+    "research/reconciliation/v113_profile_ledger_2.json": "2b0db8e678d5cc5bc94eb9df1dad12b91811d03ae0c2b38ca83a302b22bccca5",
+    "research/reconciliation/v113_profile_ledger_3.json": "5e12f9c92b99863d917ffacf49be5947bdedf92baa5413c9389c3ff6553a4fd2",
+    "research/reconciliation/v113_profile_ledger_4.json": "5d2083ffd3d93659d81c79885359c224d96873abf92da00587327d3ec7b64534",
+    "research/reconciliation/v118b1_dependent_phases.json": "2f8eac322e6af46ada61516a86841f01c45fe34d316cbf062af553ac9391303d",
+    "research/reconciliation/v118b2_dependent_phases.json": "7cc3f3c46e62089b0feded9ebfc565ce976a0b147dd46b4613074a53a656e693",
+    "research/reconciliation/v118b3_dependent_phases.json": "74a82a8620192d3e218d1b2086e5235b92c749f550cd4891d714603d91ae7921",
+    "data/dragon_age_stages.csv": "7c729375f420fdc41731c41cb0250fa419aacb3462639d02c9ac134e806050da",
+    "data/construct_production.csv": "24fd0d70390d5a75a648f6939b203f6a82aa3cea292deed28e638214f9851bb0",
+    "research/reconciliation/v117a_site_allocations.json": "dcadc2f3a2b5db4162abda6392ebaf9ab0b6c00ef90d024244620c9f0bf23062",
+    "research/reconciliation/v116c_encounter_witnesses_1.json": "ff7aeb0d3ddf1e1aefbe4c00ada5c55a7903b601f0a9e0921f23d2026d5c76a5",
+    "research/reconciliation/v116c_encounter_witnesses_2.json": "40d6ec5fa4a2474176e9de3c101cbf5777fc1250bd5d0d0a4ed41cebcdfed99d",
+    "research/reconciliation/v116c_encounter_witnesses_3.json": "72d1ddd3356d64455c0906de57454f524b99e562b300285731489ff82e4586a1",
+    "research/reconciliation/v116c_encounter_witnesses_4.json": "61493e260e920abadc560378ceb5fc5150fa296f85a3a8853dd58a3898f5dc06"
+  },
+  "summary": {
+    "profiles": 693,
+    "variants": 137,
+    "claims": 271,
+    "legacy_relationships": 220,
+    "legacy_settlement_cases": 162,
+    "prior_claims_without_local_case": 74,
+    "prior_dependent_routes": 112,
+    "dependent_routes_with_local_identity_case": 51,
+    "dependent_routes_without_local_identity_case": 61,
+    "expanded_phase_cases": 30,
+    "new_local_cases": 50,
+    "profiles_with_explicit_new_local_cases": 62,
+    "graph_nodes": 2168,
+    "graph_edges": 991,
+    "unresolved_records": 629,
+    "unresolved_by_type": {
+      "relationship": 170,
+      "variant": 137,
+      "gloomwing_concurrent_stages": 2,
+      "lich_demilich_concurrent_states": 1,
+      "histachii_conversion": 2,
+      "invisible_stalker_visit": 1,
+      "intellect_devourer_stage_and_prey": 1,
+      "maedar_glyptar_transfer": 1,
+      "red_slaad_host_birth": 1,
+      "phycomid_host_conversion": 1,
+      "gas_spore_terminal_host_batch": 1,
+      "phoenix_terminal_replacement": 1,
+      "rot_grub_refuse_presence": 1,
+      "wolfwere_alternate_forms": 1,
+      "hatori_size_stages": 1,
+      "elemental_air_transfer": 1,
+      "elemental_earth_transfer": 1,
+      "elemental_fire_transfer": 1,
+      "elemental_water_transfer": 1,
+      "remains_common": 2,
+      "remains_animal": 2,
+      "remains_monster": 2,
+      "remains_giant": 2,
+      "remains_common_zombie": 2,
+      "remains_monster_zombie": 2,
+      "postmortem_banshee": 2,
+      "postmortem_ghost": 2,
+      "postmortem_revenant": 2,
+      "postmortem_wight": 2,
+      "postmortem_wraith": 2,
+      "postmortem_spectre": 2,
+      "postmortem_sea_zombie": 2,
+      "tako_sex_partition": 1,
+      "bee_colony_castes": 1,
+      "human_occupations_nested_candidate": 1,
+      "neogi_terminal_stage_and_brood": 1,
+      "managed_feral_pig": 1,
+      "lizard_king_role": 1,
+      "dragon_age_partitions": 1,
+      "construct": 13,
+      "prior_pool_join": 6,
+      "legacy_pool": 42,
+      "claim": 74,
+      "conditional_scope": 30,
+      "encounter": 31,
+      "dependent": 61,
+      "identity_record": 3,
+      "claim_alternative": 8,
+      "cross_case_precursors": 1,
+      "illithid_composite": 1
+    },
+    "construction": {
+      "dependent_profiles": 112,
+      "mechanisms": {
+        "planar_or_separate_context": 23,
+        "planar_rank_transformation": 1,
+        "postmortem_or_undead_state": 22,
+        "identity_or_transformation_unresolved": 1,
+        "origin_uncertain": 2,
+        "production_dependency_unquantified": 9,
+        "producer_with_dependents": 1,
+        "native_population_with_role_relation": 1,
+        "breeding_population_with_conversion_relation": 1,
+        "host_dependency": 5,
+        "metamorphic_life_cycle": 1,
+        "cursed_population": 1,
+        "life_stage": 6,
+        "standard_construct_production": 13,
+        "mobile_unknown_recruitment": 1,
+        "later_stage": 1,
+        "leadership_membership": 1,
+        "birth_and_conversion": 5,
+        "managed_feral_state": 2,
+        "reproductive_counterpart": 1,
+        "transferred_state": 1,
+        "fission_lineage": 2,
+        "manufactured_origin_reproducing": 3,
+        "mixed_ancestry": 1,
+        "terminal_replacement": 1,
+        "host_dependent_reproduction": 1,
+        "shapeshifting_lineage": 1,
+        "reversible_state": 1,
+        "shared_morph_population": 1,
+        "postmortem_human": 1,
+        "host_conversion": 1
+      },
+      "standard_construct_types": 13,
+      "construct_slots": 99,
+      "standard_cost_gp": 8663100,
+      "serial_creator_days": 10501,
+      "two_creator_completion_days": [
+        10080,
+        10090,
+        10260,
+        10270
+      ],
+      "assertions": 112
+    },
+    "checks": 5066,
+    "negative_fixtures": 9,
+    "original_individual_scope_groups": 10529,
+    "original_individual_slots": 795651,
+    "global_census": null,
+    "resource_credit_authorized": 0,
+    "area_credit_authorized": 0,
+    "physical_placement_verified": 0,
+    "feasibility": "not_demonstrated"
+  },
+  "partitions": [
+    {
+      "path": "research/reconciliation/v119v_profiles_1.json",
+      "sha256": "9f742b1b290f49567e03d36e6a3cfc8772805d043d9fde0945df4efff92ba0b3",
+      "profiles": 140
+    },
+    {
+      "path": "research/reconciliation/v119v_profiles_2.json",
+      "sha256": "5e29fa9ea26e3e57006eb8529134fd1e284575268596c6fac40da9451abcc876",
+      "profiles": 140
+    },
+    {
+      "path": "research/reconciliation/v119v_profiles_3.json",
+      "sha256": "6687a0d5f587d006119ac8081d8742d354c3d9e1d3f9e8c2356efd5ef554fc5b",
+      "profiles": 140
+    },
+    {
+      "path": "research/reconciliation/v119v_profiles_4.json",
+      "sha256": "5129ae473f95de930b3ea4d1a5b07bfa49f7a9dc37519dfb6d3110e0e37eaa21",
+      "profiles": 140
+    },
+    {
+      "path": "research/reconciliation/v119v_profiles_5.json",
+      "sha256": "5f2d3d212bfdde34d94a00ba44ad07de942006a5a67810f3fb6a7fe01e0e83ef",
+      "profiles": 133
+    },
+    {
+      "path": "research/reconciliation/v119v_cases_1.json",
+      "sha256": "db98e93f5b0e49d20f7f83aa8bbea60fe89ca9adbd07d48f47f00aebb930b05d",
+      "cases": 8
+    },
+    {
+      "path": "research/reconciliation/v119v_cases_2.json",
+      "sha256": "500e79743417ffd29b0d9a7d6beb0d00c4c62206c82e762787c2a54d0db81317",
+      "cases": 8
+    },
+    {
+      "path": "research/reconciliation/v119v_cases_3.json",
+      "sha256": "dbd6cca30b281290b83476f56402673eb90fe104678218c23686998663428b79",
+      "cases": 8
+    },
+    {
+      "path": "research/reconciliation/v119v_cases_4.json",
+      "sha256": "4478bc7541c681de8ea3da73c37263bbae81062fe4ff016efcd6f2ce1324aaa7",
+      "cases": 8
+    },
+    {
+      "path": "research/reconciliation/v119v_cases_5.json",
+      "sha256": "aae2506a9ba7309f3ab2ece2462174ae2b92c833476fa1868fa6f935409dc0ec",
+      "cases": 8
+    },
+    {
+      "path": "research/reconciliation/v119v_cases_6.json",
+      "sha256": "b0b5fd7307ab331dd58250a5978f68a8e63651b9de308f83646be294bf564001",
+      "cases": 8
+    },
+    {
+      "path": "research/reconciliation/v119v_cases_7.json",
+      "sha256": "f8f462e2934c50e836990f4523b6d0bb60c57f514e296142ab961a34bd647c71",
+      "cases": 2
+    },
+    {
+      "path": "research/reconciliation/v119v_edges_1.json",
+      "sha256": "5a50c809d65df5041eb5a201e47173dc50dc252977d2720334c53e7969785e1b",
+      "edges": 220
+    },
+    {
+      "path": "research/reconciliation/v119v_edges_2.json",
+      "sha256": "ddb6801ba910056e7503a67603199a0238d9ce9cf4f698d87713fe2af76738b2",
+      "edges": 220
+    },
+    {
+      "path": "research/reconciliation/v119v_edges_3.json",
+      "sha256": "072b2f819cec2d3acf9e0177178ab39a23bfe463d485d0ed730d049378731cf0",
+      "edges": 220
+    },
+    {
+      "path": "research/reconciliation/v119v_edges_4.json",
+      "sha256": "b709413eb23c9d1dd41d87b96cd11f073549c6c59db987bd40f28b7b46c560cc",
+      "edges": 220
+    },
+    {
+      "path": "research/reconciliation/v119v_edges_5.json",
+      "sha256": "b3b99fd6c545234152d9117611f06bdf7c18478f8375b0dcb9934aa6aa79995c",
+      "edges": 111
+    },
+    {
+      "path": "research/reconciliation/v119v_holds_1.json",
+      "sha256": "5143f5105046ea42b5c1fc2de4d4995377b79c2d225a3c7d49ae4659fd812a0e",
+      "holds": 220
+    },
+    {
+      "path": "research/reconciliation/v119v_holds_2.json",
+      "sha256": "2e939dc9c4ad03d028e2c5251655950afedd428259e45079977ab3d22be69d61",
+      "holds": 220
+    },
+    {
+      "path": "research/reconciliation/v119v_holds_3.json",
+      "sha256": "e1cc9f07c9a8ca9a29e4128a24847787c467cfc421280841738d2ee52a2769ad",
+      "holds": 189
+    },
+    {
+      "path": "research/reconciliation/v119v_variants.json",
+      "sha256": "5d90ea65c655d5a2f3134cc0ca2e61e2e9eff7be12f9e6611ec57b38ecac2ce4"
+    },
+    {
+      "path": "research/reconciliation/v119v_claims.json",
+      "sha256": "b19b850823b7d68af3438d5b4dd415c7d57264c2f6d7c24ffb4d22fed980aaa9"
+    },
+    {
+      "path": "research/reconciliation/v119v_settlements.json",
+      "sha256": "76f2112d79d84610d8fb45006b5bac23b06266ad8f130a662d61573135d0fbd5"
+    },
+    {
+      "path": "research/reconciliation/v119v_production.json",
+      "sha256": "99da8f16663e408705a873077187dc09005e9c67cff624ff7a6cd42e0a9c2e95"
+    }
+  ],
+  "local_alternative_families": [
+    {
+      "id": "V119v/human_occupation_overlap",
+      "branches": [
+        "V119v/human_occupations_nested_candidate",
+        "V119v/human_occupations_distinct_candidate"
+      ],
+      "selected": null,
+      "additive": false
+    }
+  ],
+  "upstream_alternative_groups": [
+    {
+      "id": "hive_mother_control",
+      "members": [
+        "CEN-0083",
+        "CEN-0084"
+      ],
+      "policy": "alternative at the specified event/site; coverage of both forms may occur elsewhere or at different times",
+      "global_exclusivity": false
+    },
+    {
+      "id": "dolphin_guard",
+      "members": [
+        "CEN-0094",
+        "CEN-0095"
+      ],
+      "policy": "alternative at the specified event/site; coverage of both forms may occur elsewhere or at different times",
+      "global_exclusivity": false
+    },
+    {
+      "id": "storm_giant_aerial_guard",
+      "members": [
+        "CEN-0211",
+        "CEN-0212"
+      ],
+      "policy": "alternative at the specified event/site; coverage of both forms may occur elsewhere or at different times",
+      "global_exclusivity": false
+    },
+    {
+      "id": "gnoll_surface_pets",
+      "members": [
+        "CEN-0215",
+        "CEN-0216"
+      ],
+      "policy": "alternative at the specified event/site; coverage of both forms may occur elsewhere or at different times",
+      "global_exclusivity": false
+    },
+    {
+      "id": "nixie_guard",
+      "members": [
+        "CEN-0218",
+        "CEN-0219"
+      ],
+      "policy": "alternative at the specified event/site; coverage of both forms may occur elsewhere or at different times",
+      "global_exclusivity": false
+    },
+    {
+      "id": "efreet_outpost_visitors",
+      "members": [
+        "CEN-0226",
+        "CEN-0227"
+      ],
+      "policy": "alternative at the specified event/site; coverage of both forms may occur elsewhere or at different times",
+      "global_exclusivity": false
+    },
+    {
+      "id": "rock_gnome_burrowing_allies",
+      "members": [
+        "CEN-0232",
+        "CEN-0233",
+        "CEN-0234"
+      ],
+      "policy": "alternative at the specified event/site; coverage of both forms may occur elsewhere or at different times",
+      "global_exclusivity": false
+    },
+    {
+      "id": "kobold_lair_guard",
+      "members": [
+        "CEN-0067",
+        "CEN-0068"
+      ],
+      "policy": "alternative at the specified event/site; coverage of both forms may occur elsewhere or at different times",
+      "global_exclusivity": false
+    }
+  ],
+  "settlement_alternative_membership": "Use V119u family/branch and layout refs; no union across branches. All original inputs hash-linked.",
+  "external_nodes": [
+    "GROUP:HUMAN"
+  ],
+  "graph_node_convention": "Profile IDs, candidate IDs, case IDs, namespaced member and requirement IDs; historical relationship targets preserve original direction. Input source rows are authoritative.",
+  "outstanding": "All unresolved case IDs indexed in holds; even validated local witnesses are conditional, not selected stock. No area, ecological-support or source-scope changes."
+}
