@@ -5,6 +5,8 @@ import gzip
 import hashlib
 import json
 import math
+import sys
+import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 REC = "research/reconciliation/"
@@ -20,14 +22,27 @@ def index(rows):
     return result
 def scope(p):
     return p["region"] in ("forest","warm_land") or p["id"]=="ENCOUNTER/V6A001:encounter"
-m=read(REC+"v119z_forest_ecology.json")
+revised="--forest-v120d" in sys.argv
+version="V120d" if revised else "V119z"
+historical=read(REC+"v119z_forest_ecology.json")
+if revised:
+    new=read(REC+"v120d_forest_trophic.json")
+    m={**historical,**new}
+else:m=historical
+if "--source-pdf" in sys.argv:
+    pdf=Path(sys.argv[sys.argv.index("--source-pdf")+1])
+    assert hashlib.sha256(pdf.read_bytes()).hexdigest()==m["source_sha256"]
+    source=subprocess.check_output(["pdftotext","-f","152","-l","152","-layout",str(pdf),"-"],text=True)
+    assert "Carnivore" in source and "if gibberlings procreate" in source and "prodigious amount of food" in source
+    print("PASS authorized PDF SHA and p149 extracted prose (no new image inspection)")
 w=read(REC+"v119w_mandatory_census.json")
 for i in m["inputs"]:
     assert sha(i["path"])==i["sha256"],i["path"]
 for flag in ["physical_placement_verified","global_census_changed","resource_credit_authorized","area_credit_authorized"]:
     assert m[flag] is False
 assert m["prior_forest_failure_preserved"] and m["prior_aquatic_failure_preserved"] and m["stop_before_prompt_12"]
-assert len(m["scenarios"])==10
+assert len(m["scenarios"])==(4 if revised else 10)
+if revised:assert len(new["analytical"])==20 and len(new["historical_failures"])==10
 base=index([p for part in w["parts"] if part.get("pools") for p in read(part["path"])["pools"]])
 ref={p["pool_id"]:p for p in m["reference_register"]}
 assert set(ref)=={k for k,p in base.items() if scope(p)}
@@ -49,8 +64,8 @@ for s in m["scenarios"]:
     assert sha(path)==s["sha256"]
     with gzip.open(ROOT/path,"rt") as f:
         l=json.load(f)
-    assert l["schema"]=="GE-RESOURCE-1" and l["scenario_id"]=="V119z:"+s["id"]
-    assert l["exclusive_set"]=="V119z_forest" and not s["conditional_pass"]
+    assert l["schema"]=="GE-RESOURCE-1" and l["scenario_id"]==version+":"+s["id"]
+    assert l["exclusive_set"]==version+"_forest" and not s["conditional_pass"]
     original=base.copy()
     alt=s["config"].get("alt")
     if alt:
@@ -126,7 +141,7 @@ for s in m["scenarios"]:
             assert v["required"] is not None and f["amount"]>0
             net[f["account_id"]]-=f["amount"];filled[v["id"]]+=f["amount"]
         for k,v in stocks.items():
-            assert abs(net[k]-v["closing"]) <= max(1e-5, 1e-12*(v["opening"]+v["production"])), (k, net[k], v["closing"])
+            assert abs(net[k]-v["closing"]) <= max(1e-5, (3e-12 if revised else 1e-12)*(v["opening"]+v["production"])), (k, net[k], v["closing"])
             assert v["closing"]>=0
         old={k:v["closing"] for k,v in stocks.items()}
         for k,v in dem.items():
@@ -145,13 +160,61 @@ for s in m["scenarios"]:
             close(converted[hab,"hunt"],diag["directHarvestKg"])
             close(converted[hab,"carrion"],diag["carrionKg"])
             mold=diag["moldHuntSummary"]
-            close(mold["carrion"],diag["carrionKg"])
+            if revised and s["config"].get("gibCarrionFraction") and diag["habitat"]=="gibberling_forest":
+                assert mold["carrion"]==0
+            else:close(mold["carrion"],diag["carrionKg"])
             # Mold-only carrion; no deceased mandatory person or extra biomass.
             mfd=[v for v in dem.values() if v["habitat_id"]==hab and v["resource_id"]=="RES:animal_edible" and p[v["population_id"]].get("census_interval",{}).get("pool_id","").startswith("V119u/mold_")]
             close(sum(v["satisfied"] for v in mfd),mold["direct"]+mold["carrion"])
             close(sum(v["required"] for v in mfd),mold["required"])
             assert diag["directHarvestKg"]<=diag["foodQuotaKg"]+1e-5
             assert 0<=diag["feedFactor"]<=1+1e-8
+        if revised:
+            for x in q["forest_trophic_diagnostics"]:
+                hab="surface:face:"+x["habitat"]
+                dd=next(d for d in s["diagnostics"] if d["ordinal"]==i and d["habitat"]==x["habitat"])
+                lane=x["lanes"]
+                for cap,out,need,gross in zip(lane["capacity"],lane["delivered"],lane["needs"],lane["gross"]):
+                    assert out<=min(cap,need)+1e-4 and cap<=gross+1e-4
+                close(sum(lane["gross"]),dd["plantProductionKg"])
+                close(sum(lane["delivered"]),sum(v["satisfied"] for v in dem.values() if v["habitat_id"]==hab and v["resource_id"]=="RES:forage_dry"))
+                for j in range(7):
+                    ps=x["prey"][j]
+                    acc=next(v for v in a.values() if v["habitat_id"]==hab and v["resource_id"]=="RES:live:"+ps["id"])
+                    assert acc["population_id"].startswith("SUPPORT:")
+                    st=stocks[acc["id"]]
+                    close(st["production"],ps["recruitKg"]+ps["growthKg"]);close(st["opening"],ps["openingKg"]);close(st["closing"],ps["closingKg"])
+                    carrion=sum(f["input"] for f in q["conversions"] if f["from"]==acc["id"] and f["id"].endswith(":natural_carrion"))
+                    hunt=sum(f["input"] for f in q["conversions"] if f["from"]==acc["id"] and f["id"].endswith(":hunt"))
+                    close(hunt,ps["actualFocalRawKg"])
+                    close(carrion+next(v["amount"] for v in st["losses"] if v["reason"]=="natural_loss_not_collected_as_carrion"),ps["naturalMortalityKg"])
+                    assert carrion<=ps["naturalMortalityKg"]+1e-6
+                    if i==0:close(p[acc["population_id"]]["quantity"],ps["openingCount"])
+                    demand=next(v for v in dem.values() if v["population_id"]==acc["population_id"])
+                    close(demand["required"],sum(v[j] for v in lane["supportLaneRequirements"]))
+                    close(demand["satisfied"],sum(v[j] for v in lane["supportLaneDelivered"]))
+                    if j<5 and ps["belowTargetPatchStages"]>0 and x["habitat"]=="gibberling_forest":
+                        # No regional assertion of complete stock replacement merely because
+                        # some patch stages replace. Per-patch gate is tested independently.
+                        assert ps["targetCount"]>0
+                large=sum(g["large_kg"] for g in x["groups"]);small=sum(g["small_kg"] for g in x["groups"])
+                close(large,dd["largeHarvestKg"]);close(small,dd["smallHarvestKg"])
+                close(large+small,dd["directHarvestKg"])
+                assert large<=x["classes"][0]+1e-5 and small<=x["classes"][1]+1e-5
+                close(sum(x["classes"]),dd["foodQuotaKg"])
+                for group in x["groups"]:
+                    pop=p[group["id"]]
+                    cap=pop["quantity"]*s["config"]["trophic"]["rodentCapturePerMemberNight"]*s["config"]["trophic"]["rodentCapEdibleKgPerCapture"]*91
+                    assert group["small_kg"]<=cap+1e-6
+                    food=next(v for v in dem.values() if v["population_id"]==group["id"] and v["resource_id"]=="RES:animal_edible")
+                    close(food["satisfied"],group["large_kg"]+group["small_kg"]+group["carrion_kg"])
+                    assert group["carrion_kg"]==0 or pop["census_interval"]["pool_id"].startswith("V119u/mold_") or (s["config"].get("gibCarrionFraction") and pop["census_interval"]["pool_id"]=="ENCOUNTER/V6A001:encounter")
+                if s["config"].get("gibCarrionFraction") and x["habitat"]=="gibberling_forest":
+                    raw=sum(f["input"] for f in q["conversions"] if f["id"].endswith(":natural_carrion") and a[f["from"]]["habitat_id"]==hab)
+                    assert raw<=sum(z["naturalMortalityKg"] for z in x["prey"][:5])*s["config"]["gibCarrionFraction"]+1e-5
+                    assert all(a[f["from"]]["resource_id"] not in ("RES:live:bank_vole","RES:live:yellow_necked_mouse") for f in q["conversions"] if f["id"].endswith(":natural_carrion") and a[f["from"]]["habitat_id"]==hab)
+            # Zero unverified area/food routes; all conversion inputs only support accounts.
+            assert all(a[f["from"]]["population_id"].startswith("SUPPORT:") for f in q["conversions"])
         all_demand_rows+=len(dem);all_allocs+=len(q["allocations"]);all_periods+=1
     assert totals.keys()==s["totals"].keys()
     for key,v in totals.items():
@@ -159,5 +222,27 @@ for s in m["scenarios"]:
     assert any(v["unmet"]>0 for v in totals.values())
     for b in s["bounds"]:
         if b["conditional_annual_direct_area_km2"] is not None:close(b["conditional_annual_direct_area_km2"]*b["ideal_direct_kg_km2"],b["annual_animal_required_kg"])
-assert all_periods==80
-print(f"PASS V119z: 10 exclusive scenarios, {all_periods} seasonal ledgers, {all_demand_rows} demands, {all_allocs} allocations; exact pool intervals, scope and geography, live prey/carrion/plant balances; 10/10 feasibility screens FAILED (expected measured result)")
+assert all_periods==(32 if revised else 80)
+if revised:
+    # Parent global exact nonforest parity, physical claims, mandatory membership.
+    parent=read(REC+"v120c_global_resource.json"); child=read(REC+"v120d_global_resource.json")
+    assert child["census"]==parent["census"] and child["owner"]==parent["owner"] and child["coverage"]==parent["coverage"]
+    assert child["selected"]["V119y"]==parent["selected"]["V119y"] and child["selected"]["V120a"]==parent["selected"]["V120a"]
+    assert child["selected"]["V119z"]["ledger"]==next(s["ledger"] for s in new["scenarios"] if s["id"]==new["selected_reference_id"])
+    assert child["excluded"]["prior_failures"]=={**parent["excluded"]["prior_failures"],"V120c":4}
+    with gzip.open(ROOT/parent["ledger"]["path"],"rt") as f:old_global=json.load(f)
+    with gzip.open(ROOT/child["ledger"]["path"],"rt") as f:new_global=json.load(f)
+    assert old_global["ownership"]==new_global["ownership"]
+    gib_ids={v["id"] for v in new_global["populations"] if v.get("census_interval",{}).get("pool_id")=="ENCOUNTER/V6A001:encounter"}
+    assert len(gib_ids)==361
+    annual=sum(v["required"] for per in new_global["periods"][4:] for v in per["demands"] if v["population_id"] in gib_ids and v["resource_id"]=="RES:animal_edible")
+    close(annual,new["energyAudit"]["annual_365_required_kg"])
+    assert {v["id"]:v for v in old_global["populations"] if not v["id"].startswith("SUPPORT:")}=={v["id"]:v for v in new_global["populations"] if not v["id"].startswith("SUPPORT:")}
+    accounts=index(old_global["accounts"])
+    for a0,b0 in zip(old_global["periods"],new_global["periods"]):
+        assert [v for v in a0["stocks"] if accounts[v["id"]]["owner"]!="V119z"]==[v for v in b0["stocks"] if accounts[v["id"]]["owner"]!="V119z"]
+        for key in ("demands","allocations","conversions","transfers"):
+            assert [v for v in a0[key] if not v["id"].startswith("V119z:")]==[v for v in b0[key] if not v["id"].startswith("V119z:")],key
+    assert all(child["totals_assessment_year"][k]==v for k,v in parent["totals_assessment_year"].items() if not k.startswith("V119z|"))
+    print("PASS V120d: class caps/plant lanes/renewable flows; identical global nonforest flows and mandatory intervals; marine revision retained")
+print(f"PASS {version}: {len(m['scenarios'])} exclusive scenarios, {all_periods} seasonal ledgers, {all_demand_rows} demands, {all_allocs} allocations; exact pool intervals, scope and geography, live prey/carrion/plant balances; {len(m['scenarios'])}/{len(m['scenarios'])} feasibility screens FAILED (expected measured result)")

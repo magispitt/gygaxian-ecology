@@ -251,3 +251,20 @@ provisional diagnostics only, not owner policy or confirmed source minimum.
 All four aquatic screens FAILED; retain 52 earlier failed screens, unchanged
 V119w, unrelated flows and outstanding physical constraints. Full M3 re-gate
 deferred; stop before Prompt 13B and M4 pending owner authorization.
+
+## V120d forest trophic/accessibility follow-up (M3 Prompt 13B)
+
+Use [docs/FOREST_TROPHIC_V120D.md](docs/FOREST_TROPHIC_V120D.md), the
+`research/reconciliation/v120d_forest_trophic.json` manifest and active
+`v120d_global_resource.json`. Run targeted reproducibility commands in
+the report. Opt-in `node scripts/compile_forest_ecology_v119z.mjs --forest-v120d`
+and `node scripts/compile_global_resource_v120b.mjs --forest-v120d`;
+independent Python validators with matching `--forest-v120d`
+(and authorized source PDF for forest). Historical defaults remain
+unchanged. Only the forest role is replaced; V120c marine preserved.
+79,420 gibberlings, 361 disjoint herds, V119w and existing regional
+reservations fixed. Four revised forest screens FAILED; no new resource
+or area credit. Preserve all 56 prior failed screens and the new four.
+Do not treat strict replacement, capture caps, dietary lanes or provisional
+density choice as source/owner facts. Full M3 re-gate deferred; stop
+before 13C/M4.

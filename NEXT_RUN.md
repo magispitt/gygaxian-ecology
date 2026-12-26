@@ -1,3 +1,44 @@
+# Next run — M3 Prompt 13B delivered; forest ecological feasibility FAILED; stop before 13C/M4
+
+V120d delivered 2026-12-26. Read [docs/FOREST_TROPHIC_V120D.md](docs/FOREST_TROPHIC_V120D.md),
+AGENTS.md, relevant PROJECT_STATE fields and the [GE-RESOURCE-1 schema](docs/RESOURCE_LEDGER_SCHEMA.md).
+Manifest `research/reconciliation/v120d_forest_trophic.json` with 20 analytical
+face-scenario rows and four exclusive two-year ledgers. MM2e p149 extracted
+text verified against authorized PDF checksum: carnivory, nocturnal random
+movement, daylight burrows, forest/subterranean and opportunistic feeding;
+no required prey mixture or known reproduction. 79,420 gibberlings in 361
+disjoint herds fixed. V119z's 12.457B conditional prey are mostly rodents,
+99.68% by count, 8.08% by biomass; not renewable edible production.
+
+Revised mutually exclusive prey density and hunting scenarios: shared
+eligible dry browse/mast, per-taxon minimum-fed recruitment, stage-replacement
+gate before focal harvest, local nightly movement and distinct small/large
+capture quotas; no mandatory corpse/encounter prey credit. Reference
+mixed branch is conditional, not owner decision. Native 364-day ration
+corrected to 75,560.54 t (+207.584 t unmet extra day = 365-day requirement).
+Four screens FAILED, year-1 gibberling feed 377/683/103/4,063 t; favourable
+5.38%, 71,497 t remaining even before extra day, all 361 spring herds
+unfed. Best branch still needs ~2.485 Mt additional annual eligible mast
+even with lossless seasonal transfers, or ~4.864 Mt timely lane-specific
+replacement without storage. Large prey stages not replaced.
+No finite seasonal area multiplier at zero spring quota; solve food
+eligibility/recruitment and actual patch accessibility before considering
+area. Provisional rodent capture limit, intake, diet mix and strict
+replacement are assumptions; nocturnal routes, burrows and cave links
+unverified. See report for bounded alternatives and residual work.
+
+Active `research/reconciliation/v120d_global_resource.json` selects revised
+V119z role via existing compiler `--forest-v120d`, replacing rather than
+adding flows. V120c marine, V120a agriculture, unrelated audit, owner
+human/illithid/grimlock stipulations and V119w intact. 1,173 pools, 693
+profiles, 1,268 inherited unresolved records, 70 conditional support rows,
+38 claims, 172 lots, 362 production events; historical 56 failed screens
+plus four new failures. Targeted tests and exact historical reproduction
+commands in report. Full M3 re-gate deferred. Await owner Prompt 13C;
+do not start any subsequent prompt or M4 automatically.
+
+## Prior V120c handoff (historical)
+
 # Next run — M3 Prompt 13A delivered; marine ecological feasibility FAILED; stop before 13B/M4
 
 V120c delivered 2026-12-26. Read [docs/MARINE_TROPHIC_V120C.md](docs/MARINE_TROPHIC_V120C.md),

@@ -15,7 +15,7 @@ def idx(rows,k='id'):
 def close(a,b):
     assert math.isclose(a,b,rel_tol=1e-9,abs_tol=1e-5),(a,b)
 def part(w,k):return [x for p in w['parts'] if p.get(k) for x in read(p['path'])[k]]
-version='v120c' if '--marine-v120c' in sys.argv else 'v120b'
+version='v120d' if '--forest-v120d' in sys.argv else 'v120c' if '--marine-v120c' in sys.argv else 'v120b'
 m=read(R+version+'_global_resource.json');w=read(R+'v119w_mandatory_census.json');g=read(R+'v119r_geographic_constraints.json')
 for item in [*m['inputs'],m['ledger'],m['audit']]:assert sha(item['path'])==item['sha256'],item
 l=read(m['ledger']['path']);a=read(m['audit']['path'])
@@ -152,5 +152,5 @@ for k,b in totals.items():
     for f,n in b.items():close(n,m['totals_assessment_year'][k][f])
 assert set(totals)==set(m['totals_assessment_year'])
 assert len(events)==m['validation']['production_events']
-assert m['excluded']['prior_failures']=={'V119m':10,'V119x':7,'V119y':12,'V119z':10,'V120a':13}
+assert m['excluded']['prior_failures']=={'V119m':10,'V119x':7,'V119y':12,'V119z':10,'V120a':13,**({'V120c':4} if version=='v120d' else {})}
 print('PASS '+version.upper()+' independent: census',len(base),'profiles',len(a['profiles']),'support',len(support),'holds',len(a['inherited_obligations']),'lots',len(acs),'production events',len(events),dict(counts),'historical flows exact; global ecological feasibility FAILED.')
