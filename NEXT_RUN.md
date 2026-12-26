@@ -1,4 +1,51 @@
-# Next run — M3 Prompt 9 complete (infeasibility diagnosis); await owner's next specified prompt
+# Next run — M3 Prompt 10 complete (aquatic infeasibility); await owner’s next specified prompt
+
+V119y delivered 2026-12-25. Read [docs/AQUATIC_ECOLOGY_V119Y.md](docs/AQUATIC_ECOLOGY_V119Y.md),
+[docs/RESOURCE_LEDGER_SCHEMA.md](docs/RESOURCE_LEDGER_SCHEMA.md), AGENTS.md
+and relevant PROJECT_STATE fields. V119w remains mandatory opening census.
+V119y manifest `research/reconciliation/v119y_aquatic_ecology.json` and 12
+hash-linked gzip JSON GE-RESOURCE-1 ledgers are replayed read-only by
+`node scripts/compile_aquatic_ecology_v119y.mjs`; `--write` deliberately
+regenerates. Reference 165 pools, 74,370 living candidates (including
+held/noncompatible), 1,520 eggs, 5 community units, 299 nonliving entities.
+Whale distinct-context alternative +444 aquatic living candidates, including
+200 unresolved whales; no simultaneous addition to reference. No M2 changes.
+
+Reference conditional year 1: 2,652,604 t finite trophic demand throughput,
+160,290 t fulfilled (6.04%), 2,492,314 t unmet. Seal analogue 1,839,459
+expected standing seals, 2,417,050 t/year fish ration, replaces upstream
+fish proxy; 2,396 t mammal prey required, zero renewable delivered.
+Shelf fish demand 2,484,095 t vs 39,466 t harvest. Deep squid 28,131 t vs
+3,260 t; temperate freshwater fish 666 t vs 93 t. Reference seasonal
+renewal, competition, shared prey and migration debited once. All 12
+bounded screens fail incl double area, better access, high productivity,
+different seal survival, giant whale length, fish-only orca and whale
+membership alternative. Low survival cannot replace seal cohort even
+before predation (support requirement unknown, not zero).
+
+Conditional ideal production area: shelf 6,220,190 km² (41.38× shelf),
+deep 387,837, cold ocean 575, temperate fresh 5,340, tropical fresh 72.
+Fixed 70/30 split would require warm area ~8.886M km² at ideal assumed
+yield; not an actual planetary minimum. Productive/oxygenated/total volume
+separate; depths conditional not measured. No cold freshwater assigned
+(quippers demand ~11,787 kg fish/year, illustrative temperate-yield
+comparison 94.45 km²). S0392 and sharks ~17.55M kg/year fish proxy, no
+source-compatible placement; preserve 1,520 eggs and associated pools.
+No marine reserve use; S0435 freshwater reservation preserved but no
+marine squid credit. Unknown diets, food suitability, oxygen, geometry,
+aquatic and cross-ecosystem access, whale identity/physiology remain open.
+Permanent Option A, V119p.1 surface 2,052,523.6564623385 mi² and V119x 7/7
+new + V119m 10/10 historical forest failures unchanged.
+
+Targeted tests: Python catalogue, Node shared resource ledger and aquatic
+fixtures, scoped V119o, exact V119w and V119x, Python V119x validator,
+exact V119y replay, independent Python V119y validator (12 scenarios,
+96 seasonal ledgers, 15,448 demands, 7,568 allocations, 192 migration
+transfers). Actual feasibility tests failed as documented; accounting
+validation passed. Full M3 integration/regression deferred until end.
+Stop before Prompt 11 pending owner.
+
+## Prior V119x handoff (historical; diagnosis remains active)
 
 V119x delivered 2026-12-25. Read [docs/RESOURCE_LEDGER_SCHEMA.md](docs/RESOURCE_LEDGER_SCHEMA.md)
 and [docs/GIBBERLING_ECOLOGY_V119X.md](docs/GIBBERLING_ECOLOGY_V119X.md),

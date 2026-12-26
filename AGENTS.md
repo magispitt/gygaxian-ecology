@@ -171,3 +171,18 @@ kernel behavior exactly reproduced; preserve outputs. V119x 7/7
 conditional feasibility failures and V119m 10/10 failures remain.
 No change to V119w opening census or V119p.1 geography. Prompt 9 complete
 as infeasibility diagnosis; stop before owner authorizes Prompt 10.
+
+## V119y marine and freshwater feasibility (M3 Prompt 10)
+
+Use [docs/AQUATIC_ECOLOGY_V119Y.md](docs/AQUATIC_ECOLOGY_V119Y.md) and the
+hash-linked V119y manifest/12 gzip GE-RESOURCE-1 ledgers. Replay
+`node scripts/test_aquatic_v119y.mjs`,
+`node scripts/compile_aquatic_ecology_v119y.mjs` (read-only exact comparison),
+`python scripts/validate_aquatic_v119y.py`. Keep aquatic food types and
+prey biomass separate from individual census numbers; reconcile edible
+subtypes and cross-ecosystem stock identities only at full M3 integration.
+V119w whale alternatives exclusive; no resource/area or census credit.
+All 12 conditional aquatic tests fail; retain V119x and V119m forest failures.
+Cold freshwater unallocated, S0392 incompatible, marine reserve untouched,
+deep oxygen/food routes unverified. Prompt 10 complete as diagnosis; await
+owner's Prompt 11. Do not run full M3 gate until end of milestone.

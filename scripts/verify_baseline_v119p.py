@@ -40,6 +40,8 @@ ACTIVE = {
     "test_resource_ledger.mjs",
     "test_gibberling_prey_v119x.mjs",
     "compile_gibberling_ecology_v119x.mjs",
+    "test_aquatic_v119y.mjs",
+    "compile_aquatic_ecology_v119y.mjs",
 }
 # Some old compiler entrypoints print the complete artifact while Git stores
 # their output in several files. Compare the original partitions, not totals alone.
@@ -120,7 +122,8 @@ def main():
     require(ACTIVE <= available, f"Missing active scripts: {ACTIVE - available}")
     scripts = sorted(ACTIVE if args.active_only else available)
     commands = [("validate_catalogue.py", [sys.executable, "scripts/validate_catalogue.py"]),
-                ("validate_gibberling_v119x.py", [sys.executable, "scripts/validate_gibberling_v119x.py"])]
+                ("validate_gibberling_v119x.py", [sys.executable, "scripts/validate_gibberling_v119x.py"]),
+                ("validate_aquatic_v119y.py", [sys.executable, "scripts/validate_aquatic_v119y.py"])]
     commands += [(s, ["node", "scripts/" + s]) for s in scripts]
     passed = 0
     artifact_groups = 0
@@ -164,6 +167,13 @@ def main():
         require(not x["area_credit_authorized"] and not x["resource_credit_authorized"]
                 and x["physical_placement_verified"] == 0, "Unexpected V119x ecological credit")
         print(f"V119x conditional gibberling feasibility: {x['result']['scenarios']-x['result']['conditional_passes']}/{x['result']['scenarios']} failed; no verified feasible forest.")
+        y = read("v119y_aquatic_ecology")
+        require(not y["area_credit_authorized"] and not y["resource_credit_authorized"]
+                and not y["physical_placement_verified"] and not y["global_census_changed"],
+                "Unexpected V119y ecology credit")
+        require(all(not s["conditional_pass"] for s in y["scenario_results"]),
+                "V119y historical aquatic failure status changed")
+        print(f"V119y aquatic feasibility: {len(y['scenario_results'])}/{len(y['scenario_results'])} failed; no verified feasible aquatic accommodation.")
     except (ValueError, OSError, KeyError, StopIteration) as exc:
         failures.append(f"Baseline status: {exc}")
     print(f"Executed {len(commands)} entrypoints: {passed} passed, {len(commands)-passed} failed; "

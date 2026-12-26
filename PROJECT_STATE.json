@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3 Prompt 9 delivered: GE-RESOURCE-1 shared schema and V119x gibberling ecological infeasibility diagnosis; ten historical and seven new conditional feasibility failures; V119w census and V119p.1 geography unchanged; awaiting owner Prompt 10; full M3 gate deferred",
+  "phase": "M3 Prompt 10 delivered: V119y marine/freshwater ecological infeasibility diagnosis, 12/12 conditional screens fail; V119w census, V119x forest failures and V119p.1 geography unchanged; await owner Prompt 11, full M3 gate deferred",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -4775,5 +4775,143 @@
     "area_credit_authorized": false,
     "additional_ecological_support_census_credit": false,
     "unresolved_obligations": "V119w all unresolved indexes retained; source procreation, site/forest/underground access, forage, prey ownership, competing predator allocation, physiological and habitat assumptions unresolved"
+  },
+  "v119y_aquatic_ecology": {
+    "manifest": "research/reconciliation/v119y_aquatic_ecology.json",
+    "schema": "GE-RESOURCE-1",
+    "scope": "V119w disjoint aquatic candidate pools; no M2 change; alternative whale pools exclusive",
+    "reference_counts": {
+      "living_individual": 74370,
+      "egg": 1520,
+      "social_unit": 5,
+      "nonliving_entity": 299
+    },
+    "reference_pools": 165,
+    "reference_holds": 285,
+    "support_seal_analogue_expected_individuals": 1839459.3947195176,
+    "support_seal_fish_kg_annual": 2417049644.661446,
+    "reference_year1_finite_demand_kg": 2652604112.77113,
+    "reference_year1_finite_unmet_kg": 2492313887.0385003,
+    "reference_required_area_km2_by_compartment": {
+      "marine_shelf": 6220190.45595897,
+      "marine_deep": 387837.4093680272,
+      "cold_marine": 574.707523301884,
+      "freshwater_temperate": 5339.60897925833,
+      "freshwater_tropical": 72.26229699497915
+    },
+    "held_conditional_bounds": [
+      {
+        "habitat": "cold_freshwater_unallocated",
+        "known_fish_demand_kg": 11787.3570981572,
+        "comparison_yield_kg_km2": 124.80000000000001,
+        "comparison_basis": "Temperate freshwater proxy only; cold yield uncalibrated, no area allocated",
+        "illustrative_area_km2": 94.44997674805447,
+        "allocated_area_km2": null,
+        "required_depth_m": null,
+        "required_volume_m3": null
+      },
+      {
+        "habitat": "S0392_conflict",
+        "known_fish_demand_kg": 17547519.142251723,
+        "comparison_yield_kg_km2": 399.36000000000007,
+        "comparison_basis": "Warm shelf proxy only; S0392 placement excluded by current conflict",
+        "illustrative_area_km2": 43939.10041629537,
+        "allocated_area_km2": null,
+        "required_depth_m": null,
+        "required_volume_m3": null
+      }
+    ],
+    "scenario_count": 12,
+    "conditional_passes": 0,
+    "scenario_files": [
+      {
+        "id": "reference",
+        "path": "research/reconciliation/v119y_ledger_reference.json.gz",
+        "sha256": "947b597e9c394f659afd4085427a8c433e9e752cd962f23f3605efb230d7f2bc",
+        "conditional_pass": false
+      },
+      {
+        "id": "whales_two_oceans_distinct",
+        "path": "research/reconciliation/v119y_ledger_whales_two_oceans_distinct.json.gz",
+        "sha256": "e2416cb296f5339917abff9b37f5a6d73c92fc1844819f901c75695236d1a11c",
+        "conditional_pass": false
+      },
+      {
+        "id": "giant_100ft",
+        "path": "research/reconciliation/v119y_ledger_giant_100ft.json.gz",
+        "sha256": "4d605972ec50b3b807d8c07eb4024441349abdea4367f2cc430dacc854488af9",
+        "conditional_pass": false
+      },
+      {
+        "id": "giant_400ft",
+        "path": "research/reconciliation/v119y_ledger_giant_400ft.json.gz",
+        "sha256": "cef5120b639b9e8a6a771d5be5d069f53f202d5bf250556deb008e2fdafc094d",
+        "conditional_pass": false
+      },
+      {
+        "id": "higher_seal_survival",
+        "path": "research/reconciliation/v119y_ledger_higher_seal_survival.json.gz",
+        "sha256": "ea2552f0f5fab342a0c66bd80109f8ea39a6ff79a68de28ba9b83555c4aa134f",
+        "conditional_pass": false
+      },
+      {
+        "id": "low_seal_survival",
+        "path": "research/reconciliation/v119y_ledger_low_seal_survival.json.gz",
+        "sha256": "44cd465feaf15b8f0e50fbd790fd5e876a0b4d2a999c6d154abc024e9806a7ed",
+        "conditional_pass": false
+      },
+      {
+        "id": "recruitment_shock",
+        "path": "research/reconciliation/v119y_ledger_recruitment_shock.json.gz",
+        "sha256": "00bbc17af4047de7cc6e7586da5c1db067a68e44547dcfb08dd856a7a322f583",
+        "conditional_pass": false
+      },
+      {
+        "id": "restricted_oxygen",
+        "path": "research/reconciliation/v119y_ledger_restricted_oxygen.json.gz",
+        "sha256": "91525515549ba14bbd1e57709d8832a5b607d083e07fa89ad67d4518a0e79c77",
+        "conditional_pass": false
+      },
+      {
+        "id": "optimistic_double_area",
+        "path": "research/reconciliation/v119y_ledger_optimistic_double_area.json.gz",
+        "sha256": "eaf1f0340d8dce822f1a9c99c84d29c7b1a57840a8b3566a519862e9c49b727f",
+        "conditional_pass": false
+      },
+      {
+        "id": "orca_fish_only",
+        "path": "research/reconciliation/v119y_ledger_orca_fish_only.json.gz",
+        "sha256": "afe7b1dc2f12fdf2bcaecb49e4d1814ef4bd9b7861861e4e370238f1817f444f",
+        "conditional_pass": false
+      },
+      {
+        "id": "double_area_only",
+        "path": "research/reconciliation/v119y_ledger_double_area_only.json.gz",
+        "sha256": "d7ea06783ea0c75d9b1f3c484d79e2a48a83dace9534446ec156d77f52c88b78",
+        "conditional_pass": false
+      },
+      {
+        "id": "high_access",
+        "path": "research/reconciliation/v119y_ledger_high_access.json.gz",
+        "sha256": "b79b85f472321f646018ff6d2a502e566a33b19bc3284947dd6f78e68e349972",
+        "conditional_pass": false
+      }
+    ],
+    "validation": {
+      "targeted": "Python catalogue and independent aquatic validator; Node GE-RESOURCE-1 fixtures, aquatic fixtures, scoped requirements, V119w exact, V119x exact; Python V119x independent; V119y exact replay",
+      "seasonal_ledgers": 96,
+      "demand_rows": 15448,
+      "allocations": 7568,
+      "migration_transfers": 192,
+      "full_M3_gate": "deferred by owner"
+    },
+    "source_verification": "MM 1994 SHA matched, printed pp117–118,306–307,310,331,358–359 extracted prose; no fresh page-image inspection",
+    "unresolved_obligations": "cold freshwater footprint; S0392 source/site incompatibility; whale morphotypes/phases/attendant alternatives; unidentified other whales; separate freshwater giant squid vs marine prey; realistic prey species/vital rates; bathymetry, oxygen, space/haulout, migration, actual access and unquantified diets; inherited V119w holds retained",
+    "historical_forest_feasibility": "V119m 10/10 failed; V119x 7/7 failed; preserved",
+    "physical_placement_verified": false,
+    "resource_credit_authorized": false,
+    "area_credit_authorized": false,
+    "global_census_changed": false,
+    "stop_before_prompt_11": true
   }
 }
