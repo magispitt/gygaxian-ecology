@@ -46,6 +46,8 @@ ACTIVE = {
     "compile_forest_ecology_v119z.mjs",
     "test_agriculture_v120a.mjs",
     "compile_agriculture_v120a.mjs",
+    "test_global_resource_v120b.mjs",
+    "compile_global_resource_v120b.mjs",
 }
 # Some old compiler entrypoints print the complete artifact while Git stores
 # their output in several files. Compare the original partitions, not totals alone.
@@ -129,7 +131,8 @@ def main():
                 ("validate_gibberling_v119x.py", [sys.executable, "scripts/validate_gibberling_v119x.py"]),
                 ("validate_aquatic_v119y.py", [sys.executable, "scripts/validate_aquatic_v119y.py"]),
                 ("validate_forest_ecology_v119z.py", [sys.executable, "scripts/validate_forest_ecology_v119z.py"]),
-                ("validate_agriculture_v120a.py", [sys.executable, "scripts/validate_agriculture_v120a.py"])]
+                ("validate_agriculture_v120a.py", [sys.executable, "scripts/validate_agriculture_v120a.py"]),
+                ("validate_global_resource_v120b.py", [sys.executable, "scripts/validate_global_resource_v120b.py"])]
     commands += [(s, ["node", "scripts/" + s]) for s in scripts]
     passed = 0
     artifact_groups = 0
@@ -194,6 +197,10 @@ def main():
         require(len(ag["scenarios"]) == 13 and all(not x["conditional_pass"] for x in ag["scenarios"]),
                 "V120a conditional failure status changed")
         print(f"V120a grassland/agriculture feasibility: {len(ag['scenarios'])}/{len(ag['scenarios'])} failed; no verified feasible accommodation.")
+        global_ledger = read("v120b_global_resource")
+        require(not any(global_ledger[k] for k in ("feasible", "physical_placement_verified", "global_census_changed", "area_credit_authorized", "resource_credit_authorized")), "Unexpected V120b credit or feasibility")
+        require(global_ledger["coverage"]["mandatory_pools"] == 1173 and global_ledger["coverage"]["profiles"] == 693 and global_ledger["excluded"]["prior_failures"] == {"V119m":10,"V119x":7,"V119y":12,"V119z":10,"V120a":13}, "V120b census coverage or historical result discrepancy")
+        print("V120b integrated global finite-demand gate FAILED (expected measured result); no ecological/physical feasibility.")
     except (ValueError, OSError, KeyError, StopIteration) as exc:
         failures.append(f"Baseline status: {exc}")
     print(f"Executed {len(commands)} entrypoints: {passed} passed, {len(commands)-passed} failed; "

@@ -218,3 +218,21 @@ labour, prey or prior ecosystem supply. All 13 screens fail; productive
 wemic conditionally meets food but breaches historical biomass cap.
 No census/area/resource/physical credits. V119m/x/y/z failures retained.
 Stop before Prompt 13; full M3 regression and integration deferred.
+
+## V120b global ecological integration (M3 Prompt 13)
+
+Use [docs/GLOBAL_RESOURCE_V120B.md](docs/GLOBAL_RESOURCE_V120B.md) and
+`research/reconciliation/v120b_global_resource.json` with linked full
+GE-RESOURCE-1 ledger and census/support audit. Replay
+`node scripts/test_global_resource_v120b.mjs`,
+`node scripts/compile_global_resource_v120b.mjs`,
+`python scripts/validate_global_resource_v120b.py` and full
+`python scripts/verify_baseline_v119p.py` gate. V119w immutable,
+V119y/z/V120a references selected; V119x historical, never double-add
+prey stocks or mutually exclusive scenarios. Canonical face interval,
+physical lot, production channel and worker membership ownership required.
+Unknown demand stays unresolved; no global/ecological/physical feasibility
+or new credits. M3 ecological finite-demand gate FAILED. Preserve
+all previous failed screens, owner decisions and geological holds.
+Ranked focused feasibility follow-ups in the manifest and handoff. Do
+not start M4 without owner authorization.

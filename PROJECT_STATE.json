@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3 Prompt 12 delivered: V120a grassland/free-settlement agriculture infeasibility diagnosis, 13/13 conditional screens fail; V119w census, historical V119m/x/y/z failures and V119p.1 geography unchanged; await owner Prompt 13; full M3 gate deferred",
+  "phase": "M3 Prompt 13 delivered: V120b global GE-RESOURCE-1 integration and infeasibility diagnosis; full regression 110/110 passed, ecological finite-demand gate FAILED; await owner feasibility follow-ups; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -3175,14 +3175,14 @@
     "regional_assertions_passed": 21
   },
   "active_baseline": {
-    "version": "V119x",
+    "version": "V120b",
     "legacy_canonical_baseline": "V119g",
     "scoped_register": "data/scoped_requirements_v119o.json",
     "integrated": "research/reconciliation/v119p_integrated_world.json",
     "regional_bridge": "research/reconciliation/v119p_regional_bridge.json",
     "candidate": "explicit_elf_ranks",
     "area_sq_mi": 2052523.656462338,
-    "status": "V119w provisional mandatory census unchanged; V119x conditional gibberling resource ledger and failed feasibility screens, no new global support/area credit or placement",
+    "status": "V119w mandatory census and V119p.1 area unchanged; one conditional V120b global ledger, quantified deficits and unresolved holds; not a sustainable or physically verified world",
     "regional_atlas": "research/reconciliation/v119q_regional_atlas.json",
     "regional_atlas_visual": "research/reconciliation/v119q_regional_atlas.svg",
     "geographic_constraints": "research/reconciliation/v119r_geographic_constraints.json",
@@ -3211,7 +3211,10 @@
     "resource_ledger_schema": "GE-RESOURCE-1",
     "resource_ledger_schema_doc": "docs/RESOURCE_LEDGER_SCHEMA.md",
     "gibberling_ecology": "research/reconciliation/v119x_gibberling_ecology.json",
-    "ecology_version": "V119x"
+    "ecology_version": "V120b",
+    "global_resource": "research/reconciliation/v120b_global_resource.json",
+    "global_resource_ledger": "research/reconciliation/v120b_global_ledger.json.gz",
+    "global_resource_audit": "research/reconciliation/v120b_global_audit.json.gz"
   },
   "m0_verification": {
     "date": "2026-12-24",
@@ -5321,5 +5324,295 @@
     "area_credit_authorized": false,
     "global_census_changed": false,
     "stop_before_prompt_13": true
+  },
+  "v120b_global_resource": {
+    "manifest": "research/reconciliation/v120b_global_resource.json",
+    "ledger": {
+      "path": "research/reconciliation/v120b_global_ledger.json.gz",
+      "sha256": "75c2dd314405b35148134a5574754e1adeaf6181d6c21b22530665dc01a3925e"
+    },
+    "audit": {
+      "path": "research/reconciliation/v120b_global_audit.json.gz",
+      "sha256": "a1615b9fcfce3d8e8fdcb854d69493e5ef6f1ba0c65262c80a2840c48204f4dd"
+    },
+    "scope": "M3 Prompt 13 only",
+    "schema": "GE-RESOURCE-1",
+    "coverage": {
+      "mandatory_pools": 1173,
+      "by_scope": {
+        "V120b-audit": 462,
+        "V119z": 84,
+        "V120a": 462,
+        "V119y": 165
+      },
+      "by_mechanism": {
+        "owner_food_uncredited": 4,
+        "owner_brains_uncredited": 1,
+        "unresolved": 106,
+        "owner_flesh_uncredited": 3,
+        "existing_conditional_ledger": 711,
+        "specialized_dependency": 52,
+        "uncredited_diet_proxy": 296
+      },
+      "profiles": 693,
+      "inherited_unresolved_records": 1268,
+      "additional_support_rows": 70,
+      "special_profile_obligations": 44
+    },
+    "reference_area": {
+      "name": "V119p_explicit_elf_ranks",
+      "area_sq_mi": 2052523.6564623385,
+      "land_sq_mi": 1966994.4714861638,
+      "marine_sq_mi": 84954.02836231046,
+      "freshwater_sq_mi": 575.1566138641688,
+      "radius_mi": 404.14680856035,
+      "delta_from_integrated_sq_mi": 4.656612873077393e-10,
+      "change_from_V119p1_sq_mi": 0,
+      "historical_V119f_area_sq_mi": 953709.0870859622,
+      "change_from_V119f_pct": 115.21485789065729,
+      "status": "conditional accounting only"
+    },
+    "validation": {
+      "periods": [
+        {
+          "period": "Y0Q1",
+          "stock_rows": 172,
+          "demands": 2757,
+          "unmet_demands": 2278,
+          "unknown_demands": 231,
+          "max_residual": 0.000377655029296875
+        },
+        {
+          "period": "Y0Q2",
+          "stock_rows": 172,
+          "demands": 2757,
+          "unmet_demands": 1901,
+          "unknown_demands": 231,
+          "max_residual": 0.00017523765563964844
+        },
+        {
+          "period": "Y0Q3",
+          "stock_rows": 172,
+          "demands": 2757,
+          "unmet_demands": 1892,
+          "unknown_demands": 231,
+          "max_residual": 6.914138793945312e-05
+        },
+        {
+          "period": "Y0Q4",
+          "stock_rows": 172,
+          "demands": 4702,
+          "unmet_demands": 4210,
+          "unknown_demands": 231,
+          "max_residual": 2.1278858184814453e-05
+        },
+        {
+          "period": "Y1Q1",
+          "stock_rows": 172,
+          "demands": 2754,
+          "unmet_demands": 2297,
+          "unknown_demands": 231,
+          "max_residual": 1.8537044525146484e-05
+        },
+        {
+          "period": "Y1Q2",
+          "stock_rows": 172,
+          "demands": 2758,
+          "unmet_demands": 1702,
+          "unknown_demands": 231,
+          "max_residual": 3.7729740142822266e-05
+        },
+        {
+          "period": "Y1Q3",
+          "stock_rows": 172,
+          "demands": 2755,
+          "unmet_demands": 1692,
+          "unknown_demands": 231,
+          "max_residual": 2.9861927032470703e-05
+        },
+        {
+          "period": "Y1Q4",
+          "stock_rows": 172,
+          "demands": 4699,
+          "unmet_demands": 4218,
+          "unknown_demands": 231,
+          "max_residual": 1.0192394256591797e-05
+        }
+      ],
+      "unresolved_holds": 485,
+      "all_finite_demands_met": false,
+      "physical_claims": 38,
+      "physical_lots": 172,
+      "production_events": 374,
+      "producing_accounts": 83,
+      "mandatory_pools": 1173,
+      "worker_claims": 1
+    },
+    "historical_failures": {
+      "V119m": 10,
+      "V119x": 7,
+      "V119y": 12,
+      "V119z": 10,
+      "V120a": 13
+    },
+    "ranked_followups": [
+      {
+        "priority": 1,
+        "system": "warm marine trophic chain",
+        "required_km2_fixed_partition": 8885986.365655672,
+        "inherited_km2": 214739.33311739907,
+        "diagnosis": "Seal analogue fish demand dominates; retest eligible alternative whale diet, seal vital rates, fish/squid recruitment, seasonal oxygen/productive depth and real access before increasing area."
+      },
+      {
+        "priority": 2,
+        "system": "gibberling forest forage and access",
+        "required_km2_ideal_seasonal_direct": 3828070.552520747,
+        "inherited_km2": 2331716.2179040737,
+        "diagnosis": "Large rodent cohorts and forage deficits; reduce unsupported support biomass assumptions only through calibrated prey demography; solve movement/fragmentation and local seasonal access. Ideal area is not sustainable placement."
+      },
+      {
+        "priority": 3,
+        "system": "stipulated human region and linked subterranean economy",
+        "inherited_reserved_km2": 1151591.5934749162,
+        "ideal_crop_rotational_km2": 45687.074829931975,
+        "ideal_harvest_workers": 2923972.7891156464,
+        "stipulated_adults": 2000000,
+        "diagnosis": "Ring-fenced yet no crop/labour/water supply certificate; audit juvenile diet, productive adult availability, harvest technology, other food, allowable renewal, and brain/body transfer without counting existing mandatory stock."
+      },
+      {
+        "priority": 4,
+        "system": "free settlement labour / pastoralism",
+        "ideal_harvest_workers": 96304.2816887174,
+        "model_workers": 3535,
+        "ideal_pasture_km2": 70555.94320654616,
+        "model_pasture_km2": 62424.09594469184,
+        "diagnosis": "Reconcile legitimate producer time, seed and crop harvest, sustainable livestock replacement and hay, storage and measured trade; no acreage-only fix."
+      },
+      {
+        "priority": 5,
+        "system": "wemic and other forest / terrestrial production",
+        "wemic_ideal_seasonal_km2": 425287.0656787937,
+        "wemic_reserved_km2": 378594.8471414851,
+        "diagnosis": "Test local hunting access, forage, replacement, competitor off-take and actual settlement connectivity (including mold wood, tropical forest and held cold/mountain/wetland)."
+      },
+      {
+        "priority": 6,
+        "system": "extraplanar and special dependencies",
+        "diagnosis": "Limbo githzerai food, host and corpses, inorganic/geochemical and magical/psionic inputs, water geometry, construct creators and upkeep. Plane-specific requirements cannot be charged to Prime land without source-backed links. Quantities unknown may change priorities."
+      }
+    ],
+    "owner_screen": {
+      "adult_equivalent": 9200000,
+      "grimlock_adult_equivalent": 49775,
+      "owner_sensitivity": [
+        {
+          "juvenile_factor": 0.35,
+          "adult_equivalent": 7040000,
+          "crop_kg": 1468342857.142857,
+          "other_wet_equivalent_kg": 856533333.3333334,
+          "water_litre": 7708800000,
+          "ideal_rotational_arable_km2": 34960.54421768707,
+          "ideal_dedicated_harvest_workers": 2237474.8299319725
+        },
+        {
+          "juvenile_factor": 0.5,
+          "adult_equivalent": 9200000,
+          "crop_kg": 1918857142.857143,
+          "other_wet_equivalent_kg": 1119333333.3333333,
+          "water_litre": 10074000000,
+          "ideal_rotational_arable_km2": 45687.074829931975,
+          "ideal_dedicated_harvest_workers": 2923972.7891156464
+        },
+        {
+          "juvenile_factor": 0.75,
+          "adult_equivalent": 12800000,
+          "crop_kg": 2669714285.714286,
+          "other_wet_equivalent_kg": 1557333333.3333333,
+          "water_litre": 14016000000,
+          "ideal_rotational_arable_km2": 63564.62585034015,
+          "ideal_dedicated_harvest_workers": 4068136.0544217695
+        }
+      ],
+      "brain_body_link": [
+        {
+          "brain_rate_multiplier": 0.5,
+          "annual_victim_equivalent": 52142.857142857145,
+          "conditional_discarded_flesh_kg": 2085714.285714286,
+          "grimlock_flesh_kg": 30279791.666666668,
+          "remaining_flesh_kg": 28194077.38095238,
+          "note": "40 kg edible flesh per discharged body reuses historical V119b proxy only; no actual eligible victims or conversion credited"
+        },
+        {
+          "brain_rate_multiplier": 1,
+          "annual_victim_equivalent": 104285.71428571429,
+          "conditional_discarded_flesh_kg": 4171428.571428572,
+          "grimlock_flesh_kg": 30279791.666666668,
+          "remaining_flesh_kg": 26108363.095238097,
+          "note": "40 kg edible flesh per discharged body reuses historical V119b proxy only; no actual eligible victims or conversion credited"
+        },
+        {
+          "brain_rate_multiplier": 2,
+          "annual_victim_equivalent": 208571.42857142858,
+          "conditional_discarded_flesh_kg": 8342857.142857144,
+          "grimlock_flesh_kg": 30279791.666666668,
+          "remaining_flesh_kg": 21936934.523809522,
+          "note": "40 kg edible flesh per discharged body reuses historical V119b proxy only; no actual eligible victims or conversion credited"
+        }
+      ],
+      "qualified_note": "Sensitivity only; no actual food production or supply, no consumption of fixed mandatory stocks; no revised demographic assumptions."
+    },
+    "water_sensitivity": {
+      "owner_drinking_litre": 10074000000,
+      "cattle_opening_head": 624240.9594469185,
+      "cattle_annual_litre": [
+        {
+          "rate_litre_head_day": 20,
+          "litre": 4556959003.962504
+        },
+        {
+          "rate_litre_head_day": 40,
+          "litre": 9113918007.925009
+        },
+        {
+          "rate_litre_head_day": 60,
+          "litre": 13670877011.887514
+        }
+      ],
+      "irrigation_conditional": [
+        {
+          "net_water_deficit_mm": 100,
+          "minimum_free_cropped_area_km2": 501.58480046206984,
+          "m3": 50158480.04620698
+        },
+        {
+          "net_water_deficit_mm": 300,
+          "minimum_free_cropped_area_km2": 501.58480046206984,
+          "m3": 150475440.13862097
+        },
+        {
+          "net_water_deficit_mm": 500,
+          "minimum_free_cropped_area_km2": 501.58480046206984,
+          "m3": 250792400.23103493
+        }
+      ],
+      "note": "Illustrative uncalibrated water requirement only; irrigation deficit not a claimed precipitation measurement or added stock debit."
+    },
+    "full_gate_command": "python scripts/verify_baseline_v119p.py --source-pdf /path/to/authorized/MM.pdf",
+    "full_gate_status": "PASS 110/110 Python/Node entrypoints; 7/7 historical artifact groups exact; authorized primary PDF checksum matched. Ecological gate FAILED, not a sustainable world.",
+    "ecological_gate": "FAILED",
+    "global_census_changed": false,
+    "physical_placement_verified": false,
+    "resource_credit_authorized": false,
+    "area_credit_authorized": false,
+    "stop_before_M4": true,
+    "full_gate_results": {
+      "entrypoints": 110,
+      "passed": 110,
+      "failed": 0,
+      "historical_artifact_groups_exact": 7,
+      "historical_artifact_groups": 7,
+      "source_pdf_checksum_matched": true,
+      "ecological_feasibility": false
+    }
   }
 }

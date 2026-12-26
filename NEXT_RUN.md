@@ -1,3 +1,41 @@
+# Next run — M3 Prompt 13 delivered; ecological feasibility FAILED; no M4
+
+V120b delivered 2026-12-26. Read [docs/GLOBAL_RESOURCE_V120B.md](docs/GLOBAL_RESOURCE_V120B.md),
+[docs/RESOURCE_LEDGER_SCHEMA.md](docs/RESOURCE_LEDGER_SCHEMA.md), AGENTS.md and
+relevant PROJECT_STATE fields. Manifest research/reconciliation/v120b_global_resource.json
+hash-links one full GE-RESOURCE-1 gzip ledger and global audit/support/census
+index. Exact V119w 1,173 pools, 693 profiles, 1,268 inherited holds, 13
+separate alternatives; 711 previously screened pools, 462 new demand/hold
+audits, 70 additional conditional support stock/biomass rows. No new census,
+area, resource, or physical placement credit. Option A, fixed owner and
+V119p.1 2,052,523.656 mi² reference unchanged. Only V119y/z/V120a reference
+flows included; V119x superseded by V119z, original historical failures
+10/7/12/10/13 preserved. Eight global periods and conservative unmet
+extra autumn day for native 364-day terrestrial models; no extra production.
+38 exclusive face claims, 172 lots, 374 production events, 25,939 demands,
+13,107 allocations, 572 conversions, 28 transfers. Fixture rejects locally
+valid duplicate physical pasture, harvest, workforce, and member intervals;
+accepts conserved transfer. Independent Python parity and reconciliation pass.
+
+Ecological gate failed. Priority: (1) aquatic seal/whale fish chain and
+productive/oxygenated geometry (ideal conditional 8.886M km² warm marine
+vs 214,739); (2) forest prey/forage and seasonal access (3.828M km²
+ideal seasonal direct vs 2.332M reserved); (3) owner ring-fenced human
+food, harvest labour and water plus illithid/grimlock compatible brain/body
+supply (no mandatory identity consumption); (4) free agriculture labour,
+pastoral replacement, storage, haulage and water; (5) wemic/local
+terrestrial access and recruitment; (6) Limbo food, subterranean input,
+magical/inorganic/host and construct maintenance, unknowns. See ranked
+manifest and report for bounds/units/sensitivity; no additive feasible area.
+All geographic, census, and capacity holds retained. Full gate command:
+python scripts/verify_baseline_v119p.py --source-pdf /path/to/authorized/MM.pdf.
+Full gate passed 110/110 entrypoints, 7/7 historical artifact groups exactly
+reproduced, authorized primary PDF checksum matched; ecological gate FAILED.
+No later milestone authorized; await owner direction for focused feasibility
+follow-ups. Do NOT start M4.
+
+## Prior V120a handoff (historical; diagnosis remains active)
+
 # Next run — M3 Prompt 12 complete (grassland/agriculture infeasibility); await owner's specified Prompt 13
 
 V120a delivered 2026-12-26. Read [docs/AGRICULTURE_V120A.md](docs/AGRICULTURE_V120A.md),

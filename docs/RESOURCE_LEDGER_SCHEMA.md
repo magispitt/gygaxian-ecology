@@ -136,3 +136,16 @@ allocate against it once; unused time expires. Opening food/seed stocks
 and actual harvest production remain separate. Do not create a second
 worker service for the same person-period or add historical human-region
 land/reserve into free agriculture. See [AGRICULTURE_V120A.md](AGRICULTURE_V120A.md).
+
+## V120b global integration (Prompt 13)
+
+The local accounting contract remains unchanged. Global extension
+`scripts/lib/global_resource_v120b.mjs` validates canonical inherited face
+interval claims, account physical_lot/lot_lane, parcel_ids, production_channel
+and global event key period|channel; worker claims are disjoint census
+intervals. `node scripts/test_global_resource_v120b.mjs` includes two locally
+valid overlapping pasture ledgers rejected globally and one conserved transfer.
+V119z supersedes V119x production, with all historical ledgers unchanged.
+See [GLOBAL_RESOURCE_V120B.md](GLOBAL_RESOURCE_V120B.md) for the integrated
+reference, conservative calendar alignment, and remaining unmet obligations.
+No cross-domain credit or proof of physical/sustainable capacity.

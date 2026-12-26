@@ -1,0 +1,19 @@
+import assert from 'node:assert/strict';
+import {validateResourceLedger} from './lib/resource_ledger.mjs';
+import {validateGlobalLedger} from './lib/global_resource_v120b.mjs';
+const pv=['P'],source={id:'P',ref:'synthetic deterministic fixture',evidence:'fixture'};
+function fixture(id,start,end){
+ const h='hab:'+id, a='acct:'+id, r='RES:forage_dry', pop='pop:'+id, d='demand:'+id, route='route:'+id, c='claim:'+id;
+ return {schema:'GE-RESOURCE-1',scenario_id:'fixture',exclusive_set:'fixture',census_ref:'fixture',sources:[source],regions:[{id:'grass',provenance:pv}],habitats:[{id:h,region_id:'grass',area_km2:end-start,provenance:pv}],populations:[{id:pop,role:'mandatory',quantity:1,unit:'individual',habitat_id:h,provenance:pv,census_interval:{pool_id:pop,start:0,n:1,pool_n:1}}],resources:[{id:r,unit:'kg_dry',kind:'physical',provenance:pv}],accounts:[{id:a,resource_id:r,habitat_id:h,population_id:null,stock_key:h+'|'+r+'|main',physical_lot:h+'|'+r+'|main',lot_lane:'main',owner:id,parcel_ids:[c],production_channel:c+'|'+r,provenance:pv}],access:[{id:route,from_habitat:h,to_habitat:h,resource_id:r,status:'provisional',capacity_per_period:10,provenance:pv}],parameters:[],holds:[],dependencies:[],periods:[{id:'Q1',ordinal:0,season:'spring',days:91,stocks:[{id:a,opening:0,production:10,production_ref:'Q1|'+c+'|'+r,closing:0,losses:[],provenance:pv}],demands:[{id:d,population_id:pop,habitat_id:h,resource_id:r,required:10,satisfied:10,unmet:0,provenance:pv}],allocations:[{id:'allocation:'+id,account_id:a,demand_id:d,access_id:route,amount:10,provenance:pv}],conversions:[],transfers:[]}],ownership:{faces:[{id:'pasture',area_km2:2}],claims:[{id:c,owner:id,habitat_id:h,face_id:'pasture',start,end,purpose:'pasture'}],workers:[]}};
+}
+const a=fixture('A',0,1),b=fixture('B',1,2),bad=fixture('B',0,1);
+function join(a,b){const l=structuredClone(a);b=structuredClone(b);for(const k of ['habitats','populations','accounts','access','parameters','holds','dependencies'])l[k].push(...b[k]);for(const k of ['stocks','demands','allocations','transfers','conversions'])l.periods[0][k].push(...b.periods[0][k]);l.ownership.claims.push(...b.ownership.claims);return l;}
+validateResourceLedger(a);validateResourceLedger(bad);validateGlobalLedger(join(a,b));
+const dup=join(a,bad);validateResourceLedger(dup);assert.throws(()=>validateGlobalLedger(dup),/duplicate physical parcel credit/);
+const harvest=join(a,b);harvest.accounts[1].production_channel=harvest.accounts[0].production_channel;harvest.periods[0].stocks[1].production_ref=harvest.periods[0].stocks[0].production_ref;assert.throws(()=>validateGlobalLedger(harvest),/duplicate harvest channel|duplicate physical production event/);
+// A lawful conserved transfer between separately owned parcels (one production).
+const transfer=join(a,b);const p=transfer.periods[0];p.stocks[0].production=20;p.stocks[1].production=0;p.stocks[1].production_ref=null;
+transfer.access.push({id:'A>B',from_habitat:a.habitats[0].id,to_habitat:b.habitats[0].id,resource_id:a.resources[0].id,status:'provisional',capacity_per_period:10,provenance:pv});p.transfers.push({id:'transfer',from:a.accounts[0].id,to:b.accounts[0].id,access_id:'A>B',amount:10,provenance:pv});validateGlobalLedger(transfer);
+const labour=join(a,b);labour.ownership.workers=[{id:'one',owner:'A',pool_id:'p',start:0,end:3,pool_n:5},{id:'two',owner:'B',pool_id:'p',start:2,end:4,pool_n:5}];assert.throws(()=>validateGlobalLedger(labour),/duplicate worker credit/);
+const members=join(a,b);members.populations[1].census_interval=structuredClone(members.populations[0].census_interval);assert.throws(()=>validateGlobalLedger(members),/duplicate population interval/);
+console.log('PASS V120b fixture: independent parcels, conserved transfer; locally valid duplicate pasture, duplicate harvest, overlapping labour and population rejected globally.');
