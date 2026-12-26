@@ -150,3 +150,24 @@ discrepancy; no automatic demographic revision. Support ledger separates
 mandatory dependents and historical production from deferred M3 ecology.
 No resource/area credits; retain all historical failures and the
 unchanged V119p.1 area reference. Stop before M3 pending owner direction.
+
+
+## V119x ecological feasibility — common M3 resource ledger (Prompt 9)
+
+Follow [docs/RESOURCE_LEDGER_SCHEMA.md](docs/RESOURCE_LEDGER_SCHEMA.md) and
+[docs/GIBBERLING_ECOLOGY_V119X.md](docs/GIBBERLING_ECOLOGY_V119X.md).
+Use GE-RESOURCE-1 (validator `scripts/lib/resource_ledger.mjs`) and
+test fixture for Prompts 9–13. Use stable V119w membership, resources,
+accounts, habitat/region IDs, unique stock keys, compatible units,
+seasonal conservation and explicit route/dependency/provenance/uncertainty.
+Physical kg, edible kg and opportunity kg are distinct: only physical
+converted edible stock satisfies demand. Never sum exclusive alternatives
+or grant duplicate prey or area credit. Unknown remains unresolved;
+cross-ecosystem ownership/transfer reconciliation and full M3 gate
+deferred to end of milestone. Use V119x manifest and hash-linked
+scenario ledgers; `node scripts/compile_gibberling_ecology_v119x.mjs`,
+`python scripts/validate_gibberling_v119x.py`. Historic V119m default
+kernel behavior exactly reproduced; preserve outputs. V119x 7/7
+conditional feasibility failures and V119m 10/10 failures remain.
+No change to V119w opening census or V119p.1 geography. Prompt 9 complete
+as infeasibility diagnosis; stop before owner authorizes Prompt 10.

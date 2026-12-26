@@ -37,6 +37,9 @@ ACTIVE = {
     "compile_settlement_census_v119u.mjs",
     "compile_population_identity_v119v.mjs",
     "compile_mandatory_census_v119w.mjs",
+    "test_resource_ledger.mjs",
+    "test_gibberling_prey_v119x.mjs",
+    "compile_gibberling_ecology_v119x.mjs",
 }
 # Some old compiler entrypoints print the complete artifact while Git stores
 # their output in several files. Compare the original partitions, not totals alone.
@@ -116,7 +119,8 @@ def main():
     available = {p.name for p in (ROOT / "scripts").glob("*.mjs")} - LIBRARIES
     require(ACTIVE <= available, f"Missing active scripts: {ACTIVE - available}")
     scripts = sorted(ACTIVE if args.active_only else available)
-    commands = [("validate_catalogue.py", [sys.executable, "scripts/validate_catalogue.py"])]
+    commands = [("validate_catalogue.py", [sys.executable, "scripts/validate_catalogue.py"]),
+                ("validate_gibberling_v119x.py", [sys.executable, "scripts/validate_gibberling_v119x.py"])]
     commands += [(s, ["node", "scripts/" + s]) for s in scripts]
     passed = 0
     artifact_groups = 0
@@ -154,8 +158,12 @@ def main():
         failed_forest = sum(not x["passes_all_group_quarters"] for x in m["world_scenarios"])
         print(f"Conditional reference: {ref['area_sq_mi']:,.9f} sq mi; "
               f"regional reserve: {regional['regions']['marine_unassigned_reserve']:,.6f} sq mi")
-        print(f"Forest feasibility: {failed_forest}/{len(m['world_scenarios'])} scenarios failed; "
-              "physical placements verified: 0; global census: unknown.")
+        print(f"Historical forest feasibility: {failed_forest}/{len(m['world_scenarios'])} scenarios failed; "
+              "physical placements verified: 0; complete finite global census: unknown.")
+        x = read("v119x_gibberling_ecology")
+        require(not x["area_credit_authorized"] and not x["resource_credit_authorized"]
+                and x["physical_placement_verified"] == 0, "Unexpected V119x ecological credit")
+        print(f"V119x conditional gibberling feasibility: {x['result']['scenarios']-x['result']['conditional_passes']}/{x['result']['scenarios']} failed; no verified feasible forest.")
     except (ValueError, OSError, KeyError, StopIteration) as exc:
         failures.append(f"Baseline status: {exc}")
     print(f"Executed {len(commands)} entrypoints: {passed} passed, {len(commands)-passed} failed; "

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M2 Prompt 8 delivered: provisional global mandatory census with explicit disjoint stock allocation, alternatives and indexed unresolved obligations; no complete finite global total or ecological feasibility certificate; stop before M3",
+  "phase": "M3 Prompt 9 delivered: GE-RESOURCE-1 shared schema and V119x gibberling ecological infeasibility diagnosis; ten historical and seven new conditional feasibility failures; V119w census and V119p.1 geography unchanged; awaiting owner Prompt 10; full M3 gate deferred",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -3175,14 +3175,14 @@
     "regional_assertions_passed": 21
   },
   "active_baseline": {
-    "version": "V119w",
+    "version": "V119x",
     "legacy_canonical_baseline": "V119g",
     "scoped_register": "data/scoped_requirements_v119o.json",
     "integrated": "research/reconciliation/v119p_integrated_world.json",
     "regional_bridge": "research/reconciliation/v119p_regional_bridge.json",
     "candidate": "explicit_elf_ranks",
     "area_sq_mi": 2052523.656462338,
-    "status": "provisional conditional global mandatory census over unchanged V119t/u/v and V119s geography; unresolved mandatory obligations retained; no additional ecological support, resource/area credit or placement",
+    "status": "V119w provisional mandatory census unchanged; V119x conditional gibberling resource ledger and failed feasibility screens, no new global support/area credit or placement",
     "regional_atlas": "research/reconciliation/v119q_regional_atlas.json",
     "regional_atlas_visual": "research/reconciliation/v119q_regional_atlas.svg",
     "geographic_constraints": "research/reconciliation/v119r_geographic_constraints.json",
@@ -3207,7 +3207,11 @@
     "identity_version": "V119v",
     "settlement_version": "V119u",
     "mandatory_census": "research/reconciliation/v119w_mandatory_census.json",
-    "census_version": "V119w"
+    "census_version": "V119w",
+    "resource_ledger_schema": "GE-RESOURCE-1",
+    "resource_ledger_schema_doc": "docs/RESOURCE_LEDGER_SCHEMA.md",
+    "gibberling_ecology": "research/reconciliation/v119x_gibberling_ecology.json",
+    "ecology_version": "V119x"
   },
   "m0_verification": {
     "date": "2026-12-24",
@@ -4659,5 +4663,117 @@
     "additional_ecological_support_quantities": null,
     "resource_credit_authorized": false,
     "area_credit_authorized": false
+  },
+  "v119x_gibberling_ecology": {
+    "date": "2026-12-25",
+    "parent_commit": "69f5162af317e118396444a600f97b2b4ad0d268",
+    "file": "research/reconciliation/v119x_gibberling_ecology.json",
+    "report": "docs/GIBBERLING_ECOLOGY_V119X.md",
+    "schema": "GE-RESOURCE-1",
+    "schema_validator": "scripts/lib/resource_ledger.mjs",
+    "script": "scripts/compile_gibberling_ecology_v119x.mjs",
+    "independent_validator": "scripts/validate_gibberling_v119x.py",
+    "census_population": 79420,
+    "disjoint_herds": 361,
+    "annual_demand_kg": 75768123.79065429,
+    "forest_reference_sq_mi": 900280.6648411909,
+    "world_reference_sq_mi": 2052523.6564623385,
+    "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "fresh_extracted_prose_review": "MM2E_1994 p149 PDF p152; source PDF checksum matched; no fresh original page image/statistical transcription",
+    "reference_results": {
+      "first_postwarmup_annual_quota_kg": 107788429.31203377,
+      "first_postwarmup_annual_harvest_kg": 47606520.521182805,
+      "first_postwarmup_annual_food_deficit_kg": 28161603.26947148,
+      "first_postwarmup_annual_fed_fraction": 0.6283185875463752,
+      "worst_group_quarter": 0.230211050977404,
+      "worst_group_details": {
+        "period": "Y1Q2",
+        "group": "V6A001:encounter:328",
+        "size": 328,
+        "fed_fraction": 0.230211050977404
+      },
+      "required_annual_capture_fraction_at_frozen_quota": 0.7029337404232435,
+      "first_postwarmup_quota_capture_fraction": 0.4416663349214227,
+      "first_postwarmup_forage_proxy_kg_dry_per_active_km2": 12509.7248505544
+    },
+    "scenario_results": [
+      {
+        "id": "reference",
+        "file": "research/reconciliation/v119x_gibberling_reference.json",
+        "sha256": "f8b647c6cf9a468ece516fbcec8af2216ee1dd899ad9d9756da0707f07cbb62e",
+        "first_postwarmup_annual_fed_fraction": 0.6283185875463752,
+        "worst_group_quarter": 0.230211050977404,
+        "worst_quarter_quota_ratio": 1.1327940479042142,
+        "passes": false
+      },
+      {
+        "id": "fast",
+        "file": "research/reconciliation/v119x_gibberling_fast.json",
+        "sha256": "d3e37f0f76ce5e213c5203f4a88a8cdaf341d8095ee455f8791b327eb8ff7469",
+        "first_postwarmup_annual_fed_fraction": 0.7400410182880092,
+        "worst_group_quarter": 0.265909533196109,
+        "worst_quarter_quota_ratio": 1.1119278392468162,
+        "passes": false
+      },
+      {
+        "id": "fragmented",
+        "file": "research/reconciliation/v119x_gibberling_fragmented.json",
+        "sha256": "d4ce000187c5e235fcecfcdc5395ae6d4b371866bb2ca84f4bb43e2675420cc1",
+        "first_postwarmup_annual_fed_fraction": 0.4936915454594936,
+        "worst_group_quarter": 0.012519233227703278,
+        "worst_quarter_quota_ratio": 0.8474771010389587,
+        "passes": false
+      },
+      {
+        "id": "shock",
+        "file": "research/reconciliation/v119x_gibberling_shock.json",
+        "sha256": "495b0a8de6f1b382d01a30a8d39c0ffac169b1acbd8b6d742349ec7b6d88eace",
+        "first_postwarmup_annual_fed_fraction": 0.6359216703496557,
+        "worst_group_quarter": 0.11805400575239275,
+        "worst_quarter_quota_ratio": 0.7859513327082207,
+        "passes": false
+      },
+      {
+        "id": "competition",
+        "file": "research/reconciliation/v119x_gibberling_competition.json",
+        "sha256": "f146ca9ebc4df576b12c294ed12f07d82433aa045b9ee944451e7361ae974518",
+        "first_postwarmup_annual_fed_fraction": 0.43358292526029485,
+        "worst_group_quarter": 0.12894400519679156,
+        "worst_quarter_quota_ratio": 0.5206705446437716,
+        "passes": false
+      },
+      {
+        "id": "lower_intake",
+        "file": "research/reconciliation/v119x_gibberling_lower_intake.json",
+        "sha256": "b2fbca443a50234b6afcb422128c4fb0ab97c4c5c214230c7358d00d64d1390c",
+        "first_postwarmup_annual_fed_fraction": 0.845678338717727,
+        "worst_group_quarter": 0.39048616794586516,
+        "worst_quarter_quota_ratio": 1.5064124736399904,
+        "passes": false
+      },
+      {
+        "id": "expanded_fast",
+        "file": "research/reconciliation/v119x_gibberling_expanded_fast.json",
+        "sha256": "de89f58f8c96fc2ce5f9755b95c9a7d839b244e30315bd8452625ab036515f92",
+        "first_postwarmup_annual_fed_fraction": 0.8418511401531448,
+        "worst_group_quarter": 0.46058493176938825,
+        "worst_quarter_quota_ratio": 2.3375207006550607,
+        "passes": false
+      }
+    ],
+    "historical_forest_feasibility": "10/10 failed; exact historical results reproduced",
+    "new_forest_feasibility": "7/7 failed; conditional diagnosis, no verified feasible bound",
+    "minimum_shock_area_multiplier_at_full_access_historical": 1.8473225906755528,
+    "validation": {
+      "targeted": "Python catalogue and independent V119x validator; Node shared schema/14 negative fixtures, four-patch prey fixture, V119k, V119m exact, V119o scoped, V119w exact, V119x exact",
+      "seasonal_ledgers": 60,
+      "herd_period_allocations": 21660,
+      "full_M3_gate": "deferred to end of M3 per owner"
+    },
+    "physical_placement_verified": 0,
+    "resource_credit_authorized": false,
+    "area_credit_authorized": false,
+    "additional_ecological_support_census_credit": false,
+    "unresolved_obligations": "V119w all unresolved indexes retained; source procreation, site/forest/underground access, forage, prey ownership, competing predator allocation, physiological and habitat assumptions unresolved"
   }
 }

@@ -1,4 +1,59 @@
-# Next run — M2 Prompt 8 complete; await owner direction before M3
+# Next run — M3 Prompt 9 complete (infeasibility diagnosis); await owner's next specified prompt
+
+V119x delivered 2026-12-25. Read [docs/RESOURCE_LEDGER_SCHEMA.md](docs/RESOURCE_LEDGER_SCHEMA.md)
+and [docs/GIBBERLING_ECOLOGY_V119X.md](docs/GIBBERLING_ECOLOGY_V119X.md),
+`research/reconciliation/v119x_gibberling_ecology.json` (hash-linked
+seven scenario ledgers), AGENTS.md and relevant PROJECT_STATE fields.
+V119w is still the mandatory census; permanent Option A, provenance, all
+owner stocks and unresolved claim/alternative indexes intact. Shared
+GE-RESOURCE-1 schema requires unique accounts/stock keys and stable resource,
+population, habitat and region IDs, explicit seasonal conservation,
+source/uncertainty, access status, dependencies, conversions and no
+double credit. Reuse `scripts/lib/resource_ledger.mjs` and its fixture for
+Prompts 10–13; global cross-ledger reconciliation/full M3 gate at end.
+
+V119x: 79,420 V6A001 individuals, 361 disjoint groups, 75,768,123.79 kg
+annual edible animal food requirement, 900,280.664841 mi² historical
+forest reservation. Exact reference screen now tested in conditional
+forest parcel (not actual placement): 107,788,429 kg annual potential,
+47,606,521 kg harvested, 62.83% annual fed, weakest herd-quarter 23.02%.
+All 7 new screens failed. Faster 74.00%; fragmented 49.37% (97 components,
+18 component-season deficits); recruitment shock 63.59% first year /
+61.28% worst year; half focal share 43.36%; lower intake 84.57%; double
+area 84.19% and weakest herd-quarter 46.06%. Historical V119m 10/10
+feasibility failures exactly reproduced through optional kernel adapter.
+At frozen reference output at least 28,161,603 kg/year additional
+accessible edible food needed, correct seasons/herds; capture needs
+70.29% vs 44.17%, spring 88.28% vs 47.86%. Historical V119k worst
+shock seasonal production needs 1.8473x reservation even perfect access;
+not a sufficient area or feasible minimum. No new area/resource or
+support population census credit. Preserve V119p.1 surface 2,052,523.6564623385
+mi², marine reserve and previous spatial failures.
+
+Fresh p149 primary extracted-text review, checksum matched, no fresh
+original page image check. Gibberling reproduction unknown; random
+nocturnal movement, carnivory, underground access and burrowing.
+V119w mountain-anchor vs separate forest resource parcel remains a hold.
+Conditional patch dynamics reuse V119k analogue recruitment/survival,
+protect competing predator share, forbid double harvest, carry unused
+live prey only to 1.1x target, opportunity expiry is not mortality.
+Seasonal forage, actual site access, species/prey identity overlap,
+predation competition, actual physiology and persistence unresolved.
+
+Targeted replay:
+`python scripts/validate_catalogue.py`,
+`node scripts/test_resource_ledger.mjs` (14 invalid fixtures rejected),
+`node scripts/test_gibberling_prey_v119x.mjs`,
+`node scripts/v119k_forest_model.mjs`,
+`node scripts/v119m_spatial_forest.mjs`,
+`node scripts/validate_scoped_requirements_v119o.mjs`,
+`node scripts/compile_mandatory_census_v119w.mjs`,
+`node scripts/compile_gibberling_ecology_v119x.mjs`,
+`python scripts/validate_gibberling_v119x.py` (7 scenarios, 60 seasonal
+ledgers, 21,660 herd-period allocations including warmup).
+Full M3 integration/regression deferred per owner. Stop before Prompt 10.
+
+## Prior V119w handoff (historical; provisional census remains active)
 
 V119w delivered 2026-12-25. Read [docs/MANDATORY_CENSUS_V119W.md](docs/MANDATORY_CENSUS_V119W.md),
 `research/reconciliation/v119w_mandatory_census.json` (hash-linked
