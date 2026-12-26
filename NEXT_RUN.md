@@ -1,3 +1,42 @@
+# Next run — M3 Prompt 13A delivered; marine ecological feasibility FAILED; stop before 13B/M4
+
+V120c delivered 2026-12-26. Read [docs/MARINE_TROPHIC_V120C.md](docs/MARINE_TROPHIC_V120C.md),
+[docs/RESOURCE_LEDGER_SCHEMA.md](docs/RESOURCE_LEDGER_SCHEMA.md), AGENTS.md and relevant
+PROJECT_STATE fields. Manifest `research/reconciliation/v120c_marine_trophic.json`,
+44 analytic alternatives and 4 hash-linked exclusive GE-RESOURCE-1 seasonal ledgers.
+Authorized MM2e PDF hash verified, p359 extracted text: orcas eat fish and
+warm-blooded animals, no seal requirement or quantitative share; no new page
+image review. 810 adult +72 calf identities fixed. Historic 10% seal share
+not owner-approved; provisional 1% mixed reference chosen solely for diagnostic
+global integration. Fish-only diagnostic does not satisfy source mix.
+
+Updated five-stage seal renewal, age-weighted fish intake including provisional
+maternal lactation, sustainable surplus harvest only after full food and all
+stages replace; stress mortality bracket not calibrated. 10% revised ideal
+8.952M km² vs prior 8.886M, 1% mixed 1.293M, fish-only 1.293M, favourable
+215,465 vs inherited 214,739; annual perfect-pooling lower bounds
+7.394M/943,886/236,261/143,406 km² respectively. All four ecological failures.
+Selected mixed branch 183,946 conditional seal stock, 243,560 t fish demand,
+213,177 t deficient; shelf mandatory fish 60,947 t deficient, deep squid
+25,014 t deficient, zero renewable seal harvest. Favourable branch still
+10,923 t accessible fish deficit, 16,870 t deep squid deficit, 240 t
+mammal deficit. Explicit diet, seal vital rates, giant whale size and prey
+access/seasonal recruitment/haul-out/usable-depth unknowns; no area credit.
+Cold freshwater and S0392 conflict retained; no marine reserve credit.
+See report for minimum next changes; do not expand area automatically.
+
+Active global manifest `research/reconciliation/v120c_global_resource.json`
+reuses V120b integrator with `--marine-v120c`; replace V119y role, not add.
+1,173 pools, 693 profiles, 1,268 inherited records, 70 conditional support rows,
+38 exclusive claims, 172 lots, 374 production events; terrestrial and audit
+flows byte-equivalent by independent comparison; prior 52 failures preserved.
+Targeted tests in report pass, including both historical exact replays, new
+replays, independent Python and global conservation. Full M3 re-gate deliberately
+deferred. Await owner Prompt 13B or focused marine decisions; do not start
+subsequent prompt automatically.
+
+## Prior V120b handoff (historical; full gate record remains valid for V120b)
+
 # Next run — M3 Prompt 13 delivered; ecological feasibility FAILED; no M4
 
 V120b delivered 2026-12-26. Read [docs/GLOBAL_RESOURCE_V120B.md](docs/GLOBAL_RESOURCE_V120B.md),

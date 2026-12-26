@@ -1,4 +1,5 @@
 // Conditional seasonal aquatic model. Accounting is GE-RESOURCE-1, not a competing ledger.
+import {sealQuarter} from './seal_demography_v120c.mjs';
 import {validateResourceLedger} from './resource_ledger.mjs';
 export const seasons=['winter','spring','summer','autumn'], days=[91,91,91,92];
 export const resources={z:'zooplankton_live',f:'fish_live',s:'squid_live',m:'seal_live',F:'fish_edible',S:'squid_edible',Z:'plankton_edible',M:'marine_mammal_edible',U:'aquatic_diet_unresolved'};
@@ -37,6 +38,7 @@ export function runAquatic({id,habitats,consumers,seal,parameters,holds=[],sourc
  const sh=live.find(h=>h.id==='marine_shelf'), de=live.find(h=>h.id==='marine_deep');
  if(sh&&de)for(const [a,b] of [[sh,de],[de,sh]])for(const k of ['f','s'])l.access.push({id:route(a.id,b.id,k),from_habitat:a.id,to_habitat:b.id,resource_id:rid(k),status:'provisional',capacity_per_period:Math.min(targets.get(acc(a.id,k)),targets.get(acc(b.id,k)))*parameters.migration,provenance:pv});
  const diagnostics=[];
+ let stages=seal?.age_model?seal.age_stocks.map(x=>x.n):null;
  for(let t=0;t<years*4;t++){
   const q=t%4, day=days[q], frac=day/365, period={id:'Y'+(1+Math.floor(t/4))+':'+seasons[q],ordinal:t,season:seasons[q],days:day,stocks:[],demands:[],allocations:[],conversions:[],transfers:[]};
   const rows=new Map(l.accounts.map(a=>[a.id,{id:a.id,opening:state.get(a.id),production:0,production_ref:null,losses:[],closing:0,provenance:pv}]));
@@ -57,8 +59,9 @@ export function runAquatic({id,habitats,consumers,seal,parameters,holds=[],sourc
     // conversion uses only plankton actually needed; unconverted residue is protected/expired.
     convert(h.id,'z',k,potential/eff,eff);
     // Protected competition and mortality draw from shared prey before focal capture.
-    loss(a,potential*parameters.competition,'competing predators (protected)');loss(a,potential*.25,'background mortality');
-    quota.set(a,Math.max(0,potential*(1-parameters.competition-.25)));
+    const competition=h.competition??parameters.competition;
+    loss(a,potential*competition,'competing predators (protected)');loss(a,potential*.25,'background mortality');
+    quota.set(a,Math.max(0,potential*(1-competition-.25)));
    }
    convert(h.id,'z','Z',Math.min(direct*h.access[q],wants(h.id,'Z')),1);
    loss(acc(h.id,'z'),state.get(acc(h.id,'z')),'unallocated plankton/seasonal turnover');
@@ -84,6 +87,14 @@ export function runAquatic({id,habitats,consumers,seal,parameters,holds=[],sourc
   for(const h of live)for(const k of ['F','S','Z'])allocate(h.id,k);
   if(seal){
    const d=ds.find(d=>d.population_id===seal.id), feed=d.satisfied/d.required, a=acc(seal.h,'m'), start=state.get(a);
+   if(seal.age_model){
+    const wanted=ds.filter(x=>x.habitat_id===seal.h&&x.k==='M').reduce((s,x)=>s+(x.required||0),0);
+    const z=sealQuarter(seal,stages,feed,frac,wanted);
+    production(a,z.production);loss(a,z.natural,'seal age-specific natural mortality');loss(a,z.stress,'provisional food-stress mortality bracket');
+    convert(seal.h,'m','M',z.harvest_live,seal.vitals.edible);stages=z.closing;
+    if(Math.abs(state.get(a)-z.closing_kg)>1e-5+1e-9*z.closing_kg)throw Error('seal age-stage biomass mismatch');
+    allocate(seal.h,'M');diagnostics.push({period:period.id,seal_feed_fraction:feed,seal_opening_kg:start,seal_closing_kg:state.get(a),age_transition:z});
+   }else{
    // Historical stationary cohort renewal, only realized in proportion to actual maintenance food.
    // No seal mass created by conversion of fish; physiology/growth explicitly declared conditional production.
    production(a,seal.gross_renewal*frac*feed*Math.min(1,start/seal.mass));
@@ -91,6 +102,7 @@ export function runAquatic({id,habitats,consumers,seal,parameters,holds=[],sourc
    const mammalWanted=ds.filter(x=>x.habitat_id===seal.h&&x.k==='M').reduce((s,x)=>s+(x.required||0),0);
    convert(seal.h,'m','M',Math.min(mammalWanted/.65,Math.max(0,state.get(a)-start),seal.harvest_live*frac*feed),.65);
    allocate(seal.h,'M');diagnostics.push({period:period.id,seal_feed_fraction:feed,seal_opening_kg:start,seal_closing_kg:state.get(a)});
+   }
   }
   for(const h of live)for(const k of ['F','S','Z','M']){const a=acc(h.id,k);if(state.has(a))loss(a,state.get(a),'unallocated edible opportunity expires (no future harvest credit)');}
   for(const h of live)for(const k of ['f','s']){const a=acc(h.id,k);loss(a,Math.max(0,state.get(a)-targets.get(a)*1.1),'density-dependent export/turnover');}

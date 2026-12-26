@@ -236,3 +236,18 @@ or new credits. M3 ecological finite-demand gate FAILED. Preserve
 all previous failed screens, owner decisions and geological holds.
 Ranked focused feasibility follow-ups in the manifest and handoff. Do
 not start M4 without owner authorization.
+
+## V120c marine trophic-chain follow-up (M3 Prompt 13A)
+
+Use [docs/MARINE_TROPHIC_V120C.md](docs/MARINE_TROPHIC_V120C.md) and
+`research/reconciliation/v120c_marine_trophic.json`, plus active
+`v120c_global_resource.json` and linked ledger/audit. Run the targeted commands
+in the report. Historic V119y and V120b read-only replay remain byte-exact.
+Use `node scripts/compile_global_resource_v120b.mjs --marine-v120c` and
+`python scripts/validate_global_resource_v120b.py --marine-v120c` for latest
+global conservation. V119y role owns the one revised aquatic reference;
+no additive historical or alternative stocks. Selected 1% mixed diet is
+provisional diagnostics only, not owner policy or confirmed source minimum.
+All four aquatic screens FAILED; retain 52 earlier failed screens, unchanged
+V119w, unrelated flows and outstanding physical constraints. Full M3 re-gate
+deferred; stop before Prompt 13B and M4 pending owner authorization.

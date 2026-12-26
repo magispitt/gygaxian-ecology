@@ -1,7 +1,7 @@
 """Independent integration audit. Reconcile physical owners, inherited flow parity and V119w coverage."""
 from pathlib import Path
 from collections import defaultdict, Counter
-import gzip, hashlib, json, math
+import gzip, hashlib, json, math, sys
 ROOT=Path(__file__).resolve().parents[1]
 R='research/reconciliation/'
 def read(p):
@@ -15,7 +15,8 @@ def idx(rows,k='id'):
 def close(a,b):
     assert math.isclose(a,b,rel_tol=1e-9,abs_tol=1e-5),(a,b)
 def part(w,k):return [x for p in w['parts'] if p.get(k) for x in read(p['path'])[k]]
-m=read(R+'v120b_global_resource.json');w=read(R+'v119w_mandatory_census.json');g=read(R+'v119r_geographic_constraints.json')
+version='v120c' if '--marine-v120c' in sys.argv else 'v120b'
+m=read(R+version+'_global_resource.json');w=read(R+'v119w_mandatory_census.json');g=read(R+'v119r_geographic_constraints.json')
 for item in [*m['inputs'],m['ledger'],m['audit']]:assert sha(item['path'])==item['sha256'],item
 l=read(m['ledger']['path']);a=read(m['audit']['path'])
 assert m['census']==w['reference'] and m['owner']==w['owner']
@@ -152,4 +153,4 @@ for k,b in totals.items():
 assert set(totals)==set(m['totals_assessment_year'])
 assert len(events)==m['validation']['production_events']
 assert m['excluded']['prior_failures']=={'V119m':10,'V119x':7,'V119y':12,'V119z':10,'V120a':13}
-print('PASS V120b independent: census',len(base),'profiles',len(a['profiles']),'support',len(support),'holds',len(a['inherited_obligations']),'lots',len(acs),'production events',len(events),dict(counts),'historical flows exact; global ecological feasibility FAILED.')
+print('PASS '+version.upper()+' independent: census',len(base),'profiles',len(a['profiles']),'support',len(support),'holds',len(a['inherited_obligations']),'lots',len(acs),'production events',len(events),dict(counts),'historical flows exact; global ecological feasibility FAILED.')

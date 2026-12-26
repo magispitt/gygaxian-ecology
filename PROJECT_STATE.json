@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3 Prompt 13 delivered: V120b global GE-RESOURCE-1 integration and infeasibility diagnosis; full regression 110/110 passed, ecological finite-demand gate FAILED; await owner feasibility follow-ups; no M4",
+  "phase": "M3 Prompt 13A delivered: V120c marine trophic feasibility and revised global GE-RESOURCE-1; targeted accounting passed, ecological feasibility FAILED; stop before 13B/M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -3175,14 +3175,14 @@
     "regional_assertions_passed": 21
   },
   "active_baseline": {
-    "version": "V120b",
+    "version": "V120c",
     "legacy_canonical_baseline": "V119g",
     "scoped_register": "data/scoped_requirements_v119o.json",
     "integrated": "research/reconciliation/v119p_integrated_world.json",
     "regional_bridge": "research/reconciliation/v119p_regional_bridge.json",
     "candidate": "explicit_elf_ranks",
     "area_sq_mi": 2052523.656462338,
-    "status": "V119w mandatory census and V119p.1 area unchanged; one conditional V120b global ledger, quantified deficits and unresolved holds; not a sustainable or physically verified world",
+    "status": "V119w and V119p.1 area unchanged; V120c mutually exclusive mixed marine diagnostic replaces V119y flow in global reference; no sustainable or physically verified world",
     "regional_atlas": "research/reconciliation/v119q_regional_atlas.json",
     "regional_atlas_visual": "research/reconciliation/v119q_regional_atlas.svg",
     "geographic_constraints": "research/reconciliation/v119r_geographic_constraints.json",
@@ -3211,10 +3211,11 @@
     "resource_ledger_schema": "GE-RESOURCE-1",
     "resource_ledger_schema_doc": "docs/RESOURCE_LEDGER_SCHEMA.md",
     "gibberling_ecology": "research/reconciliation/v119x_gibberling_ecology.json",
-    "ecology_version": "V120b",
-    "global_resource": "research/reconciliation/v120b_global_resource.json",
-    "global_resource_ledger": "research/reconciliation/v120b_global_ledger.json.gz",
-    "global_resource_audit": "research/reconciliation/v120b_global_audit.json.gz"
+    "ecology_version": "V120c",
+    "global_resource": "research/reconciliation/v120c_global_resource.json",
+    "global_resource_ledger": "research/reconciliation/v120c_global_ledger.json.gz",
+    "global_resource_audit": "research/reconciliation/v120c_global_audit.json.gz",
+    "marine_trophic": "research/reconciliation/v120c_marine_trophic.json"
   },
   "m0_verification": {
     "date": "2026-12-24",
@@ -5614,5 +5615,79 @@
       "source_pdf_checksum_matched": true,
       "ecological_feasibility": false
     }
+  },
+  "v120c_marine_trophic": {
+    "date": "2026-12-26",
+    "report": "docs/MARINE_TROPHIC_V120C.md",
+    "manifest": "research/reconciliation/v120c_marine_trophic.json",
+    "global_manifest": "research/reconciliation/v120c_global_resource.json",
+    "parent": "V120b",
+    "reference": "mixed_1pct_reference",
+    "selection_note": "Fish-dominant mixed 1% is a provisional diagnostic branch, not source minimum or owner decision. Historic 10%, fish-only and favourable alternatives excluded from global sum.",
+    "primary_source_checksum_matched": true,
+    "fresh_page_image_review": false,
+    "analytic_branches": 44,
+    "seasonal_branches": 4,
+    "seasonal_feasible": 0,
+    "warm_area_km2": 214739.33311739907,
+    "warm_ideal_fixed_partition_km2": {
+      "mixed_1pct_reference": 1292791.3645600907,
+      "mixed_10pct_historical_share": 8952331.618537655,
+      "fish_only_diagnostic": 1292791.3645600907,
+      "mixed_1pct_favourable": 215465.22742668178
+    },
+    "warm_ideal_pooled_km2": {
+      "mixed_1pct_reference": 943886.4287066557,
+      "mixed_10pct_historical_share": 7393763.826972114,
+      "fish_only_diagnostic": 236261.2183133724,
+      "mixed_1pct_favourable": 143405.9136459548
+    },
+    "historical_failures": {
+      "V119m": 10,
+      "V119x": 7,
+      "V119y": 12,
+      "V119z": 10,
+      "V120a": 13
+    },
+    "coverage": {
+      "mandatory_pools": 1173,
+      "by_scope": {
+        "V120b-audit": 462,
+        "V119z": 84,
+        "V120a": 462,
+        "V119y": 165
+      },
+      "by_mechanism": {
+        "owner_food_uncredited": 4,
+        "owner_brains_uncredited": 1,
+        "unresolved": 106,
+        "owner_flesh_uncredited": 3,
+        "existing_conditional_ledger": 711,
+        "specialized_dependency": 52,
+        "uncredited_diet_proxy": 296
+      },
+      "profiles": 693,
+      "inherited_unresolved_records": 1268,
+      "additional_support_rows": 70,
+      "special_profile_obligations": 44
+    },
+    "validation": {
+      "unresolved_holds": 488,
+      "all_finite_demands_met": false,
+      "physical_claims": 38,
+      "physical_lots": 172,
+      "production_events": 374,
+      "producing_accounts": 83,
+      "mandatory_pools": 1173,
+      "worker_claims": 1
+    },
+    "targeted_validation": "PASS seal/aquatic/global synthetic fixtures, V119y and V120b exact replays and independent Python, V120c exact replays and independent marine/global conservation, authorized PDF SHA/extracted text; ecology FAILED in four scenarios",
+    "full_m3_regate": "deferred by owner",
+    "ecological_gate": "FAILED",
+    "global_census_changed": false,
+    "physical_placement_verified": false,
+    "resource_credit_authorized": false,
+    "area_credit_authorized": false,
+    "stop_before_13B_and_M4": true
   }
 }
