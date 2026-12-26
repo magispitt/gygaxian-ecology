@@ -1,0 +1,13 @@
+{
+  "requirements": [
+    {"id":"S0121/rank/dwarf","profile":"S0121","rule":"rank","source_key":"dwarf","status":"selected_conditional_V119u_rank_case","case_ids":["V119u/elf_balanced","V119u/S0121_nested_balanced","V119u/S0121_guard_brown_bear"]},
+    {"id":"S0122/rank/dwarf","profile":"S0122","rule":"rank","source_key":"dwarf","status":"selected_conditional_V119u_rank_case","case_ids":["V119u/elf_balanced","V119u/S0122_nested_balanced","V119u/S0122_guard_brown_bear"]},
+    {"id":"S0141/rank/elf","profile":"S0141","rule":"rank","source_key":"elf","status":"selected_conditional_V119u_rank_case","case_ids":["V119u/elf_balanced"]},
+    {"id":"S0304:companions","profile":"S0304","rule":"associated","range":[2,5],"maximum":5,"condition":"always","status":"conditional_allocated_distinct_associated_members","pool_id":"ASSOCIATED/S0304:companions"},
+    {"id":"S0304:daughter","profile":"S0304","rule":"associated","range":[0,1],"maximum":1,"condition":"10% chance; age may change combatant status","status":"conditional_allocated_distinct_associated_members","pool_id":"ASSOCIATED/S0304:daughter"},
+    {"id":"S0324/associated/thorny","profile":"S0324","rule":"associated","source_key":"thorny","status":"selected_conditional_V119u_case_unresolved_context","case_ids":["V119u/thorny_subgroups"]},
+    {"id":"S0379/associated/thorny","profile":"S0379","rule":"associated","source_key":"thorny","status":"selected_conditional_V119u_case_unresolved_context","case_ids":["V119u/thorny_subgroups"]},
+    {"id":"S0471/associated/whales","profile":"S0471","rule":"associated","source_key":"whales","status":"selected_conditional_V119u_case_unresolved_context","case_ids":["V119u/whales_1_nested_phase_reuse"]},
+    {"id":"S0472/associated/whales","profile":"S0472","rule":"associated","source_key":"whales","status":"selected_conditional_V119u_case_unresolved_context","case_ids":["V119u/whales_1_nested_phase_reuse"]}
+  ]
+}

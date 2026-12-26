@@ -1,0 +1,6 @@
+{
+  "operations": [
+    {"op":"upsert","id":"S0170/route/aquatic:anchor:temperate_shallow_sea","value":{"id":"S0170/route/aquatic:anchor:temperate_shallow_sea","profile":"S0170","context":"aquatic:anchor:temperate_shallow_sea","status":"candidate_current_stock_route_not_capacity","pool_ids":["ENCOUNTER/S0170:reading_2"],"source":"research/reconciliation/v119r_geographic_constraints.json#profile_clause_screen:S0170","habitat_compatibility":"match"}},
+    {"op":"upsert","id":"S0253/route/surface:anchor:temperate_wetland","value":{"id":"S0253/route/surface:anchor:temperate_wetland","profile":"S0253","context":"surface:anchor:temperate_wetland","status":"candidate_current_stock_route_not_capacity","pool_ids":["ENCOUNTER/S0253:reading_2"],"source":"research/reconciliation/v119r_geographic_constraints.json#profile_clause_screen:S0253","habitat_compatibility":"match"}}
+  ]
+}

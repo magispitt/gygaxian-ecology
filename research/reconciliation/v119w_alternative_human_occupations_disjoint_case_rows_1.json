@@ -1,0 +1,6 @@
+{
+  "operations": [
+    {"op":"upsert","id":"V119v/human_occupations_nested_candidate","value":{"id":"V119v/human_occupations_nested_candidate","source":"research/reconciliation/v119v_cases_5.json","status":"not_selected_or_superseded","reason":"Alternative, redundant or unverified case; no additive count","mapping":null}},
+    {"op":"upsert","id":"V119v/human_occupations_distinct_candidate","value":{"id":"V119v/human_occupations_distinct_candidate","source":"research/reconciliation/v119v_cases_5.json","status":"selected","reason":"Explicit global pool mapping; source conditions retained","mapping":{"method":"current_interval_union","map":{"peasant_groups":[{"start":0,"n":5050,"global":"V119v/human_occupations_distinct_candidate/peasant_groups","offset":0}],"farmer_groups":[{"start":0,"n":210,"global":"V119v/human_occupations_distinct_candidate/farmer_groups","offset":0}],"craft_groups":[{"start":0,"n":77,"global":"V119v/human_occupations_distinct_candidate/craft_groups","offset":0}]},"source":{"file":"research/reconciliation/v119v_cases_5.json","case":"V119v/human_occupations_distinct_candidate"}}}}
+  ]
+}

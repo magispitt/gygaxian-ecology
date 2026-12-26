@@ -1,0 +1,6 @@
+{
+  "operations": [
+    {"op":"upsert","id":"S0124:large_if_encounters","value":{"id":"S0124:large_if_encounters","profile":"S0124","unit":"individuals","active":false,"source_status":"conditional_not_additive","required_groups":100,"allocated_groups":100,"unresolved_sizes":[],"status":"selected_conditional_branch","source_basis":"fresh_source_interpretation","source":"research/reconciliation/v119t_encounter_register_1.json"}},
+    {"op":"upsert","id":"S0324:large_if_encounters","value":{"id":"S0324:large_if_encounters","profile":"S0324","unit":"individuals","active":false,"source_status":"conditional_not_additive","required_groups":271,"allocated_groups":271,"unresolved_sizes":[],"status":"selected_conditional_branch","source_basis":"fresh_source_interpretation","source":"research/reconciliation/v119t_encounter_register_3.json"}}
+  ]
+}

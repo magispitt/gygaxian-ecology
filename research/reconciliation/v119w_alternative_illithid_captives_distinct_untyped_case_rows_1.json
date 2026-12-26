@@ -1,0 +1,5 @@
+{
+  "operations": [
+    {"op":"upsert","id":"V119u/overlay/V115b/illithid_city","value":{"id":"V119u/overlay/V115b/illithid_city","source":"research/reconciliation/v119u_membership_cases_2.json","status":"selected","reason":"Explicit global pool mapping; source conditions retained","mapping":{"method":"owner_exact_stock_replaces_local_case","map":{"residents":"OWNER/illithid/adult","captives":"MANDATORY/illithid/city_captives","elderbrain":"OWNER/illithid/elderbrain"},"source":"V119u/overlay/V115b/illithid_city"}}}
+  ]
+}

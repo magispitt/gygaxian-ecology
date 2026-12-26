@@ -1,0 +1,133 @@
+{
+  "id": "mold_duergar_large_encounters",
+  "changes": {
+    "id": "mold_duergar_large_encounters",
+    "cases": {
+      "mold": "V119u/mold_both_ranges_additive_roles",
+      "duergar": "V119u/duergar_both_encounters"
+    }
+  },
+  "reference": "reference",
+  "selected": false,
+  "exclusive_scenario": true,
+  "summary": {
+    "pool_count": 1172,
+    "group_count": 11219,
+    "active_groups": 10848,
+    "active_individual_groups": 10529,
+    "active_individual_group_slots": 795651,
+    "selected_cases": 124,
+    "stock_by_class": {
+      "living_individual": 19424858,
+      "composite_entity": 1,
+      "nonliving_entity": 2529,
+      "temporary_manifestation": 10,
+      "physical_object": 27,
+      "egg": 1820,
+      "unresolved_entity": 534,
+      "social_unit": 5,
+      "swarm_insect": 156550000,
+      "patch": 3,
+      "collective_body": 40
+    },
+    "ordinary_living_excluding_swarm": 19424858,
+    "swarm_insects": 156550000,
+    "current_living_including_swarm": 175974858,
+    "owner_stipulated_support_living": 16400000,
+    "non_stipulated_living_including_swarm": 159574858,
+    "claim_status_counts": {
+      "unresolved": 92,
+      "allocated_conditional": 167,
+      "partial_open_lower": 6,
+      "conditional_phase_membership": 6
+    },
+    "numeric_settlement_claims_with_allocation": 43,
+    "unresolved_profile_count": 32,
+    "selected_conditional_scopes": [
+      "S0124:large_if_encounters",
+      "S0324:large_if_encounters"
+    ],
+    "context_records": 794,
+    "unresolved_context_records": 103,
+    "scoped_requirement_records": 9,
+    "physical_placement_verified": 0,
+    "ecological_feasibility": "not_demonstrated",
+    "complete_exact_world_total": null
+  },
+  "delta_stock_by_class": {
+    "living_individual": 74030,
+    "composite_entity": 0,
+    "nonliving_entity": 0,
+    "temporary_manifestation": 0,
+    "physical_object": 0,
+    "egg": 0,
+    "unresolved_entity": 0,
+    "social_unit": 0,
+    "swarm_insect": 0,
+    "patch": 0,
+    "collective_body": 0
+  },
+  "aliases": [
+    {
+      "from": "V114/tinker_gnome_nested/rock",
+      "to": [
+        "V119u/overlay/V111/rock_gnome_badgers/adults",
+        "V119u/overlay/V111/rock_gnome_badgers/children"
+      ],
+      "reason": "CEN-0117 same rock gnome lair already allocated; no second 400-member stock"
+    }
+  ],
+  "local_holds": [
+    {
+      "id": "phase/CEN-0176",
+      "claim": "CEN-0176",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    },
+    {
+      "id": "phase/CEN-0177",
+      "claim": "CEN-0177",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    },
+    {
+      "id": "phase/CEN-0178",
+      "claim": "CEN-0178",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    }
+  ],
+  "patches": [
+    {
+      "path": "research/reconciliation/v119w_alternative_mold_duergar_large_encounters_pools_1.json",
+      "sha256": "b3cd3e7c97222b5db15b38fe63ba71bf39a6103dd4754f4803f4673bb69eb478"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_mold_duergar_large_encounters_groups_1.json",
+      "sha256": "9b0e33601174688c5c1ced8e6dcd93dc42336d42a735bb4b6ac6d0b324989387",
+      "codec": "packed_group_upserts"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_mold_duergar_large_encounters_scopes_1.json",
+      "sha256": "67e20fec4d0ae4f8e3103d247b04ff9eb6e26c40ca9985000d2e416691b32279"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_mold_duergar_large_encounters_case_rows_1.json",
+      "sha256": "4bd883d7130a06f5e99cb084be7bd71ffed44fb0fa1413734d3a6ef40b106124"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_mold_duergar_large_encounters_contexts_1.json",
+      "sha256": "a1a76bbf9a66e1ad6e8f00aaa5990f5bd846faf321a66216f804e0f53f4c356f"
+    }
+  ],
+  "group_remove_ids": []
+}

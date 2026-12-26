@@ -1,0 +1,123 @@
+{
+  "id": "human_occupations_disjoint",
+  "changes": {
+    "id": "human_occupations_disjoint",
+    "human": "distinct"
+  },
+  "reference": "reference",
+  "selected": false,
+  "exclusive_scenario": true,
+  "summary": {
+    "pool_count": 1175,
+    "group_count": 10848,
+    "active_groups": 10848,
+    "active_individual_groups": 10529,
+    "active_individual_group_slots": 795651,
+    "selected_cases": 124,
+    "stock_by_class": {
+      "living_individual": 19351115,
+      "composite_entity": 1,
+      "nonliving_entity": 2529,
+      "temporary_manifestation": 10,
+      "physical_object": 27,
+      "egg": 1820,
+      "unresolved_entity": 534,
+      "social_unit": 5,
+      "swarm_insect": 156550000,
+      "patch": 3,
+      "collective_body": 40
+    },
+    "ordinary_living_excluding_swarm": 19351115,
+    "swarm_insects": 156550000,
+    "current_living_including_swarm": 175901115,
+    "owner_stipulated_support_living": 16400000,
+    "non_stipulated_living_including_swarm": 159501115,
+    "claim_status_counts": {
+      "unresolved": 92,
+      "allocated_conditional": 167,
+      "partial_open_lower": 6,
+      "conditional_phase_membership": 6
+    },
+    "numeric_settlement_claims_with_allocation": 43,
+    "unresolved_profile_count": 32,
+    "selected_conditional_scopes": [],
+    "context_records": 794,
+    "unresolved_context_records": 101,
+    "scoped_requirement_records": 9,
+    "physical_placement_verified": 0,
+    "ecological_feasibility": "not_demonstrated",
+    "complete_exact_world_total": null
+  },
+  "delta_stock_by_class": {
+    "living_individual": 287,
+    "composite_entity": 0,
+    "nonliving_entity": 0,
+    "temporary_manifestation": 0,
+    "physical_object": 0,
+    "egg": 0,
+    "unresolved_entity": 0,
+    "social_unit": 0,
+    "swarm_insect": 0,
+    "patch": 0,
+    "collective_body": 0
+  },
+  "aliases": [
+    {
+      "from": "V114/tinker_gnome_nested/rock",
+      "to": [
+        "V119u/overlay/V111/rock_gnome_badgers/adults",
+        "V119u/overlay/V111/rock_gnome_badgers/children"
+      ],
+      "reason": "CEN-0117 same rock gnome lair already allocated; no second 400-member stock"
+    }
+  ],
+  "local_holds": [
+    {
+      "id": "phase/CEN-0176",
+      "claim": "CEN-0176",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    },
+    {
+      "id": "phase/CEN-0177",
+      "claim": "CEN-0177",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    },
+    {
+      "id": "phase/CEN-0178",
+      "claim": "CEN-0178",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    }
+  ],
+  "patches": [
+    {
+      "path": "research/reconciliation/v119w_alternative_human_occupations_disjoint_pools_1.json",
+      "sha256": "d61ec3debb4c4f73a3c3aeba52aa7a651191a5e202e13031324d2418ffe8faf0"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_human_occupations_disjoint_groups_1.json",
+      "sha256": "06a5d6b1f87e78d314ffa94318553c07d74e12796185db626b50f059ad7fbcec",
+      "codec": "packed_group_upserts"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_human_occupations_disjoint_case_rows_1.json",
+      "sha256": "37c0d17b789834a823ab5fa8eecb2d54b2fdafd7fe17b71e0d2750862e5502f3"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_human_occupations_disjoint_contexts_1.json",
+      "sha256": "86fb514660bb463fb06edc3f8b2c21fe5002deef3b516133e0054aaf558e5b7a"
+    }
+  ],
+  "group_remove_ids": []
+}

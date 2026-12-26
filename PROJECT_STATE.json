@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M2 Prompt 7 delivered: conditional biological identity and dependency ledger; unresolved obligations indexed; no global census, ecological support, resource/area credit, or placement; await next specified prompt",
+  "phase": "M2 Prompt 8 delivered: provisional global mandatory census with explicit disjoint stock allocation, alternatives and indexed unresolved obligations; no complete finite global total or ecological feasibility certificate; stop before M3",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -3175,14 +3175,14 @@
     "regional_assertions_passed": 21
   },
   "active_baseline": {
-    "version": "V119v",
+    "version": "V119w",
     "legacy_canonical_baseline": "V119g",
     "scoped_register": "data/scoped_requirements_v119o.json",
     "integrated": "research/reconciliation/v119p_integrated_world.json",
     "regional_bridge": "research/reconciliation/v119p_regional_bridge.json",
     "candidate": "explicit_elf_ranks",
     "area_sq_mi": 2052523.656462338,
-    "status": "conditional V119v identity cases over unchanged V119u settlement, V119t encounter, V119s geography; no global census, identity joins, placement or resource/area credit",
+    "status": "provisional conditional global mandatory census over unchanged V119t/u/v and V119s geography; unresolved mandatory obligations retained; no additional ecological support, resource/area credit or placement",
     "regional_atlas": "research/reconciliation/v119q_regional_atlas.json",
     "regional_atlas_visual": "research/reconciliation/v119q_regional_atlas.svg",
     "geographic_constraints": "research/reconciliation/v119r_geographic_constraints.json",
@@ -3205,7 +3205,9 @@
     "encounter_version": "V119t",
     "identity_ledger": "research/reconciliation/v119v_identity_ledger.json",
     "identity_version": "V119v",
-    "settlement_version": "V119u"
+    "settlement_version": "V119u",
+    "mandatory_census": "research/reconciliation/v119w_mandatory_census.json",
+    "census_version": "V119w"
   },
   "m0_verification": {
     "date": "2026-12-24",
@@ -4350,5 +4352,312 @@
     },
     "unchanged_geographic_reference_sq_mi": 2052523.656462338,
     "status": "conditional local identity and dependency cases; no selected cross-case joins; all upstream obligations and unresolved evidence retained; no subsequent prompt begun"
+  },
+  "v119w_mandatory_census": {
+    "date": "2026-12-25",
+    "parent_commit": "c94b8c6c98e0f772e3d2dfb99064f30b640d7f8d",
+    "file": "research/reconciliation/v119w_mandatory_census.json",
+    "script": "scripts/compile_mandatory_census_v119w.mjs",
+    "report": "docs/MANDATORY_CENSUS_V119W.md",
+    "owner": {
+      "source": "Recovered prior Gygaxian Ecology 8 owner decision (2026-12-04 Pacific / Dec 5 UTC), subsequently reconfirmed Dec 24: 16.4M exact, ~16M shorthand; prior assistant numerical handoff retained, not primary MM evidence.",
+      "enslaved_human": {
+        "juvenile": 14400000,
+        "adult_female": 1000000,
+        "adult_male": 1000000,
+        "stipulated_adult_fraction": 0.1,
+        "maturation_years": 18,
+        "exact_total": 16400000,
+        "recorded_adult_fraction": 0.12195121951219512,
+        "conflict": "Exact stipulated counts take precedence; recorded adult share 12.195%, not 10%; no revised demography."
+      },
+      "grimlock": {
+        "adult_male": 19910,
+        "adult_female": 19910,
+        "juvenile": 19910,
+        "total": 59730
+      },
+      "illithid": {
+        "adult": 2000,
+        "elder_brain": 1,
+        "tadpoles": null
+      },
+      "human_region_historical_agricultural_reservation_sq_mi": 444632,
+      "area_reference_sq_mi": 2052523.6564623385,
+      "choice": "The 16.4M owner-stipulated slave support stock is counted once, separately from catalogue-driven mandatory living stocks; 4,000 city captive positions provisionally a subset of adult males, not additional. Free occupational encounter stock distinct from enslaved region; no stipulated free-human total recovered."
+    },
+    "reference": {
+      "pool_count": 1173,
+      "group_count": 10848,
+      "active_groups": 10848,
+      "active_individual_groups": 10529,
+      "active_individual_group_slots": 795651,
+      "selected_cases": 124,
+      "stock_by_class": {
+        "living_individual": 19350828,
+        "composite_entity": 1,
+        "nonliving_entity": 2529,
+        "temporary_manifestation": 10,
+        "physical_object": 27,
+        "egg": 1820,
+        "unresolved_entity": 534,
+        "social_unit": 5,
+        "swarm_insect": 156550000,
+        "patch": 3,
+        "collective_body": 40
+      },
+      "ordinary_living_excluding_swarm": 19350828,
+      "swarm_insects": 156550000,
+      "current_living_including_swarm": 175900828,
+      "owner_stipulated_support_living": 16400000,
+      "non_stipulated_living_including_swarm": 159500828,
+      "claim_status_counts": {
+        "unresolved": 92,
+        "allocated_conditional": 167,
+        "partial_open_lower": 6,
+        "conditional_phase_membership": 6
+      },
+      "numeric_settlement_claims_with_allocation": 43,
+      "unresolved_profile_count": 32,
+      "selected_conditional_scopes": [],
+      "context_records": 794,
+      "unresolved_context_records": 103,
+      "scoped_requirement_records": 9,
+      "physical_placement_verified": 0,
+      "ecological_feasibility": "not_demonstrated",
+      "complete_exact_world_total": null
+    },
+    "coverage": {
+      "catalogue_profiles": 693,
+      "claims": 271,
+      "variants": 137,
+      "relationships": 220,
+      "prior_cases": 212,
+      "original_active_individual_groups": 10529,
+      "original_active_individual_slots": 795651,
+      "full_exact_world_total": null,
+      "unresolved_source_obligations_remain": true,
+      "negative_fixtures": 10
+    },
+    "scenarios": [
+      {
+        "id": "githzerai_city_distinct",
+        "delta_stock_by_class": {
+          "living_individual": 100000,
+          "composite_entity": 0,
+          "nonliving_entity": 0,
+          "temporary_manifestation": 0,
+          "physical_object": 0,
+          "egg": 0,
+          "unresolved_entity": 0,
+          "social_unit": 0,
+          "swarm_insect": 0,
+          "patch": 0,
+          "collective_body": 0
+        }
+      },
+      {
+        "id": "demographic_ranks_additive",
+        "delta_stock_by_class": {
+          "living_individual": 6619,
+          "composite_entity": 0,
+          "nonliving_entity": 0,
+          "temporary_manifestation": 0,
+          "physical_object": 0,
+          "egg": 0,
+          "unresolved_entity": 0,
+          "social_unit": 0,
+          "swarm_insect": 0,
+          "patch": 0,
+          "collective_body": 0
+        }
+      },
+      {
+        "id": "mold_duergar_large_encounters",
+        "delta_stock_by_class": {
+          "living_individual": 74030,
+          "composite_entity": 0,
+          "nonliving_entity": 0,
+          "temporary_manifestation": 0,
+          "physical_object": 0,
+          "egg": 0,
+          "unresolved_entity": 0,
+          "social_unit": 0,
+          "swarm_insect": 0,
+          "patch": 0,
+          "collective_body": 0
+        }
+      },
+      {
+        "id": "whales_two_oceans_distinct",
+        "delta_stock_by_class": {
+          "living_individual": 504,
+          "composite_entity": 0,
+          "nonliving_entity": 0,
+          "temporary_manifestation": 0,
+          "physical_object": 0,
+          "egg": 0,
+          "unresolved_entity": 0,
+          "social_unit": 0,
+          "swarm_insect": 0,
+          "patch": 0,
+          "collective_body": 0
+        }
+      },
+      {
+        "id": "human_occupations_disjoint",
+        "delta_stock_by_class": {
+          "living_individual": 287,
+          "composite_entity": 0,
+          "nonliving_entity": 0,
+          "temporary_manifestation": 0,
+          "physical_object": 0,
+          "egg": 0,
+          "unresolved_entity": 0,
+          "social_unit": 0,
+          "swarm_insect": 0,
+          "patch": 0,
+          "collective_body": 0
+        }
+      },
+      {
+        "id": "illithid_captives_distinct_untyped",
+        "delta_stock_by_class": {
+          "living_individual": 0,
+          "composite_entity": 0,
+          "nonliving_entity": 0,
+          "temporary_manifestation": 0,
+          "physical_object": 0,
+          "egg": 0,
+          "unresolved_entity": 4000,
+          "social_unit": 0,
+          "swarm_insect": 0,
+          "patch": 0,
+          "collective_body": 0
+        }
+      },
+      {
+        "id": "foxwoman_daughter_absent",
+        "delta_stock_by_class": {
+          "living_individual": -1,
+          "composite_entity": 0,
+          "nonliving_entity": 0,
+          "temporary_manifestation": 0,
+          "physical_object": 0,
+          "egg": 0,
+          "unresolved_entity": 0,
+          "social_unit": 0,
+          "swarm_insect": 0,
+          "patch": 0,
+          "collective_body": 0
+        }
+      },
+      {
+        "id": "nixie_80_member_tribe",
+        "delta_stock_by_class": {
+          "living_individual": -40,
+          "composite_entity": 0,
+          "nonliving_entity": 0,
+          "temporary_manifestation": 0,
+          "physical_object": 0,
+          "egg": 0,
+          "unresolved_entity": 0,
+          "social_unit": 0,
+          "swarm_insect": 0,
+          "patch": 0,
+          "collective_body": 0
+        }
+      },
+      {
+        "id": "sahuagin_offices_distinct",
+        "delta_stock_by_class": {
+          "living_individual": 135,
+          "composite_entity": 0,
+          "nonliving_entity": 0,
+          "temporary_manifestation": 0,
+          "physical_object": 0,
+          "egg": 0,
+          "unresolved_entity": 0,
+          "social_unit": 0,
+          "swarm_insect": 0,
+          "patch": 0,
+          "collective_body": 0
+        }
+      },
+      {
+        "id": "tinker_colony_distinct",
+        "delta_stock_by_class": {
+          "living_individual": 400,
+          "composite_entity": 0,
+          "nonliving_entity": 0,
+          "temporary_manifestation": 0,
+          "physical_object": 0,
+          "egg": 0,
+          "unresolved_entity": 0,
+          "social_unit": 0,
+          "swarm_insect": 0,
+          "patch": 0,
+          "collective_body": 0
+        }
+      },
+      {
+        "id": "horse_lacedon_reading_1",
+        "delta_stock_by_class": {
+          "living_individual": 1265,
+          "composite_entity": 0,
+          "nonliving_entity": 299,
+          "temporary_manifestation": 0,
+          "physical_object": 0,
+          "egg": 0,
+          "unresolved_entity": 0,
+          "social_unit": 0,
+          "swarm_insect": 0,
+          "patch": 0,
+          "collective_body": 0
+        }
+      },
+      {
+        "id": "horse_lacedon_reading_2",
+        "delta_stock_by_class": {
+          "living_individual": 455,
+          "composite_entity": 0,
+          "nonliving_entity": 21,
+          "temporary_manifestation": 0,
+          "physical_object": 0,
+          "egg": 0,
+          "unresolved_entity": 0,
+          "social_unit": 0,
+          "swarm_insect": 0,
+          "patch": 0,
+          "collective_body": 0
+        }
+      },
+      {
+        "id": "guard_and_denominator_alternatives",
+        "delta_stock_by_class": {
+          "living_individual": 38,
+          "composite_entity": 0,
+          "nonliving_entity": 0,
+          "temporary_manifestation": 0,
+          "physical_object": 0,
+          "egg": 0,
+          "unresolved_entity": 0,
+          "social_unit": 0,
+          "swarm_insect": 0,
+          "patch": 0,
+          "collective_body": 0
+        }
+      }
+    ],
+    "validation": {
+      "targeted": "Python catalogue and seven Node entrypoints passed; 10 invalid fixtures rejected",
+      "full_gate": "94/94 entrypoints passed, 7/7 exact historical artifact groups, authorized PDF checksum matched; run again at resulting commit",
+      "historical_forest_feasibility": "10/10 failed; exact V119p.1 reservation untested",
+      "physical_placement_verified": 0,
+      "fresh_primary_source_adjudication": false
+    },
+    "additional_ecological_support_quantities": null,
+    "resource_credit_authorized": false,
+    "area_credit_authorized": false
   }
 }

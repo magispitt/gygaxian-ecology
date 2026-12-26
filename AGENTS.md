@@ -130,3 +130,23 @@ the V118a maximum-only 27; actual qualified creators, inventory and
 material availability unresolved. Owner human/illithid/grimlock decisions
 and V119p.1 geography unchanged. Do not proceed to the global census until
 the owner gives the next prompt.
+
+
+## V119w mandatory census (M2 Prompt 8)
+
+Use `research/reconciliation/v119w_mandatory_census.json` and its
+hash-linked partitions, with [docs/MANDATORY_CENSUS_V119W.md](docs/MANDATORY_CENSUS_V119W.md).
+Reproduce `node scripts/compile_mandatory_census_v119w.mjs` and the full
+`python scripts/verify_baseline_v119p.py` gate. V119t/u/v remain evidence;
+do not sum their local certificates. Global pool ID/half-open range,
+explicit role parents and phase restrictions govern memberships.
+Preserve permanent Option A and all unresolved obligations; conditional
+reference allocations are not verified placement, a complete finite
+global census, or a feasibility certificate. Apply alternative patches
+to separate reference copies only. Keep living, nonliving, swarm,
+temporary, egg, historical and collective units distinct. Preserve the
+exact owner human/illithid/grimlock stocks and the recorded adult-share
+discrepancy; no automatic demographic revision. Support ledger separates
+mandatory dependents and historical production from deferred M3 ecology.
+No resource/area credits; retain all historical failures and the
+unchanged V119p.1 area reference. Stop before M3 pending owner direction.

@@ -1,0 +1,1158 @@
+{
+  "version": "V119w",
+  "scope": "M2 Prompt 8 global provisional mandatory census. Exact current allocations within reference or separately replayable alternatives, not a complete finite census or accommodation proof.",
+  "source_id": "MM2E_1994",
+  "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "source_verification": "Inherited source evidence and owner decision recovered from prior conversation; checksum only; no fresh primary image/prose adjudication.",
+  "policy": "Permanent Option A. Group IDs scope:size, one group per attainable size, disjoint globally across current groups except explicit compatible nested V119v occupational parents. Each scenario has one shared namespace; group codec scope_groups uses pool_dictionary/source_dictionary indexes and [pool_index,start,n]; group IDs scope:size; packed alternative group upserts replace by ID, remove listed group_remove_ids. Alternative patches REPLACE reference records, never sum. Species keys are provisional lineage/aggregate categories, not independent species claims. Current stock classes disjoint; historical phases and support quantities separate. Region is candidate accounting/site-route, not capacity or placement.",
+  "inputs": {
+    "research/reconciliation/v119t_encounter_register.json": "699608c6f9cbf2c33f18b5f8987b7e7b475e65b64229948cbb067a38a99f42b6",
+    "research/reconciliation/v119u_settlement_census.json": "6a9ba7a47927660f9f53221405d6ac49df87cf4f2a74e1827e6a349b4f6589d5",
+    "research/reconciliation/v119v_identity_ledger.json": "d813fbab2c0cc712ba5a197279432c33af85059db25f84ce9a730fb2a969baf2",
+    "research/reconciliation/v113_unified_claim_ledger.json": "746b3e52ca3590a8a177f8573bfce3532ec621fb7adecae9bdad002d0dd3c9da",
+    "research/reconciliation/v119s_habitat_coverage.json": "64e54c4704fb921273d1bdaf263ed6bf0e210ff2c4ea6a0a631eadc2806c204f",
+    "research/reconciliation/v119r_geographic_constraints.json": "02310d7d68cce4d7544a431b5ec5f74c032a623ba87715f44b7f90cc4e371417",
+    "research/reconciliation/v119q_regional_atlas.json": "a8bee02d1f263633b7dc1d4c04a79f56b3d38c8d8d3045b5bf0935bafb9b61de",
+    "research/reconciliation/v118a_dependent_stocks.json": "9353bc4e733f409a069b8e8e0c915d58d73324c51fa243a97eb77ad66677d645",
+    "data/scoped_requirements_v119o.json": "00c3e7e7db48828158e6866470f6e033171c9aa2351b528462a1fb29c0027ccf",
+    "research/reconciliation/v119v_production.json": "99da8f16663e408705a873077187dc09005e9c67cff624ff7a6cd42e0a9c2e95",
+    "research/reconciliation/v119t_encounter_register_1.json": "53d2114b032417c56f3362e61fc1903ad55d28891df5b5a9361d177daba49728",
+    "research/reconciliation/v119t_encounter_register_2.json": "297487fe006c20e251d452c7653b53d156c65cc869ae232b95f06f45a6539df5",
+    "research/reconciliation/v119t_encounter_register_3.json": "9e3db5502a7e7ee828b142e13dcc7661366fac3444e7f107ccc11090cb1deec0",
+    "research/reconciliation/v119t_encounter_register_4.json": "deafd55242a86925361c49b2fc2bad69f5c8b61732c76758c12f00711a155dd3",
+    "research/reconciliation/v119u_membership_cases_1.json": "272b8747d0d2f41f0655ee2a7fc3aa3624d9f26ef89d64cf1716747012301911",
+    "research/reconciliation/v119u_membership_cases_2.json": "a02e3ca9cb920185c405281e0ab196dbb24c7b23990872e405363f49b0fa6ad9",
+    "research/reconciliation/v119u_membership_cases_3.json": "3e05eafaedcf33fa5effd3d73f6c8b84c1def30b9fab20c3614fbb707e6fff53",
+    "research/reconciliation/v119u_membership_cases_4.json": "92e6e7a7fcab72fa41be1077099380fb19578fc4294744f67770ce6442b3ae6e",
+    "research/reconciliation/v119v_cases_1.json": "db98e93f5b0e49d20f7f83aa8bbea60fe89ca9adbd07d48f47f00aebb930b05d",
+    "research/reconciliation/v119v_cases_2.json": "500e79743417ffd29b0d9a7d6beb0d00c4c62206c82e762787c2a54d0db81317",
+    "research/reconciliation/v119v_cases_3.json": "dbd6cca30b281290b83476f56402673eb90fe104678218c23686998663428b79",
+    "research/reconciliation/v119v_cases_4.json": "4478bc7541c681de8ea3da73c37263bbae81062fe4ff016efcd6f2ce1324aaa7",
+    "research/reconciliation/v119v_cases_5.json": "aae2506a9ba7309f3ab2ece2462174ae2b92c833476fa1868fa6f935409dc0ec",
+    "research/reconciliation/v119v_cases_6.json": "b0b5fd7307ab331dd58250a5978f68a8e63651b9de308f83646be294bf564001",
+    "research/reconciliation/v119v_cases_7.json": "f8f462e2934c50e836990f4523b6d0bb60c57f514e296142ab961a34bd647c71",
+    "research/reconciliation/v119v_holds_1.json": "5143f5105046ea42b5c1fc2de4d4995377b79c2d225a3c7d49ae4659fd812a0e",
+    "research/reconciliation/v119v_holds_2.json": "2e939dc9c4ad03d028e2c5251655950afedd428259e45079977ab3d22be69d61",
+    "research/reconciliation/v119v_holds_3.json": "e1cc9f07c9a8ca9a29e4128a24847787c467cfc421280841738d2ee52a2769ad",
+    "research/reconciliation/v119v_variants.json": "5d90ea65c655d5a2f3134cc0ca2e61e2e9eff7be12f9e6611ec57b38ecac2ce4",
+    "research/reconciliation/v113_profile_ledger_1.json": "b2d643d1327a1ac43f7e0db69ac848b699b76d239e8bf34f33d13c1ef1d28378",
+    "research/reconciliation/v113_profile_ledger_2.json": "2b0db8e678d5cc5bc94eb9df1dad12b91811d03ae0c2b38ca83a302b22bccca5",
+    "research/reconciliation/v113_profile_ledger_3.json": "5e12f9c92b99863d917ffacf49be5947bdedf92baa5413c9389c3ff6553a4fd2",
+    "research/reconciliation/v113_profile_ledger_4.json": "5d2083ffd3d93659d81c79885359c224d96873abf92da00587327d3ec7b64534"
+  },
+  "parts": [
+    {
+      "path": "research/reconciliation/v119w_pools_1.json",
+      "sha256": "26b9856580684bdd79fe50c6fff7d0a830e704d247ad07229774ab4901cd91c5",
+      "pools": 123
+    },
+    {
+      "path": "research/reconciliation/v119w_pools_2.json",
+      "sha256": "9066381f0f14199133648ebd0097fc7776dc11732b7bd0a401aaba57a6c411a1",
+      "pools": 130
+    },
+    {
+      "path": "research/reconciliation/v119w_pools_3.json",
+      "sha256": "9d48465a3a571868e6cb11fed3ce86a3d98f54c0442a89696f17745e9f0f5ad5",
+      "pools": 131
+    },
+    {
+      "path": "research/reconciliation/v119w_pools_4.json",
+      "sha256": "8bbca3732896fc96abedd722efca07a4d0d3a6bea911d1a1979bfd58e4ded44a",
+      "pools": 132
+    },
+    {
+      "path": "research/reconciliation/v119w_pools_5.json",
+      "sha256": "c2d8feda5c117f5b5f1f51b7a4eb9df34f9f81fc6e4b0f999ee082ec5e5a83ba",
+      "pools": 129
+    },
+    {
+      "path": "research/reconciliation/v119w_pools_6.json",
+      "sha256": "50c0a8399186801ce4127030042e1d3105bd795d3d56074b5d2a08a339d6f2cd",
+      "pools": 123
+    },
+    {
+      "path": "research/reconciliation/v119w_pools_7.json",
+      "sha256": "5974958a8cb8f4dbc45801a391a1512180123f3d7fa0c3eb39a34c671bc43f30",
+      "pools": 123
+    },
+    {
+      "path": "research/reconciliation/v119w_pools_8.json",
+      "sha256": "f1c17e6bc50a52967e949dafff959e08ff08478f5ac655ca6b8503688d24c926",
+      "pools": 123
+    },
+    {
+      "path": "research/reconciliation/v119w_pools_9.json",
+      "sha256": "7d24964268bedc008862d0a214c8d7852e55a2b013c5f0086a4e26e04e8bf173",
+      "pools": 124
+    },
+    {
+      "path": "research/reconciliation/v119w_pools_10.json",
+      "sha256": "0ee0f3b9f9b1dcc44e4d656a2e6f2d2c0547f0651dddbcaafb1519e068c3b2f1",
+      "pools": 35
+    },
+    {
+      "path": "research/reconciliation/v119w_groups_1.json",
+      "sha256": "e9f985606d82adee2fa6e1f145dada704fdc59e7508d390adfb7dd1d2c135250",
+      "scope_groups": 143
+    },
+    {
+      "path": "research/reconciliation/v119w_groups_2.json",
+      "sha256": "e10638530e9909eae0123ae3fa9bffeede70eebf242efc4ca80dac1a95f78482",
+      "scope_groups": 22
+    },
+    {
+      "path": "research/reconciliation/v119w_groups_3.json",
+      "sha256": "9744d9ad7b7ff6a6baae1a44eb10e498f4638e6f3380e2c264b816a8de3538b2",
+      "scope_groups": 90
+    },
+    {
+      "path": "research/reconciliation/v119w_groups_4.json",
+      "sha256": "30671c0c048856a9d87708be0a68444345ade7c3d278346a63ab761f487792e7",
+      "scope_groups": 56
+    },
+    {
+      "path": "research/reconciliation/v119w_groups_5.json",
+      "sha256": "6f5e9fbdb226874e4a22d8c9e136b49d283c357551451c45fdfedf0237cb06b5",
+      "scope_groups": 56
+    },
+    {
+      "path": "research/reconciliation/v119w_groups_6.json",
+      "sha256": "22e4bc1f91f3f3142c2feaf163fb30bed28d04321ceb4272a04b8840ed722c4a",
+      "scope_groups": 66
+    },
+    {
+      "path": "research/reconciliation/v119w_groups_7.json",
+      "sha256": "8f3c9cd5c264ab103a6ab202e6dcfc7f66e6a024a97fb037a5c863e139f8ee22",
+      "scope_groups": 120
+    },
+    {
+      "path": "research/reconciliation/v119w_groups_8.json",
+      "sha256": "3f665aab063321ef9f88668987809482cf294abaaff3d6c707f47c6c41794e0b",
+      "scope_groups": 110
+    },
+    {
+      "path": "research/reconciliation/v119w_claims_1.json",
+      "sha256": "1ac4fb1e0a4f81d7590552ce279f89075d12322815010af07db45b49d993ab4b",
+      "claims": 117
+    },
+    {
+      "path": "research/reconciliation/v119w_claims_2.json",
+      "sha256": "c9f6e2a6b55532fe14cfdb455dda73e70f1f0af9fb00e4d62f530d2fc6bb1eae",
+      "claims": 144
+    },
+    {
+      "path": "research/reconciliation/v119w_claims_3.json",
+      "sha256": "9f70b62581dad19e185bb626485810390f9cb0843a6566910a20c6411168336e",
+      "claims": 10
+    },
+    {
+      "path": "research/reconciliation/v119w_case_index_1.json",
+      "sha256": "5a6f437bb4f39322641942ae24e968130ce5acd947e03bedcd9417cebabd6d70",
+      "cases": 149
+    },
+    {
+      "path": "research/reconciliation/v119w_case_index_2.json",
+      "sha256": "5b1955f449fc99360a65bfbc7681eac26af74533a4c464686d29aa9b02453f58",
+      "cases": 63
+    },
+    {
+      "path": "research/reconciliation/v119w_dimensions_1.json",
+      "sha256": "e967f15b09749f6783434b86c021050e140ede0895d1e04fb520eb0143f4a3d5",
+      "dimensions": 540
+    },
+    {
+      "path": "research/reconciliation/v119w_dimensions_2.json",
+      "sha256": "185c0ea4054d2fec0f9e087d14a10cf45b42764b5f061ee9f23eba98e12f8225",
+      "dimensions": 237
+    },
+    {
+      "path": "research/reconciliation/v119w_profile_index_1.json",
+      "sha256": "4083b07ffe5feb5237d47688150d02e4e3e3e534e53f1eee14b12eddc5b1924c",
+      "profiles": 362
+    },
+    {
+      "path": "research/reconciliation/v119w_profile_index_2.json",
+      "sha256": "0e8a72e0a7750d72f8c72da43601081df2bee1b5b99e9cb3c3366f10bbfe35bf",
+      "profiles": 331
+    },
+    {
+      "path": "research/reconciliation/v119w_scope_index_1.json",
+      "sha256": "b9d831f93965d8195c8f3b52a5207e0155a9152aeb4872995447c4cbfe29020f",
+      "scopes": 452
+    },
+    {
+      "path": "research/reconciliation/v119w_scope_index_2.json",
+      "sha256": "b1ced6ba40e7db6cd24536550d9e47bfb29833c93b894cbbcf6a3d903d834035",
+      "scopes": 241
+    },
+    {
+      "path": "research/reconciliation/v119w_context_index_1.json",
+      "sha256": "57c07d922847f5095778c3c49ca1b065aecd9750878b32fa0ca2f79169ec7114",
+      "contexts": 410
+    },
+    {
+      "path": "research/reconciliation/v119w_context_index_2.json",
+      "sha256": "9e33e2764b10740c6ca7967dfce71b961015c80141e953ad9505facd37a52bf7",
+      "contexts": 384
+    },
+    {
+      "path": "research/reconciliation/v119w_scoped_requirements.json",
+      "sha256": "dc9563df7446cd667725c45b45beaa2d618ec046e4c6654b010cb488c9a2637d"
+    },
+    {
+      "path": "research/reconciliation/v119w_subtotals_by_taxon_1.json",
+      "sha256": "196c103a937f888f0dcaf7d1f2f7e14fc1cda960f607ad88c687faabb93230ff",
+      "by_taxon": 663
+    },
+    {
+      "path": "research/reconciliation/v119w_subtotals_by_region_1.json",
+      "sha256": "57718ffd5daa5a01aa384589be92472adedeed81b66f103bd9d75e37aff03e8c",
+      "by_region": 58
+    },
+    {
+      "path": "research/reconciliation/v119w_subtotals_by_stage_1.json",
+      "sha256": "87c82a5b80e2b7cc167a08160b628797b31e7fb992a42e85a83c925b1c949e38",
+      "by_stage": 770
+    },
+    {
+      "path": "research/reconciliation/v119w_subtotals_by_plane_1.json",
+      "sha256": "875f63d578accae44270ca2cea1eb776eb8a4d41e1591aaf1204ece133d9c721",
+      "by_plane": 28
+    },
+    {
+      "path": "research/reconciliation/v119w_subtotals_by_role_1.json",
+      "sha256": "a6ed4db2421d3a7208b534371fb49fb637ae7ebbdcb9622a9d9fd7c3cedd9c94",
+      "by_role": 15
+    },
+    {
+      "path": "research/reconciliation/v119w_support_1.json",
+      "sha256": "413f9046b887b01af5d672af80705470232002c751db2388053a57bed485f5fa",
+      "routes": 112
+    },
+    {
+      "path": "research/reconciliation/v119w_support_profile_index_1.json",
+      "sha256": "da476f1af8cd5e02f8f51be8c90096454b2cfcd02ffd3ae5522e767658410176",
+      "profiles": 656
+    },
+    {
+      "path": "research/reconciliation/v119w_support_profile_index_2.json",
+      "sha256": "701213d5305567c4f41577de2322324a3b5c374d14d575bd3e8c82d63b23fd2d",
+      "profiles": 37
+    },
+    {
+      "path": "research/reconciliation/v119w_support_ledger.json",
+      "sha256": "0ab3177f549f79b2c8d8240e0195edb6ea818541cf74010b1ed634a5004f0030"
+    },
+    {
+      "path": "research/reconciliation/v119w_unresolved_1.json",
+      "sha256": "c8b54bcc98887890a1b5ff1c3f5eda099c1b32db047b3c3e0bee45378c9b3b9c",
+      "obligations": 345
+    },
+    {
+      "path": "research/reconciliation/v119w_unresolved_2.json",
+      "sha256": "9bed9786e7bd4442eaab6e7fae75b6750bd695d29fa9edccc4270ee98aca21c2",
+      "obligations": 366
+    },
+    {
+      "path": "research/reconciliation/v119w_unresolved_3.json",
+      "sha256": "9dc19d2f5878432eca86a4a47251beedfee768e591048cb9703c0669650b4077",
+      "obligations": 390
+    },
+    {
+      "path": "research/reconciliation/v119w_unresolved_4.json",
+      "sha256": "73a2b0297b2bc2cd875be8302c3bb387d1881569af51c3cdea1476f715409153",
+      "obligations": 167
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_githzerai_city_distinct.json",
+      "sha256": "654bd7f04ef91b1f7bb735e2172b3a03d4740804970e20d5bf413850a82f0f5d"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_demographic_ranks_additive.json",
+      "sha256": "d2c9dfbe341c11395c09510c68cc8ffa4d1fd2c23e1b6df3782e932a245fa23c"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_mold_duergar_large_encounters.json",
+      "sha256": "574313ffd1032842a300f7a167d5de41c6378af8000280fda3c69349fd7a8938"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_whales_two_oceans_distinct.json",
+      "sha256": "605204257d32a5733b39963e304ab9a47bd1291bfb14bf8e42f223af5faf183a"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_human_occupations_disjoint.json",
+      "sha256": "b4f90a67e7a40ae417d105ebd43c075ab0668ae79c06386320fb85456f5e95ed"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_illithid_captives_distinct_untyped.json",
+      "sha256": "e9da2e4bdc4fb3a8440dbeb8a8abee09c1ce98bdefead01dd8a65c07206bfc5f"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_foxwoman_daughter_absent.json",
+      "sha256": "5f54801f74ca564dce0bb66101577005398ebbae6f6f393c437de96fe3bd9965"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_nixie_80_member_tribe.json",
+      "sha256": "c1598c81637858ce5253f84329a5e8b6e61950972c78089c7549147a4addd45a"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_sahuagin_offices_distinct.json",
+      "sha256": "c75a8133c5edbe114a34b4b74448ee6c9e9906aa5e20792762ae68301f2f7bd3"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_tinker_colony_distinct.json",
+      "sha256": "285792b5843860c7ae77594b41e7c7897ae8eccc4396ba70df52dd25ebe6bb31"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_horse_lacedon_reading_1.json",
+      "sha256": "520303fb07e688e3bd2327b5bea46b61331aaa04dba7d0485b640c33b98c6cb8"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_horse_lacedon_reading_2.json",
+      "sha256": "f3d56f706634e9bfc105637b5402341d4fc6d3f7f97b2004dcdf865a0db87a51"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_guard_and_denominator_alternatives.json",
+      "sha256": "089316199ad3ff9fe483bdf4889adeb9a823ef814ff9d7ef7b2687571458b01f"
+    }
+  ],
+  "owner": {
+    "source": "Recovered prior Gygaxian Ecology 8 owner decision (2026-12-04 Pacific / Dec 5 UTC), subsequently reconfirmed Dec 24: 16.4M exact, ~16M shorthand; prior assistant numerical handoff retained, not primary MM evidence.",
+    "enslaved_human": {
+      "juvenile": 14400000,
+      "adult_female": 1000000,
+      "adult_male": 1000000,
+      "stipulated_adult_fraction": 0.1,
+      "maturation_years": 18,
+      "exact_total": 16400000,
+      "recorded_adult_fraction": 0.12195121951219512,
+      "conflict": "Exact stipulated counts take precedence; recorded adult share 12.195%, not 10%; no revised demography."
+    },
+    "grimlock": {
+      "adult_male": 19910,
+      "adult_female": 19910,
+      "juvenile": 19910,
+      "total": 59730
+    },
+    "illithid": {
+      "adult": 2000,
+      "elder_brain": 1,
+      "tadpoles": null
+    },
+    "human_region_historical_agricultural_reservation_sq_mi": 444632,
+    "area_reference_sq_mi": 2052523.6564623385,
+    "choice": "The 16.4M owner-stipulated slave support stock is counted once, separately from catalogue-driven mandatory living stocks; 4,000 city captive positions provisionally a subset of adult males, not additional. Free occupational encounter stock distinct from enslaved region; no stipulated free-human total recovered."
+  },
+  "reference": {
+    "pool_count": 1173,
+    "group_count": 10848,
+    "active_groups": 10848,
+    "active_individual_groups": 10529,
+    "active_individual_group_slots": 795651,
+    "selected_cases": 124,
+    "stock_by_class": {
+      "living_individual": 19350828,
+      "composite_entity": 1,
+      "nonliving_entity": 2529,
+      "temporary_manifestation": 10,
+      "physical_object": 27,
+      "egg": 1820,
+      "unresolved_entity": 534,
+      "social_unit": 5,
+      "swarm_insect": 156550000,
+      "patch": 3,
+      "collective_body": 40
+    },
+    "ordinary_living_excluding_swarm": 19350828,
+    "swarm_insects": 156550000,
+    "current_living_including_swarm": 175900828,
+    "owner_stipulated_support_living": 16400000,
+    "non_stipulated_living_including_swarm": 159500828,
+    "claim_status_counts": {
+      "unresolved": 92,
+      "allocated_conditional": 167,
+      "partial_open_lower": 6,
+      "conditional_phase_membership": 6
+    },
+    "numeric_settlement_claims_with_allocation": 43,
+    "unresolved_profile_count": 32,
+    "selected_conditional_scopes": [],
+    "context_records": 794,
+    "unresolved_context_records": 103,
+    "scoped_requirement_records": 9,
+    "physical_placement_verified": 0,
+    "ecological_feasibility": "not_demonstrated",
+    "complete_exact_world_total": null
+  },
+  "scenarios": [
+    {
+      "id": "githzerai_city_distinct",
+      "summary": {
+        "pool_count": 1174,
+        "group_count": 10848,
+        "active_groups": 10848,
+        "active_individual_groups": 10529,
+        "active_individual_group_slots": 795651,
+        "selected_cases": 124,
+        "stock_by_class": {
+          "living_individual": 19450828,
+          "composite_entity": 1,
+          "nonliving_entity": 2529,
+          "temporary_manifestation": 10,
+          "physical_object": 27,
+          "egg": 1820,
+          "unresolved_entity": 534,
+          "social_unit": 5,
+          "swarm_insect": 156550000,
+          "patch": 3,
+          "collective_body": 40
+        },
+        "ordinary_living_excluding_swarm": 19450828,
+        "swarm_insects": 156550000,
+        "current_living_including_swarm": 176000828,
+        "owner_stipulated_support_living": 16400000,
+        "non_stipulated_living_including_swarm": 159600828,
+        "claim_status_counts": {
+          "unresolved": 92,
+          "allocated_conditional": 167,
+          "partial_open_lower": 6,
+          "conditional_phase_membership": 6
+        },
+        "numeric_settlement_claims_with_allocation": 43,
+        "unresolved_profile_count": 32,
+        "selected_conditional_scopes": [],
+        "context_records": 794,
+        "unresolved_context_records": 103,
+        "scoped_requirement_records": 9,
+        "physical_placement_verified": 0,
+        "ecological_feasibility": "not_demonstrated",
+        "complete_exact_world_total": null
+      },
+      "delta_stock_by_class": {
+        "living_individual": 100000,
+        "composite_entity": 0,
+        "nonliving_entity": 0,
+        "temporary_manifestation": 0,
+        "physical_object": 0,
+        "egg": 0,
+        "unresolved_entity": 0,
+        "social_unit": 0,
+        "swarm_insect": 0,
+        "patch": 0,
+        "collective_body": 0
+      }
+    },
+    {
+      "id": "demographic_ranks_additive",
+      "summary": {
+        "pool_count": 1178,
+        "group_count": 10848,
+        "active_groups": 10848,
+        "active_individual_groups": 10529,
+        "active_individual_group_slots": 795651,
+        "selected_cases": 124,
+        "stock_by_class": {
+          "living_individual": 19357447,
+          "composite_entity": 1,
+          "nonliving_entity": 2529,
+          "temporary_manifestation": 10,
+          "physical_object": 27,
+          "egg": 1820,
+          "unresolved_entity": 534,
+          "social_unit": 5,
+          "swarm_insect": 156550000,
+          "patch": 3,
+          "collective_body": 40
+        },
+        "ordinary_living_excluding_swarm": 19357447,
+        "swarm_insects": 156550000,
+        "current_living_including_swarm": 175907447,
+        "owner_stipulated_support_living": 16400000,
+        "non_stipulated_living_including_swarm": 159507447,
+        "claim_status_counts": {
+          "unresolved": 92,
+          "allocated_conditional": 167,
+          "partial_open_lower": 6,
+          "conditional_phase_membership": 6
+        },
+        "numeric_settlement_claims_with_allocation": 43,
+        "unresolved_profile_count": 32,
+        "selected_conditional_scopes": [],
+        "context_records": 794,
+        "unresolved_context_records": 103,
+        "scoped_requirement_records": 9,
+        "physical_placement_verified": 0,
+        "ecological_feasibility": "not_demonstrated",
+        "complete_exact_world_total": null
+      },
+      "delta_stock_by_class": {
+        "living_individual": 6619,
+        "composite_entity": 0,
+        "nonliving_entity": 0,
+        "temporary_manifestation": 0,
+        "physical_object": 0,
+        "egg": 0,
+        "unresolved_entity": 0,
+        "social_unit": 0,
+        "swarm_insect": 0,
+        "patch": 0,
+        "collective_body": 0
+      }
+    },
+    {
+      "id": "mold_duergar_large_encounters",
+      "summary": {
+        "pool_count": 1172,
+        "group_count": 11219,
+        "active_groups": 10848,
+        "active_individual_groups": 10529,
+        "active_individual_group_slots": 795651,
+        "selected_cases": 124,
+        "stock_by_class": {
+          "living_individual": 19424858,
+          "composite_entity": 1,
+          "nonliving_entity": 2529,
+          "temporary_manifestation": 10,
+          "physical_object": 27,
+          "egg": 1820,
+          "unresolved_entity": 534,
+          "social_unit": 5,
+          "swarm_insect": 156550000,
+          "patch": 3,
+          "collective_body": 40
+        },
+        "ordinary_living_excluding_swarm": 19424858,
+        "swarm_insects": 156550000,
+        "current_living_including_swarm": 175974858,
+        "owner_stipulated_support_living": 16400000,
+        "non_stipulated_living_including_swarm": 159574858,
+        "claim_status_counts": {
+          "unresolved": 92,
+          "allocated_conditional": 167,
+          "partial_open_lower": 6,
+          "conditional_phase_membership": 6
+        },
+        "numeric_settlement_claims_with_allocation": 43,
+        "unresolved_profile_count": 32,
+        "selected_conditional_scopes": [
+          "S0124:large_if_encounters",
+          "S0324:large_if_encounters"
+        ],
+        "context_records": 794,
+        "unresolved_context_records": 103,
+        "scoped_requirement_records": 9,
+        "physical_placement_verified": 0,
+        "ecological_feasibility": "not_demonstrated",
+        "complete_exact_world_total": null
+      },
+      "delta_stock_by_class": {
+        "living_individual": 74030,
+        "composite_entity": 0,
+        "nonliving_entity": 0,
+        "temporary_manifestation": 0,
+        "physical_object": 0,
+        "egg": 0,
+        "unresolved_entity": 0,
+        "social_unit": 0,
+        "swarm_insect": 0,
+        "patch": 0,
+        "collective_body": 0
+      }
+    },
+    {
+      "id": "whales_two_oceans_distinct",
+      "summary": {
+        "pool_count": 1175,
+        "group_count": 10848,
+        "active_groups": 10848,
+        "active_individual_groups": 10529,
+        "active_individual_group_slots": 795651,
+        "selected_cases": 124,
+        "stock_by_class": {
+          "living_individual": 19351332,
+          "composite_entity": 1,
+          "nonliving_entity": 2529,
+          "temporary_manifestation": 10,
+          "physical_object": 27,
+          "egg": 1820,
+          "unresolved_entity": 534,
+          "social_unit": 5,
+          "swarm_insect": 156550000,
+          "patch": 3,
+          "collective_body": 40
+        },
+        "ordinary_living_excluding_swarm": 19351332,
+        "swarm_insects": 156550000,
+        "current_living_including_swarm": 175901332,
+        "owner_stipulated_support_living": 16400000,
+        "non_stipulated_living_including_swarm": 159501332,
+        "claim_status_counts": {
+          "unresolved": 92,
+          "allocated_conditional": 167,
+          "partial_open_lower": 6,
+          "conditional_phase_membership": 6
+        },
+        "numeric_settlement_claims_with_allocation": 43,
+        "unresolved_profile_count": 32,
+        "selected_conditional_scopes": [],
+        "context_records": 794,
+        "unresolved_context_records": 103,
+        "scoped_requirement_records": 9,
+        "physical_placement_verified": 0,
+        "ecological_feasibility": "not_demonstrated",
+        "complete_exact_world_total": null
+      },
+      "delta_stock_by_class": {
+        "living_individual": 504,
+        "composite_entity": 0,
+        "nonliving_entity": 0,
+        "temporary_manifestation": 0,
+        "physical_object": 0,
+        "egg": 0,
+        "unresolved_entity": 0,
+        "social_unit": 0,
+        "swarm_insect": 0,
+        "patch": 0,
+        "collective_body": 0
+      }
+    },
+    {
+      "id": "human_occupations_disjoint",
+      "summary": {
+        "pool_count": 1175,
+        "group_count": 10848,
+        "active_groups": 10848,
+        "active_individual_groups": 10529,
+        "active_individual_group_slots": 795651,
+        "selected_cases": 124,
+        "stock_by_class": {
+          "living_individual": 19351115,
+          "composite_entity": 1,
+          "nonliving_entity": 2529,
+          "temporary_manifestation": 10,
+          "physical_object": 27,
+          "egg": 1820,
+          "unresolved_entity": 534,
+          "social_unit": 5,
+          "swarm_insect": 156550000,
+          "patch": 3,
+          "collective_body": 40
+        },
+        "ordinary_living_excluding_swarm": 19351115,
+        "swarm_insects": 156550000,
+        "current_living_including_swarm": 175901115,
+        "owner_stipulated_support_living": 16400000,
+        "non_stipulated_living_including_swarm": 159501115,
+        "claim_status_counts": {
+          "unresolved": 92,
+          "allocated_conditional": 167,
+          "partial_open_lower": 6,
+          "conditional_phase_membership": 6
+        },
+        "numeric_settlement_claims_with_allocation": 43,
+        "unresolved_profile_count": 32,
+        "selected_conditional_scopes": [],
+        "context_records": 794,
+        "unresolved_context_records": 101,
+        "scoped_requirement_records": 9,
+        "physical_placement_verified": 0,
+        "ecological_feasibility": "not_demonstrated",
+        "complete_exact_world_total": null
+      },
+      "delta_stock_by_class": {
+        "living_individual": 287,
+        "composite_entity": 0,
+        "nonliving_entity": 0,
+        "temporary_manifestation": 0,
+        "physical_object": 0,
+        "egg": 0,
+        "unresolved_entity": 0,
+        "social_unit": 0,
+        "swarm_insect": 0,
+        "patch": 0,
+        "collective_body": 0
+      }
+    },
+    {
+      "id": "illithid_captives_distinct_untyped",
+      "summary": {
+        "pool_count": 1173,
+        "group_count": 10848,
+        "active_groups": 10848,
+        "active_individual_groups": 10529,
+        "active_individual_group_slots": 795651,
+        "selected_cases": 124,
+        "stock_by_class": {
+          "living_individual": 19350828,
+          "unresolved_entity": 4534,
+          "composite_entity": 1,
+          "nonliving_entity": 2529,
+          "temporary_manifestation": 10,
+          "physical_object": 27,
+          "egg": 1820,
+          "social_unit": 5,
+          "swarm_insect": 156550000,
+          "patch": 3,
+          "collective_body": 40
+        },
+        "ordinary_living_excluding_swarm": 19350828,
+        "swarm_insects": 156550000,
+        "current_living_including_swarm": 175900828,
+        "owner_stipulated_support_living": 16400000,
+        "non_stipulated_living_including_swarm": 159500828,
+        "claim_status_counts": {
+          "unresolved": 92,
+          "allocated_conditional": 167,
+          "partial_open_lower": 6,
+          "conditional_phase_membership": 6
+        },
+        "numeric_settlement_claims_with_allocation": 43,
+        "unresolved_profile_count": 32,
+        "selected_conditional_scopes": [],
+        "context_records": 794,
+        "unresolved_context_records": 103,
+        "scoped_requirement_records": 9,
+        "physical_placement_verified": 0,
+        "ecological_feasibility": "not_demonstrated",
+        "complete_exact_world_total": null
+      },
+      "delta_stock_by_class": {
+        "living_individual": 0,
+        "composite_entity": 0,
+        "nonliving_entity": 0,
+        "temporary_manifestation": 0,
+        "physical_object": 0,
+        "egg": 0,
+        "unresolved_entity": 4000,
+        "social_unit": 0,
+        "swarm_insect": 0,
+        "patch": 0,
+        "collective_body": 0
+      }
+    },
+    {
+      "id": "foxwoman_daughter_absent",
+      "summary": {
+        "pool_count": 1172,
+        "group_count": 10848,
+        "active_groups": 10848,
+        "active_individual_groups": 10529,
+        "active_individual_group_slots": 795651,
+        "selected_cases": 124,
+        "stock_by_class": {
+          "living_individual": 19350827,
+          "composite_entity": 1,
+          "nonliving_entity": 2529,
+          "temporary_manifestation": 10,
+          "physical_object": 27,
+          "egg": 1820,
+          "unresolved_entity": 534,
+          "social_unit": 5,
+          "swarm_insect": 156550000,
+          "patch": 3,
+          "collective_body": 40
+        },
+        "ordinary_living_excluding_swarm": 19350827,
+        "swarm_insects": 156550000,
+        "current_living_including_swarm": 175900827,
+        "owner_stipulated_support_living": 16400000,
+        "non_stipulated_living_including_swarm": 159500827,
+        "claim_status_counts": {
+          "unresolved": 92,
+          "allocated_conditional": 167,
+          "partial_open_lower": 6,
+          "conditional_phase_membership": 6
+        },
+        "numeric_settlement_claims_with_allocation": 43,
+        "unresolved_profile_count": 32,
+        "selected_conditional_scopes": [],
+        "context_records": 794,
+        "unresolved_context_records": 103,
+        "scoped_requirement_records": 9,
+        "physical_placement_verified": 0,
+        "ecological_feasibility": "not_demonstrated",
+        "complete_exact_world_total": null
+      },
+      "delta_stock_by_class": {
+        "living_individual": -1,
+        "composite_entity": 0,
+        "nonliving_entity": 0,
+        "temporary_manifestation": 0,
+        "physical_object": 0,
+        "egg": 0,
+        "unresolved_entity": 0,
+        "social_unit": 0,
+        "swarm_insect": 0,
+        "patch": 0,
+        "collective_body": 0
+      }
+    },
+    {
+      "id": "nixie_80_member_tribe",
+      "summary": {
+        "pool_count": 1168,
+        "group_count": 10848,
+        "active_groups": 10848,
+        "active_individual_groups": 10529,
+        "active_individual_group_slots": 795651,
+        "selected_cases": 124,
+        "stock_by_class": {
+          "living_individual": 19350788,
+          "composite_entity": 1,
+          "nonliving_entity": 2529,
+          "temporary_manifestation": 10,
+          "physical_object": 27,
+          "egg": 1820,
+          "unresolved_entity": 534,
+          "social_unit": 5,
+          "swarm_insect": 156550000,
+          "patch": 3,
+          "collective_body": 40
+        },
+        "ordinary_living_excluding_swarm": 19350788,
+        "swarm_insects": 156550000,
+        "current_living_including_swarm": 175900788,
+        "owner_stipulated_support_living": 16400000,
+        "non_stipulated_living_including_swarm": 159500788,
+        "claim_status_counts": {
+          "unresolved": 92,
+          "allocated_conditional": 167,
+          "partial_open_lower": 6,
+          "conditional_phase_membership": 6
+        },
+        "numeric_settlement_claims_with_allocation": 43,
+        "unresolved_profile_count": 32,
+        "selected_conditional_scopes": [],
+        "context_records": 794,
+        "unresolved_context_records": 103,
+        "scoped_requirement_records": 9,
+        "physical_placement_verified": 0,
+        "ecological_feasibility": "not_demonstrated",
+        "complete_exact_world_total": null
+      },
+      "delta_stock_by_class": {
+        "living_individual": -40,
+        "composite_entity": 0,
+        "nonliving_entity": 0,
+        "temporary_manifestation": 0,
+        "physical_object": 0,
+        "egg": 0,
+        "unresolved_entity": 0,
+        "social_unit": 0,
+        "swarm_insect": 0,
+        "patch": 0,
+        "collective_body": 0
+      }
+    },
+    {
+      "id": "sahuagin_offices_distinct",
+      "summary": {
+        "pool_count": 1173,
+        "group_count": 10848,
+        "active_groups": 10848,
+        "active_individual_groups": 10529,
+        "active_individual_group_slots": 795651,
+        "selected_cases": 124,
+        "stock_by_class": {
+          "living_individual": 19350963,
+          "composite_entity": 1,
+          "nonliving_entity": 2529,
+          "temporary_manifestation": 10,
+          "physical_object": 27,
+          "egg": 1820,
+          "unresolved_entity": 534,
+          "social_unit": 5,
+          "swarm_insect": 156550000,
+          "patch": 3,
+          "collective_body": 40
+        },
+        "ordinary_living_excluding_swarm": 19350963,
+        "swarm_insects": 156550000,
+        "current_living_including_swarm": 175900963,
+        "owner_stipulated_support_living": 16400000,
+        "non_stipulated_living_including_swarm": 159500963,
+        "claim_status_counts": {
+          "unresolved": 92,
+          "allocated_conditional": 167,
+          "partial_open_lower": 6,
+          "conditional_phase_membership": 6
+        },
+        "numeric_settlement_claims_with_allocation": 43,
+        "unresolved_profile_count": 32,
+        "selected_conditional_scopes": [],
+        "context_records": 794,
+        "unresolved_context_records": 103,
+        "scoped_requirement_records": 9,
+        "physical_placement_verified": 0,
+        "ecological_feasibility": "not_demonstrated",
+        "complete_exact_world_total": null
+      },
+      "delta_stock_by_class": {
+        "living_individual": 135,
+        "composite_entity": 0,
+        "nonliving_entity": 0,
+        "temporary_manifestation": 0,
+        "physical_object": 0,
+        "egg": 0,
+        "unresolved_entity": 0,
+        "social_unit": 0,
+        "swarm_insect": 0,
+        "patch": 0,
+        "collective_body": 0
+      }
+    },
+    {
+      "id": "tinker_colony_distinct",
+      "summary": {
+        "pool_count": 1174,
+        "group_count": 10848,
+        "active_groups": 10848,
+        "active_individual_groups": 10529,
+        "active_individual_group_slots": 795651,
+        "selected_cases": 124,
+        "stock_by_class": {
+          "living_individual": 19351228,
+          "composite_entity": 1,
+          "nonliving_entity": 2529,
+          "temporary_manifestation": 10,
+          "physical_object": 27,
+          "egg": 1820,
+          "unresolved_entity": 534,
+          "social_unit": 5,
+          "swarm_insect": 156550000,
+          "patch": 3,
+          "collective_body": 40
+        },
+        "ordinary_living_excluding_swarm": 19351228,
+        "swarm_insects": 156550000,
+        "current_living_including_swarm": 175901228,
+        "owner_stipulated_support_living": 16400000,
+        "non_stipulated_living_including_swarm": 159501228,
+        "claim_status_counts": {
+          "unresolved": 92,
+          "allocated_conditional": 167,
+          "partial_open_lower": 6,
+          "conditional_phase_membership": 6
+        },
+        "numeric_settlement_claims_with_allocation": 43,
+        "unresolved_profile_count": 32,
+        "selected_conditional_scopes": [],
+        "context_records": 794,
+        "unresolved_context_records": 103,
+        "scoped_requirement_records": 9,
+        "physical_placement_verified": 0,
+        "ecological_feasibility": "not_demonstrated",
+        "complete_exact_world_total": null
+      },
+      "delta_stock_by_class": {
+        "living_individual": 400,
+        "composite_entity": 0,
+        "nonliving_entity": 0,
+        "temporary_manifestation": 0,
+        "physical_object": 0,
+        "egg": 0,
+        "unresolved_entity": 0,
+        "social_unit": 0,
+        "swarm_insect": 0,
+        "patch": 0,
+        "collective_body": 0
+      }
+    },
+    {
+      "id": "horse_lacedon_reading_1",
+      "summary": {
+        "pool_count": 1175,
+        "group_count": 10917,
+        "active_groups": 10848,
+        "active_individual_groups": 10529,
+        "active_individual_group_slots": 795651,
+        "selected_cases": 124,
+        "stock_by_class": {
+          "living_individual": 19352093,
+          "composite_entity": 1,
+          "nonliving_entity": 2828,
+          "temporary_manifestation": 10,
+          "physical_object": 27,
+          "egg": 1820,
+          "unresolved_entity": 534,
+          "social_unit": 5,
+          "swarm_insect": 156550000,
+          "patch": 3,
+          "collective_body": 40
+        },
+        "ordinary_living_excluding_swarm": 19352093,
+        "swarm_insects": 156550000,
+        "current_living_including_swarm": 175902093,
+        "owner_stipulated_support_living": 16400000,
+        "non_stipulated_living_including_swarm": 159502093,
+        "claim_status_counts": {
+          "unresolved": 92,
+          "allocated_conditional": 167,
+          "partial_open_lower": 6,
+          "conditional_phase_membership": 6
+        },
+        "numeric_settlement_claims_with_allocation": 43,
+        "unresolved_profile_count": 32,
+        "selected_conditional_scopes": [
+          "S0253:reading_1",
+          "S0170:reading_1"
+        ],
+        "context_records": 794,
+        "unresolved_context_records": 101,
+        "scoped_requirement_records": 9,
+        "physical_placement_verified": 0,
+        "ecological_feasibility": "not_demonstrated",
+        "complete_exact_world_total": null
+      },
+      "delta_stock_by_class": {
+        "living_individual": 1265,
+        "composite_entity": 0,
+        "nonliving_entity": 299,
+        "temporary_manifestation": 0,
+        "physical_object": 0,
+        "egg": 0,
+        "unresolved_entity": 0,
+        "social_unit": 0,
+        "swarm_insect": 0,
+        "patch": 0,
+        "collective_body": 0
+      }
+    },
+    {
+      "id": "horse_lacedon_reading_2",
+      "summary": {
+        "pool_count": 1175,
+        "group_count": 10880,
+        "active_groups": 10848,
+        "active_individual_groups": 10529,
+        "active_individual_group_slots": 795651,
+        "selected_cases": 124,
+        "stock_by_class": {
+          "living_individual": 19351283,
+          "composite_entity": 1,
+          "nonliving_entity": 2550,
+          "temporary_manifestation": 10,
+          "physical_object": 27,
+          "egg": 1820,
+          "unresolved_entity": 534,
+          "social_unit": 5,
+          "swarm_insect": 156550000,
+          "patch": 3,
+          "collective_body": 40
+        },
+        "ordinary_living_excluding_swarm": 19351283,
+        "swarm_insects": 156550000,
+        "current_living_including_swarm": 175901283,
+        "owner_stipulated_support_living": 16400000,
+        "non_stipulated_living_including_swarm": 159501283,
+        "claim_status_counts": {
+          "unresolved": 92,
+          "allocated_conditional": 167,
+          "partial_open_lower": 6,
+          "conditional_phase_membership": 6
+        },
+        "numeric_settlement_claims_with_allocation": 43,
+        "unresolved_profile_count": 32,
+        "selected_conditional_scopes": [
+          "S0253:reading_2",
+          "S0170:reading_2"
+        ],
+        "context_records": 794,
+        "unresolved_context_records": 101,
+        "scoped_requirement_records": 9,
+        "physical_placement_verified": 0,
+        "ecological_feasibility": "not_demonstrated",
+        "complete_exact_world_total": null
+      },
+      "delta_stock_by_class": {
+        "living_individual": 455,
+        "composite_entity": 0,
+        "nonliving_entity": 21,
+        "temporary_manifestation": 0,
+        "physical_object": 0,
+        "egg": 0,
+        "unresolved_entity": 0,
+        "social_unit": 0,
+        "swarm_insect": 0,
+        "patch": 0,
+        "collective_body": 0
+      }
+    },
+    {
+      "id": "guard_and_denominator_alternatives",
+      "summary": {
+        "pool_count": 1176,
+        "group_count": 10848,
+        "active_groups": 10848,
+        "active_individual_groups": 10529,
+        "active_individual_group_slots": 795651,
+        "selected_cases": 124,
+        "stock_by_class": {
+          "living_individual": 19350866,
+          "composite_entity": 1,
+          "nonliving_entity": 2529,
+          "temporary_manifestation": 10,
+          "physical_object": 27,
+          "egg": 1820,
+          "unresolved_entity": 534,
+          "social_unit": 5,
+          "swarm_insect": 156550000,
+          "patch": 3,
+          "collective_body": 40
+        },
+        "ordinary_living_excluding_swarm": 19350866,
+        "swarm_insects": 156550000,
+        "current_living_including_swarm": 175900866,
+        "owner_stipulated_support_living": 16400000,
+        "non_stipulated_living_including_swarm": 159500866,
+        "claim_status_counts": {
+          "unresolved": 92,
+          "allocated_conditional": 167,
+          "partial_open_lower": 6,
+          "conditional_phase_membership": 6
+        },
+        "numeric_settlement_claims_with_allocation": 43,
+        "unresolved_profile_count": 32,
+        "selected_conditional_scopes": [],
+        "context_records": 794,
+        "unresolved_context_records": 103,
+        "scoped_requirement_records": 9,
+        "physical_placement_verified": 0,
+        "ecological_feasibility": "not_demonstrated",
+        "complete_exact_world_total": null
+      },
+      "delta_stock_by_class": {
+        "living_individual": 38,
+        "composite_entity": 0,
+        "nonliving_entity": 0,
+        "temporary_manifestation": 0,
+        "physical_object": 0,
+        "egg": 0,
+        "unresolved_entity": 0,
+        "social_unit": 0,
+        "swarm_insect": 0,
+        "patch": 0,
+        "collective_body": 0
+      }
+    }
+  ],
+  "coverage": {
+    "catalogue_profiles": 693,
+    "claims": 271,
+    "variants": 137,
+    "relationships": 220,
+    "prior_cases": 212,
+    "original_active_individual_groups": 10529,
+    "original_active_individual_slots": 795651,
+    "full_exact_world_total": null,
+    "unresolved_source_obligations_remain": true,
+    "negative_fixtures": 10
+  },
+  "acceptance": "Every active finite group has explicit globally unique simultaneous interval or compatible role parent; each original profile, claim, variant, relationship, case and unresolved scope indexed. Numerically unresolved mandatory requirements remain open; all reported classes and dimensions reconcile; no cross-branch addition; no M3 ecological support or placement.",
+  "historical_forest_feasibility": "10/10 failed; exact V119p.1 reservation untested",
+  "physical_placement_verified": 0,
+  "additional_ecological_support_quantities": null,
+  "resource_credit_authorized": 0,
+  "area_credit_authorized": 0
+}

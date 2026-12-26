@@ -1,0 +1,6 @@
+{
+  "operations": [
+    {"op":"upsert","id":"S0124/route/surface:anchor:temperate_mountains","value":{"id":"S0124/route/surface:anchor:temperate_mountains","profile":"S0124","context":"surface:anchor:temperate_mountains","status":"candidate_current_stock_route_not_capacity","pool_ids":["V119u/duergar_both_encounters/encounters"],"source":"research/reconciliation/v119r_geographic_constraints.json#profile_clause_screen:S0124","habitat_compatibility":"unknown"}},
+    {"op":"upsert","id":"S0324/route/surface:anchor:tropical_forest","value":{"id":"S0324/route/surface:anchor:tropical_forest","profile":"S0324","context":"surface:anchor:tropical_forest","status":"candidate_current_stock_route_not_capacity","pool_ids":["V119u/mold_both_ranges_additive_roles/ordinary","V119u/mold_both_ranges_additive_roles/extra_roles"],"source":"research/reconciliation/v119r_geographic_constraints.json#profile_clause_screen:S0324","habitat_compatibility":"match"}}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "operations": [
+    {"op":"upsert","id":"V114/tinker_gnome_nested","value":{"id":"V114/tinker_gnome_nested","source":"research/reconciliation/v119u_membership_cases_1.json","status":"not_selected_or_superseded","reason":"Alternative, redundant or unverified case; no additive count","mapping":null}},
+    {"op":"upsert","id":"V114/tinker_gnome_distinct","value":{"id":"V114/tinker_gnome_distinct","source":"research/reconciliation/v119u_membership_cases_1.json","status":"selected","reason":"Explicit global pool mapping; source conditions retained","mapping":{"method":"selected_local_case","family":"tinker","source":{"file":"research/reconciliation/v119u_membership_cases_1.json","case":"V114/tinker_gnome_distinct"},"map":{"rock":[{"start":0,"n":300,"global":"V119u/overlay/V111/rock_gnome_badgers/adults","offset":0},{"start":300,"n":100,"global":"V119u/overlay/V111/rock_gnome_badgers/children","offset":0}],"named":[{"start":0,"n":59000,"global":"V114/tinker_gnome_distinct/named","offset":0}],"colony":[{"start":0,"n":400,"global":"V114/tinker_gnome_distinct/colony","offset":0}]},"roles":[],"exclusive_role_sets":[],"phase_assignments":null,"layout_ref":null}}}
+  ]
+}

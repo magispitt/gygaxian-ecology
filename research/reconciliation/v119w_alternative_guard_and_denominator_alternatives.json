@@ -1,0 +1,141 @@
+{
+  "id": "guard_and_denominator_alternatives",
+  "changes": {
+    "id": "guard_and_denominator_alternatives",
+    "cases": {
+      "kobold": "V119u/overlay/V106/kobold_weasel",
+      "goblin": "V119u/overlay/V106/goblin_disjoint_worg_guards",
+      "gnoll": "V119u/overlay/V106/gnoll_surface_hyaenodons",
+      "rock_gnome": "V119u/overlay/V111/rock_gnome_giant_badgers",
+      "myconid": "V119u/overlay/V114/myconid_distinct",
+      "pech": "V119u/overlay/V112/pech_adult_denominator",
+      "grippli": "V119u/overlay/V112/grippli_distinct_roles",
+      "dwarf1_guard": "V119u/S0121_guard_wolf",
+      "dwarf2_guard": "V119u/S0122_guard_wolf"
+    }
+  },
+  "reference": "reference",
+  "selected": false,
+  "exclusive_scenario": true,
+  "summary": {
+    "pool_count": 1176,
+    "group_count": 10848,
+    "active_groups": 10848,
+    "active_individual_groups": 10529,
+    "active_individual_group_slots": 795651,
+    "selected_cases": 124,
+    "stock_by_class": {
+      "living_individual": 19350866,
+      "composite_entity": 1,
+      "nonliving_entity": 2529,
+      "temporary_manifestation": 10,
+      "physical_object": 27,
+      "egg": 1820,
+      "unresolved_entity": 534,
+      "social_unit": 5,
+      "swarm_insect": 156550000,
+      "patch": 3,
+      "collective_body": 40
+    },
+    "ordinary_living_excluding_swarm": 19350866,
+    "swarm_insects": 156550000,
+    "current_living_including_swarm": 175900866,
+    "owner_stipulated_support_living": 16400000,
+    "non_stipulated_living_including_swarm": 159500866,
+    "claim_status_counts": {
+      "unresolved": 92,
+      "allocated_conditional": 167,
+      "partial_open_lower": 6,
+      "conditional_phase_membership": 6
+    },
+    "numeric_settlement_claims_with_allocation": 43,
+    "unresolved_profile_count": 32,
+    "selected_conditional_scopes": [],
+    "context_records": 794,
+    "unresolved_context_records": 103,
+    "scoped_requirement_records": 9,
+    "physical_placement_verified": 0,
+    "ecological_feasibility": "not_demonstrated",
+    "complete_exact_world_total": null
+  },
+  "delta_stock_by_class": {
+    "living_individual": 38,
+    "composite_entity": 0,
+    "nonliving_entity": 0,
+    "temporary_manifestation": 0,
+    "physical_object": 0,
+    "egg": 0,
+    "unresolved_entity": 0,
+    "social_unit": 0,
+    "swarm_insect": 0,
+    "patch": 0,
+    "collective_body": 0
+  },
+  "aliases": [
+    {
+      "from": "V114/tinker_gnome_nested/rock",
+      "to": [
+        "V119u/overlay/V111/rock_gnome_giant_badgers/adults",
+        "V119u/overlay/V111/rock_gnome_giant_badgers/children"
+      ],
+      "reason": "CEN-0117 same rock gnome lair already allocated; no second 400-member stock"
+    }
+  ],
+  "local_holds": [
+    {
+      "id": "phase/CEN-0176",
+      "claim": "CEN-0176",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    },
+    {
+      "id": "phase/CEN-0177",
+      "claim": "CEN-0177",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    },
+    {
+      "id": "phase/CEN-0178",
+      "claim": "CEN-0178",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    }
+  ],
+  "patches": [
+    {
+      "path": "research/reconciliation/v119w_alternative_guard_and_denominator_alternatives_pools_1.json",
+      "sha256": "082f508342885a1c51a93ef697884a61ef2a01aad111c9fcca0eb5f8269b65fc"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_guard_and_denominator_alternatives_groups_1.json",
+      "sha256": "d3c205c44937a2126e666cc66f093d95e574271ecb014f3e6f9ed19eecc3d2e5",
+      "codec": "packed_group_upserts"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_guard_and_denominator_alternatives_claims_1.json",
+      "sha256": "8d2ad25240a5df6e904b356c145c4ae8c6f95e4b0c1b9a33453f68157da4ad3a"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_guard_and_denominator_alternatives_case_rows_1.json",
+      "sha256": "3323b07237c9491912469b3bf646662b393c00c1f3181dfad8b288b2cd81743a"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_guard_and_denominator_alternatives_contexts_1.json",
+      "sha256": "cca5b96c54145bc87bdd0cb4cfb09a76ef21baadd0721708da7eae4be61fdd23"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_guard_and_denominator_alternatives_scoped_1.json",
+      "sha256": "eb05472bb27d1c439fbf4aaa2a2baf132d46db74dc3a5e5906cdfc3040b6a3e6"
+    }
+  ],
+  "group_remove_ids": []
+}

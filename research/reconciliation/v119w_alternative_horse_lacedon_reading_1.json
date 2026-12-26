@@ -1,0 +1,129 @@
+{
+  "id": "horse_lacedon_reading_1",
+  "changes": {
+    "id": "horse_lacedon_reading_1",
+    "conditional": [
+      "S0253:reading_1",
+      "S0170:reading_1"
+    ]
+  },
+  "reference": "reference",
+  "selected": false,
+  "exclusive_scenario": true,
+  "summary": {
+    "pool_count": 1175,
+    "group_count": 10917,
+    "active_groups": 10848,
+    "active_individual_groups": 10529,
+    "active_individual_group_slots": 795651,
+    "selected_cases": 124,
+    "stock_by_class": {
+      "living_individual": 19352093,
+      "composite_entity": 1,
+      "nonliving_entity": 2828,
+      "temporary_manifestation": 10,
+      "physical_object": 27,
+      "egg": 1820,
+      "unresolved_entity": 534,
+      "social_unit": 5,
+      "swarm_insect": 156550000,
+      "patch": 3,
+      "collective_body": 40
+    },
+    "ordinary_living_excluding_swarm": 19352093,
+    "swarm_insects": 156550000,
+    "current_living_including_swarm": 175902093,
+    "owner_stipulated_support_living": 16400000,
+    "non_stipulated_living_including_swarm": 159502093,
+    "claim_status_counts": {
+      "unresolved": 92,
+      "allocated_conditional": 167,
+      "partial_open_lower": 6,
+      "conditional_phase_membership": 6
+    },
+    "numeric_settlement_claims_with_allocation": 43,
+    "unresolved_profile_count": 32,
+    "selected_conditional_scopes": [
+      "S0253:reading_1",
+      "S0170:reading_1"
+    ],
+    "context_records": 794,
+    "unresolved_context_records": 101,
+    "scoped_requirement_records": 9,
+    "physical_placement_verified": 0,
+    "ecological_feasibility": "not_demonstrated",
+    "complete_exact_world_total": null
+  },
+  "delta_stock_by_class": {
+    "living_individual": 1265,
+    "composite_entity": 0,
+    "nonliving_entity": 299,
+    "temporary_manifestation": 0,
+    "physical_object": 0,
+    "egg": 0,
+    "unresolved_entity": 0,
+    "social_unit": 0,
+    "swarm_insect": 0,
+    "patch": 0,
+    "collective_body": 0
+  },
+  "aliases": [
+    {
+      "from": "V114/tinker_gnome_nested/rock",
+      "to": [
+        "V119u/overlay/V111/rock_gnome_badgers/adults",
+        "V119u/overlay/V111/rock_gnome_badgers/children"
+      ],
+      "reason": "CEN-0117 same rock gnome lair already allocated; no second 400-member stock"
+    }
+  ],
+  "local_holds": [
+    {
+      "id": "phase/CEN-0176",
+      "claim": "CEN-0176",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    },
+    {
+      "id": "phase/CEN-0177",
+      "claim": "CEN-0177",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    },
+    {
+      "id": "phase/CEN-0178",
+      "claim": "CEN-0178",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    }
+  ],
+  "patches": [
+    {
+      "path": "research/reconciliation/v119w_alternative_horse_lacedon_reading_1_pools_1.json",
+      "sha256": "93a0aba03f56147c2e2cec4fb0bbb1085535a7d355d5aec49b92ae1fa3233f36"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_horse_lacedon_reading_1_groups_1.json",
+      "sha256": "661457b5f9b625fef052710dca6e5470acec7511f5c0253d925c56342696876d",
+      "codec": "packed_group_upserts"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_horse_lacedon_reading_1_scopes_1.json",
+      "sha256": "6c7b7e2163360fe748018c141bc42bd339ba28dddfb9d7fbcd9a06e10a9b2955"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_horse_lacedon_reading_1_contexts_1.json",
+      "sha256": "2c27c994af773598bcec2391156d24d53b20fd61d6e13f8f333636408aada492"
+    }
+  ],
+  "group_remove_ids": []
+}

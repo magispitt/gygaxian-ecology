@@ -1,0 +1,7 @@
+{
+  "operations": [
+    {"op":"upsert","id":"S0192/route/plane:Limbo","value":{"id":"S0192/route/plane:Limbo","profile":"S0192","context":"plane:Limbo","status":"candidate_current_stock_route_not_capacity","pool_ids":["V119u/overlay/V114/githzerai_distinct/capital","V119u/overlay/V114/githzerai_distinct/fortress","V119u/overlay/V114/githzerai_distinct/city"],"source":"research/reconciliation/v119r_geographic_constraints.json#profile_clause_screen:S0192","habitat_compatibility":"unknown"}},
+    {"op":"upsert","id":"S0192/native/Limbo","value":{"id":"S0192/native/Limbo","profile":"S0192","context":"Limbo","status":"candidate_current_stock_route_not_capacity","pool_ids":["V119u/overlay/V114/githzerai_distinct/capital","V119u/overlay/V114/githzerai_distinct/fortress","V119u/overlay/V114/githzerai_distinct/city"],"source":"p156 extracted prose"}},
+    {"op":"upsert","id":"S0192/prime_context","value":{"id":"S0192/prime_context","profile":"S0192","context":"fortresses, plus expeditions on Outer and Inner Planes","status":"candidate_Prime_presence_not_all_contexts_verified","pool_ids":["V119u/overlay/V114/githzerai_distinct/prime"],"source":"p156 extracted prose"}}
+  ]
+}

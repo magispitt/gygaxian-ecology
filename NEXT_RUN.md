@@ -1,4 +1,48 @@
-# Next run — await the owner's next specified prompt after M2 Prompt 7
+# Next run — M2 Prompt 8 complete; await owner direction before M3
+
+V119w delivered 2026-12-25. Read [docs/MANDATORY_CENSUS_V119W.md](docs/MANDATORY_CENSUS_V119W.md),
+`research/reconciliation/v119w_mandatory_census.json` (hash-linked
+reference pools, packed group certificates, dimensions, source indexes,
+support/hold ledgers and thirteen separately replayable alternatives),
+AGENTS.md and the relevant current PROJECT_STATE fields. Reproduce with
+`node scripts/compile_mandatory_census_v119w.mjs` and
+`python scripts/verify_baseline_v119p.py`. Actual targeted Python and
+seven Node entrypoints passed; full gate 94/94, historical artifacts
+7/7 exact, authorized PDF checksum matched; ten negative fixtures rejected.
+Permanent Option A; no new source transcription or image adjudication.
+
+Reference conditional allocation: 19,350,828 ordinary living individuals
+plus 156,550,000 explicitly partitioned swarm insects = 175,900,828
+allocated living individuals. Separate 2,529 nonliving entities,
+10 temporary manifestations, one composite elder brain, eggs, objects
+and other typed units; never add heterogeneous units. This is not a
+finite complete-world total. All 693 profiles, 271 claims, 137 variants,
+220 REL IDs and 212 prior cases indexed. 10,529 individual encounter
+groups (795,651 abstract slots) covered by explicit global certificates;
+124 selected cases, 1,173 pools, 10,848 group certificates. 167 claims
+conditionally allocated, six phase-specific, six partial open lower,
+92 unresolved; 43/44 numeric settlements allocated in reference and
+32 unresolved encounter profiles. 1,268 overlapping hold/disposition
+records retain source obligations. Thirteen alternatives patch a fresh
+reference each, never sum alternative branches or local certificates.
+
+Preserve exact owner 16.4M enslaved humans (14.4M juveniles, 1M each
+adult sex; recorded adult fraction 12.195% conflicts with stipulated
+10%, no demographic revision), 59,730 grimlocks, 2,000 adult illithids,
+one composite elder brain, unknown tadpoles. City captives provisionally
+nested in owner adult-male pool; separate alternative retained. Preserve
+historical human reservation 444,632 sq mi, V119p.1 reference
+2,052,523.656462338 sq mi and marine reserve 1,391.020869 sq mi.
+Historical forest screens 10/10 failed; exact reference untested.
+No physical placement verified. No novel area/resource credit.
+99 conditional standard constructs retain 8,663,100 gp and 10,501
+serial creator-days; actual creator and material availability held.
+No final additional prey, livestock, wildlife or support quantities.
+Use support ledger and unresolved indexes when separately authorized;
+do not mistake allocated reference stocks for ecological feasibility.
+Stop before M3.
+
+## Prior V119v handoff (historical, local certificates superseded by V119w global allocation)
 
 V119v delivered 2026-12-25. Read
 [docs/POPULATION_IDENTITIES_V119V.md](docs/POPULATION_IDENTITIES_V119V.md),

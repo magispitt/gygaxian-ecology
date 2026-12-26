@@ -1,0 +1,5 @@
+{
+  "operations": [
+    {"op":"upsert","id":"CEN-0174","value":{"id":"CEN-0174","profile":"S0141","semantic":"own_settlement","scope":"independent band","unit":"elves","source_reference":200,"treatment":"qualified_report_reference","status":"allocated_conditional","reason":"Selected explicitly mapped membership; scope/source and physical compatibility provisional","source":{"pages":[109],"evidence_ids":["OBS-00232","OBS-00233","OBS-00234"],"source_verification":"fresh extracted primary prose; no fresh image check"},"certificate":{"id":"CEN-0174","refs":[{"slots":[{"pool":"V119u/elf_all_male/ordinary","start":15563,"n":178},{"pool":"V119u/elf_all_male/encounter_ranks","start":1430,"n":22}],"phase":"initial"}],"source":{"file":"research/reconciliation/v119u_membership_cases_3.json","case":"V119u/elf_all_male"},"conditional":"all_male"}}}
+  ]
+}

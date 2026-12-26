@@ -36,6 +36,7 @@ ACTIVE = {
     "compile_encounter_register_v119t.mjs",
     "compile_settlement_census_v119u.mjs",
     "compile_population_identity_v119v.mjs",
+    "compile_mandatory_census_v119w.mjs",
 }
 # Some old compiler entrypoints print the complete artifact while Git stores
 # their output in several files. Compare the original partitions, not totals alone.

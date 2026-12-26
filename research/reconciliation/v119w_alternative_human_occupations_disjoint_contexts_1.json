@@ -1,0 +1,7 @@
+{
+  "operations": [
+    {"op":"upsert","id":"V6A013/route/surface:anchor:temperate_farm","value":{"id":"V6A013/route/surface:anchor:temperate_farm","profile":"V6A013","context":"surface:anchor:temperate_farm","status":"candidate_current_stock_route_not_capacity","pool_ids":["V119v/human_occupations_distinct_candidate/farmer_groups"],"source":"research/reconciliation/v119r_geographic_constraints.json#profile_clause_screen:V6A013","habitat_compatibility":"unknown"}},
+    {"op":"upsert","id":"V6A020/route/surface:anchor:temperate_settlement","value":{"id":"V6A020/route/surface:anchor:temperate_settlement","profile":"V6A020","context":"surface:anchor:temperate_settlement","status":"candidate_current_stock_route_not_capacity","pool_ids":["V119v/human_occupations_distinct_candidate/peasant_groups"],"source":"research/reconciliation/v119r_geographic_constraints.json#profile_clause_screen:V6A020","habitat_compatibility":"unknown"}},
+    {"op":"upsert","id":"V6A029/route/surface:anchor:temperate_settlement","value":{"id":"V6A029/route/surface:anchor:temperate_settlement","profile":"V6A029","context":"surface:anchor:temperate_settlement","status":"candidate_current_stock_route_not_capacity","pool_ids":["V119v/human_occupations_distinct_candidate/craft_groups"],"source":"research/reconciliation/v119r_geographic_constraints.json#profile_clause_screen:V6A029","habitat_compatibility":"unknown"}}
+  ]
+}

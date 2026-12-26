@@ -1,0 +1,2055 @@
+{
+  "owner": {
+    "source": "Recovered prior Gygaxian Ecology 8 owner decision (2026-12-04 Pacific / Dec 5 UTC), subsequently reconfirmed Dec 24: 16.4M exact, ~16M shorthand; prior assistant numerical handoff retained, not primary MM evidence.",
+    "enslaved_human": {
+      "juvenile": 14400000,
+      "adult_female": 1000000,
+      "adult_male": 1000000,
+      "stipulated_adult_fraction": 0.1,
+      "maturation_years": 18,
+      "exact_total": 16400000,
+      "recorded_adult_fraction": 0.12195121951219512,
+      "conflict": "Exact stipulated counts take precedence; recorded adult share 12.195%, not 10%; no revised demography."
+    },
+    "grimlock": {
+      "adult_male": 19910,
+      "adult_female": 19910,
+      "juvenile": 19910,
+      "total": 59730
+    },
+    "illithid": {
+      "adult": 2000,
+      "elder_brain": 1,
+      "tadpoles": null
+    },
+    "human_region_historical_agricultural_reservation_sq_mi": 444632,
+    "area_reference_sq_mi": 2052523.6564623385,
+    "choice": "The 16.4M owner-stipulated slave support stock is counted once, separately from catalogue-driven mandatory living stocks; 4,000 city captive positions provisionally a subset of adult males, not additional. Free occupational encounter stock distinct from enslaved region; no stipulated free-human total recovered."
+  },
+  "additional_ecological_support_quantities": null,
+  "additional_support_status": "M3: no prey/livestock/resource or supporting-wildlife quantities calculated",
+  "owner_stipulated_support_pools": [
+    "OWNER/human/juveniles",
+    "OWNER/human/adult_females",
+    "OWNER/human/city_captives",
+    "OWNER/human/adult_males_other"
+  ],
+  "mandatory_dependent_pools": [
+    "V119v/neogi_terminal_stage_and_brood/associated_hulks",
+    "V119u/overlay/V115b/derro_lair/captives",
+    "V119u/overlay/V106/kobold_boar/guards",
+    "V119u/overlay/V106/goblin_nested_worg_guards/worgs",
+    "V119u/overlay/V106/goblin_nested_worg_guards/bugbears",
+    "V119u/overlay/V106/hobgoblin_base_and_offices/apes",
+    "V119u/overlay/V106/kuo_toa_base_subsets/captive_base",
+    "V119u/overlay/V106/gnoll_surface_hyenas/captives",
+    "V119u/overlay/V106/gnoll_surface_hyenas/guards",
+    "V119u/overlay/V111/rock_gnome_badgers/badgers",
+    "V119u/overlay/V111/aquatic_elf_school_overlap/dolphins",
+    "V119u/overlay/V111/ogre_tribe/captives",
+    "V119u/elf_balanced/camp_guard_eagles",
+    "V119u/elf_balanced/mounted_unicorns",
+    "V119u/ixitxachitl_community/associated_humanoids",
+    "V119u/S0121_guard_brown_bear/guards",
+    "V119u/S0122_guard_brown_bear/guards",
+    "V119u/whales_1_nested_phase_reuse/giant_whales",
+    "V119u/whales_1_nested_phase_reuse/common_whales",
+    "V114/jungle_giant_dragonflies/dragonflies",
+    "V114/jackalwere_companions/jackals",
+    "V114/tasloi_associates/spiders",
+    "V114/tasloi_associates/wasps",
+    "V111/dolphin_guard_swordfish/swordfish",
+    "V109/nixie_120_gar/gar",
+    "V112/ordinary_sahuagin_lair_distinct/baron_guards",
+    "V112/ordinary_sahuagin_lair_distinct/sharks",
+    "V107/sahuagin_nested_offices/province1_shark",
+    "V107/sahuagin_nested_offices/province2_shark",
+    "V107/sahuagin_nested_offices/province3_shark",
+    "V107/sahuagin_nested_offices/province4_shark",
+    "V107/sahuagin_nested_offices/province5_shark",
+    "V107/sahuagin_nested_offices/province6_shark",
+    "V107/sahuagin_nested_offices/province7_shark",
+    "V107/sahuagin_nested_offices/province8_shark",
+    "V107/sahuagin_nested_offices/province9_shark",
+    "V107/genie_visitors/elementals",
+    "V107/genie_visitors/jann",
+    "V107/genie_visitors/dao",
+    "V107/genie_visitors/dao_captives",
+    "V111/locathah_large_clan_partial/guards",
+    "V111/locathah_large_clan_partial/morays",
+    "V111/triton_lair_partial/sea_lions",
+    "ASSOCIATED/S0304:companions",
+    "ASSOCIATED/S0304:daughter"
+  ],
+  "dependent_routes": "see routes partitions",
+  "historical_phase_requirements": [
+    {
+      "case": "V119v/gloomwing_concurrent_stages",
+      "id": "past_incubation_corpses",
+      "phase": "preinitial",
+      "unit": "corpse",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "past_incubation_corpses",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": []
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_1.json",
+        "case": "V119v/gloomwing_concurrent_stages"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/gloomwing_concurrent_stages",
+      "id": "past_hatchlings",
+      "phase": "preinitial",
+      "unit": "hatchling_identity",
+      "n": 5,
+      "intervals": [
+        {
+          "local": {
+            "pool": "clutch",
+            "start": 0,
+            "n": 5
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/gloomwing_concurrent_stages/clutch",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_1.json",
+        "case": "V119v/gloomwing_concurrent_stages"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/lich_demilich_concurrent_states",
+      "id": "prior_wizard_identities",
+      "phase": "preinitial",
+      "unit": "individual_identity",
+      "n": 2,
+      "intervals": [
+        {
+          "local": {
+            "pool": "lich",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/lich_demilich_concurrent_states/lich",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        },
+        {
+          "local": {
+            "pool": "demilich",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/lich_demilich_concurrent_states/demilich",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_1.json",
+        "case": "V119v/lich_demilich_concurrent_states"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/histachii_conversion",
+      "id": "successful_human_precursors",
+      "phase": "preinitial",
+      "unit": "individual_identity",
+      "n": 209,
+      "intervals": [
+        {
+          "local": {
+            "pool": "histachii",
+            "start": 0,
+            "n": 209
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/histachii_conversion/histachii",
+              "start": 0,
+              "n": 209
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_1.json",
+        "case": "V119v/histachii_conversion"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/invisible_stalker_visit",
+      "id": "native_identity",
+      "phase": "previsit",
+      "unit": "individual_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "prime_visitor",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/invisible_stalker_visit/prime_visitor",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_1.json",
+        "case": "V119v/invisible_stalker_visit"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/intellect_devourer_stage_and_prey",
+      "id": "prior_psionic_brains",
+      "phase": "preinitial",
+      "unit": "consumed_brain",
+      "n": 3,
+      "intervals": [
+        {
+          "local": {
+            "pool": "prior_psionic_brains",
+            "start": 0,
+            "n": 3
+          },
+          "current_identity_overlap_if_explicit": []
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_1.json",
+        "case": "V119v/intellect_devourer_stage_and_prey"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/intellect_devourer_stage_and_prey",
+      "id": "prior_maturations",
+      "phase": "historical_event_or_input",
+      "n": 3,
+      "unit": "event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_1.json",
+        "case": "V119v/intellect_devourer_stage_and_prey"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/maedar_glyptar_transfer",
+      "id": "pretransfer_maedar",
+      "phase": "preinitial",
+      "unit": "individual_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "glyptar",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/maedar_glyptar_transfer/glyptar",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_1.json",
+        "case": "V119v/maedar_glyptar_transfer"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/maedar_glyptar_transfer",
+      "id": "prior_maedar_transfers",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_1.json",
+        "case": "V119v/maedar_glyptar_transfer"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/red_slaad_host_birth",
+      "id": "successful_eggs",
+      "phase": "preinitial",
+      "unit": "individual_identity",
+      "n": 168,
+      "intervals": [
+        {
+          "local": {
+            "pool": "red_slaad",
+            "start": 0,
+            "n": 168
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/red_slaad_host_birth/red_slaad",
+              "start": 0,
+              "n": 168
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_1.json",
+        "case": "V119v/red_slaad_host_birth"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/red_slaad_host_birth",
+      "id": "illustrative_distinct_hosts",
+      "phase": "preinitial",
+      "unit": "host_identity",
+      "n": 168,
+      "intervals": [
+        {
+          "local": {
+            "pool": "illustrative_distinct_hosts",
+            "start": 0,
+            "n": 168
+          },
+          "current_identity_overlap_if_explicit": []
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_1.json",
+        "case": "V119v/red_slaad_host_birth"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/red_slaad_host_birth",
+      "id": "fatal_host_events",
+      "phase": "historical_event_or_input",
+      "n": 168,
+      "unit": "host_death_event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_1.json",
+        "case": "V119v/red_slaad_host_birth"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/phycomid_host_conversion",
+      "id": "consumed_hosts",
+      "phase": "preinitial",
+      "unit": "host_identity",
+      "n": 10,
+      "intervals": [
+        {
+          "local": {
+            "pool": "consumed_hosts",
+            "start": 0,
+            "n": 10
+          },
+          "current_identity_overlap_if_explicit": []
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_1.json",
+        "case": "V119v/phycomid_host_conversion"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/phycomid_host_conversion",
+      "id": "successful_conversions",
+      "phase": "historical_event_or_input",
+      "n": 10,
+      "unit": "event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_1.json",
+        "case": "V119v/phycomid_host_conversion"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/gas_spore_terminal_host_batch",
+      "id": "dead_parent_spores",
+      "phase": "preinitial",
+      "unit": "dead_spore",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "dead_parent_spores",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": []
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/gas_spore_terminal_host_batch"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/gas_spore_terminal_host_batch",
+      "id": "dead_hosts",
+      "phase": "preinitial",
+      "unit": "host_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "dead_hosts",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": []
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/gas_spore_terminal_host_batch"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/gas_spore_terminal_host_batch",
+      "id": "emerged_spores",
+      "phase": "emergence",
+      "unit": "individual_identity",
+      "n": 6,
+      "intervals": [
+        {
+          "local": {
+            "pool": "gas_spores",
+            "start": 0,
+            "n": 6
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/gas_spore_terminal_host_batch/gas_spores",
+              "start": 0,
+              "n": 6
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/gas_spore_terminal_host_batch"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/gas_spore_terminal_host_batch",
+      "id": "infection_batches",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/gas_spore_terminal_host_batch"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/phoenix_terminal_replacement",
+      "id": "before",
+      "phase": "pre_event",
+      "unit": "individual_identity",
+      "n": 6,
+      "intervals": [
+        {
+          "local": {
+            "pool": "survivors",
+            "start": 0,
+            "n": 5
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/phoenix_terminal_replacement/survivors",
+              "start": 0,
+              "n": 5
+            }
+          ]
+        },
+        {
+          "local": {
+            "pool": "terminal_adult",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": []
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/phoenix_terminal_replacement"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/phoenix_terminal_replacement",
+      "id": "old_parent",
+      "phase": "transition",
+      "unit": "individual_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "terminal_adult",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": []
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/phoenix_terminal_replacement"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/phoenix_terminal_replacement",
+      "id": "offspring",
+      "phase": "transition",
+      "unit": "individual_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "replacement_young",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/phoenix_terminal_replacement/replacement_young",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/phoenix_terminal_replacement"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/phoenix_terminal_replacement",
+      "id": "terminal_events",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/phoenix_terminal_replacement"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/phoenix_terminal_replacement",
+      "id": "adult_deaths",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "death",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/phoenix_terminal_replacement"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/phoenix_terminal_replacement",
+      "id": "young_births",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "birth",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/phoenix_terminal_replacement"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/rot_grub_refuse_presence",
+      "id": "living_hosts_required_by_witness",
+      "phase": "historical_event_or_input",
+      "n": 0,
+      "unit": "host_identity",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/rot_grub_refuse_presence"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/wolfwere_alternate_forms",
+      "id": "alternate_humanoid_state",
+      "phase": "alternate_time",
+      "unit": "individual_identity",
+      "n": 6,
+      "intervals": [
+        {
+          "local": {
+            "pool": "wolfwere_identities",
+            "start": 0,
+            "n": 6
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/wolfwere_alternate_forms/wolfwere_identities",
+              "start": 0,
+              "n": 6
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/wolfwere_alternate_forms"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/wolfwere_alternate_forms",
+      "id": "alternate_hybrid_state",
+      "phase": "another_time",
+      "unit": "individual_identity",
+      "n": 6,
+      "intervals": [
+        {
+          "local": {
+            "pool": "wolfwere_identities",
+            "start": 0,
+            "n": 6
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/wolfwere_alternate_forms/wolfwere_identities",
+              "start": 0,
+              "n": 6
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/wolfwere_alternate_forms"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/wolfwere_alternate_forms",
+      "id": "humanoid_form",
+      "phase": "historical_event_or_input",
+      "n": 0,
+      "unit": "state_membership",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/wolfwere_alternate_forms"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/wolfwere_alternate_forms",
+      "id": "hybrid_form",
+      "phase": "historical_event_or_input",
+      "n": 0,
+      "unit": "state_membership",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/wolfwere_alternate_forms"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/elemental_air_transfer",
+      "id": "native_before",
+      "phase": "previsit",
+      "unit": "individual_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "prime_visitor",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/elemental_air_transfer/prime_visitor",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/elemental_air_transfer"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/elemental_air_transfer",
+      "id": "native_returned",
+      "phase": "postvisit",
+      "unit": "individual_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "prime_visitor",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/elemental_air_transfer/prime_visitor",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/elemental_air_transfer"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/elemental_earth_transfer",
+      "id": "native_before",
+      "phase": "previsit",
+      "unit": "individual_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "prime_visitor",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/elemental_earth_transfer/prime_visitor",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/elemental_earth_transfer"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/elemental_earth_transfer",
+      "id": "native_returned",
+      "phase": "postvisit",
+      "unit": "individual_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "prime_visitor",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/elemental_earth_transfer/prime_visitor",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/elemental_earth_transfer"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/elemental_fire_transfer",
+      "id": "native_before",
+      "phase": "previsit",
+      "unit": "individual_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "prime_visitor",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/elemental_fire_transfer/prime_visitor",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/elemental_fire_transfer"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/elemental_fire_transfer",
+      "id": "native_returned",
+      "phase": "postvisit",
+      "unit": "individual_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "prime_visitor",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/elemental_fire_transfer/prime_visitor",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_2.json",
+        "case": "V119v/elemental_fire_transfer"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/elemental_water_transfer",
+      "id": "native_before",
+      "phase": "previsit",
+      "unit": "individual_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "prime_visitor",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/elemental_water_transfer/prime_visitor",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/elemental_water_transfer"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/elemental_water_transfer",
+      "id": "native_returned",
+      "phase": "postvisit",
+      "unit": "individual_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "prime_visitor",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/elemental_water_transfer/prime_visitor",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/elemental_water_transfer"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/remains_common",
+      "id": "distinct_body_inputs",
+      "phase": "preinitial",
+      "unit": "body_identity:human_or_demihuman_bones",
+      "n": 462,
+      "intervals": [
+        {
+          "local": {
+            "pool": "body_identities",
+            "start": 0,
+            "n": 462
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/remains_common/body_identities",
+              "start": 0,
+              "n": 462
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/remains_common"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/remains_common",
+      "id": "successful_animations",
+      "phase": "historical_event_or_input",
+      "n": 462,
+      "unit": "individual_animation_outcome",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/remains_common"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/remains_animal",
+      "id": "distinct_body_inputs",
+      "phase": "preinitial",
+      "unit": "body_identity:human_sized_or_smaller_animal_bones",
+      "n": 209,
+      "intervals": [
+        {
+          "local": {
+            "pool": "body_identities",
+            "start": 0,
+            "n": 209
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/remains_animal/body_identities",
+              "start": 0,
+              "n": 209
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/remains_animal"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/remains_animal",
+      "id": "successful_animations",
+      "phase": "historical_event_or_input",
+      "n": 209,
+      "unit": "individual_animation_outcome",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/remains_animal"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/remains_monster",
+      "id": "distinct_body_inputs",
+      "phase": "preinitial",
+      "unit": "body_identity:large_humanoid_bones",
+      "n": 21,
+      "intervals": [
+        {
+          "local": {
+            "pool": "body_identities",
+            "start": 0,
+            "n": 21
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/remains_monster/body_identities",
+              "start": 0,
+              "n": 21
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/remains_monster"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/remains_monster",
+      "id": "successful_animations",
+      "phase": "historical_event_or_input",
+      "n": 21,
+      "unit": "individual_animation_outcome",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/remains_monster"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/remains_giant",
+      "id": "distinct_body_inputs",
+      "phase": "preinitial",
+      "unit": "body_identity:normal_human_or_demihuman_skeleton",
+      "n": 35,
+      "intervals": [
+        {
+          "local": {
+            "pool": "body_identities",
+            "start": 0,
+            "n": 35
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/remains_giant/body_identities",
+              "start": 0,
+              "n": 35
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/remains_giant"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/remains_giant",
+      "id": "successful_animations",
+      "phase": "historical_event_or_input",
+      "n": 35,
+      "unit": "individual_animation_outcome",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/remains_giant"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/remains_common_zombie",
+      "id": "distinct_body_inputs",
+      "phase": "preinitial",
+      "unit": "body_identity:dead_humanoid_body",
+      "n": 297,
+      "intervals": [
+        {
+          "local": {
+            "pool": "body_identities",
+            "start": 0,
+            "n": 297
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/remains_common_zombie/body_identities",
+              "start": 0,
+              "n": 297
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/remains_common_zombie"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/remains_common_zombie",
+      "id": "successful_animations",
+      "phase": "historical_event_or_input",
+      "n": 297,
+      "unit": "individual_animation_outcome",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/remains_common_zombie"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/remains_monster_zombie",
+      "id": "distinct_body_inputs",
+      "phase": "preinitial",
+      "unit": "body_identity:monster_body",
+      "n": 21,
+      "intervals": [
+        {
+          "local": {
+            "pool": "body_identities",
+            "start": 0,
+            "n": 21
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/remains_monster_zombie/body_identities",
+              "start": 0,
+              "n": 21
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/remains_monster_zombie"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/remains_monster_zombie",
+      "id": "successful_animations",
+      "phase": "historical_event_or_input",
+      "n": 21,
+      "unit": "individual_animation_outcome",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/remains_monster_zombie"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/postmortem_banshee",
+      "id": "prior_precursors",
+      "phase": "preinitial",
+      "unit": "historical_identity:deceased_evil_female_elf",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "historical_to_undead_identity",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/postmortem_banshee/historical_to_undead_identity",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_3.json",
+        "case": "V119v/postmortem_banshee"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/postmortem_ghost",
+      "id": "prior_precursors",
+      "phase": "preinitial",
+      "unit": "historical_identity:deceased_human",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "historical_to_undead_identity",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/postmortem_ghost/historical_to_undead_identity",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_4.json",
+        "case": "V119v/postmortem_ghost"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/postmortem_revenant",
+      "id": "prior_precursors",
+      "phase": "preinitial",
+      "unit": "historical_identity:violently_deceased_eligible_person",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "historical_to_undead_identity",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/postmortem_revenant/historical_to_undead_identity",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_4.json",
+        "case": "V119v/postmortem_revenant"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/postmortem_wight",
+      "id": "prior_precursors",
+      "phase": "preinitial",
+      "unit": "historical_identity:victim_of_fatal_energy_drain",
+      "n": 135,
+      "intervals": [
+        {
+          "local": {
+            "pool": "historical_to_undead_identity",
+            "start": 0,
+            "n": 135
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/postmortem_wight/historical_to_undead_identity",
+              "start": 0,
+              "n": 135
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_4.json",
+        "case": "V119v/postmortem_wight"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/postmortem_wraith",
+      "id": "prior_precursors",
+      "phase": "preinitial",
+      "unit": "historical_identity:deceased_human",
+      "n": 77,
+      "intervals": [
+        {
+          "local": {
+            "pool": "historical_to_undead_identity",
+            "start": 0,
+            "n": 77
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/postmortem_wraith/historical_to_undead_identity",
+              "start": 0,
+              "n": 77
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_4.json",
+        "case": "V119v/postmortem_wraith"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/postmortem_spectre",
+      "id": "prior_precursors",
+      "phase": "preinitial",
+      "unit": "historical_identity:fully_energy_drained_victim",
+      "n": 21,
+      "intervals": [
+        {
+          "local": {
+            "pool": "historical_to_undead_identity",
+            "start": 0,
+            "n": 21
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/postmortem_spectre/historical_to_undead_identity",
+              "start": 0,
+              "n": 21
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_4.json",
+        "case": "V119v/postmortem_spectre"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/postmortem_sea_zombie",
+      "id": "prior_precursors",
+      "phase": "preinitial",
+      "unit": "historical_identity:drowned_human",
+      "n": 299,
+      "intervals": [
+        {
+          "local": {
+            "pool": "historical_to_undead_identity",
+            "start": 0,
+            "n": 299
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/postmortem_sea_zombie/historical_to_undead_identity",
+              "start": 0,
+              "n": 299
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_4.json",
+        "case": "V119v/postmortem_sea_zombie"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/neogi_terminal_stage_and_brood",
+      "id": "prior_ordinary_master",
+      "phase": "preinitial",
+      "unit": "individual_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "master",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/neogi_terminal_stage_and_brood/master",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/neogi_terminal_stage_and_brood",
+      "id": "emerging_brood",
+      "phase": "emergence",
+      "unit": "brood_identity",
+      "n": 40,
+      "intervals": [
+        {
+          "local": {
+            "pool": "brood",
+            "start": 0,
+            "n": 40
+          },
+          "current_identity_overlap_if_explicit": []
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/neogi_terminal_stage_and_brood",
+      "id": "surviving_brood",
+      "phase": "post_cannibalism",
+      "unit": "brood_identity",
+      "n": 6,
+      "intervals": [
+        {
+          "local": {
+            "pool": "brood",
+            "start": 0,
+            "n": 6
+          },
+          "current_identity_overlap_if_explicit": []
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/neogi_terminal_stage_and_brood",
+      "id": "defensive_release",
+      "phase": "alternative_defense",
+      "unit": "brood_identity",
+      "n": 8,
+      "intervals": [
+        {
+          "local": {
+            "pool": "brood",
+            "start": 0,
+            "n": 8
+          },
+          "current_identity_overlap_if_explicit": []
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/managed_feral_pig",
+      "id": "managed_before_escape",
+      "phase": "preinitial",
+      "unit": "individual_identity",
+      "n": 36,
+      "intervals": [
+        {
+          "local": {
+            "pool": "feral_current",
+            "start": 0,
+            "n": 36
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/managed_feral_pig/feral_current",
+              "start": 0,
+              "n": 36
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/managed_feral_pig"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0204",
+      "id": "completed_products",
+      "phase": "preinitial",
+      "unit": "manufactured_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "manufactured_items",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/construct/S0204/manufactured_items",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/construct/S0204"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0204",
+      "id": "successful_standard_creations",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "creation_event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/construct/S0204"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0205",
+      "id": "completed_products",
+      "phase": "preinitial",
+      "unit": "manufactured_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "manufactured_items",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/construct/S0205/manufactured_items",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/construct/S0205"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0205",
+      "id": "successful_standard_creations",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "creation_event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/construct/S0205"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0206",
+      "id": "completed_products",
+      "phase": "preinitial",
+      "unit": "manufactured_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "manufactured_items",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/construct/S0206/manufactured_items",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/construct/S0206"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0206",
+      "id": "successful_standard_creations",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "creation_event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/construct/S0206"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0207",
+      "id": "completed_products",
+      "phase": "preinitial",
+      "unit": "manufactured_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "manufactured_items",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/construct/S0207/manufactured_items",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0207"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0207",
+      "id": "successful_standard_creations",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "creation_event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0207"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0208",
+      "id": "completed_products",
+      "phase": "preinitial",
+      "unit": "manufactured_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "manufactured_items",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/construct/S0208/manufactured_items",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0208"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0208",
+      "id": "successful_standard_creations",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "creation_event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0208"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0209",
+      "id": "completed_products",
+      "phase": "preinitial",
+      "unit": "manufactured_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "manufactured_items",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/construct/S0209/manufactured_items",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0209"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0209",
+      "id": "successful_standard_creations",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "creation_event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0209"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0210",
+      "id": "completed_products",
+      "phase": "preinitial",
+      "unit": "manufactured_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "manufactured_items",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/construct/S0210/manufactured_items",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0210"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0210",
+      "id": "successful_standard_creations",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "creation_event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0210"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0211",
+      "id": "completed_products",
+      "phase": "preinitial",
+      "unit": "manufactured_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "manufactured_items",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/construct/S0211/manufactured_items",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0211"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0211",
+      "id": "successful_standard_creations",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "creation_event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0211"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0212",
+      "id": "completed_products",
+      "phase": "preinitial",
+      "unit": "manufactured_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "manufactured_items",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/construct/S0212/manufactured_items",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0212"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0212",
+      "id": "successful_standard_creations",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "creation_event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0212"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0213",
+      "id": "completed_products",
+      "phase": "preinitial",
+      "unit": "manufactured_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "manufactured_items",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/construct/S0213/manufactured_items",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0213"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0213",
+      "id": "successful_standard_creations",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "creation_event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0213"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0214",
+      "id": "completed_products",
+      "phase": "preinitial",
+      "unit": "manufactured_identity",
+      "n": 78,
+      "intervals": [
+        {
+          "local": {
+            "pool": "manufactured_items",
+            "start": 0,
+            "n": 78
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/construct/S0214/manufactured_items",
+              "start": 0,
+              "n": 78
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0214"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0214",
+      "id": "successful_standard_creations",
+      "phase": "historical_event_or_input",
+      "n": 78,
+      "unit": "creation_event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_6.json",
+        "case": "V119v/construct/S0214"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0215",
+      "id": "completed_products",
+      "phase": "preinitial",
+      "unit": "manufactured_identity",
+      "n": 1,
+      "intervals": [
+        {
+          "local": {
+            "pool": "manufactured_items",
+            "start": 0,
+            "n": 1
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/construct/S0215/manufactured_items",
+              "start": 0,
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_7.json",
+        "case": "V119v/construct/S0215"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0215",
+      "id": "successful_standard_creations",
+      "phase": "historical_event_or_input",
+      "n": 1,
+      "unit": "creation_event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_7.json",
+        "case": "V119v/construct/S0215"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0216",
+      "id": "completed_products",
+      "phase": "preinitial",
+      "unit": "manufactured_identity",
+      "n": 10,
+      "intervals": [
+        {
+          "local": {
+            "pool": "manufactured_items",
+            "start": 0,
+            "n": 10
+          },
+          "current_identity_overlap_if_explicit": [
+            {
+              "pool": "V119v/construct/S0216/manufactured_items",
+              "start": 0,
+              "n": 10
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "research/reconciliation/v119v_cases_7.json",
+        "case": "V119v/construct/S0216"
+      },
+      "current_additive": false
+    },
+    {
+      "case": "V119v/construct/S0216",
+      "id": "successful_standard_creations",
+      "phase": "historical_event_or_input",
+      "n": 10,
+      "unit": "creation_event",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_7.json",
+        "case": "V119v/construct/S0216"
+      },
+      "current_additive": false
+    }
+  ],
+  "construct_production_reference": "research/reconciliation/v119v_production.json",
+  "construction": {
+    "dependent_profiles": 112,
+    "mechanisms": {
+      "planar_or_separate_context": 23,
+      "planar_rank_transformation": 1,
+      "postmortem_or_undead_state": 22,
+      "identity_or_transformation_unresolved": 1,
+      "origin_uncertain": 2,
+      "production_dependency_unquantified": 9,
+      "producer_with_dependents": 1,
+      "native_population_with_role_relation": 1,
+      "breeding_population_with_conversion_relation": 1,
+      "host_dependency": 5,
+      "metamorphic_life_cycle": 1,
+      "cursed_population": 1,
+      "life_stage": 6,
+      "standard_construct_production": 13,
+      "mobile_unknown_recruitment": 1,
+      "later_stage": 1,
+      "leadership_membership": 1,
+      "birth_and_conversion": 5,
+      "managed_feral_state": 2,
+      "reproductive_counterpart": 1,
+      "transferred_state": 1,
+      "fission_lineage": 2,
+      "manufactured_origin_reproducing": 3,
+      "mixed_ancestry": 1,
+      "terminal_replacement": 1,
+      "host_dependent_reproduction": 1,
+      "shapeshifting_lineage": 1,
+      "reversible_state": 1,
+      "shared_morph_population": 1,
+      "postmortem_human": 1,
+      "host_conversion": 1
+    },
+    "standard_construct_types": 13,
+    "construct_slots": 99,
+    "standard_cost_gp": 8663100,
+    "serial_creator_days": 10501,
+    "two_creator_completion_days": [
+      10080,
+      10090,
+      10260,
+      10270
+    ],
+    "assertions": 112
+  },
+  "production_selected": false,
+  "resource_credit_authorized": false
+}

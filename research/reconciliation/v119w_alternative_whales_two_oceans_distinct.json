@@ -1,0 +1,134 @@
+{
+  "id": "whales_two_oceans_distinct",
+  "changes": {
+    "id": "whales_two_oceans_distinct",
+    "cases": {
+      "whales": "V119u/whales_2_distinct_contexts",
+      "thorny": "V119u/thorny_whole_packs"
+    }
+  },
+  "reference": "reference",
+  "selected": false,
+  "exclusive_scenario": true,
+  "summary": {
+    "pool_count": 1175,
+    "group_count": 10848,
+    "active_groups": 10848,
+    "active_individual_groups": 10529,
+    "active_individual_group_slots": 795651,
+    "selected_cases": 124,
+    "stock_by_class": {
+      "living_individual": 19351332,
+      "composite_entity": 1,
+      "nonliving_entity": 2529,
+      "temporary_manifestation": 10,
+      "physical_object": 27,
+      "egg": 1820,
+      "unresolved_entity": 534,
+      "social_unit": 5,
+      "swarm_insect": 156550000,
+      "patch": 3,
+      "collective_body": 40
+    },
+    "ordinary_living_excluding_swarm": 19351332,
+    "swarm_insects": 156550000,
+    "current_living_including_swarm": 175901332,
+    "owner_stipulated_support_living": 16400000,
+    "non_stipulated_living_including_swarm": 159501332,
+    "claim_status_counts": {
+      "unresolved": 92,
+      "allocated_conditional": 167,
+      "partial_open_lower": 6,
+      "conditional_phase_membership": 6
+    },
+    "numeric_settlement_claims_with_allocation": 43,
+    "unresolved_profile_count": 32,
+    "selected_conditional_scopes": [],
+    "context_records": 794,
+    "unresolved_context_records": 103,
+    "scoped_requirement_records": 9,
+    "physical_placement_verified": 0,
+    "ecological_feasibility": "not_demonstrated",
+    "complete_exact_world_total": null
+  },
+  "delta_stock_by_class": {
+    "living_individual": 504,
+    "composite_entity": 0,
+    "nonliving_entity": 0,
+    "temporary_manifestation": 0,
+    "physical_object": 0,
+    "egg": 0,
+    "unresolved_entity": 0,
+    "social_unit": 0,
+    "swarm_insect": 0,
+    "patch": 0,
+    "collective_body": 0
+  },
+  "aliases": [
+    {
+      "from": "V114/tinker_gnome_nested/rock",
+      "to": [
+        "V119u/overlay/V111/rock_gnome_badgers/adults",
+        "V119u/overlay/V111/rock_gnome_badgers/children"
+      ],
+      "reason": "CEN-0117 same rock gnome lair already allocated; no second 400-member stock"
+    }
+  ],
+  "local_holds": [
+    {
+      "id": "phase/CEN-0176",
+      "claim": "CEN-0176",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    },
+    {
+      "id": "phase/CEN-0177",
+      "claim": "CEN-0177",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    },
+    {
+      "id": "phase/CEN-0178",
+      "claim": "CEN-0178",
+      "reason": "Claim refers to phased or noncurrent interval; retain case dependency rather than add current population.",
+      "source": {
+        "file": "research/reconciliation/v119v_cases_5.json",
+        "case": "V119v/neogi_terminal_stage_and_brood"
+      }
+    }
+  ],
+  "patches": [
+    {
+      "path": "research/reconciliation/v119w_alternative_whales_two_oceans_distinct_pools_1.json",
+      "sha256": "3e86b21c00aaeb27ed9a4d807a59c0446508ab2ff73b0552efc39effd8eee489"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_whales_two_oceans_distinct_groups_1.json",
+      "sha256": "a2ed04b5b3f26dca0d96bd19ba5b38b4b19179015f5b305eff0a95345424cd86",
+      "codec": "packed_group_upserts"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_whales_two_oceans_distinct_claims_1.json",
+      "sha256": "318f3ff485180b3bb3e0a0b13369497f10ad424be305216d1b92ca082b4ffe2e"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_whales_two_oceans_distinct_case_rows_1.json",
+      "sha256": "3d033979532a02dbfc3ac783b6b8d57f94f3648473c14f8832fad8c49526db16"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_whales_two_oceans_distinct_contexts_1.json",
+      "sha256": "eba6e4c4a7b978654e10e646586bc27144123addb6f09bc152d4b5b9122fe66b"
+    },
+    {
+      "path": "research/reconciliation/v119w_alternative_whales_two_oceans_distinct_scoped_1.json",
+      "sha256": "ee176fe881eebba4551ef64605c11ab0164f63429f7ce005216dc733c9b70139"
+    }
+  ],
+  "group_remove_ids": []
+}

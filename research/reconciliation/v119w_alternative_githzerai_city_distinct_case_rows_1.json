@@ -1,0 +1,6 @@
+{
+  "operations": [
+    {"op":"upsert","id":"V119u/overlay/V114/githzerai_nested","value":{"id":"V119u/overlay/V114/githzerai_nested","source":"research/reconciliation/v119u_membership_cases_2.json","status":"not_selected_or_superseded","reason":"Alternative, redundant or unverified case; no additive count","mapping":null}},
+    {"op":"upsert","id":"V119u/overlay/V114/githzerai_distinct","value":{"id":"V119u/overlay/V114/githzerai_distinct","source":"research/reconciliation/v119u_membership_cases_2.json","status":"selected","reason":"Explicit global pool mapping; source conditions retained","mapping":{"method":"selected_local_case","family":"githzerai","source":{"file":"research/reconciliation/v119u_membership_cases_2.json","case":"V119u/overlay/V114/githzerai_distinct"},"map":{"capital":[{"start":0,"n":2000000,"global":"V119u/overlay/V114/githzerai_distinct/capital","offset":0}],"fortress":[{"start":0,"n":3000,"global":"V119u/overlay/V114/githzerai_distinct/fortress","offset":0}],"prime":[{"start":0,"n":500,"global":"V119u/overlay/V114/githzerai_distinct/prime","offset":0}],"city":[{"start":0,"n":100000,"global":"V119u/overlay/V114/githzerai_distinct/city","offset":0}]},"roles":[],"exclusive_role_sets":[],"phase_assignments":null,"layout_ref":"V119u/overlay/V114/githzerai_nested"}}}
+  ]
+}
