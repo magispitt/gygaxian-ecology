@@ -1,4 +1,50 @@
-# Next run — M3 Prompt 10 complete (aquatic infeasibility); await owner’s next specified prompt
+# Next run — M3 Prompt 11 complete (forest/warm-land infeasibility); await owner’s specified Prompt 12
+
+V119z delivered 2026-12-26. Read [docs/FOREST_ECOLOGY_V119Z.md](docs/FOREST_ECOLOGY_V119Z.md),
+[docs/RESOURCE_LEDGER_SCHEMA.md](docs/RESOURCE_LEDGER_SCHEMA.md), AGENTS.md and relevant
+PROJECT_STATE fields. V119w remains mandatory opening census. Manifest
+`research/reconciliation/v119z_forest_ecology.json` plus ten hash-linked
+gzip GE-RESOURCE-1 ledgers; read-only `node scripts/compile_forest_ecology_v119z.mjs`,
+explicit regeneration `--write`. 84 pools, 109,397 living candidates,
+including 79,420 gibberlings in 361 exact disjoint groups. 114 indexed
+inherited obligation records plus model holds; original sites retained.
+Source PDF hash matched, fresh extracted relevant prose, no new image check.
+
+Mold men carnivorous, hunt/scavenge local to lairs, fungal associates and
+host/substrate production unquantified. Reference 300 mold men, 2.651 t live
+and 65.872 t wet edible annual food; alternatives 345/45,000/49,536, not
+added. Large additive branch 11,055.565 t annual food; 382.85 t unmet.
+Reference mold 54.67 t direct + 5.46 t natural carrion, 5.74 t unmet;
+weakest group-quarter 68.34%. Lair access binds despite face direct quota
+21,980 t vs entire face demand 287 t. No actual terrain or cave connection.
+Warm functional prey 800 kg/km², range 400–1,200, not literal introduced
+species or calibrated physiology. One shared live prey and direct quota,
+natural mortality converted once, forage shared with support, crop split
+out of wild area. V119x stock keys maintained; do not sum these ledgers.
+
+Assessment year 1 reference 78,505 t wild edible meat required, 30,975 t
+fulfilled (39.46%), 47,531 t unmet. Gibberlings 75,768 t vs 29,525 t,
+other forest 1,863 t vs 1,054 t, tropical island 531 t vs 67 t. Separate
+dry forage, crop and managed meat accounts: gibberling support forage
+26.298 Mt required vs 17.831 Mt, weakest quarter 27.69%; other forest
+4,320 t dry crop vs 3,071 t; 1,668 t managed meat entirely unmet. Ideal
+direct-only annual area under measured quota, not a feasible area:
+3,096,285 / 85,720 / 9,098 / 20,636 / 1,629 km² for gibberling,
+other forest, mold wood, tropical island and subtropical volcanic faces.
+Better access 50.45% fed, fragmented shock 16.71%, higher productivity
+48.57%; all ten fail. No physical placement or resource/area credit,
+no M2 change; historical V119m 10/10, V119x 7/7 and V119y 12/12 failures
+retained. Cold freshwater, S0392 compatibility, all other geography and
+unresolved obligations stay open. No repeated area expansion.
+
+Targeted tests: 13/13 entrypoints pass; Python catalogue, Node resource,
+gibberling and forest fixtures, scoped V119o, V119w exact, V119m exact ten
+screens, V119x exact + independent Python, V119y exact + independent Python,
+V119z exact + independent Python (80 ledgers, 116,840 demands, 91,904
+allocations). Accounting validity does not change feasibility failure.
+Full M3 integration/regression deferred until instructed. Stop before Prompt 12.
+
+## Prior V119y handoff (historical; diagnosis remains active)
 
 V119y delivered 2026-12-25. Read [docs/AQUATIC_ECOLOGY_V119Y.md](docs/AQUATIC_ECOLOGY_V119Y.md),
 [docs/RESOURCE_LEDGER_SCHEMA.md](docs/RESOURCE_LEDGER_SCHEMA.md), AGENTS.md

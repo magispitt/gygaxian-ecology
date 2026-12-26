@@ -186,3 +186,19 @@ All 12 conditional aquatic tests fail; retain V119x and V119m forest failures.
 Cold freshwater unallocated, S0392 incompatible, marine reserve untouched,
 deep oxygen/food routes unverified. Prompt 10 complete as diagnosis; await
 owner's Prompt 11. Do not run full M3 gate until end of milestone.
+
+## V119z mold men and forest/warm-land ecology (M3 Prompt 11)
+
+Use [docs/FOREST_ECOLOGY_V119Z.md](docs/FOREST_ECOLOGY_V119Z.md) and the
+hash-linked V119z manifest and ten GE-RESOURCE-1 gzip scenario ledgers.
+Replay `node scripts/test_forest_ecology_v119z.mjs`,
+`node scripts/compile_forest_ecology_v119z.mjs` (read-only exact replay)
+and `python scripts/validate_forest_ecology_v119z.py`. Extensions of
+V119m/V119x share direct prey quota, forage and local natural-carrion
+conversion; do not count V119z gibberling stocks in addition to V119x.
+Mold men carnivorous, substrate and host production unknown; four mold
+and two thorny membership cases remain exclusive; no M2 revision.
+No verified ecological or physical placement, no resource/area credit.
+All ten V119z, seven V119x, ten V119m and twelve V119y failures retained.
+Prompt 11 complete as infeasibility diagnosis; await owner's Prompt 12,
+full M3 gate deferred.

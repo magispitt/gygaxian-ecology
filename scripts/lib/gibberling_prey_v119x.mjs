@@ -25,9 +25,9 @@ export function makePreyEngine(k,config){
  function positions({pos,next,sizes}){component=new Int32Array(cells);component.fill(-1);components=[];for(let p=0;p<cells;p++)if(active[p]&&component[p]<0){const cid=components.length,queue=[p];component[p]=cid;for(let j=0;j<queue.length;j++){const u=queue[j];for(let d=0;d<4;d++){const v=next[u*4+d];if(active[v]&&component[v]<0){component[v]=cid;queue.push(v);}}}components.push({id:cid,patches:queue.length,people:0,herds:0});}
   initialPatches=Array.from(pos);herdComponents=Array.from(pos,(p,i)=>{const c=components[component[p]];c.people+=sizes[i];c.herds++;return c.id;});
  }
- function begin({year,quarter:q}){
-  const recruitment=(config.shockYears??[]).includes(year)?.75:1;
-  const quotas=new Float64Array(cells),summaries=[];
+ function begin({year,quarter:q,feedFactor=1}){
+  assert.ok(feedFactor>=0&&feedFactor<=1);const recruitment=((config.shockYears??[]).includes(year)?.75:1)*feedFactor;
+  const quotas=new Float64Array(cells),summaries=[],naturalByPatch=config.captureNatural?states.map(()=>new Float64Array(cells)):null;
   for(const s of states){
    const A={id:s.id,name:s.name,openingKg:0,productionKg:0,recruitKg:0,growthKg:0,recruits:0,naturalMortalityKg:0,otherPredatorKg:0,otherMortalityKg:0,potentialFocalRawKg:0,actualFocalRawKg:0,actualEdibleKg:0,densityTurnoverKg:0,closingKg:0,closingCount:0,openingCount:0,targetCount:0,belowTargetPatchStages:0};
    summaries.push(A);s.focal.fill(0);
@@ -45,7 +45,7 @@ export function makePreyEngine(k,config){
      const cur=s.counts[i],ratio=cur/(s.t[q]*cell),fb=Math.max(0,Math.min(1.8,1+.8*(1-ratio)));
      birth=s.r[q]*cell*recruitment*ratio*fb;const surv=cur*s.s[q];natural=(cur-surv)*s.m[0];s.counts[i]=surv+birth;
     }
-    const recruitKg=birth*s.m[0],production=recruitKg+growth;A.recruits+=birth;A.recruitKg+=recruitKg;A.growthKg+=growth;A.productionKg+=production;A.naturalMortalityKg+=natural;
+    const recruitKg=birth*s.m[0],production=recruitKg+growth;A.recruits+=birth;A.recruitKg+=recruitKg;A.growthKg+=growth;A.productionKg+=production;A.naturalMortalityKg+=natural;if(naturalByPatch)naturalByPatch[summaries.length-1][p]=natural;
     let compKg=0,otherKg=0;
     for(let j=0;j<s.cohorts;j++){
      const target=s.ung?s.t[j]*cell:s.t[(q+1)%4]*cell,surplus=Math.max(0,s.counts[i+j]-target);
@@ -57,7 +57,7 @@ export function makePreyEngine(k,config){
    }
   }
   const componentQuota=new Float64Array(components.length);for(let p=0;p<cells;p++)if(active[p])componentQuota[component[p]]+=quotas[p];
-  period={quotas,summaries,componentQuota,recruitment};return {quotas};
+  period={quotas,summaries,componentQuota,recruitment};return {quotas,...(naturalByPatch?{naturalByPatch}:{})};
  }
  function end({harvest,year,quarter:q}){
   const {quotas,summaries,componentQuota,recruitment}=period;

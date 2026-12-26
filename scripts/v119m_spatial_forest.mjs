@@ -11,9 +11,9 @@ export function simulate(c,input,options={}) {
   let rng=c.seed>>>0; function random(){rng^=rng<<13;rng^=rng>>>17;rng^=rng<<5;return (rng>>>0)/4294967296;}
   const next=new Int32Array(cells*4);for(let i=0;i<cells;i++){let x=i%side,y=Math.floor(i/side);next[4*i]=options.finiteGrid&&x===side-1?i:y*side+(x+1)%side;next[4*i+1]=options.finiteGrid&&x===0?i:y*side+(x+side-1)%side;next[4*i+2]=options.finiteGrid&&y===side-1?i:((y+1)%side)*side+x;next[4*i+3]=options.finiteGrid&&y===0?i:((y+side-1)%side)*side+x;}
   const active=new Uint8Array(cells);let activeCount=0;for(let i=0;i<cells;i++){active[i]=random()>=c.blocked?1:0;activeCount+=active[i];}
-  assert.ok(activeCount>=n,'not enough active cells for unique starting herds');
+  assert.ok(activeCount>0&&(options.allowSharedStarts||activeCount>=n),'not enough active cells for starting herds');
   options.seasonModel?.init({active,cell,side});
-  const pos=new Int32Array(n),occupied=new Set();for(let i=0;i<n;i++){let p;do{p=Math.floor(random()*cells)}while(!active[p]||occupied.has(p));pos[i]=p;occupied.add(p);}
+  const pos=new Int32Array(n),occupied=new Set(),home=new Int32Array(n),homes=new Map();for(let i=0;i<n;i++){let p;const key=options.homeKeys?.[i];if(key&&homes.has(key))p=homes.get(key);else{do{p=Math.floor(random()*cells)}while(!active[p]||(!options.allowSharedStarts&&occupied.has(p)));if(key)homes.set(key,p);}pos[i]=p;home[i]=p;occupied.add(p);}
   options.seasonModel?.positions?.({active,pos,next,sizes,cell});
   const stock=new Float64Array(cells),last=new Int32Array(cells),seen=new Int32Array(cells),order=sizes.map((_,i)=>i);
   let stamp=0,rate=0,cap=0,expired=0,harvest=0,local=null,perPatchHarvest=null;const results=[],groupSummary=sizes.map(size=>({size,requested:0,fed:0,minimumQuarterFraction:1}));let prevEnd=0;
@@ -26,10 +26,10 @@ export function simulate(c,input,options={}) {
       expired=0;harvest=0;rate=years[y][q]*cell/days;cap=rate*c.window;
       local=options.seasonModel?.begin({year:y,quarter:q})??null;perPatchHarvest=local?new Float64Array(cells):null;
       for(let p=0;p<cells;p++)if(active[p]){const limit=local?0:cap;if(stock[p]>limit){expired+=stock[p]-limit;stock[p]=limit;}last[p]=start;}
-      const fed=new Float64Array(n);let qFull=0;const individualDaily=input.demand/((options.sizes?sizes.reduce((a,b)=>a+b,0):79420)*4*days);
+      const fed=new Float64Array(n);let qFull=0;const individualDaily=input.demand/((options.sizes?sizes.reduce((a,b)=>a+b,0):79420)*4*days);const needDaily=i=>options.groupDailyDemandKg?.[i]??individualDaily*sizes[i];
       for(let day=start+1;day<=end;day++){
         for(let i=n-1;i>0;i--){const j=Math.floor(random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
-        for(const i of order){stamp++;const want=individualDaily*sizes[i];let got=0,p=pos[i];
+        for(const i of order){stamp++;const want=needDaily(i);let got=0,p=options.homeKeys?.[i]?home[i]:pos[i];
           for(let s=0;s<=c.steps;s++){if(s){const dir=Math.floor(random()*4),dest=next[p*4+dir];if(active[dest])p=dest;}
             if(got<want)got+=collect(p,day,want-got);
             if(c.breadth&&got<want){const offset=Math.floor(random()*4);for(let j=0;j<4&&got<want;j++)got+=collect(next[p*4+(offset+j)%4],day,want-got);}
@@ -41,10 +41,10 @@ export function simulate(c,input,options={}) {
       if(local){expired+=closing;closing=0;stock.fill(0);}
       const generated=local?local.quotas.reduce((a,b)=>a+b,0):activeCount*rate*days,residual=opening+generated-harvest-expired-closing;maxResidual=Math.max(maxResidual,Math.abs(residual));if(Math.abs(residual)>1e-5*Math.max(1,generated))throw Error("mass balance");
       let qMin=1,requested=input.demand/4;
-      for(let i=0;i<n;i++){const need=individualDaily*sizes[i]*days,ratio=fed[i]/need;qMin=Math.min(qMin,ratio);if(y){groupSummary[i].requested+=need;groupSummary[i].fed+=fed[i];groupSummary[i].minimumQuarterFraction=Math.min(groupSummary[i].minimumQuarterFraction,ratio);}}
+      for(let i=0;i<n;i++){const need=needDaily(i)*days,ratio=fed[i]/need;qMin=Math.min(qMin,ratio);if(y){groupSummary[i].requested+=need;groupSummary[i].fed+=fed[i];groupSummary[i].minimumQuarterFraction=Math.min(groupSummary[i].minimumQuarterFraction,ratio);}}
       const totalFed=fed.reduce((a,v)=>a+v,0);if(Math.abs(totalFed-harvest)>1e-5*Math.max(1,harvest))throw Error("harvest mismatch");
       quarters.push({quarter:q+1,supplyKg:generated,openingKg:opening,closingKg:closing,expiredOpportunityKg:expired,harvestKg:harvest,requiredKg:requested,fedFraction:totalFed/requested,minimumGroupFraction:qMin,fullGroupDaysFraction:qFull/(n*days),balanceResidualKg:residual,
-        ...(local?{groupFedKg:Array.from(fed),biology:options.seasonModel.end({harvest:perPatchHarvest,year:y,quarter:q})}:{} )});
+        ...(local?{groupFedKg:Array.from(fed),biology:options.seasonModel.end({harvest:perPatchHarvest,year:y,quarter:q,groupFedKg:Array.from(fed),home,positions:pos})}:{} )});
       yearDemand+=requested;yearFed+=totalFed;full+=qFull;minGroup=Math.min(minGroup,qMin);prevEnd=end;
     }
     results.push({year:y, warmup:y===0, fedFraction:yearFed/yearDemand,minimumQuarterGroupFraction:minGroup,fullGroupDaysFraction:full/(4*n*days),quarters});

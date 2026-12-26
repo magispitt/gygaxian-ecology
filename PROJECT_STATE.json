@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3 Prompt 10 delivered: V119y marine/freshwater ecological infeasibility diagnosis, 12/12 conditional screens fail; V119w census, V119x forest failures and V119p.1 geography unchanged; await owner Prompt 11, full M3 gate deferred",
+  "phase": "M3 Prompt 11 delivered: V119z mold men/forest/warm-land ecological infeasibility diagnosis, 10/10 conditional screens fail; V119w census, V119x/V119y failures and V119p.1 geography unchanged; await owner Prompt 12, full M3 gate deferred",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -4913,5 +4913,173 @@
     "area_credit_authorized": false,
     "global_census_changed": false,
     "stop_before_prompt_11": true
+  },
+  "v119z_forest_ecology": {
+    "manifest": "research/reconciliation/v119z_forest_ecology.json",
+    "schema": "GE-RESOURCE-1",
+    "reference_pools": 84,
+    "reference_living_candidates": 109397,
+    "reference_gibberling_groups": 361,
+    "reference_gibberlings": 79420,
+    "reference_inherited_holds": 114,
+    "reference_model_holds": 133,
+    "mold_cases": [
+      {
+        "case_id": "V119u/mold_tribe_300_total",
+        "n": 300,
+        "hd_counts": [
+          146,
+          73,
+          37,
+          37,
+          6,
+          1
+        ],
+        "live_kg": 2651.4197530864194,
+        "annual_edible_kg": 65872.02283779952,
+        "status": "selected reference"
+      },
+      {
+        "case_id": "V119u/mold_tribe_300_base_plus_roles",
+        "n": 345,
+        "hd_counts": [
+          150,
+          75,
+          67,
+          46,
+          6,
+          1
+        ],
+        "live_kg": 3273.2098765432092,
+        "annual_edible_kg": 80088.80174034504,
+        "status": "exclusive conditional comparison; no M2 revision"
+      },
+      {
+        "case_id": "V119u/mold_both_ranges_additive_roles",
+        "n": 49536,
+        "hd_counts": [
+          22500,
+          11250,
+          9405,
+          5625,
+          756,
+          0
+        ],
+        "live_kg": 444084.99999999994,
+        "annual_edible_kg": 11055564.756995816,
+        "status": "exclusive conditional comparison; no M2 revision"
+      },
+      {
+        "case_id": "V119u/mold_both_ranges_nested_roles",
+        "n": 45000,
+        "hd_counts": [
+          20232,
+          10116,
+          8838,
+          5058,
+          756,
+          0
+        ],
+        "live_kg": 406809.99999999994,
+        "annual_edible_kg": 10104670.228288764,
+        "status": "exclusive conditional comparison; no M2 revision"
+      }
+    ],
+    "reference_year1_wild_meat_required_kg": 78505337.4553624,
+    "reference_year1_wild_meat_satisfied_kg": 30974653.56313961,
+    "reference_year1_wild_meat_unmet_kg": 47530683.89222277,
+    "reference_mold_meat_kg": {
+      "required": 65872.02283779952,
+      "direct": 54669.65158049975,
+      "carrion": 5464.830829089702
+    },
+    "reference_mold_worst_group_quarter": 0.683412556375545,
+    "reference_conditional_direct_area_km2": {
+      "gibberling_forest": 3096285.2253694604,
+      "other_forest": 85720.1035013563,
+      "mold_wood": 9097.801889777375,
+      "tropical_island": 20636.281429654915,
+      "subtropical_volcanic": 1629.105220947465
+    },
+    "scenario_count": 10,
+    "conditional_passes": 0,
+    "scenario_files": [
+      {
+        "id": "reference",
+        "path": "research/reconciliation/v119z_ledger_reference.json.gz",
+        "sha256": "caefebcb6de84ec9ead940037827718222d0dc8fcab50647e11a62ae08436597",
+        "conditional_pass": false
+      },
+      {
+        "id": "shared_gibberling_forest",
+        "path": "research/reconciliation/v119z_ledger_shared_gibberling_forest.json.gz",
+        "sha256": "7ea7afab6a68480a1a7df322418d14c5ee1e97617970017d87611dc3f99bee0f",
+        "conditional_pass": false
+      },
+      {
+        "id": "mold_large_encounters",
+        "path": "research/reconciliation/v119z_ledger_mold_large_encounters.json.gz",
+        "sha256": "f6a3f8e1fed720a4bd8bbe2815625717cb7c9f9e03297d091bc683a3340cf840",
+        "conditional_pass": false
+      },
+      {
+        "id": "thorny_whole_packs",
+        "path": "research/reconciliation/v119z_ledger_thorny_whole_packs.json.gz",
+        "sha256": "40f354b5ffded00cc1c27538f12395ff6d41c0bc28092ceb42bf9824cc7c0d10",
+        "conditional_pass": false
+      },
+      {
+        "id": "better_access",
+        "path": "research/reconciliation/v119z_ledger_better_access.json.gz",
+        "sha256": "6059bda58de9842d5637368b062cc51b7e19b8d76647ff9f09af03227f4a72ad",
+        "conditional_pass": false
+      },
+      {
+        "id": "fragmented_shock",
+        "path": "research/reconciliation/v119z_ledger_fragmented_shock.json.gz",
+        "sha256": "858fbbb98e8de77cd6ac5acd411e6d8b29d7edf0af49814640c694b8733f367c",
+        "conditional_pass": false
+      },
+      {
+        "id": "higher_mold_intake",
+        "path": "research/reconciliation/v119z_ledger_higher_mold_intake.json.gz",
+        "sha256": "4a3c69d1f3d460e997c3a8d05993d48f72395696e893bcdc88a95a08afbcdca2",
+        "conditional_pass": false
+      },
+      {
+        "id": "lower_mold_intake_no_carrion",
+        "path": "research/reconciliation/v119z_ledger_lower_mold_intake_no_carrion.json.gz",
+        "sha256": "8bf1886aa0653d0939e9655816ec9e6487defccf96310ae8c3b396826bfaf44c",
+        "conditional_pass": false
+      },
+      {
+        "id": "productive_warm",
+        "path": "research/reconciliation/v119z_ledger_productive_warm.json.gz",
+        "sha256": "163178fd850120350b975d2d7718a971a547c7ce160d9768844a09c396135783",
+        "conditional_pass": false
+      },
+      {
+        "id": "elf_managed_wild",
+        "path": "research/reconciliation/v119z_ledger_elf_managed_wild.json.gz",
+        "sha256": "91abe750833a0d8d4b878a8fe2efb453e8b9efeb280aa66ea13947e70bd0a9f0",
+        "conditional_pass": false
+      }
+    ],
+    "validation": {
+      "targeted_entrypoints": 13,
+      "targeted_passed": 13,
+      "seasonal_ledgers": 80,
+      "demand_rows": 116840,
+      "allocations": 91904,
+      "full_M3_gate": "deferred by owner"
+    },
+    "source_verification": "MM 1994 SHA matched; printed pp108–109,120,255–256,293,295,328–330,340 extracted prose, no fresh page-image review",
+    "unresolved_obligations": "Actual compatible prey, forage seasonal access/renewal, lair geography and underground connections, host and substrate production, crop and managed-animal support, held forest sites and unknown diets, exclusive M2 alternatives, aquatic and cross-ecosystem constraints; no changes to owner stocks",
+    "historical_feasibility": "V119m 10/10, V119x 7/7, V119y 12/12 failed; exact replay retained",
+    "physical_placement_verified": false,
+    "resource_credit_authorized": false,
+    "area_credit_authorized": false,
+    "global_census_changed": false,
+    "stop_before_prompt_12": true
   }
 }
