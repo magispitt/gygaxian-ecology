@@ -1,3 +1,43 @@
+# Next run — M3 Prompt 13C delivered; owner-region feasibility FAILED; stop before 13D/M4
+
+V120e delivered 2026-12-26. Read [docs/OWNER_ECONOMY_V120E.md](docs/OWNER_ECONOMY_V120E.md),
+AGENTS.md, state and [GE-RESOURCE-1 schema](docs/RESOURCE_LEDGER_SCHEMA.md).
+Manifest `research/reconciliation/v120e_owner_economy.json` with four
+exclusive two-year ledgers. Authorized MM2e extracted prose pp179/251,
+checksum matched, no fresh page-image review. 16.4M humans exactly:
+14.4M juveniles, 1M adult females, 1M adult males incl. 4,000 nested
+city captives; preserve separate untyped captive alternative.
+59,730 grimlocks, 2,000 adult illithids, one elder brain, unknown tadpoles.
+Adult share 12.195% conflicts with earlier 10%; no demographic revisions.
+Human stationary cohort balance under .977 juvenile survival implies
+636,691 adults entering annually vs illustrative ordinary 40–100k exits;
+not eligible food resource. Illithid two lifetime tadpoles and most dying
+implies literal closed lifetime replacement below one; no new mechanism.
+
+Reference adult equivalents 9.2M; 1.919 Mt crop and 1.119 Mt wet
+equivalent. 2.924M fully dedicated 25-day harvest workers before losses,
+1.0974M conditional eligible adult workers (no children/free/captives).
+Four screens FAILED. Selected mixed reference crop food 329,251 t,
+wet 0, human water gap 2.635 BL, work gap 103.556M days, no cattle-stage
+renewal. Better yield/window 1.707 Mt crop; plant-forward 1.881 Mt crop,
+38,133 t wet food from conditionally replaced 2M cattle and conserved
+hay, still 398,105 t dry/241,700 t wet gap, city water and work deficits.
+All co-product demands unmet; no eligible event/identity certificates,
+unknown tadpoles and food rates retained. No population/area/resource
+credits. No increase to 444,632 mi² human ring-fence; child parcels
+conditionally replace reserved claim, not additive. See report.
+
+Active `research/reconciliation/v120e_global_resource.json` with
+`--owner-v120e` selects revised owner audit nine pools only; V120c marine,
+V120d forest, V120a free agriculture and unrelated audit flows intact.
+1,173 pools, 693 profiles, 1,268 inherited records, 71 conditional support
+rows, 41 claims, 180 lots, 387 production events; 60 earlier failures plus
+four new. Full M3 re-gate deliberately deferred. Targeted test commands
+in report. Await owner Prompt 13D or further focused decisions; do not
+start subsequent work/M4 automatically.
+
+## Prior V120d handoff (historical)
+
 # Next run — M3 Prompt 13B delivered; forest ecological feasibility FAILED; stop before 13C/M4
 
 V120d delivered 2026-12-26. Read [docs/FOREST_TROPHIC_V120D.md](docs/FOREST_TROPHIC_V120D.md),

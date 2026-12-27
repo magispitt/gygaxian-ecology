@@ -268,3 +268,21 @@ or area credit. Preserve all 56 prior failed screens and the new four.
 Do not treat strict replacement, capture caps, dietary lanes or provisional
 density choice as source/owner facts. Full M3 re-gate deferred; stop
 before 13C/M4.
+
+## V120e stipulated human-region economy (M3 Prompt 13C)
+
+Use [docs/OWNER_ECONOMY_V120E.md](docs/OWNER_ECONOMY_V120E.md),
+`research/reconciliation/v120e_owner_economy.json` and active
+`v120e_global_resource.json` with linked GE-RESOURCE-1 ledger/audit.
+Replay `node scripts/compile_owner_economy_v120e.mjs` and
+`node scripts/compile_global_resource_v120b.mjs --owner-v120e`,
+`python scripts/validate_owner_economy_v120e.py --source-pdf /authorized/MM.pdf`
+and `python scripts/validate_global_resource_v120b.py --owner-v120e`;
+targeted commands in report. Fixed V119w 16.4M humans, 59,730 grimlocks,
+2,000 illithids, one elder brain, unknown tadpoles; 12.195% adult share
+conflicts with historical 10%. Preserve exclusive captive alternative.
+No demographic event or mandatory identity is eligible food stock.
+Adult-only distinct worker intervals and conditional land subdivision
+inside ring-fence; no production/area/population credit. Four failed
+owner scenarios, preserve 60 prior failures and all nonowner flows.
+Full M3 re-gate deferred; stop before 13D/M4.

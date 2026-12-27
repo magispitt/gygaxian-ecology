@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3 Prompt 13B delivered: V120d forest trophic and accessibility revision integrated with V120c marine; targeted accounting passed, ecological feasibility FAILED; stop before 13C/M4",
+  "phase": "M3 Prompt 13C delivered: V120e owner-region economy and abstract dependency audit; targeted accounting passed, ecological feasibility FAILED; stop before 13D/M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -3175,14 +3175,14 @@
     "regional_assertions_passed": 21
   },
   "active_baseline": {
-    "version": "V120d",
+    "version": "V120e",
     "legacy_canonical_baseline": "V119g",
     "scoped_register": "data/scoped_requirements_v119o.json",
     "integrated": "research/reconciliation/v119p_integrated_world.json",
     "regional_bridge": "research/reconciliation/v119p_regional_bridge.json",
     "candidate": "explicit_elf_ranks",
     "area_sq_mi": 2052523.656462338,
-    "status": "V119w and V119p.1 area unchanged; V120d mixed forest diagnostic replaces V119z flows, V120c marine preserved; no sustainable or physically verified world",
+    "status": "V119w and V119p.1 area unchanged; V120e owner audit replaced within existing ring-fence, V120c marine/V120d forest preserved; no sustainable or physically verified world",
     "regional_atlas": "research/reconciliation/v119q_regional_atlas.json",
     "regional_atlas_visual": "research/reconciliation/v119q_regional_atlas.svg",
     "geographic_constraints": "research/reconciliation/v119r_geographic_constraints.json",
@@ -3211,12 +3211,13 @@
     "resource_ledger_schema": "GE-RESOURCE-1",
     "resource_ledger_schema_doc": "docs/RESOURCE_LEDGER_SCHEMA.md",
     "gibberling_ecology": "research/reconciliation/v119x_gibberling_ecology.json",
-    "ecology_version": "V120d",
-    "global_resource": "research/reconciliation/v120d_global_resource.json",
-    "global_resource_ledger": "research/reconciliation/v120d_global_ledger.json.gz",
-    "global_resource_audit": "research/reconciliation/v120d_global_audit.json.gz",
+    "ecology_version": "V120e",
+    "global_resource": "research/reconciliation/v120e_global_resource.json",
+    "global_resource_ledger": "research/reconciliation/v120e_global_ledger.json.gz",
+    "global_resource_audit": "research/reconciliation/v120e_global_audit.json.gz",
     "marine_trophic": "research/reconciliation/v120c_marine_trophic.json",
-    "forest_trophic": "research/reconciliation/v120d_forest_trophic.json"
+    "forest_trophic": "research/reconciliation/v120d_forest_trophic.json",
+    "owner_economy": "research/reconciliation/v120e_owner_economy.json"
   },
   "m0_verification": {
     "date": "2026-12-24",
@@ -5760,5 +5761,159 @@
     "resource_credit_authorized": false,
     "area_credit_authorized": false,
     "stop_before_13C_and_M4": true
+  },
+  "v120e_owner_economy": {
+    "date": "2026-12-26",
+    "report": "docs/OWNER_ECONOMY_V120E.md",
+    "manifest": "research/reconciliation/v120e_owner_economy.json",
+    "global_manifest": "research/reconciliation/v120e_global_resource.json",
+    "parent": "V120d",
+    "reference": "historical_mixed_reference",
+    "selection_note": "Historical mixed diet with conditional adult-only work, local water and freight budgets; assumptions not owner-approved. Three alternative branches excluded.",
+    "primary_source_checksum_matched": true,
+    "fresh_page_image_review": false,
+    "seasonal_branches": 4,
+    "seasonal_feasible": 0,
+    "owner_counts": {
+      "source": "Recovered prior Gygaxian Ecology 8 owner decision (2026-12-04 Pacific / Dec 5 UTC), subsequently reconfirmed Dec 24: 16.4M exact, ~16M shorthand; prior assistant numerical handoff retained, not primary MM evidence.",
+      "enslaved_human": {
+        "juvenile": 14400000,
+        "adult_female": 1000000,
+        "adult_male": 1000000,
+        "stipulated_adult_fraction": 0.1,
+        "maturation_years": 18,
+        "exact_total": 16400000,
+        "recorded_adult_fraction": 0.12195121951219512,
+        "conflict": "Exact stipulated counts take precedence; recorded adult share 12.195%, not 10%; no revised demography."
+      },
+      "grimlock": {
+        "adult_male": 19910,
+        "adult_female": 19910,
+        "juvenile": 19910,
+        "total": 59730
+      },
+      "illithid": {
+        "adult": 2000,
+        "elder_brain": 1,
+        "tadpoles": null
+      },
+      "human_region_historical_agricultural_reservation_sq_mi": 444632,
+      "area_reference_sq_mi": 2052523.6564623385,
+      "choice": "The 16.4M owner-stipulated slave support stock is counted once, separately from catalogue-driven mandatory living stocks; 4,000 city captive positions provisionally a subset of adult males, not additional. Free occupational encounter stock distinct from enslaved region; no stipulated free-human total recovered."
+    },
+    "humans": 16400000,
+    "human_recorded_adult_fraction": 0.12195121951219513,
+    "historical_stipulated_adult_fraction": 0.1,
+    "grimlocks": 59730,
+    "illithid_adults": 2000,
+    "elder_brain": 1,
+    "tadpoles": null,
+    "eligible_food_events_certified": 0,
+    "reference_ideal_harvest_workers": 2923972.7891156464,
+    "reference_conditional_workers": 1097400,
+    "reference_totals": {
+      "human|RES:crop_dry": {
+        "required": 1918857142.8571424,
+        "satisfied": 329250897.3497595,
+        "unmet": 1589606245.5073829,
+        "unknown": 0
+      },
+      "human|RES:managed_animal_edible": {
+        "required": 1119333333.3333335,
+        "satisfied": 0,
+        "unmet": 1119333333.3333335,
+        "unknown": 0
+      },
+      "human|RES:potable_water": {
+        "required": 69934000000,
+        "satisfied": 67299052000,
+        "unmet": 2634947999.9999995,
+        "unknown": 0
+      },
+      "grimlock|RES:humanoid_flesh": {
+        "required": 30279791.666666664,
+        "satisfied": 0,
+        "unmet": 30279791.666666664,
+        "unknown": 0
+      },
+      "illithid|RES:brain_victim_equivalent": {
+        "required": 104285.71428571429,
+        "satisfied": 0,
+        "unmet": 104285.71428571429,
+        "unknown": 4
+      },
+      "illithid|RES:maintenance": {
+        "required": 0,
+        "satisfied": 0,
+        "unmet": 0,
+        "unknown": 4
+      },
+      "cattle|RES:potable_water": {
+        "required": 48699958945.05495,
+        "satisfied": 30755169600,
+        "unmet": 17944789345.054947,
+        "unknown": 0
+      },
+      "human|RES:ag_worker_day": {
+        "required": 212880314.1884725,
+        "satisfied": 109323975.13222107,
+        "unmet": 103556339.05625142,
+        "unknown": 0
+      },
+      "cattle|RES:forage_dry": {
+        "required": 8035493225.934066,
+        "satisfied": 7239018413.034066,
+        "unmet": 796474812.9000001,
+        "unknown": 0
+      }
+    },
+    "historical_failures": {
+      "V119m": 10,
+      "V119x": 7,
+      "V119y": 12,
+      "V119z": 10,
+      "V120a": 13,
+      "V120c": 4,
+      "V120d": 4
+    },
+    "coverage": {
+      "mandatory_pools": 1173,
+      "by_scope": {
+        "V120e": 9,
+        "V120b-audit": 453,
+        "V119z": 84,
+        "V120a": 462,
+        "V119y": 165
+      },
+      "by_mechanism": {
+        "owner_conditional_ledger": 9,
+        "unresolved": 105,
+        "existing_conditional_ledger": 711,
+        "specialized_dependency": 52,
+        "uncredited_diet_proxy": 296
+      },
+      "profiles": 693,
+      "inherited_unresolved_records": 1268,
+      "additional_support_rows": 71,
+      "special_profile_obligations": 44
+    },
+    "validation": {
+      "unresolved_holds": 498,
+      "all_finite_demands_met": false,
+      "physical_claims": 41,
+      "physical_lots": 180,
+      "production_events": 387,
+      "producing_accounts": 88,
+      "mandatory_pools": 1173,
+      "worker_claims": 3
+    },
+    "targeted_validation": "PASS deterministic fixtures, historical replay, independent owner and global conservation, catalogue/scoped validators; four ecological failures. See report and handoff.",
+    "full_m3_regate": "deferred by owner",
+    "ecological_gate": "FAILED",
+    "global_census_changed": false,
+    "physical_placement_verified": false,
+    "resource_credit_authorized": false,
+    "area_credit_authorized": false,
+    "stop_before_13D_and_M4": true
   }
 }

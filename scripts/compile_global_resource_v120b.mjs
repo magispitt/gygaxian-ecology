@@ -7,9 +7,10 @@ import {validateGlobalLedger,mi2} from './lib/global_resource_v120b.mjs';
 const rec='research/reconciliation/', read=p=>JSON.parse(fs.readFileSync(p)), sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex'),write=process.argv.includes('--write');
 const paths=['v119w_mandatory_census','v119w_support_ledger','v119r_geographic_constraints','v119q_regional_atlas','v119s_capacity_ledgers','v119x_gibberling_ecology','v119y_aquatic_ecology','v119z_forest_ecology','v120a_agriculture','v119b_nutrition_assignments','v119b_reference_food_detail','v119v_production','v119m_spatial_forest'].map(x=>rec+x+'.json');
 const [W,WS,G,Q,S,X,Y,Z,A,oldA,oldF,construct,M]=paths.map(read),inputs=new Set(paths);
-const forestRevised=process.argv.includes('--forest-v120d'), revised=forestRevised||process.argv.includes('--marine-v120c'), version=forestRevised?'V120d':revised?'V120c':'V120b', stem=version.toLowerCase(), marinePath=rec+'v120c_marine_trophic.json', C=revised?read(marinePath):null,forestPath=rec+'v120d_forest_trophic.json',D=forestRevised?read(forestPath):null;
+const ownerRevised=process.argv.includes('--owner-v120e'), forestRevised=ownerRevised||process.argv.includes('--forest-v120d'), revised=forestRevised||process.argv.includes('--marine-v120c'), version=ownerRevised?'V120e':forestRevised?'V120d':revised?'V120c':'V120b', stem=version.toLowerCase(), marinePath=rec+'v120c_marine_trophic.json', C=revised?read(marinePath):null,forestPath=rec+'v120d_forest_trophic.json',D=forestRevised?read(forestPath):null,ownerPath=rec+'v120e_owner_economy.json',E=ownerRevised?read(ownerPath):null;
 if(revised){inputs.add(marinePath);inputs.add(rec+'v120b_global_resource.json');}
 if(forestRevised){inputs.add(forestPath);inputs.add(rec+'v120c_global_resource.json');}
+if(ownerRevised){inputs.add(ownerPath);inputs.add(rec+'v120d_global_resource.json');}
 const part=(field)=>W.parts.filter(p=>p[field]).flatMap(p=>{assert.equal(sha(p.path),p.sha256);inputs.add(p.path);return read(p.path)[field]});
 const pools=part('pools'),base=new Map(pools.map(p=>[p.id,p])),profiles=part('profiles').filter(p=>p.id),obligations=part('obligations'),supportRoutes=part('routes');
 assert.equal(base.size,W.reference.pool_count);assert.equal(profiles.length,693);
@@ -22,12 +23,25 @@ const h=(id,r)=>{region(r);return add('habitats',{id,region_id:r,area_km2:null,p
 const claim=(owner,habitat,face,start,end,purpose)=>{if(end-start<=1e-8)return;const id=face+':'+purpose+':'+start.toFixed(6)+'-'+end.toFixed(6);l.ownership.claims.push({id,owner,habitat_id:habitat,face_id:face,start,end,purpose,provenance:['GEO','MODEL']});};
 const all=(o,h,f,p)=>claim(o,h,f,0,faces.get(f),p);
 const refY=revised?C.scenario_results.find(x=>x.id===C.selected_reference_id):Y.scenario_results.find(x=>x.id==='reference'),refZ=forestRevised?D.scenarios.find(x=>x.id===D.selected_reference_id):Z.scenarios.find(x=>x.id==='reference'),refA=A.scenarios.find(x=>x.id==='reference');
-const selection=[['V119y',refY],['V119z',refZ],['V120a',refA]];
+const refE=ownerRevised?E.scenarios.find(x=>x.id===E.selected_reference_id):null;
+const selection=[['V119y',refY],['V119z',refZ],['V120a',refA],...(ownerRevised?[['V120e',refE]]:[])];
 for(const x of refY.habitats){const id=x.id;if(id==='marine_reserve'){all('V119y',id,G.unlocated_reserve.id,'reserved');continue;}for(const column of x.column_refs||[]){const f=column.replace('aquatic:face:',''),area=faces.get(f);let start=0,end=area;if(id==='marine_shelf')end=area*.7;if(id==='marine_deep')start=area*.7;claim('V119y',id,f,start,end,id==='marine_deep'?'deep-water-column':id==='marine_shelf'?'shelf-water-column':'water-column');}}
 for(const c of refZ.compartments){const f=c.id,id='surface:face:'+f,area=faces.get(f);claim('V119z',id,f,0,c.wild_area_km2,'wild');claim('V119z',id,f,c.wild_area_km2,area,'crop');}
-const land=refA.land;claim('V120a','surface:face:temperate_mixed:ringfenced_human','temperate_mixed',0,land.human_ringfence,'reserved');claim('V120a','conditional:free_farm','temperate_mixed',land.human_ringfence,land.human_ringfence+land.crop,'crop');claim('V120a','conditional:free_farm','temperate_mixed',land.human_ringfence+land.crop,land.human_ringfence+land.crop+land.pasture,'pasture');claim('V120a','conditional:free_wild','temperate_mixed',land.human_ringfence+land.crop+land.pasture,land.face,'wild');
+const land=refA.land;
+if(ownerRevised){
+ const habitat='surface:face:temperate_mixed:ringfenced_human',oldClaim='temperate_mixed:reserved:'+Number(0).toFixed(6)+'-'+land.human_ringfence.toFixed(6);
+ let start=0;
+ for(const purpose of ['crop','pasture','water','reserved']){
+   const end=purpose==='reserved'?land.human_ringfence:start+refE.bounds.land[purpose];
+   const before=l.ownership.claims.length;claim('V120e',habitat,'temperate_mixed',start,end,purpose);
+   if(l.ownership.claims.length>before)l.ownership.claims.at(-1).parent_claim_id=oldClaim;
+   start=end;
+ }
+ assert(Math.abs(refE.bounds.land.total-land.human_ringfence)<1e-6);
+}else claim('V120a','surface:face:temperate_mixed:ringfenced_human','temperate_mixed',0,land.human_ringfence,'reserved');claim('V120a','conditional:free_farm','temperate_mixed',land.human_ringfence,land.human_ringfence+land.crop,'crop');claim('V120a','conditional:free_farm','temperate_mixed',land.human_ringfence+land.crop,land.human_ringfence+land.crop+land.pasture,'pasture');claim('V120a','conditional:free_wild','temperate_mixed',land.human_ringfence+land.crop+land.pasture,land.face,'wild');
 for(let i=0;i<8;i++)claim('V120a','surface:face:wemic_range:tribe'+i,'wemic_range',land.wemic*i/8,land.wemic*(i+1)/8,'wild');
 for(const w of refA.labourProviders){const p=base.get(w.pool);l.ownership.workers.push({id:'LABOUR:'+w.pool,owner:'V120a',pool_id:w.pool,start:w.start,end:w.start+w.workers,pool_n:p.n,eligible:w.eligible,provenance:['W','MODEL']});}
+if(ownerRevised)for(const w of refE.bounds.workers){const p=base.get(w.pool);assert(p.id.startsWith('OWNER/human/adult_'));assert(!p.id.endsWith('captives'));l.ownership.workers.push({id:'LABOUR:'+w.pool,owner:'V120e',pool_id:w.pool,start:w.start,end:w.start+w.workers,pool_n:p.n,eligible:w.eligible,provenance:['W','MODEL']});}
 const scopeMap=new Map(),modelSources={};
 const lateDays=[];
 for(const [owner,r] of selection){
@@ -47,6 +61,10 @@ for(const [owner,r] of selection){
      x.census_interval={...i,pool_n:bp.n};let entry=scopeMap.get(bp.id);if(!entry){entry={owner,population_ids:[]};scopeMap.set(bp.id,entry);}assert.equal(entry.owner,owner);entry.population_ids.push(x.id);
     }
    }
+   if(owner==='V120e'&&k==='habitats'){
+    const old=l.habitats.find(h=>h.id===x.id);
+    if(old){assert.equal(old.region_id,x.region_id);assert.equal(old.area_km2,x.area_km2);continue;}
+   }
    if(k==='accounts'){
     const parcels=l.ownership.claims.filter(c=>c.owner===owner&&c.habitat_id===x.habitat_id);
     let relevant=parcels;
@@ -54,12 +72,16 @@ for(const [owner,r] of selection){
      const purpose=x.resource_id==='RES:crop_dry'?'crop':x.resource_id==='RES:ag_worker_day'?null:x.habitat_id==='conditional:free_farm'?'pasture':'wild';
      if(purpose)relevant=parcels.filter(c=>c.purpose===purpose);
     }
+    if(owner==='V120e'){
+     const purpose=x.resource_id==='RES:crop_dry'?'crop':x.resource_id==='RES:ag_worker_day'?null:['RES:potable_water','RES:owner_raw_water'].includes(x.resource_id)?'water':'pasture';
+     relevant=purpose?parcels.filter(c=>c.purpose===purpose):[];
+    }
     x.owner=owner;x.local_stock_key=x.stock_key;x.parcel_ids=relevant.map(c=>c.id);
     // Explicit separate seed lot is a transfer destination, not a second harvest.
-    const lane=x.id==='STOCK:free:seed'?'seed':'main';
+    const lane=['STOCK:free:seed','STOCK:owner:seed'].includes(x.id)?'seed':'main';
     x.lot_lane=lane;x.physical_lot=[x.habitat_id,x.resource_id,lane].join('|');x.stock_key=x.physical_lot;
     x.production_channel=relevant.length?relevant.map(c=>c.id).sort().join('+')+'|'+x.resource_id:null;
-    if(x.resource_id==='RES:ag_worker_day'){x.worker_claim_ids=l.ownership.workers.map(w=>w.id);x.production_channel='worker-intervals:'+x.worker_claim_ids.join('+');}
+    if(x.resource_id==='RES:ag_worker_day'){x.worker_claim_ids=l.ownership.workers.filter(w=>w.owner===owner).map(w=>w.id);x.production_channel='worker-intervals:'+x.worker_claim_ids.join('+');}
     if(lane==='seed')x.production_channel=null;
    }
    add(k,x);
@@ -126,7 +148,11 @@ for(const p of pools){
   }
   row.special={resource_id:s[0],page:s[1],requirement:s[2],evidence:specialEvidence(s)[0]};if(m.owner==='V120b-audit')row.mechanism='specialized_dependency';
  }
- if(ownerHuman(p)){
+ if(ownerRevised&&m.owner==='V120e'){
+  const resources=[...new Set(l.periods.flatMap(q=>q.demands.filter(d=>d.population_id===p.id&&d.id.startsWith('V120e:')).map(d=>d.resource_id)))];
+  for(const resource of resources){const id='AUDIT:'+p.id+':'+resource;add('dependencies',{id,population_id:p.id,resource_id:resource,status:'provisional',note:'V120e conditional owner ledger; exact mandatory pool preserved; unverified and unknown inputs held',provenance:['V120e:MODEL','W']});row.dependencies.push(id);}
+  row.mechanism='owner_conditional_ledger';
+ }else if(ownerHuman(p)){
   const eq=p.n*stageFactor(p);
   row.dependencies.push(demand(p.id,'RES:crop_dry',eq*adultEnergy*.8/14,'Conditional grain-forward 80% of V119b human energy; juvenile .5 adult equivalent, no farm output credited'));
   row.dependencies.push(demand(p.id,'RES:managed_animal_edible',eq*adultEnergy*.2/6,'Illustrative remaining energy in wet animal-food equivalent, not proof of diet or exclusive requirement'));
@@ -152,7 +178,8 @@ for(const p of pools){
  // Every pool's dependencies include water/medium or appropriate phase maintenance.
  for(const id of ids){
   const local=popMap.get(id);
-  if(ownerHuman(p)||p.taxon==='GROUP:HUMAN'&&p.stock_class==='living_individual'){
+  if(ownerRevised&&m.owner==='V120e'&&ownerHuman(p)){/* local proprietor demand includes potable and domestic water; no duplicate audit */}
+  else if(ownerHuman(p)||p.taxon==='GROUP:HUMAN'&&p.stock_class==='living_individual'){
    row.dependencies.push(demand(id,'RES:potable_water',local.quantity*stageFactor(p)*3*365,'Illustrative drinking-water service: 3 L/adult-equivalent/day, not a physiological or world capacity measurement'));
   }else if(p.stock_class==='living_individual'||p.stock_class==='swarm_insect'){
    row.dependencies.push(note(id,'RES:habitat_water','Species-specific drinking, moisture, aquatic oxygen or medium requirements unknown; no potable water credit'));
@@ -186,7 +213,7 @@ const ownerEq=sum(pools.filter(ownerHuman).map(p=>p.n*stageFactor(p))),grimEq=su
 const ownerSensitivity=[.35,.5,.75].map(juvenile=>{const eq=2e6+14.4e6*juvenile;return {juvenile_factor:juvenile,adult_equivalent:eq,crop_kg:eq*adultEnergy*.8/14,other_wet_equivalent_kg:eq*adultEnergy*.2/6,water_litre:eq*3*365,ideal_rotational_arable_km2:eq*adultEnergy*.8/14/630*1.5/100,ideal_dedicated_harvest_workers:eq*adultEnergy*.8/14/630*24/25};});
 const conversionSensitivity=[.5,1,2].map(multiplier=>({brain_rate_multiplier:multiplier,annual_victim_equivalent:brain*multiplier,conditional_discarded_flesh_kg:brain*multiplier*40,grimlock_flesh_kg:flesh,remaining_flesh_kg:Math.max(0,flesh-brain*multiplier*40),note:'40 kg edible flesh per discharged body reuses historical V119b proxy only; no actual eligible victims or conversion credited'}));
 const areaByFace=l.ownership.faces.map(f=>({...f,claimed_km2:sum(l.ownership.claims.filter(c=>c.face_id===f.id).map(c=>c.end-c.start)),productive_screen_km2:sum(l.ownership.claims.filter(c=>c.face_id===f.id&&c.purpose!=='reserved').map(c=>c.end-c.start))}));
-const result={version,scope:forestRevised?'M3 Prompt 13B: replace forest reference only, preserve V120c marine; no physical or ecological accommodation; no 13C/M4':revised?'M3 Prompt 13A: replace aquatic reference only; no physical or ecological accommodation; no 13B/M4':'M3 Prompt 13, integrated conditional reference, not physical or ecological accommodation; M4 not started',policy:'Permanent Option A; unchanged V119w and V119p.1 geometry; no additive alternatives or new area/resource credit',inputs:[...inputs].sort().map(path=>({path,sha256:sha(path)})),selected:modelSources,excluded:{V119x:'superseded in reference by V119z, historical outputs reproduced and retained',alternatives:W.scenarios.map(x=>x.id),prior_failures:{V119m:M.world_scenarios.filter(s=>!s.passes_all_group_quarters).length,V119x:X.result.scenarios-X.result.conditional_passes,V119y:Y.scenario_results.filter(s=>!s.conditional_pass).length,V119z:Z.scenarios.filter(s=>!s.conditional_pass).length,V120a:A.scenarios.filter(s=>!s.conditional_pass).length}},census:W.reference,owner:W.owner,coverage:{mandatory_pools:reg.length,by_scope:Object.fromEntries([...new Set(reg.map(x=>x.model_owner))].map(k=>[k,reg.filter(x=>x.model_owner===k).length])),by_mechanism:Object.fromEntries([...new Set(reg.map(x=>x.mechanism))].map(k=>[k,reg.filter(x=>x.mechanism===k).length])),profiles:profileAudit.length,inherited_unresolved_records:obligations.length,additional_support_rows:support.length,special_profile_obligations:Object.keys(special).length},area_reference:Q.reference,area_by_face:areaByFace,totals_assessment_year:totals,by_original_region_plane_resource:byRegionPlane,production_assessment_year:production,extra_day:lateDays.reduce((r,x)=>{const k=x.owner+'|'+x.resource_id;r[k]=(r[k]||0)+x.required;return r},{}),owner_screen:{adult_equivalent:ownerEq,grimlock_adult_equivalent:grimEq,owner_sensitivity:ownerSensitivity,brain_body_link:conversionSensitivity,qualified_note:'Sensitivity only; no actual food production or supply, no consumption of fixed mandatory stocks; no revised demographic assumptions.'},historical_conditional_bounds:{aquatic:refY.production_bounds,forest:refZ.bounds,agriculture:refA.bounds},water_sensitivity:{owner_drinking_litre:ownerEq*3*365,cattle_opening_head:refA.cattleN,cattle_annual_litre:[20,40,60].map(rate=>({rate_litre_head_day:rate,litre:refA.cattleN*rate*365})),irrigation_conditional:[100,300,500].map(mm=>({net_water_deficit_mm:mm,minimum_free_cropped_area_km2:refA.bounds.grain_net_ideal_ha/100,m3:refA.bounds.grain_net_ideal_ha/100*mm*1000})),note:'Illustrative uncalibrated water requirement only; irrigation deficit not a claimed precipitation measurement or added stock debit.'},construction:WS.construction,construction_schedule_ref:paths[11],validation,feasible:false,physical_placement_verified:false,resource_credit_authorized:false,area_credit_authorized:false,global_census_changed:false,stop_before_M4:true};
+const result={version,scope:ownerRevised?'M3 Prompt 13C: replace owner audit flows and ring-fence internal accounting only; no physical/ecological accommodation; no 13D/M4':forestRevised?'M3 Prompt 13B: replace forest reference only, preserve V120c marine; no physical or ecological accommodation; no 13C/M4':revised?'M3 Prompt 13A: replace aquatic reference only; no physical or ecological accommodation; no 13B/M4':'M3 Prompt 13, integrated conditional reference, not physical or ecological accommodation; M4 not started',policy:'Permanent Option A; unchanged V119w and V119p.1 geometry; no additive alternatives or new area/resource credit',inputs:[...inputs].sort().map(path=>({path,sha256:sha(path)})),selected:modelSources,excluded:{V119x:'superseded in reference by V119z, historical outputs reproduced and retained',alternatives:W.scenarios.map(x=>x.id),prior_failures:{V119m:M.world_scenarios.filter(s=>!s.passes_all_group_quarters).length,V119x:X.result.scenarios-X.result.conditional_passes,V119y:Y.scenario_results.filter(s=>!s.conditional_pass).length,V119z:Z.scenarios.filter(s=>!s.conditional_pass).length,V120a:A.scenarios.filter(s=>!s.conditional_pass).length}},census:W.reference,owner:W.owner,coverage:{mandatory_pools:reg.length,by_scope:Object.fromEntries([...new Set(reg.map(x=>x.model_owner))].map(k=>[k,reg.filter(x=>x.model_owner===k).length])),by_mechanism:Object.fromEntries([...new Set(reg.map(x=>x.mechanism))].map(k=>[k,reg.filter(x=>x.mechanism===k).length])),profiles:profileAudit.length,inherited_unresolved_records:obligations.length,additional_support_rows:support.length,special_profile_obligations:Object.keys(special).length},area_reference:Q.reference,area_by_face:areaByFace,totals_assessment_year:totals,by_original_region_plane_resource:byRegionPlane,production_assessment_year:production,extra_day:lateDays.reduce((r,x)=>{const k=x.owner+'|'+x.resource_id;r[k]=(r[k]||0)+x.required;return r},{}),owner_screen:{adult_equivalent:ownerEq,grimlock_adult_equivalent:grimEq,owner_sensitivity:ownerSensitivity,brain_body_link:conversionSensitivity,qualified_note:'Sensitivity only; no actual food production or supply, no consumption of fixed mandatory stocks; no revised demographic assumptions.'},historical_conditional_bounds:{aquatic:refY.production_bounds,forest:refZ.bounds,agriculture:refA.bounds},water_sensitivity:{owner_drinking_litre:ownerEq*3*365,cattle_opening_head:refA.cattleN,cattle_annual_litre:[20,40,60].map(rate=>({rate_litre_head_day:rate,litre:refA.cattleN*rate*365})),irrigation_conditional:[100,300,500].map(mm=>({net_water_deficit_mm:mm,minimum_free_cropped_area_km2:refA.bounds.grain_net_ideal_ha/100,m3:refA.bounds.grain_net_ideal_ha/100*mm*1000})),note:'Illustrative uncalibrated water requirement only; irrigation deficit not a claimed precipitation measurement or added stock debit.'},construction:WS.construction,construction_schedule_ref:paths[11],validation,feasible:false,physical_placement_verified:false,resource_credit_authorized:false,area_credit_authorized:false,global_census_changed:false,stop_before_M4:true};
 const shelf=refY.production_bounds.find(x=>x.habitat==='marine_shelf'), deep=refY.production_bounds.find(x=>x.habitat==='marine_deep'),gib=refZ.bounds.find(x=>x.habitat==='gibberling_forest');
 result.ranked_followups=[
  {priority:1,system:'warm marine trophic chain',required_km2_fixed_partition:Math.max(shelf.necessary_area_km2_at_fixed_partition/.7,deep.necessary_area_km2_at_fixed_partition/.3),inherited_km2:refY.habitats.find(x=>x.id==='marine_shelf').area_km2+refY.habitats.find(x=>x.id==='marine_deep').area_km2,diagnosis:'Seal analogue fish demand dominates; retest eligible alternative whale diet, seal vital rates, fish/squid recruitment, seasonal oxygen/productive depth and real access before increasing area.'},
@@ -212,6 +239,15 @@ if(forestRevised){
  result.forest_reference_bounds={historical_v119z:Z.scenarios.find(s=>s.id==='reference').bounds,revised_v120d:refZ.bounds};
  result.ranked_followups[1].diagnosis='V120d diagnostic: diet-limited renewal and nocturnal prey class access fail; fixed target annual ideal cannot guarantee each herd or season; no productive area increase.';
  result.ranking_qualifier='Historical focused-work sequence retained, not a new rank by revised area. Forest failed seasonal quota has no finite scaling bound; retain all marine holds, no additive area or feasible accommodation.';
+}
+if(ownerRevised){
+ result.parent_resource=rec+'v120d_global_resource.json';
+ result.owner_revision=ownerPath;result.owner_selection=E.selection_note;
+ result.excluded.owner_alternatives=E.scenarios.filter(x=>x.id!==E.selected_reference_id).map(x=>x.id);
+ result.excluded.prior_failures.V120d=D.scenarios.filter(s=>!s.conditional_pass).length;
+ result.owner_reference_bounds=refE.bounds;result.owner_reference_totals=refE.totals;
+ result.ranked_followups[2].diagnosis='V120e selected owner-economy budget fails seasonal work, food, water, cattle replacement, demographic and eligible co-product gates; no area increase, mandatory bodies or actual eligible renewal credit.';
+ result.ranking_qualifier='Historical follow-up order retained, not a new area rank; V120c marine, V120d forest and V120e owner systems all fail; no additive area or verified placement.';
 }
 const linked={census_pools:reg,profiles:profileAudit,additional_support:support,mandatory_dependents:WS.mandatory_dependent_pools,owner_support:WS.owner_stipulated_support_pools,historical_phases:WS.historical_phase_requirements,support_routes:supportRoutes,inherited_obligations:obligations,special,construction:construct,conditional_conversion_rules:[{id:'DEPENDENCY:illithid_brain_grimlock_body',input:'future eligible deceased humanoid event, one identity',outputs:['brain victim equivalent for illithids','remaining edible humanoid flesh for grimlocks'],yield:'40 kg/body solely V119b screening assumption',allocated:0,status:'unresolved',provenance:['MM','HIST','MODEL']},{id:'DEPENDENCY:forest_crop_labour',input:'worker-day and seed',output:'crop dry mass',yield:null,allocated:0,status:'unresolved; V119z conditional harvest has no staff certificate',provenance:['MODEL']}]};
 const emit=(path,value,gz=false)=>{const bytes=Buffer.from(JSON.stringify(value)+'\n'),out=gz?zlib.gzipSync(bytes,{level:9,mtime:0}):bytes;if(write)fs.writeFileSync(path,out);else assert(out.equals(fs.readFileSync(path)),path+' byte-exact replay mismatch');return {path,sha256:crypto.createHash('sha256').update(out).digest('hex')};};
