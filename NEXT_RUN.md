@@ -1,3 +1,35 @@
+# Next run — M3-R1 delivered (V120i analysis only); stop before R2/M4
+
+Read [R1 analytical feasibility envelope](docs/M3_ANALYTICAL_FEASIBILITY_V120I.md),
+[owner decisions](docs/M3_OWNER_DECISIONS_V120H.md), AGENTS.md and current
+state. Active ecology **V120h unchanged**; R1 is a read-only analytical
+overlay in `research/reconciliation/v120i_feasibility_envelope.json`.
+V119w 1,173 pools/693 profiles, Option A, 16.4M humans/59,730 grimlocks/
+2,000 illithids/one elder brain/unknown tadpoles, 2,052,523.656 mi²
+reference, historical 72 failed screens and Twin Peaks separation retained.
+
+Forest mixed max q access 116.8% (impossible); favourable 59.61% ideal,
+~47.73k dry kg/km² best no-carry split, ~22.87k lossless annual free split,
+36.34k at fixed mast 20% vs 30k assumed. No local producer credit.
+Marine 1% favourable warm fixed 215,465 km² vs 214,739; ideal free
+local shelf split 63.28–69.90% fits annual but no-carry fixed ~511,607;
+reference fails even fish-only diagnostic, low seal survival no harvest.
+Owner mixed crop gross threshold ~2,026 kg/ha, 777.9M joint no-freight
+worker-days vs 192.0M; plant-forward annual relaxation passes but summer
+work and pasture fail. Free gross 14,344 kg/ha selected, 24.17M work vs
+.819M; known combined freight 2.144M days. Demographic conflict, native
+unusual dependencies, cold freshwater/S0392 and actual routes held.
+No assumptions adopted as owner decisions; see ranked report and
+conditional candidate-search prerequisites. No new simulations.
+
+Targeted Node fixtures, exact artifact replay, Python independent arithmetic
+and catalogue structural validation PASS. Full historical M3 suite not
+rerun per R1 scope; previous exact V120h 138/138 and 7/7 remain history.
+Ecological feasibility FAILED, physical accommodation UNVERIFIED.
+Await explicitly authorized next prompt or owner choices; do not begin R2/M4.
+
+## Prior V120h handoff (historical)
+
 # Next run — M3 Prompt 13F delivered; re-gate accounting PASS, ecology FAILED; stop before M4
 
 V120h delivered 2026-12-27. Read [specialized dependency audit](docs/SPECIAL_DEPENDENCIES_V120H.md),

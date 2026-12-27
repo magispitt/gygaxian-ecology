@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3 Prompt 13F delivered: V120h specialized dependencies and full re-gate; accounting PASS, ecological feasibility FAILED, physical accommodation NOT VERIFIED; awaiting owner decisions; stop before M4",
+  "phase": "M3-R1 delivered: V120i analytical envelope over V120h; targeted analytics PASS; ecological feasibility FAILED, physical accommodation NOT VERIFIED; awaiting owner authorization; stop before R2/M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -3221,7 +3221,9 @@
     "free_agriculture": "research/reconciliation/v120f_free_agriculture.json",
     "terrestrial_prey": "research/reconciliation/v120g_terrestrial_prey.json",
     "special_dependencies": "research/reconciliation/v120h_special_dependencies.json",
-    "owner_decision_register": "docs/M3_OWNER_DECISIONS_V120H.md"
+    "owner_decision_register": "docs/M3_OWNER_DECISIONS_V120H.md",
+    "analytical_envelope": "research/reconciliation/v120i_feasibility_envelope.json",
+    "analytical_version": "V120i (analysis only; active ecology V120h unchanged)"
   },
   "m0_verification": {
     "date": "2026-12-24",
@@ -6566,5 +6568,25 @@
     "area_credit_authorized": false,
     "physical_placement_verified": false,
     "stop_before_M4": true
+  },
+  "v120i_analytical_envelope": {
+    "date": "2026-12-27",
+    "parent": "b03d951f4c38e1e9619137eb1ef5394389e37c54",
+    "manifest": "research/reconciliation/v120i_feasibility_envelope.json",
+    "report": "docs/M3_ANALYTICAL_FEASIBILITY_V120I.md",
+    "scope": "M3-R1 analytical constraints only; no R2, M4, simulation, area, census or resource changes",
+    "tests": [
+      "node scripts/test_feasibility_envelope_v120i.mjs",
+      "node scripts/compile_feasibility_envelope_v120i.mjs",
+      "python scripts/validate_feasibility_envelope_v120i.py",
+      "python scripts/validate_catalogue.py"
+    ],
+    "targeted_tests_passed": true,
+    "full_historical_suite_rerun": false,
+    "active_ecology": "V120h",
+    "ecological_feasibility": false,
+    "physical_accommodation_verified": false,
+    "historical_failed_screens_preserved": 72,
+    "owner_decisions_pending": true
   }
 }

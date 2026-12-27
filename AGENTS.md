@@ -337,3 +337,16 @@ physical accommodation NOT VERIFIED. Run
 to reproduce full gate, including C–G focused branches and V120h.
 Owner register is recommendations only; stop before M4 until explicitly
 authorized.
+
+### V120i M3-R1 analytical overlay (active ecology V120h unchanged)
+
+Read `docs/M3_ANALYTICAL_FEASIBILITY_V120I.md` and
+`research/reconciliation/v120i_feasibility_envelope.json`. R1 models
+necessary production/seasonal/access/identity-dependent bounds only:
+`node scripts/test_feasibility_envelope_v120i.mjs`,
+`node scripts/compile_feasibility_envelope_v120i.mjs` (exact replay),
+`python scripts/validate_feasibility_envelope_v120i.py`.
+No new population, resource, labour or area credit; do not optimize
+incompatible mutually exclusive branches or treat necessary bounds as
+feasible geography. Await owner-authorized R2 or decisions; no automatic
+subsequent milestone.

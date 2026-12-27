@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {preyBreakEven,plantBreakEven,affine3,inequalityInterval,cropBounds,waterBounds,sealShareCeiling} from './lib/feasibility_envelope_v120i.mjs';
+assert.equal(preyBreakEven(10,8,8,2,.75).deficit_kg,2);
+assert.equal(preyBreakEven(10,8,8,2,.75).minimum_common_access,1);
+assert.equal(preyBreakEven(11,8,8,2,1).feasible_at_perfect_access,false);
+assert.equal(preyBreakEven(10,0,12,2,1).minimum_common_access,null);
+const p=plantBreakEven([[4,2],[2,4]],[[.5,.5],[.5,.5]],[[1,1],[1,1]],.5,1);
+assert.equal(p.fixed_share_gross_kg_km2,16);assert.equal(p.free_split_gross_kg_km2,16);
+assert.equal(plantBreakEven([[4,2],[2,4]],[[.5,.5],[.5,.5]],[[1,1],[1,1]],.5,1,true).fixed_share_gross_kg_km2,12);
+assert.deepEqual(affine3([[0,0,2],[1,0,5],[0,1,6]]),[2,3,4]);
+assert.equal(inequalityInterval([{id:'crop',a:0,b:10,capacity:4},{id:'pasture',a:10,b:-10,capacity:4}]).feasible,false);
+assert.equal(inequalityInterval([{id:'constant',a:5,b:0,capacity:4}]).feasible,false);
+const c=cropBounds({demand:400,gross:100,seed:20,retention:1,landKm2:1,rotation:1,sowRate:2,harvestRate:3,sowDays:20,harvestDays:12});
+assert.equal(c.max_cropped_ha,4);assert.equal(c.required_gross_kg_ha,120);assert.equal(c.maximum_delivered_kg,320);
+assert.equal(waterBounds(9e6,1,10,.9,1000,10000).max_delivered_l,9e6);
+assert.equal(sealShareCeiling(99,100,10),null);assert.equal(sealShareCeiling(110,100,100),.1);
+console.log('PASS R1 deterministic analytical fixtures: cap/zero capacity, exclusive plant lanes/carry, incompatible budgets, crop and water bottlenecks');
