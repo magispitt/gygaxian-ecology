@@ -1,3 +1,49 @@
+# Next run — M3-R6 delivered (V120n separate integrated conditional partial world); stop before R7/M4
+
+Read [R6 report](docs/INTEGRATED_CANDIDATE_V120N.md) and
+`research/reconciliation/v120n_integrated_candidate.json`, hash-linked
+GE ledger/crosswalk, R6 agriculture LP and V120m decision register.
+V120h active ledger and V119w mandatory census unchanged, Option A,
+all 1,173 pools/1,848 intervals, exact owner stipulations, provenance,
+72 failed historical screens, isolation from Twin Peaks preserved.
+Accounting PASS, ecological feasibility FAIL, physical accommodation UNVERIFIED.
+
+Reference surface 5,316,011.866 km²; conditional partial numerical footprint
+5,677,859.595 km² (+361,847.728; radius 672.183 km). R2 warm sea +92,739,
+R3 free-wild +26,046, new separate local farm producer/housing +133,280,
+cold freshwater +235 and S0392 +109,547 conditional no-carry reserves
+**without supply**. Preserve all original exclusive faces; no release of
+unused ring/free agriculture reservation, no spatial certificate.
+Separate Limbo and subsurface budgets; no resource or area credit authorized.
+
+Free labour actual 6,084,259 role-days, not reap subset. Existing workers
+alone infeasible even with improved service technology/relaxed land (min
+factors 3.487, 2.210, 1.777). Conditional separate free support humans
+153,203 (83,135 adults, 70,068 juveniles), 66,506 eligible workers,
+4,600 annual births/exits under provisional cohort comparator; 133,275 km²
+new producers and 4.596 km² housing, own food/water/maintenance debited,
+housing materials and nutritional adequacy held. Six local LPs and two
+cycles pass known farm needs; no source/owner adoption. Three fail 20%
+harvest/forage shock. Remote 32,396 t/y wild-food hold persists.
+No borrowing from owner region, no reduction of exact owner headcounts.
+
+R2–R4 known-flow replays retained and merged under disjoint producer parcels
+and stable IDs. Assessment year 4,912 finite closure rows; 6,352 finite
+held/partial (includes 140 contingent reference-support rows); 952 unknown.
+25,776 original assessment crosswalk rows over two candidate years. Unselected
+baseline flows are held in candidate, no double credit. Source/identity
+blockers including illithid literal R<1, exact human opening vs stationary
+demography, city captive, myconid king, specialized dependencies and
+all R5 conflict/route requirements remain. See ranked register in report.
+
+Reproduce using `bash scripts/verify_integrated_candidate_v120n.sh /authorized/MM.pdf`
+(22 targeted R5 + 4 R6 commands, no full historical gate). All accounting and
+independent tests passed; identify no global feasibility claim. Await explicit
+R7 authorization for full historical re-gate and owner-decision review.
+Do not start M4.
+
+## Prior V120m handoff (historical)
+
 # Next run — M3-R5 delivered (V120m specialized dependency analytical overlay); stop before R6/M4
 
 Read [R5 report](docs/SPECIAL_DEPENDENCY_CANDIDATES_V120M.md),

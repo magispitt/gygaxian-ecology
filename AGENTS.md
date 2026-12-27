@@ -415,3 +415,18 @@ not a new worker credit. Six-lane R6 register is preparatory only.
 No new active flows, area, owner decisions or actual ecology replay;
 accounting PASS, global ecology FAIL, accommodation UNVERIFIED.
 Full gate deferred R7; await authorized R6; no M4.
+
+### V120n M3-R6 separate integrated conditional partial candidate
+
+Read `docs/INTEGRATED_CANDIDATE_V120N.md` and hash-linked
+`research/reconciliation/v120n_integrated_candidate*.json*`.
+Replay scoped with `bash scripts/verify_integrated_candidate_v120n.sh /authorized/MM.pdf`.
+Do not adopt the 153,203 extra support humans, technology, diet, productivity,
+or new numerical area/volumes as owner decisions. R6 retains all mandatory
+identities and active V120h, with nonoverlapping conditional producer parcels,
+eight conserved quarters for known local needs, original assessment crosswalk
+and no double credit. Unselected reference production held; cold/S0392
+analytical reserves provide no fish supply. Global ecological feasibility
+FAIL, physical accommodation UNVERIFIED. Keep all R5 source and demographic
+holds, prior failures, no Twin Peaks. Full M3/historical gate reserved for
+explicitly authorized R7; no M4.

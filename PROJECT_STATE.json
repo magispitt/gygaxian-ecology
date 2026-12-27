@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R1 delivered: V120i analytical envelope over V120h; targeted analytics PASS; ecological feasibility FAILED, physical accommodation NOT VERIFIED; awaiting owner authorization; stop before R2/M4",
+  "phase": "M3-R6 delivered: V120n separate integrated conditional partial candidate; accounting PASS, global ecological feasibility FAIL, physical accommodation UNVERIFIED; owner decisions and R7 pending; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -6763,5 +6763,50 @@
     "targeted_tests_passed": true,
     "full_historical_suite_rerun": false,
     "test_commands_ref": "docs/SPECIAL_DEPENDENCY_CANDIDATES_V120M.md#reproduce-scoped-from-repository-root"
+  },
+  "v120n_integrated_candidate": {
+    "date": "2026-12-27",
+    "parent": "06b51abdda91123e3ceaa0cdc5b93e8d2ef7c060",
+    "scope": "M3-R6 separate integrated conditional partial candidate; no R7 or M4",
+    "report": "docs/INTEGRATED_CANDIDATE_V120N.md",
+    "manifest": "research/reconciliation/v120n_integrated_candidate.json",
+    "agriculture": "research/reconciliation/v120n_candidate_agriculture.json",
+    "ledger": {
+      "path": "research/reconciliation/v120n_integrated_candidate_ledger.json.gz",
+      "sha256": "94c8f0515ad676be1c2f8b24b96e02de5ee5bc5e404afbc8aeadacd64849b056"
+    },
+    "crosswalk": {
+      "path": "research/reconciliation/v120n_integrated_candidate_crosswalk.json.gz",
+      "sha256": "b348343e1b6c56b843f7770255455fda26193fffa3c9e78234c3aa21879806b1"
+    },
+    "active_ecology": "V120h",
+    "mandatory_census": "V119w",
+    "mandatory_pools": 1173,
+    "mandatory_identity_rows": 1848,
+    "catalogue_profiles": 693,
+    "existing_free_role_days": 6084259,
+    "conditional_additional_free_support_humans": 153203,
+    "conditional_additional_free_workers": 66506,
+    "conditional_additional_free_producer_km2": 133275.37564844626,
+    "baseline_surface_km2": 5316011.86642083,
+    "conditional_surface_km2": 5677859.594557437,
+    "conditional_radius_km": 672.1827953226566,
+    "assessment_rows_closed": 4912,
+    "assessment_rows_held_or_partial": 6352,
+    "assessment_rows_unknown": 952,
+    "assessment_crosswalk_rows_two_years": 25776,
+    "historic_failed_screens_preserved": 72,
+    "conditional_scoped_replay_pass": true,
+    "accounting_gate": "PASS",
+    "global_ecological_feasibility": false,
+    "physical_accommodation_verified": false,
+    "area_credit_authorized": false,
+    "resource_credit_authorized": false,
+    "global_census_changed": false,
+    "active_ledger_changed": false,
+    "owner_decisions_pending": true,
+    "targeted_tests_passed": true,
+    "full_historical_suite_rerun": false,
+    "test_command": "bash scripts/verify_integrated_candidate_v120n.sh /authorized/MM.pdf"
   }
 }

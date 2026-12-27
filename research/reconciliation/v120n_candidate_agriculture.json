@@ -1,0 +1,3574 @@
+{
+  "active": "V120h",
+  "inputs": {
+    "research/reconciliation/v120i_feasibility_envelope.json": "344eda223ff8913c285c311e8518a8ecfd736723d8b19cb6190dcdb6500ef027",
+    "research/reconciliation/v120l_agriculture_candidate.json": "1034effcde74f56b2417bfcbef003cb34b1a209cb3eaa1c0a055402f743dca01",
+    "research/reconciliation/v120m_special_dependency_candidates.json": "81bc91d440239c135ccce2cac574393c1069cdfc9de1c83765f62ac79bce8f59"
+  },
+  "local": [
+    {
+      "bad_harvest_with_cohort": true,
+      "baseline_existing_only": false,
+      "cohort": {
+        "adult_entries": 2,
+        "adult_exits": 2,
+        "adults": 35,
+        "ages": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "births": 3,
+        "births_per_adult_female": 0.17647058823529413,
+        "children": 37,
+        "deaths": 3,
+        "gross": [
+          1540,
+          1820,
+          1400,
+          1540
+        ],
+        "housing_days": [
+          35,
+          35,
+          35,
+          35
+        ],
+        "housing_km2": 0.00216,
+        "net": [
+          1505,
+          1785,
+          1365,
+          1505
+        ],
+        "replay_days": [
+          53,
+          63,
+          48,
+          53
+        ],
+        "replay_net": [
+          1484,
+          1764,
+          1344,
+          1484
+        ],
+        "workers": 28
+      },
+      "config": {
+        "adult_survival": 0.94,
+        "capture": 20,
+        "care": 80,
+        "dairy_fraction_min": 0.3,
+        "dairy_store_loss": 0.08,
+        "density": 10,
+        "draft_share": 0.35,
+        "edible": 0.6,
+        "energy_fractions": [
+          0.65,
+          0.15,
+          0.2
+        ],
+        "field_loss": 0.05,
+        "food_loss": 0.025,
+        "forage_yield": 60000,
+        "haul": 360,
+        "hay_loss": 0.06,
+        "hay_rate": 900,
+        "id": "R6_collective_water_cart",
+        "maturation": 0.85,
+        "meat_store_loss": 0.25,
+        "meat_work": 80,
+        "milk": 450,
+        "milk_work": 80,
+        "passes": 2.5,
+        "prep": 12,
+        "raw_loss": 0.02,
+        "reap": [
+          7,
+          10,
+          10
+        ],
+        "recruit": 0.7,
+        "seed": [
+          120,
+          150,
+          65
+        ],
+        "seed_loss": 0.025,
+        "storage_fraction": 0.85,
+        "team_days": [
+          0,
+          45,
+          0,
+          45
+        ],
+        "team_ha_day": 0.3,
+        "thresh": 150,
+        "water_l_head_day": 40,
+        "water_rate": 8000,
+        "weed": 4,
+        "yields": [
+          1100,
+          700,
+          450
+        ]
+      },
+      "demand": [
+        {
+          "human_crop": 3564.875,
+          "human_meat": 437.79166666666663,
+          "human_water": 127445.5
+        },
+        {
+          "human_crop": 3612.375,
+          "human_meat": 443.625,
+          "human_water": 127445.5
+        },
+        {
+          "human_crop": 3541.125,
+          "human_meat": 434.875,
+          "human_water": 127445.5
+        },
+        {
+          "human_crop": 3601.1785714285716,
+          "human_meat": 442.25,
+          "human_water": 128846.0
+        }
+      ],
+      "housing_materials_held": true,
+      "id": "conditional:ag_unassigned",
+      "minimum_bracket_area": 2.682819879037491,
+      "minimum_bracket_births": 2,
+      "result": {
+        "crop_ha": {
+          "cereal": 10.341530201892422,
+          "oilseed": 4.764611928689985,
+          "pulse": 4.292564308092211
+        },
+        "herd": 32.05860724670951,
+        "land": {
+          "crop": 0.2909805965801192,
+          "pasture": 3.2058607246709507,
+          "total": 3.5872631102799675,
+          "water": 0.09042178902889725
+        },
+        "max_equality_residual_scaled": 0.0,
+        "max_inequality_violation_scaled": 0.0,
+        "quarters": [
+          {
+            "animal_water_days": 70.37483662896854,
+            "crop_days": 70.81830061323588,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 2439.1250000000005,
+                "raw": 2522.066326530613,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 755.432461912666,
+                "raw": 452.67857142857156,
+                "seed": 317.64079524599896,
+                "seedadd": 317.64079524599924
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 1223.2695089372626,
+                "raw": 1164.194606413994,
+                "seed": 660.3945089372633,
+                "seedadd": 660.3945089372626
+              }
+            },
+            "dairy": 0.0,
+            "dairy_expiry": 0.0,
+            "days": 91,
+            "demand": {
+              "human_crop": 3564.875,
+              "human_meat": 437.79166666666663,
+              "human_water": 127445.5
+            },
+            "freight_days": 9.963517040977148,
+            "general_days": 151.15665428318158,
+            "hay": -0.0,
+            "hay_cut": 0.0,
+            "hay_feed": 6107.805852643097,
+            "human_dairy": 139.72074468085106,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 52535.0,
+              "fat_energy_fraction": 0.20485961879432632,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14855709219858157
+            },
+            "meat": 0.0,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 2317.1687500000003,
+              "oilseed": 415.9020833333334,
+              "pulse": 534.7312499999999
+            },
+            "q": 0,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 106.34459395977659,
+            "crop_days": 131.92361484138635,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 2471.6250000000005,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 443.6250000000001,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 570.375,
+                "raw": 570.5357142857142,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 201.9692256542699,
+            "dairy_expiry": 0.0,
+            "days": 91,
+            "demand": {
+              "human_crop": 3612.375,
+              "human_meat": 443.625,
+              "human_water": 127445.5
+            },
+            "freight_days": 10.979440789473685,
+            "general_days": 249.24764959063663,
+            "hay": -0.0,
+            "hay_cut": 0.0,
+            "hay_feed": 0.0,
+            "human_dairy": 0.0,
+            "human_meat": 443.625,
+            "human_nutrition_proxy": {
+              "energy_MJ": 53235.0,
+              "fat_energy_fraction": 0.19633125000000004,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.16546666666666668
+            },
+            "meat": 390.91464571142,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 2348.0437500000003,
+              "oilseed": 421.4437500000001,
+              "pulse": 541.8562499999999
+            },
+            "q": 1,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 95.62098983575227,
+            "crop_days": 187.53006042831552,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 3695.678717155991,
+                "raw": 7680.004504925672,
+                "seed": 1272.8037171559902,
+                "seedadd": 1272.8037171559902
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 434.87500000000006,
+                "raw": 1709.200367910493,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 559.125,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 335.25628338029236,
+            "dairy_expiry": 0.0,
+            "days": 91,
+            "demand": {
+              "human_crop": 3541.125,
+              "human_meat": 434.875,
+              "human_water": 127445.5
+            },
+            "freight_days": 10.451626705998532,
+            "general_days": 293.60267697006634,
+            "hay": -0.0,
+            "hay_cut": 0.0,
+            "hay_feed": 0.0,
+            "human_dairy": 49.89839838211061,
+            "human_meat": 278.52668506938676,
+            "human_nutrition_proxy": {
+              "energy_MJ": 52185.0,
+              "fat_energy_fraction": 0.19939740944834672,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.15938725655047506
+            },
+            "meat": -0.0,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 2301.7312500000003,
+              "oilseed": 413.1312500000001,
+              "pulse": 531.1687499999999
+            },
+            "q": 2,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 78.36781514946095,
+            "crop_days": 190.18948169410737,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 2463.9642857142876,
+                "raw": 5062.440129112872,
+                "seed": 0.0,
+                "seedadd": -0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 442.2500000000001,
+                "raw": 1232.7663605522832,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 568.6071428571428,
+                "raw": 2436.187872807405,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 159.86355226641996,
+            "dairy_expiry": 0.0,
+            "days": 92,
+            "demand": {
+              "human_crop": 3601.1785714285716,
+              "human_meat": 442.25,
+              "human_water": 128846.0
+            },
+            "freight_days": 10.064982380596883,
+            "general_days": 278.6222792241652,
+            "hay": 6497.665800684145,
+            "hay_cut": 6497.665800684145,
+            "hay_feed": 0.0,
+            "human_dairy": 141.14361702127658,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 53070.0,
+              "fat_energy_fraction": 0.20485961879432624,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14855709219858154
+            },
+            "meat": -0.0,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 2340.766071428571,
+              "oilseed": 420.13750000000005,
+              "pulse": 540.1767857142856
+            },
+            "q": 3,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          }
+        ],
+        "stage": {
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "target_adult": 0.8,
+          "target_young": 0.2
+        },
+        "success": true,
+        "work_factor": 1.0
+      },
+      "selected_births": 3,
+      "status": "conditional_LP",
+      "support_demand": [
+        {
+          "adult_crop": 2422.5,
+          "adult_meat": 297.5,
+          "adult_water": 41405,
+          "child_crop": 1142.375,
+          "child_meat": 140.29166666666666,
+          "child_water": 38720.5
+        },
+        {
+          "adult_crop": 2470.0,
+          "adult_meat": 303.3333333333333,
+          "adult_water": 41405,
+          "child_crop": 1142.375,
+          "child_meat": 140.29166666666666,
+          "child_water": 38720.5
+        },
+        {
+          "adult_crop": 2398.75,
+          "adult_meat": 294.5833333333333,
+          "adult_water": 41405,
+          "child_crop": 1142.375,
+          "child_meat": 140.29166666666666,
+          "child_water": 38720.5
+        },
+        {
+          "adult_crop": 2446.25,
+          "adult_meat": 300.4166666666667,
+          "adult_water": 41860,
+          "child_crop": 1154.9285714285713,
+          "child_meat": 141.83333333333334,
+          "child_water": 39146.0
+        }
+      ],
+      "unchanged_technology_with_cohort": true,
+      "work": {
+        "freight": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "general": [
+          1484,
+          1764,
+          1344,
+          1484
+        ],
+        "husbandry": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reap_window": [
+          700,
+          700,
+          700,
+          700
+        ]
+      }
+    },
+    {
+      "bad_harvest_with_cohort": false,
+      "baseline_existing_only": false,
+      "cohort": {
+        "adult_entries": 232,
+        "adult_exits": 232,
+        "adults": 6026,
+        "ages": [
+          334,
+          327,
+          320,
+          314,
+          308,
+          301,
+          295,
+          289,
+          284,
+          278,
+          272,
+          267,
+          262,
+          256,
+          251,
+          246,
+          241,
+          236,
+          232,
+          229,
+          227,
+          225,
+          223,
+          220,
+          218,
+          216,
+          214,
+          212,
+          209,
+          207,
+          205,
+          203,
+          201,
+          199,
+          197,
+          195,
+          193,
+          191,
+          189,
+          187,
+          186,
+          184,
+          182,
+          180,
+          178,
+          176,
+          175,
+          173
+        ],
+        "births": 334,
+        "births_per_adult_female": 0.11085297046133422,
+        "children": 5081,
+        "deaths": 334,
+        "gross": [
+          265100,
+          313300,
+          241000,
+          265100
+        ],
+        "housing_days": [
+          6026,
+          6026,
+          6026,
+          6026
+        ],
+        "housing_km2": 0.33321,
+        "net": [
+          259074,
+          307274,
+          234974,
+          259074
+        ],
+        "replay_days": [
+          53,
+          63,
+          48,
+          53
+        ],
+        "replay_net": [
+          255460,
+          303660,
+          231360,
+          255460
+        ],
+        "workers": 4820
+      },
+      "config": {
+        "adult_survival": 0.94,
+        "capture": 20,
+        "care": 80,
+        "dairy_fraction_min": 0.3,
+        "dairy_store_loss": 0.08,
+        "density": 10,
+        "draft_share": 0.35,
+        "edible": 0.6,
+        "energy_fractions": [
+          0.65,
+          0.15,
+          0.2
+        ],
+        "field_loss": 0.05,
+        "food_loss": 0.025,
+        "forage_yield": 60000,
+        "haul": 360,
+        "hay_loss": 0.06,
+        "hay_rate": 900,
+        "id": "R6_collective_water_cart",
+        "maturation": 0.85,
+        "meat_store_loss": 0.25,
+        "meat_work": 80,
+        "milk": 450,
+        "milk_work": 80,
+        "passes": 2.5,
+        "prep": 12,
+        "raw_loss": 0.02,
+        "reap": [
+          7,
+          10,
+          10
+        ],
+        "recruit": 0.7,
+        "seed": [
+          120,
+          150,
+          65
+        ],
+        "seed_loss": 0.025,
+        "storage_fraction": 0.85,
+        "team_days": [
+          0,
+          45,
+          0,
+          45
+        ],
+        "team_ha_day": 0.3,
+        "thresh": 150,
+        "water_l_head_day": 40,
+        "water_rate": 8000,
+        "weed": 4,
+        "yields": [
+          1100,
+          700,
+          450
+        ]
+      },
+      "demand": [
+        {
+          "human_crop": 573953.6964285714,
+          "human_meat": 70485.54166666667,
+          "human_water": 12446024.5,
+          "other_crop": 2965468.372613862,
+          "other_meat": 1152354.929169799,
+          "other_water": 94350074.0
+        },
+        {
+          "human_crop": 582130.4821428572,
+          "human_meat": 71489.70833333333,
+          "human_water": 12446024.5,
+          "other_crop": 2965468.372613862,
+          "other_meat": 1152354.929169799,
+          "other_water": 94350074.0
+        },
+        {
+          "human_crop": 569865.3035714286,
+          "human_meat": 69983.45833333333,
+          "human_water": 12446024.5,
+          "other_crop": 2965468.372613862,
+          "other_meat": 1152354.929169799,
+          "other_water": 94350074.0
+        },
+        {
+          "human_crop": 579766.6785714285,
+          "human_meat": 71199.41666666667,
+          "human_water": 12582794.0,
+          "other_crop": 2998055.9371480797,
+          "other_meat": 1165018.1701496872,
+          "other_water": 95386888.0
+        }
+      ],
+      "housing_materials_held": true,
+      "id": "conditional:cold_settlements",
+      "minimum_bracket_area": 46268.0006858673,
+      "minimum_bracket_births": 303,
+      "result": {
+        "crop_ha": {
+          "cereal": 14884.873937453358,
+          "oilseed": 767.1998249661365,
+          "pulse": 691.1826477068288
+        },
+        "herd": 294684.90134201274,
+        "land": {
+          "crop": 245.14884615189487,
+          "pasture": 29468.49013420127,
+          "total": 30150.471994940177,
+          "water": 436.83301458700976
+        },
+        "max_equality_residual_scaled": 0.0,
+        "max_inequality_violation_scaled": 6.83940015733242e-12,
+        "quarters": [
+          {
+            "animal_water_days": 499016.4557466681,
+            "crop_days": 92576.79886274708,
+            "crops": {
+              "cereal": {
+                "food": 1122752.3943663007,
+                "process": 4637003.210463599,
+                "raw": 2474654.9739258145,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 121632.19666440909,
+                "raw": 72948.68197278911,
+                "seed": 51146.65499774243,
+                "seedadd": 51146.65499774243
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 196960.05981203954,
+                "raw": 187479.971514845,
+                "seed": 106335.79195489675,
+                "seedadd": 106335.79195489669
+              }
+            },
+            "dairy": 0.0,
+            "dairy_expiry": 2932714.099352695,
+            "days": 91,
+            "demand": {
+              "human_crop": 573953.6964285714,
+              "human_meat": 70485.54166666667,
+              "human_water": 12446024.5,
+              "other_crop": 2965468.372613862,
+              "other_meat": 1152354.929169799,
+              "other_water": 94350074.0
+            },
+            "freight_days": 13644.56990978991,
+            "general_days": 605237.824519205,
+            "hay": 0.0,
+            "hay_cut": 0.0,
+            "hay_feed": 56143367.40368026,
+            "human_dairy": 22495.385638297874,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 8458264.999999998,
+              "fat_energy_fraction": 0.2048596187943263,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14855709219858157
+            },
+            "meat": 0.0,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 3338538.2752924333,
+              "oilseed": 66961.26458333332,
+              "pulse": 86093.0544642857
+            },
+            "q": 0,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 850884.8741960892,
+            "crop_days": 34757.702485851216,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 2425161.8744472982,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 71489.70833333334,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 91915.33928571428,
+                "raw": 91815.03279883382,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 1832498.1791265728,
+            "dairy_expiry": 0.0,
+            "days": 91,
+            "demand": {
+              "human_crop": 582130.4821428572,
+              "human_meat": 71489.70833333333,
+              "human_water": 12446024.5,
+              "other_crop": 2965468.372613862,
+              "other_meat": 1152354.929169799,
+              "other_water": 94350074.0
+            },
+            "freight_days": 13667.423318059402,
+            "general_days": 899309.9999999999,
+            "hay": 19108763.229314607,
+            "hay_cut": 19108763.229314614,
+            "hay_feed": 0.0,
+            "human_dairy": 22815.864361702126,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 8578765.0,
+              "fat_energy_fraction": 0.20485961879432626,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14855709219858154
+            },
+            "meat": 6672762.7713124715,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 3343853.1860067192,
+              "oilseed": 67915.22291666667,
+              "pulse": 87319.57232142857
+            },
+            "q": 1,
+            "restricted_freight_used": -0.0,
+            "restricted_husbandry_used": -0.0
+          },
+          {
+            "animal_water_days": 778117.8766267877,
+            "crop_days": 154388.98016755714,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 5343437.979278371,
+                "raw": 11029923.351920323,
+                "seed": 1831984.4846096442,
+                "seedadd": 1831984.484609644
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 69983.45833333334,
+                "raw": 275256.46290142805,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 89978.73214285716,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 3518902.5229599737,
+            "dairy_expiry": 0.0,
+            "days": 91,
+            "demand": {
+              "human_crop": 569865.3035714286,
+              "human_meat": 69983.45833333333,
+              "human_water": 12446024.5,
+              "other_crop": 2965468.372613862,
+              "other_meat": 1152354.929169799,
+              "other_water": 94350074.0
+            },
+            "freight_days": 13633.143205655164,
+            "general_days": 946139.9999999999,
+            "hay": 60295592.401511796,
+            "hay_cut": 42333354.96595607,
+            "hay_feed": 0.0,
+            "human_dairy": 22335.146276595744,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 8398015.000000002,
+              "fat_energy_fraction": 0.2048596187943262,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14855709219858154
+            },
+            "meat": 3791566.889884565,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 3335880.8199352906,
+              "oilseed": 66484.28541666668,
+              "pulse": 85479.7955357143
+            },
+            "q": 2,
+            "restricted_freight_used": -0.0,
+            "restricted_husbandry_used": -0.0
+          },
+          {
+            "animal_water_days": 507888.0749983864,
+            "crop_days": 210298.79601309498,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 3552530.8191784304,
+                "raw": 7256794.065703487,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 71199.41666666667,
+                "raw": 198551.91697673284,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 91542.10714285713,
+                "raw": 392285.746251923,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 3213471.144191485,
+            "dairy_expiry": 0.0,
+            "days": 92,
+            "demand": {
+              "human_crop": 579766.6785714285,
+              "human_meat": 71199.41666666667,
+              "human_water": 12582794.0,
+              "other_crop": 2998055.9371480797,
+              "other_meat": 1165018.1701496872,
+              "other_water": 95386888.0
+            },
+            "freight_days": 13793.128988518565,
+            "general_days": 731979.9999999999,
+            "hay": 59726986.599659845,
+            "hay_cut": 3049129.742238765,
+            "hay_feed": 0.0,
+            "human_dairy": 22723.218085106382,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 8543930.0,
+              "fat_energy_fraction": 0.20485961879432624,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14855709219858157
+            },
+            "meat": 1617340.2514663846,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 3374904.2782195085,
+              "oilseed": 67639.44583333333,
+              "pulse": 86965.00178571428
+            },
+            "q": 3,
+            "restricted_freight_used": -0.0,
+            "restricted_husbandry_used": -0.0
+          }
+        ],
+        "stage": {
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "target_adult": 0.8,
+          "target_young": 0.2
+        },
+        "success": true,
+        "work_factor": 1.0
+      },
+      "selected_births": 334,
+      "status": "conditional_LP",
+      "support_demand": [
+        {
+          "adult_crop": 417077.8214285714,
+          "adult_meat": 51220.083333333336,
+          "adult_water": 7128758,
+          "child_crop": 156875.875,
+          "child_meat": 19265.458333333332,
+          "child_water": 5317266.5
+        },
+        {
+          "adult_crop": 425254.60714285716,
+          "adult_meat": 52224.25,
+          "adult_water": 7128758,
+          "child_crop": 156875.875,
+          "child_meat": 19265.458333333332,
+          "child_water": 5317266.5
+        },
+        {
+          "adult_crop": 412989.4285714286,
+          "adult_meat": 50718.0,
+          "adult_water": 7128758,
+          "child_crop": 156875.875,
+          "child_meat": 19265.458333333332,
+          "child_water": 5317266.5
+        },
+        {
+          "adult_crop": 421166.89285714284,
+          "adult_meat": 51722.25,
+          "adult_water": 7207096,
+          "child_crop": 158599.7857142857,
+          "child_meat": 19477.166666666668,
+          "child_water": 5375698.0
+        }
+      ],
+      "unchanged_technology_with_cohort": false,
+      "work": {
+        "freight": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "general": [
+          612850,
+          899310,
+          946140,
+          731980
+        ],
+        "husbandry": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reap_window": [
+          477890,
+          716150,
+          716150,
+          597020
+        ]
+      }
+    },
+    {
+      "bad_harvest_with_cohort": false,
+      "baseline_existing_only": false,
+      "cohort": {
+        "adult_entries": 793,
+        "adult_exits": 793,
+        "adults": 20648,
+        "ages": [
+          1142,
+          1119,
+          1096,
+          1074,
+          1053,
+          1032,
+          1011,
+          991,
+          971,
+          952,
+          933,
+          914,
+          896,
+          878,
+          860,
+          843,
+          826,
+          810,
+          793,
+          785,
+          778,
+          770,
+          762,
+          754,
+          747,
+          739,
+          732,
+          725,
+          717,
+          710,
+          703,
+          696,
+          689,
+          682,
+          675,
+          669,
+          662,
+          655,
+          649,
+          642,
+          636,
+          630,
+          623,
+          617,
+          611,
+          605,
+          599,
+          593
+        ],
+        "births": 1142,
+        "births_per_adult_female": 0.11061604029445951,
+        "children": 17401,
+        "deaths": 1142,
+        "gross": [
+          908490,
+          1073670,
+          825900,
+          908490
+        ],
+        "housing_days": [
+          20648,
+          20648,
+          20648,
+          20648
+        ],
+        "housing_km2": 1.14147,
+        "net": [
+          887842,
+          1053022,
+          805252,
+          887842
+        ],
+        "replay_days": [
+          53,
+          63,
+          48,
+          53
+        ],
+        "replay_net": [
+          875454,
+          1040634,
+          792864,
+          875454
+        ],
+        "workers": 16518
+      },
+      "config": {
+        "adult_survival": 0.94,
+        "capture": 20,
+        "care": 80,
+        "dairy_fraction_min": 0.3,
+        "dairy_store_loss": 0.08,
+        "density": 10,
+        "draft_share": 0.35,
+        "edible": 0.6,
+        "energy_fractions": [
+          0.65,
+          0.15,
+          0.2
+        ],
+        "field_loss": 0.05,
+        "food_loss": 0.025,
+        "forage_yield": 60000,
+        "haul": 360,
+        "hay_loss": 0.06,
+        "hay_rate": 900,
+        "id": "R6_collective_water_cart",
+        "maturation": 0.85,
+        "meat_store_loss": 0.25,
+        "meat_work": 80,
+        "milk": 450,
+        "milk_work": 80,
+        "passes": 2.5,
+        "prep": 12,
+        "raw_loss": 0.02,
+        "reap": [
+          7,
+          10,
+          10
+        ],
+        "recruit": 0.7,
+        "seed": [
+          120,
+          150,
+          65
+        ],
+        "seed_loss": 0.025,
+        "storage_fraction": 0.85,
+        "team_days": [
+          0,
+          45,
+          0,
+          45
+        ],
+        "team_ha_day": 0.3,
+        "thresh": 150,
+        "water_l_head_day": 40,
+        "water_rate": 8000,
+        "weed": 4,
+        "yields": [
+          1100,
+          700,
+          450
+        ]
+      },
+      "demand": [
+        {
+          "human_crop": 10296880.120535715,
+          "human_meat": 961405.34375,
+          "human_water": 222328515.5,
+          "other_crop": 246187.5,
+          "other_water": 5974150.0
+        },
+        {
+          "human_crop": 10324901.72767857,
+          "human_meat": 964846.59375,
+          "human_water": 222328515.5,
+          "other_crop": 246187.5,
+          "other_water": 5974150.0
+        },
+        {
+          "human_crop": 10282869.316964285,
+          "human_meat": 959684.71875,
+          "human_water": 222328515.5,
+          "other_crop": 246187.5,
+          "other_water": 5974150.0
+        },
+        {
+          "human_crop": 10408339.035714287,
+          "human_meat": 971762.2500000001,
+          "human_water": 224771686.0,
+          "other_crop": 248892.85714285713,
+          "other_water": 6039800.0
+        }
+      ],
+      "housing_materials_held": true,
+      "id": "conditional:free_urban",
+      "minimum_bracket_area": 7897.298887988256,
+      "minimum_bracket_births": 1038,
+      "result": {
+        "crop_ha": {
+          "cereal": 30929.42246599928,
+          "oilseed": 13744.588890015033,
+          "pulse": 12384.485693018063
+        },
+        "herd": 70370.43437116136,
+        "land": {
+          "crop": 855.8774557354856,
+          "pasture": 7037.043437116136,
+          "total": 8072.347206411262,
+          "water": 179.4263135596398
+        },
+        "max_equality_residual_scaled": 0.0,
+        "max_inequality_violation_scaled": 0.0,
+        "quarters": [
+          {
+            "animal_water_days": 147331.23668206096,
+            "crop_days": 210493.30476596596,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 7304378.503524436,
+                "raw": 7473011.410301902,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 2180835.063610651,
+                "raw": 1293847.3342955604,
+                "seed": 916305.9260010023,
+                "seedadd": 916305.9260010016
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 3531128.6681602397,
+                "raw": 3354075.0033027832,
+                "seed": 1905305.4912335481,
+                "seedadd": 1905305.491233548
+              }
+            },
+            "dairy": 0.0,
+            "dairy_expiry": 0.0,
+            "days": 91,
+            "demand": {
+              "human_crop": 10296880.120535715,
+              "human_meat": 961405.34375,
+              "human_water": 222328515.5,
+              "other_crop": 246187.5,
+              "other_water": 5974150.0
+            },
+            "freight_days": 29215.864824104992,
+            "general_days": 387040.40627213195,
+            "hay": -0.0,
+            "hay_cut": 0.0,
+            "hay_feed": 13406975.156393658,
+            "human_dairy": 306831.49268617015,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 149924753.75,
+              "fat_energy_fraction": 0.1977948130023095,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14827502837681328
+            },
+            "meat": 0.0,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 6939159.578348214,
+              "oilseed": 1201302.6807291668,
+              "pulse": 1544532.0180803572
+            },
+            "q": 0,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 226286.864046504,
+            "crop_days": 381694.0230691833,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 7323551.182095865,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 1267970.3876096492,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 1630247.6412124063,
+                "raw": 1656745.862024321,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 443333.7365383166,
+            "dairy_expiry": 0.0,
+            "days": 91,
+            "demand": {
+              "human_crop": 10324901.72767857,
+              "human_meat": 964846.59375,
+              "human_water": 222328515.5,
+              "other_crop": 246187.5,
+              "other_water": 5974150.0
+            },
+            "freight_days": 31214.99223427492,
+            "general_days": 639195.8793499621,
+            "hay": -0.0,
+            "hay_cut": 0.0,
+            "hay_feed": 0.0,
+            "human_dairy": 0.0,
+            "human_meat": 964846.59375,
+            "human_nutrition_proxy": {
+              "energy_MJ": 150337703.75,
+              "fat_energy_fraction": 0.19124615173062157,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.16129860043287156
+            },
+            "meat": 867484.8303512253,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 6957373.622991071,
+              "oilseed": 1204571.8682291668,
+              "pulse": 1548735.2591517859
+            },
+            "q": 1,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 202747.95374935053,
+            "crop_days": 551720.8763029021,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 11101490.313900173,
+                "raw": 22920874.398699034,
+                "seed": 3806698.14966145,
+                "seedadd": 3806698.1496614497
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 1262808.5126096494,
+                "raw": 4922256.487897113,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 1623610.9447838345,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 736440.9386133378,
+            "dairy_expiry": 0.0,
+            "days": 91,
+            "demand": {
+              "human_crop": 10282869.316964285,
+              "human_meat": 959684.71875,
+              "human_water": 222328515.5,
+              "other_crop": 246187.5,
+              "other_water": 5974150.0
+            },
+            "freight_days": 30407.180777599595,
+            "general_days": 784876.0108298522,
+            "hay": -0.0,
+            "hay_cut": 0.0,
+            "hay_feed": 0.0,
+            "human_dairy": 109021.84376321868,
+            "human_meat": 618082.9416252481,
+            "human_nutrition_proxy": {
+              "energy_MJ": 149718278.75,
+              "fat_energy_fraction": 0.19356014357070309,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.15665158810490348
+            },
+            "meat": -0.0,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 6930052.556026786,
+              "oilseed": 1199668.0869791668,
+              "pulse": 1542430.397544643
+            },
+            "q": 2,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 164797.7496255162,
+            "crop_days": 563698.7707786466,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 7383487.610902258,
+                "raw": 15078969.299822794,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 1278217.0745614038,
+                "raw": 3545594.2835777667,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 1643421.9530075192,
+                "raw": 7025718.0321051255,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 351065.78110545786,
+            "dairy_expiry": 0.0,
+            "days": 92,
+            "demand": {
+              "human_crop": 10408339.035714287,
+              "human_meat": 971762.2500000001,
+              "human_water": 224771686.0,
+              "other_crop": 248892.85714285713,
+              "other_water": 6039800.0
+            },
+            "freight_days": 29532.184780249983,
+            "general_days": 758028.7051844128,
+            "hay": 14262739.528078362,
+            "hay_cut": 14262739.528078362,
+            "hay_feed": 0.0,
+            "human_dairy": 310136.88829787244,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 151547320.00000003,
+              "fat_energy_fraction": 0.19779364949066303,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14827498192337193
+            },
+            "meat": -0.0,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 7014313.230357145,
+              "oilseed": 1214306.2208333337,
+              "pulse": 1561250.8553571433
+            },
+            "q": 3,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          }
+        ],
+        "stage": {
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "target_adult": 0.8,
+          "target_young": 0.2
+        },
+        "success": true,
+        "work_factor": 1.0
+      },
+      "selected_births": 1142,
+      "status": "conditional_LP",
+      "support_demand": [
+        {
+          "adult_crop": 1429132.8392857143,
+          "adult_meat": 175507.54166666666,
+          "adult_water": 24426584,
+          "child_crop": 537255.875,
+          "child_meat": 65978.79166666667,
+          "child_water": 18210146.5
+        },
+        {
+          "adult_crop": 1457154.4464285714,
+          "adult_meat": 178948.79166666666,
+          "adult_water": 24426584,
+          "child_crop": 537255.875,
+          "child_meat": 65978.79166666667,
+          "child_water": 18210146.5
+        },
+        {
+          "adult_crop": 1415122.0357142857,
+          "adult_meat": 173786.91666666666,
+          "adult_water": 24426584,
+          "child_crop": 537255.875,
+          "child_meat": 65978.79166666667,
+          "child_water": 18210146.5
+        },
+        {
+          "adult_crop": 1443143.982142857,
+          "adult_meat": 177228.20833333334,
+          "adult_water": 24695008,
+          "child_crop": 543159.7857142857,
+          "child_meat": 66703.83333333333,
+          "child_water": 18410258.0
+        }
+      ],
+      "unchanged_technology_with_cohort": false,
+      "work": {
+        "freight": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "general": [
+          885502,
+          1055094,
+          807324,
+          885502
+        ],
+        "husbandry": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reap_window": [
+          422998,
+          427410,
+          427410,
+          422998
+        ]
+      }
+    },
+    {
+      "bad_harvest_with_cohort": true,
+      "baseline_existing_only": false,
+      "cohort": {
+        "adult_entries": 36,
+        "adult_exits": 36,
+        "adults": 944,
+        "ages": [
+          53,
+          51,
+          50,
+          49,
+          48,
+          47,
+          46,
+          46,
+          45,
+          44,
+          43,
+          42,
+          41,
+          40,
+          39,
+          39,
+          38,
+          37,
+          36,
+          36,
+          36,
+          35,
+          35,
+          35,
+          34,
+          34,
+          33,
+          33,
+          33,
+          32,
+          32,
+          32,
+          32,
+          31,
+          31,
+          31,
+          30,
+          30,
+          30,
+          29,
+          29,
+          29,
+          28,
+          28,
+          28,
+          28,
+          27,
+          27
+        ],
+        "births": 53,
+        "births_per_adult_female": 0.11228813559322035,
+        "children": 798,
+        "deaths": 53,
+        "gross": [
+          41525,
+          49075,
+          37750,
+          41525
+        ],
+        "housing_days": [
+          944,
+          944,
+          944,
+          944
+        ],
+        "housing_km2": 0.05226,
+        "net": [
+          40581,
+          48131,
+          36806,
+          40581
+        ],
+        "replay_days": [
+          53,
+          63,
+          48,
+          53
+        ],
+        "replay_net": [
+          40015,
+          47565,
+          36240,
+          40015
+        ],
+        "workers": 755
+      },
+      "config": {
+        "adult_survival": 0.94,
+        "capture": 20,
+        "care": 80,
+        "dairy_fraction_min": 0.3,
+        "dairy_store_loss": 0.08,
+        "density": 10,
+        "draft_share": 0.35,
+        "edible": 0.6,
+        "energy_fractions": [
+          0.65,
+          0.15,
+          0.2
+        ],
+        "field_loss": 0.05,
+        "food_loss": 0.025,
+        "forage_yield": 60000,
+        "haul": 360,
+        "hay_loss": 0.06,
+        "hay_rate": 900,
+        "id": "R6_collective_water_cart",
+        "maturation": 0.85,
+        "meat_store_loss": 0.25,
+        "meat_work": 80,
+        "milk": 450,
+        "milk_work": 80,
+        "passes": 2.5,
+        "prep": 12,
+        "raw_loss": 0.02,
+        "reap": [
+          7,
+          10,
+          10
+        ],
+        "recruit": 0.7,
+        "seed": [
+          120,
+          150,
+          65
+        ],
+        "seed_loss": 0.025,
+        "storage_fraction": 0.85,
+        "team_days": [
+          0,
+          45,
+          0,
+          45
+        ],
+        "team_ha_day": 0.3,
+        "thresh": 150,
+        "water_l_head_day": 40,
+        "water_rate": 8000,
+        "weed": 4,
+        "yields": [
+          1100,
+          700,
+          450
+        ]
+      },
+      "demand": [
+        {
+          "human_crop": 89974.66964285714,
+          "human_meat": 11049.520833333332,
+          "human_water": 1951859.0,
+          "other_crop": 292.5,
+          "other_meat": 45613.75
+        },
+        {
+          "human_crop": 91255.47321428571,
+          "human_meat": 11206.8125,
+          "human_water": 1951859.0,
+          "other_crop": 292.5,
+          "other_meat": 45613.75
+        },
+        {
+          "human_crop": 89334.26785714286,
+          "human_meat": 10970.875,
+          "human_water": 1951859.0,
+          "other_crop": 292.5,
+          "other_meat": 45613.75
+        },
+        {
+          "human_crop": 90885.99107142857,
+          "human_meat": 11161.4375,
+          "human_water": 1973308.0,
+          "other_crop": 295.7142857142857,
+          "other_meat": 46115.0
+        }
+      ],
+      "housing_materials_held": true,
+      "id": "conditional:free_wild",
+      "minimum_bracket_area": 1189.5060614404845,
+      "minimum_bracket_births": 48,
+      "result": {
+        "crop_ha": {
+          "cereal": 262.3442371941868,
+          "oilseed": 120.2683373862796,
+          "pulse": 108.35169238400569
+        },
+        "herd": 11664.534145111995,
+        "land": {
+          "crop": 7.364464004467082,
+          "pasture": 1166.4534145111995,
+          "total": 1190.2663093631509,
+          "water": 16.448430847484317
+        },
+        "max_equality_residual_scaled": 0.0,
+        "max_inequality_violation_scaled": 0.0,
+        "quarters": [
+          {
+            "animal_water_days": 19436.569157871516,
+            "crop_days": 1794.7965402594439,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 61869.51080827068,
+                "raw": 64026.377646923436,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 19067.40999241864,
+                "raw": 11435.522959183676,
+                "seed": 8017.889159085305,
+                "seedadd": 8017.889159085309
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 30876.017921715156,
+                "raw": 29389.831803712743,
+                "seed": 16669.491136000874,
+                "seedadd": 16669.49113600087
+              }
+            },
+            "dairy": 0.0,
+            "dairy_expiry": 51917.79961971846,
+            "days": 91,
+            "demand": {
+              "human_crop": 89974.66964285714,
+              "human_meat": 11049.520833333332,
+              "human_water": 1951859.0,
+              "other_crop": 292.5,
+              "other_meat": 45613.75
+            },
+            "freight_days": 385.700214400881,
+            "general_days": 21617.065912531838,
+            "hay": -0.0,
+            "hay_cut": 0.0,
+            "hay_feed": 2222327.045326736,
+            "human_dairy": 3526.4428191489355,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 1325942.5,
+              "fat_energy_fraction": 0.20485961879432626,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14855709219858157
+            },
+            "meat": 0.0,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 58776.03526785714,
+              "oilseed": 10497.044791666667,
+              "pulse": 13496.200446428571
+            },
+            "q": 0,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 32524.17646868717,
+            "crop_days": 3332.5165007271326,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 62745.85009398497,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 11206.812500000002,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 14408.758928571428,
+                "raw": 14393.276239067056,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 0.0,
+            "dairy_expiry": 69721.67849606447,
+            "days": 91,
+            "demand": {
+              "human_crop": 91255.47321428571,
+              "human_meat": 11206.8125,
+              "human_water": 1951859.0,
+              "other_crop": 292.5,
+              "other_meat": 45613.75
+            },
+            "freight_days": 389.2799495136334,
+            "general_days": 36245.97291892794,
+            "hay": -0.0,
+            "hay_cut": 0.0,
+            "hay_feed": 0.0,
+            "human_dairy": 3576.642287234042,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 1344817.5,
+              "fat_energy_fraction": 0.20485961879432626,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14855709219858157
+            },
+            "meat": 264128.46003898635,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 59608.557589285716,
+              "oilseed": 10646.471875000001,
+              "pulse": 13688.320982142857
+            },
+            "q": 1,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 28622.389797147207,
+            "crop_days": 4745.54747584006,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 93719.86266623654,
+                "raw": 194858.79824736892,
+                "seed": 32288.521500822993,
+                "seedadd": 32288.521500822993
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 10970.875000000002,
+                "raw": 43149.87682382583,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 14105.410714285714,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 69800.94081409358,
+            "dairy_expiry": 0.0,
+            "days": 91,
+            "demand": {
+              "human_crop": 89334.26785714286,
+              "human_meat": 10970.875,
+              "human_water": 1951859.0,
+              "other_crop": 292.5,
+              "other_meat": 45613.75
+            },
+            "freight_days": 383.91034684450494,
+            "general_days": 33751.84761983177,
+            "hay": -0.0,
+            "hay_cut": 0.0,
+            "hay_feed": 0.0,
+            "human_dairy": 3501.3430851063827,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 1316505.0,
+              "fat_energy_fraction": 0.20485961879432626,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14855709219858154
+            },
+            "meat": 150081.87134502927,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 58359.77410714286,
+              "oilseed": 10422.331250000001,
+              "pulse": 13400.140178571428
+            },
+            "q": 2,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 22277.02194970759,
+            "crop_days": 4818.3696843307,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 62496.429981203015,
+                "raw": 128465.19230121851,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 11161.437500000002,
+                "raw": 31125.441787349308,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 14350.419642857143,
+                "raw": 61495.765025946836,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 60467.22249185524,
+            "dairy_expiry": 0.0,
+            "days": 92,
+            "demand": {
+              "human_crop": 90885.99107142857,
+              "human_meat": 11161.4375,
+              "human_water": 1973308.0,
+              "other_crop": 295.7142857142857,
+              "other_meat": 46115.0
+            },
+            "freight_days": 389.72232067869146,
+            "general_days": 27485.11395471698,
+            "hay": 2364177.7077944004,
+            "hay_cut": 2364177.7077944004,
+            "hay_feed": 0.0,
+            "human_dairy": 3562.160904255319,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 1339372.5,
+              "fat_energy_fraction": 0.20485961879432626,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14855709219858157
+            },
+            "meat": 64019.29824561404,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 59371.60848214286,
+              "oilseed": 10603.365625,
+              "pulse": 13632.898660714285
+            },
+            "q": 3,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          }
+        ],
+        "stage": {
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "target_adult": 0.8,
+          "target_young": 0.2
+        },
+        "success": true,
+        "work_factor": 1.0
+      },
+      "selected_births": 53,
+      "status": "conditional_LP",
+      "support_demand": [
+        {
+          "adult_crop": 65336.419642857145,
+          "adult_meat": 8023.770833333333,
+          "adult_water": 1116752,
+          "child_crop": 24638.25,
+          "child_meat": 3025.75,
+          "child_water": 835107.0
+        },
+        {
+          "adult_crop": 66617.22321428571,
+          "adult_meat": 8181.0625,
+          "adult_water": 1116752,
+          "child_crop": 24638.25,
+          "child_meat": 3025.75,
+          "child_water": 835107.0
+        },
+        {
+          "adult_crop": 64696.017857142855,
+          "adult_meat": 7945.125,
+          "adult_water": 1116752,
+          "child_crop": 24638.25,
+          "child_meat": 3025.75,
+          "child_water": 835107.0
+        },
+        {
+          "adult_crop": 65976.99107142857,
+          "adult_meat": 8102.4375,
+          "adult_water": 1129024,
+          "child_crop": 24909.0,
+          "child_meat": 3059.0,
+          "child_water": 844284.0
+        }
+      ],
+      "unchanged_technology_with_cohort": false,
+      "work": {
+        "freight": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "general": [
+          40015,
+          47565,
+          36240,
+          40015
+        ],
+        "husbandry": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reap_window": [
+          18875,
+          18875,
+          18875,
+          18875
+        ]
+      }
+    },
+    {
+      "bad_harvest_with_cohort": false,
+      "baseline_existing_only": false,
+      "cohort": {
+        "adult_entries": 795,
+        "adult_exits": 795,
+        "adults": 20685,
+        "ages": [
+          1144,
+          1121,
+          1098,
+          1076,
+          1055,
+          1034,
+          1013,
+          993,
+          973,
+          953,
+          934,
+          916,
+          897,
+          879,
+          862,
+          844,
+          828,
+          811,
+          795,
+          787,
+          779,
+          771,
+          763,
+          756,
+          748,
+          741,
+          733,
+          726,
+          719,
+          712,
+          704,
+          697,
+          690,
+          683,
+          677,
+          670,
+          663,
+          656,
+          650,
+          643,
+          637,
+          631,
+          624,
+          618,
+          612,
+          606,
+          600,
+          594
+        ],
+        "births": 1144,
+        "births_per_adult_female": 0.11061690195320054,
+        "children": 17431,
+        "deaths": 1144,
+        "gross": [
+          910140,
+          1075620,
+          827400,
+          910140
+        ],
+        "housing_days": [
+          20685,
+          20685,
+          20685,
+          20685
+        ],
+        "housing_km2": 1.14348,
+        "net": [
+          889455,
+          1054935,
+          806715,
+          889455
+        ],
+        "replay_days": [
+          53,
+          63,
+          48,
+          53
+        ],
+        "replay_net": [
+          877044,
+          1042524,
+          794304,
+          877044
+        ],
+        "workers": 16548
+      },
+      "config": {
+        "adult_survival": 0.94,
+        "capture": 20,
+        "care": 80,
+        "dairy_fraction_min": 0.3,
+        "dairy_store_loss": 0.08,
+        "density": 10,
+        "draft_share": 0.35,
+        "edible": 0.6,
+        "energy_fractions": [
+          0.65,
+          0.15,
+          0.2
+        ],
+        "field_loss": 0.05,
+        "food_loss": 0.025,
+        "forage_yield": 60000,
+        "haul": 360,
+        "hay_loss": 0.06,
+        "hay_rate": 900,
+        "id": "R6_collective_water_cart",
+        "maturation": 0.85,
+        "meat_store_loss": 0.25,
+        "meat_work": 80,
+        "milk": 450,
+        "milk_work": 80,
+        "passes": 2.5,
+        "prep": 12,
+        "raw_loss": 0.02,
+        "reap": [
+          7,
+          10,
+          10
+        ],
+        "recruit": 0.7,
+        "seed": [
+          120,
+          150,
+          65
+        ],
+        "seed_loss": 0.025,
+        "storage_fraction": 0.85,
+        "team_days": [
+          0,
+          45,
+          0,
+          45
+        ],
+        "team_ha_day": 0.3,
+        "thresh": 150,
+        "water_l_head_day": 40,
+        "water_rate": 8000,
+        "weed": 4,
+        "yields": [
+          1100,
+          700,
+          450
+        ]
+      },
+      "demand": [
+        {
+          "human_crop": 2244372.59375,
+          "human_meat": 265636.65625,
+          "human_water": 48632811.5,
+          "other_crop": 4713567.140836837,
+          "other_meat": 1888632.9178114005,
+          "other_water": 169870155.0
+        },
+        {
+          "human_crop": 2272445.09375,
+          "human_meat": 269084.15625,
+          "human_water": 48632811.5,
+          "other_crop": 4713567.140836837,
+          "other_meat": 1888632.9178114005,
+          "other_water": 169870155.0
+        },
+        {
+          "human_crop": 2230336.34375,
+          "human_meat": 263912.90625,
+          "human_water": 48632811.5,
+          "other_crop": 4713567.140836837,
+          "other_meat": 1888632.9178114005,
+          "other_water": 169870155.0
+        },
+        {
+          "human_crop": 2267339.3392857146,
+          "human_meat": 268347.375,
+          "human_water": 49167238.0,
+          "other_crop": 4765364.581944933,
+          "other_meat": 1909387.1256994377,
+          "other_water": 171736860.0
+        }
+      ],
+      "housing_materials_held": true,
+      "id": "conditional:mountain_settlements",
+      "minimum_bracket_area": 49513.66422788473,
+      "minimum_bracket_births": 1040,
+      "result": {
+        "crop_ha": {
+          "cereal": 27512.944983250363,
+          "oilseed": 2999.4063559327456,
+          "pulse": 2702.271395356864
+        },
+        "herd": 482968.9108523981,
+        "land": {
+          "crop": 498.21934101809956,
+          "pasture": 48296.891085239804,
+          "total": 49527.151093666325,
+          "water": 732.0406674084182
+        },
+        "max_equality_residual_scaled": 0.0,
+        "max_inequality_violation_scaled": 0.0,
+        "quarters": [
+          {
+            "animal_water_days": 823892.3863727596,
+            "crop_days": 161671.5584974436,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 6497272.975551933,
+                "raw": 6649469.873012178,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 475585.1282244637,
+                "raw": 284767.55560776946,
+                "seed": 199960.42372884968,
+                "seedadd": 199960.4237288497
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 770108.6808899222,
+                "raw": 732808.5669827813,
+                "seed": 415734.060824133,
+                "seedadd": 415734.06082413276
+              }
+            },
+            "dairy": 0.0,
+            "dairy_expiry": 4627050.091921315,
+            "days": 91,
+            "demand": {
+              "human_crop": 2244372.59375,
+              "human_meat": 265636.65625,
+              "human_water": 48632811.5,
+              "other_crop": 4713567.140836837,
+              "other_meat": 1888632.9178114005,
+              "other_water": 169870155.0
+            },
+            "freight_days": 25568.184968330617,
+            "general_days": 1011132.1298385338,
+            "hay": -0.0,
+            "hay_cut": 0.0,
+            "hay_feed": 92015236.89559887,
+            "human_dairy": 84777.65624999999,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 33015036.25,
+              "fat_energy_fraction": 0.20380250340045503,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14851488664943788
+            },
+            "meat": 0.0,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 6172409.326774336,
+              "oilseed": 261843.46927083333,
+              "pulse": 336655.8890625
+            },
+            "q": 0,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 1488876.595603281,
+            "crop_days": 116115.8650162309,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 6516480.475551934,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 279072.20449561405,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 358807.12006578944,
+                "raw": 359345.2755773362,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 2952306.3255201643,
+            "dairy_expiry": 0.0,
+            "days": 91,
+            "demand": {
+              "human_crop": 2272445.09375,
+              "human_meat": 269084.15625,
+              "human_water": 48632811.5,
+              "other_crop": 4713567.140836837,
+              "other_meat": 1888632.9178114005,
+              "other_water": 169870155.0
+            },
+            "freight_days": 25646.645175808528,
+            "general_days": 1630639.1057953206,
+            "hay": 110783782.12871774,
+            "hay_cut": 110783782.12871774,
+            "hay_feed": 0.0,
+            "human_dairy": 85877.92220744681,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 33428736.250000004,
+              "fat_energy_fraction": 0.2038155858165887,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14851540896758808
+            },
+            "meat": 10936213.40408238,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 6190656.451774336,
+              "oilseed": 265118.59427083336,
+              "pulse": 340866.7640625
+            },
+            "q": 1,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 1204230.4036690232,
+            "crop_days": 315390.9705368148,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 9873877.838875055,
+                "raw": 20390361.642700344,
+                "seed": 3386208.613323122,
+                "seedadd": 3386208.6133231223
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 273900.95449561405,
+                "raw": 1075831.9056741216,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 352158.3700657895,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 5670165.40703679,
+            "dairy_expiry": 0.0,
+            "days": 91,
+            "demand": {
+              "human_crop": 2230336.34375,
+              "human_meat": 263912.90625,
+              "human_water": 48632811.5,
+              "other_crop": 4713567.140836837,
+              "other_meat": 1888632.9178114005,
+              "other_water": 169870155.0
+            },
+            "freight_days": 25528.954864591655,
+            "general_days": 1545150.3290704296,
+            "hay": 104136755.20099467,
+            "hay_cut": 0.0,
+            "hay_feed": 0.0,
+            "human_dairy": 84227.5232712766,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 32808186.25,
+              "fat_energy_fraction": 0.2037958384687957,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14851462055067302
+            },
+            "meat": 6214125.402733996,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 6163285.764274336,
+              "oilseed": 260205.90677083333,
+              "pulse": 334550.4515625
+            },
+            "q": 2,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 832946.1488603724,
+            "crop_days": 405204.43253355665,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 6567510.6868217345,
+                "raw": 13415043.723024603,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 278445.182017544,
+                "raw": 775870.0855430951,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 358000.9483082707,
+                "raw": 1533589.0284415341,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 5126401.880520879,
+            "dairy_expiry": 0.0,
+            "days": 92,
+            "demand": {
+              "human_crop": 2267339.3392857146,
+              "human_meat": 268347.375,
+              "human_water": 49167238.0,
+              "other_crop": 4765364.581944933,
+              "other_meat": 1909387.1256994377,
+              "other_water": 171736860.0
+            },
+            "freight_days": 25844.4119334647,
+            "general_days": 1263994.9933273937,
+            "hay": 97888549.88893498,
+            "hay_cut": 0.0,
+            "hay_feed": 0.0,
+            "human_dairy": 85642.77925531915,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 33352835.000000007,
+              "fat_energy_fraction": 0.20380171090558388,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14851485500891745
+            },
+            "meat": 2650712.8671037205,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 6239135.152480648,
+              "oilseed": 264522.9229166667,
+              "pulse": 340100.9008928572
+            },
+            "q": 3,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          }
+        ],
+        "stage": {
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "target_adult": 0.8,
+          "target_young": 0.2
+        },
+        "success": true,
+        "work_factor": 1.0
+      },
+      "selected_births": 1144,
+      "status": "conditional_LP",
+      "support_demand": [
+        {
+          "adult_crop": 1431697.5,
+          "adult_meat": 175822.5,
+          "adult_water": 24470355,
+          "child_crop": 538182.125,
+          "child_meat": 66092.54166666667,
+          "child_water": 18241541.5
+        },
+        {
+          "adult_crop": 1459770.0,
+          "adult_meat": 179270.0,
+          "adult_water": 24470355,
+          "child_crop": 538182.125,
+          "child_meat": 66092.54166666667,
+          "child_water": 18241541.5
+        },
+        {
+          "adult_crop": 1417661.25,
+          "adult_meat": 174098.75,
+          "adult_water": 24470355,
+          "child_crop": 538182.125,
+          "child_meat": 66092.54166666667,
+          "child_water": 18241541.5
+        },
+        {
+          "adult_crop": 1445733.75,
+          "adult_meat": 177546.25,
+          "adult_water": 24739260,
+          "child_crop": 544096.2142857143,
+          "child_meat": 66818.83333333333,
+          "child_water": 18441998.0
+        }
+      ],
+      "unchanged_technology_with_cohort": false,
+      "work": {
+        "freight": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "general": [
+          1282984,
+          1711224,
+          1582584,
+          1402564
+        ],
+        "husbandry": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reap_window": [
+          819640,
+          1082400,
+          1082400,
+          939220
+        ]
+      }
+    },
+    {
+      "bad_harvest_with_cohort": true,
+      "baseline_existing_only": false,
+      "cohort": {
+        "adult_entries": 1337,
+        "adult_exits": 1337,
+        "adults": 34797,
+        "ages": [
+          1924,
+          1885,
+          1847,
+          1810,
+          1774,
+          1739,
+          1704,
+          1670,
+          1636,
+          1604,
+          1572,
+          1540,
+          1509,
+          1479,
+          1450,
+          1421,
+          1392,
+          1364,
+          1337,
+          1324,
+          1310,
+          1297,
+          1284,
+          1271,
+          1259,
+          1246,
+          1234,
+          1221,
+          1209,
+          1197,
+          1185,
+          1173,
+          1161,
+          1150,
+          1138,
+          1127,
+          1116,
+          1104,
+          1093,
+          1082,
+          1072,
+          1061,
+          1050,
+          1040,
+          1029,
+          1019,
+          1009,
+          999
+        ],
+        "births": 1924,
+        "births_per_adult_female": 0.1105874238418209,
+        "children": 29320,
+        "deaths": 1924,
+        "gross": [
+          1531035,
+          1809405,
+          1391850,
+          1531035
+        ],
+        "housing_days": [
+          34797,
+          34797,
+          34797,
+          34797
+        ],
+        "housing_km2": 1.92351,
+        "net": [
+          1496238,
+          1774608,
+          1357053,
+          1496238
+        ],
+        "replay_days": [
+          53,
+          63,
+          48,
+          53
+        ],
+        "replay_net": [
+          1475361,
+          1753731,
+          1336176,
+          1475361
+        ],
+        "workers": 27837
+      },
+      "config": {
+        "adult_survival": 0.94,
+        "capture": 20,
+        "care": 80,
+        "dairy_fraction_min": 0.3,
+        "dairy_store_loss": 0.08,
+        "density": 10,
+        "draft_share": 0.35,
+        "edible": 0.6,
+        "energy_fractions": [
+          0.65,
+          0.15,
+          0.2
+        ],
+        "field_loss": 0.05,
+        "food_loss": 0.025,
+        "forage_yield": 60000,
+        "haul": 360,
+        "hay_loss": 0.06,
+        "hay_rate": 900,
+        "id": "R6_collective_water_cart",
+        "maturation": 0.85,
+        "meat_store_loss": 0.25,
+        "meat_work": 80,
+        "milk": 450,
+        "milk_work": 80,
+        "passes": 2.5,
+        "prep": 12,
+        "raw_loss": 0.02,
+        "reap": [
+          7,
+          10,
+          10
+        ],
+        "recruit": 0.7,
+        "seed": [
+          120,
+          150,
+          65
+        ],
+        "seed_loss": 0.025,
+        "storage_fraction": 0.85,
+        "team_days": [
+          0,
+          45,
+          0,
+          45
+        ],
+        "team_ha_day": 0.3,
+        "thresh": 150,
+        "water_l_head_day": 40,
+        "water_rate": 8000,
+        "weed": 4,
+        "yields": [
+          1100,
+          700,
+          450
+        ]
+      },
+      "demand": [
+        {
+          "human_crop": 3313698.901785714,
+          "human_meat": 406945.4791666667,
+          "human_water": 71848231.0,
+          "other_meat": 1698666.666666667,
+          "other_water": 26499200.0
+        },
+        {
+          "human_crop": 3360922.3839285714,
+          "human_meat": 412744.8541666667,
+          "human_water": 71848231.0,
+          "other_meat": 1698666.666666667,
+          "other_water": 26499200.0
+        },
+        {
+          "human_crop": 3290087.160714286,
+          "human_meat": 404045.7916666667,
+          "human_water": 71848231.0,
+          "other_meat": 1698666.666666667,
+          "other_water": 26499200.0
+        },
+        {
+          "human_crop": 3347259.0089285714,
+          "human_meat": 411066.8958333333,
+          "human_water": 72637772.0,
+          "other_meat": 1717333.3333333335,
+          "other_water": 26790400.0
+        }
+      ],
+      "housing_materials_held": true,
+      "id": "conditional:orc_city",
+      "minimum_bracket_area": 44305.518040900984,
+      "minimum_bracket_births": 1749,
+      "result": {
+        "crop_ha": {
+          "cereal": 9613.957378162519,
+          "oilseed": 4429.400205931611,
+          "pulse": 3990.517580684545
+        },
+        "herd": 434389.96650126134,
+        "land": {
+          "crop": 270.50812747168015,
+          "pasture": 43438.99665012614,
+          "total": 44331.55178095507,
+          "water": 622.047003357256
+        },
+        "max_equality_residual_scaled": 0.0,
+        "max_inequality_violation_scaled": 0.0,
+        "quarters": [
+          {
+            "animal_water_days": 727386.2131541558,
+            "crop_days": 65833.48213656232,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 2267267.6696428577,
+                "raw": 2346508.6461370266,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 702238.8262287743,
+                "raw": 421168.218537415,
+                "seed": 295293.3470621074,
+                "seedadd": 295293.3470621076
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 1137141.3977152042,
+                "raw": 1082409.3738843936,
+                "seed": 613925.7816437761,
+                "seedadd": 613925.7816437756
+              }
+            },
+            "dairy": 0.0,
+            "dairy_expiry": 1937657.4658380598,
+            "days": 91,
+            "demand": {
+              "human_crop": 3313698.901785714,
+              "human_meat": 406945.4791666667,
+              "human_water": 71848231.0,
+              "other_meat": 1698666.666666667,
+              "other_water": 26499200.0
+            },
+            "freight_days": 14228.3631873067,
+            "general_days": 807448.0584780248,
+            "hay": -0.0,
+            "hay_cut": 0.0,
+            "hay_feed": 82759976.41782029,
+            "human_dairy": 129876.21675531915,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 48833457.5,
+              "fat_energy_fraction": 0.20485961879432626,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14855709219858157
+            },
+            "meat": 0.0,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 2153904.2861607145,
+              "oilseed": 386598.2052083334,
+              "pulse": 497054.8352678571
+            },
+            "q": 0,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 1214771.755568571,
+            "crop_days": 122658.98199098118,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 2299578.473214286,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 412744.85416666674,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 530671.955357143,
+                "raw": 530089.2310495626,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 0.0,
+            "dairy_expiry": 2597996.7035716083,
+            "days": 91,
+            "demand": {
+              "human_crop": 3360922.3839285714,
+              "human_meat": 412744.8541666667,
+              "human_water": 71848231.0,
+              "other_meat": 1698666.666666667,
+              "other_water": 26499200.0
+            },
+            "freight_days": 14360.348732119528,
+            "general_days": 1351791.0862916715,
+            "hay": -0.0,
+            "hay_cut": 0.0,
+            "hay_feed": 0.0,
+            "human_dairy": 131727.08111702127,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 49529382.50000001,
+              "fat_energy_fraction": 0.20485961879432626,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14855709219858157
+            },
+            "meat": 9836205.328135155,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 2184599.5495535717,
+              "oilseed": 392107.6114583334,
+              "pulse": 504138.3575892857
+            },
+            "q": 1,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 1069468.311773899,
+            "crop_days": 174324.0535105804,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 3434368.560554068,
+                "raw": 7140984.555424702,
+                "seed": 1183256.2926969253,
+                "seedadd": 1183256.2926969253
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 404045.79166666674,
+                "raw": 1589184.3010025574,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 519487.44642857136,
+                "raw": 0.0,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 2600919.120984822,
+            "dairy_expiry": 0.0,
+            "days": 91,
+            "demand": {
+              "human_crop": 3290087.160714286,
+              "human_meat": 404045.7916666667,
+              "human_water": 71848231.0,
+              "other_meat": 1698666.666666667,
+              "other_water": 26499200.0
+            },
+            "freight_days": 14162.370414900284,
+            "general_days": 1257954.7356993798,
+            "hay": -0.0,
+            "hay_cut": 0.0,
+            "hay_feed": 0.0,
+            "human_dairy": 128950.78457446808,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 48485495.0,
+              "fat_energy_fraction": 0.20485961879432624,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14855709219858154
+            },
+            "meat": 5589083.8206627695,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 2138556.654464286,
+              "oilseed": 383843.5020833334,
+              "pulse": 493513.0741071428
+            },
+            "q": 2,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          },
+          {
+            "animal_water_days": 833204.4994704998,
+            "crop_days": 176804.73984082745,
+            "crops": {
+              "cereal": {
+                "food": 0.0,
+                "process": 2290229.8482142854,
+                "raw": 4707935.016101922,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "oilseed": {
+                "food": 0.0,
+                "process": 411066.8958333333,
+                "raw": 1146333.7191491728,
+                "seed": -0.0,
+                "seedadd": 0.0
+              },
+              "pulse": {
+                "food": 0.0,
+                "process": 528514.580357143,
+                "raw": 2264847.726122039,
+                "seed": -0.0,
+                "seedadd": 0.0
+              }
+            },
+            "dairy": 2254749.2097270894,
+            "dairy_expiry": 0.0,
+            "days": 92,
+            "demand": {
+              "human_crop": 3347259.0089285714,
+              "human_meat": 411066.8958333333,
+              "human_water": 72637772.0,
+              "other_meat": 1717333.3333333335,
+              "other_water": 26790400.0
+            },
+            "freight_days": 14376.741678414788,
+            "general_days": 1024385.980989742,
+            "hay": 88042528.10406414,
+            "hay_cut": 88042528.10406414,
+            "hay_feed": 0.0,
+            "human_dairy": 131191.5625,
+            "human_meat": 0.0,
+            "human_nutrition_proxy": {
+              "energy_MJ": 49328027.49999999,
+              "fat_energy_fraction": 0.20485961879432626,
+              "micronutrient_adequacy": null,
+              "protein_energy_fraction": 0.14855709219858157
+            },
+            "meat": 2384093.5672514625,
+            "meat_expiry": 0.0,
+            "need_crop_kg": {
+              "cereal": 2175718.355803571,
+              "oilseed": 390513.55104166665,
+              "pulse": 502088.8513392857
+            },
+            "q": 3,
+            "restricted_freight_used": 0.0,
+            "restricted_husbandry_used": 0.0
+          }
+        ],
+        "stage": {
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "target_adult": 0.8,
+          "target_young": 0.2
+        },
+        "success": true,
+        "work_factor": 1.0
+      },
+      "selected_births": 1924,
+      "status": "conditional_LP",
+      "support_demand": [
+        {
+          "adult_crop": 2408443.901785714,
+          "adult_meat": 295773.8125,
+          "adult_water": 41164851,
+          "child_crop": 905255.0,
+          "child_meat": 111171.66666666667,
+          "child_water": 30683380.0
+        },
+        {
+          "adult_crop": 2455667.3839285714,
+          "adult_meat": 301573.1875,
+          "adult_water": 41164851,
+          "child_crop": 905255.0,
+          "child_meat": 111171.66666666667,
+          "child_water": 30683380.0
+        },
+        {
+          "adult_crop": 2384832.160714286,
+          "adult_meat": 292874.125,
+          "adult_water": 41164851,
+          "child_crop": 905255.0,
+          "child_meat": 111171.66666666667,
+          "child_water": 30683380.0
+        },
+        {
+          "adult_crop": 2432056.151785714,
+          "adult_meat": 298673.5625,
+          "adult_water": 41617212,
+          "child_crop": 915202.8571428572,
+          "child_meat": 112393.33333333333,
+          "child_water": 31020560.0
+        }
+      ],
+      "unchanged_technology_with_cohort": false,
+      "work": {
+        "freight": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "general": [
+          1475361,
+          1753731,
+          1336176,
+          1475361
+        ],
+        "husbandry": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reap_window": [
+          695925,
+          695925,
+          695925,
+          695925
+        ]
+      }
+    }
+  ],
+  "policy": "LP conditions only until two-cycle replay; conditional support not owner decision",
+  "reap_subset": 4797586,
+  "tests": [
+    {
+      "cap": {
+        "crop": 902.8526408317256,
+        "pasture": 62324.09594469184,
+        "total": 63326.94858552357,
+        "water": 100
+      },
+      "config": {
+        "adult_survival": 0.94,
+        "capture": 20,
+        "care": 50,
+        "dairy_fraction_min": 0.3,
+        "dairy_store_loss": 0.08,
+        "density": 10,
+        "draft_share": 0.35,
+        "edible": 0.6,
+        "energy_fractions": [
+          0.65,
+          0.15,
+          0.2
+        ],
+        "field_loss": 0.05,
+        "food_loss": 0.025,
+        "forage_yield": 60000,
+        "haul": 240,
+        "hay_loss": 0.06,
+        "hay_rate": 700,
+        "id": "free_plant_forward",
+        "maturation": 0.85,
+        "meat_store_loss": 0.25,
+        "meat_work": 80,
+        "milk": 450,
+        "milk_work": 80,
+        "passes": 2.5,
+        "prep": 12,
+        "raw_loss": 0.02,
+        "reap": [
+          12,
+          12,
+          12
+        ],
+        "recruit": 0.7,
+        "seed": [
+          120,
+          150,
+          65
+        ],
+        "seed_loss": 0.025,
+        "storage_fraction": 0.85,
+        "team_days": [
+          0,
+          45,
+          0,
+          45
+        ],
+        "team_ha_day": 0.3,
+        "thresh": 100,
+        "water_l_head_day": 40,
+        "water_rate": 4000,
+        "weed": 4,
+        "yields": [
+          1100,
+          700,
+          450
+        ]
+      },
+      "pooled_not_local": true,
+      "result": {
+        "herd": null,
+        "land": null,
+        "success": false,
+        "work_factor": null
+      }
+    },
+    {
+      "cap": {},
+      "config": {
+        "adult_survival": 0.94,
+        "capture": 20,
+        "care": 50,
+        "dairy_fraction_min": 0.3,
+        "dairy_store_loss": 0.08,
+        "density": 10,
+        "draft_share": 0.35,
+        "edible": 0.6,
+        "energy_fractions": [
+          0.65,
+          0.15,
+          0.2
+        ],
+        "field_loss": 0.05,
+        "food_loss": 0.025,
+        "forage_yield": 60000,
+        "haul": 240,
+        "hay_loss": 0.06,
+        "hay_rate": 700,
+        "id": "free_plant_forward",
+        "maturation": 0.85,
+        "meat_store_loss": 0.25,
+        "meat_work": 80,
+        "milk": 450,
+        "milk_work": 80,
+        "passes": 2.5,
+        "prep": 12,
+        "raw_loss": 0.02,
+        "reap": [
+          12,
+          12,
+          12
+        ],
+        "recruit": 0.7,
+        "seed": [
+          120,
+          150,
+          65
+        ],
+        "seed_loss": 0.025,
+        "storage_fraction": 0.85,
+        "team_days": [
+          0,
+          45,
+          0,
+          45
+        ],
+        "team_ha_day": 0.3,
+        "thresh": 100,
+        "water_l_head_day": 40,
+        "water_rate": 4000,
+        "weed": 4,
+        "yields": [
+          1100,
+          700,
+          450
+        ]
+      },
+      "pooled_not_local": true,
+      "result": {
+        "herd": 1223835.2948950045,
+        "land": {
+          "crop": 1258.3958605083765,
+          "pasture": 193039.620514772,
+          "total": 196128.82352839806,
+          "water": 1830.8071531177095
+        },
+        "success": true,
+        "work_factor": 3.4874657310371693
+      }
+    },
+    {
+      "cap": {
+        "crop": 902.8526408317256,
+        "pasture": 62324.09594469184,
+        "total": 63326.94858552357,
+        "water": 100
+      },
+      "config": {
+        "adult_survival": 0.94,
+        "capture": 20,
+        "care": 80,
+        "dairy_fraction_min": 0.3,
+        "dairy_store_loss": 0.08,
+        "density": 10,
+        "draft_share": 0.35,
+        "edible": 0.6,
+        "energy_fractions": [
+          0.65,
+          0.15,
+          0.2
+        ],
+        "field_loss": 0.05,
+        "food_loss": 0.025,
+        "forage_yield": 60000,
+        "haul": 360,
+        "hay_loss": 0.06,
+        "hay_rate": 900,
+        "id": "R6_collective_water_cart",
+        "maturation": 0.85,
+        "meat_store_loss": 0.25,
+        "meat_work": 80,
+        "milk": 450,
+        "milk_work": 80,
+        "passes": 2.5,
+        "prep": 12,
+        "raw_loss": 0.02,
+        "reap": [
+          7,
+          10,
+          10
+        ],
+        "recruit": 0.7,
+        "seed": [
+          120,
+          150,
+          65
+        ],
+        "seed_loss": 0.025,
+        "storage_fraction": 0.85,
+        "team_days": [
+          0,
+          45,
+          0,
+          45
+        ],
+        "team_ha_day": 0.3,
+        "thresh": 150,
+        "water_l_head_day": 40,
+        "water_rate": 8000,
+        "weed": 4,
+        "yields": [
+          1100,
+          700,
+          450
+        ]
+      },
+      "pooled_not_local": true,
+      "result": {
+        "herd": null,
+        "land": null,
+        "success": false,
+        "work_factor": null
+      }
+    },
+    {
+      "cap": {},
+      "config": {
+        "adult_survival": 0.94,
+        "capture": 20,
+        "care": 80,
+        "dairy_fraction_min": 0.3,
+        "dairy_store_loss": 0.08,
+        "density": 10,
+        "draft_share": 0.35,
+        "edible": 0.6,
+        "energy_fractions": [
+          0.65,
+          0.15,
+          0.2
+        ],
+        "field_loss": 0.05,
+        "food_loss": 0.025,
+        "forage_yield": 60000,
+        "haul": 360,
+        "hay_loss": 0.06,
+        "hay_rate": 900,
+        "id": "R6_collective_water_cart",
+        "maturation": 0.85,
+        "meat_store_loss": 0.25,
+        "meat_work": 80,
+        "milk": 450,
+        "milk_work": 80,
+        "passes": 2.5,
+        "prep": 12,
+        "raw_loss": 0.02,
+        "reap": [
+          7,
+          10,
+          10
+        ],
+        "recruit": 0.7,
+        "seed": [
+          120,
+          150,
+          65
+        ],
+        "seed_loss": 0.025,
+        "storage_fraction": 0.85,
+        "team_days": [
+          0,
+          45,
+          0,
+          45
+        ],
+        "team_ha_day": 0.3,
+        "thresh": 150,
+        "water_l_head_day": 40,
+        "water_rate": 8000,
+        "weed": 4,
+        "yields": [
+          1100,
+          700,
+          450
+        ]
+      },
+      "pooled_not_local": true,
+      "result": {
+        "herd": 1223835.2948950045,
+        "land": {
+          "crop": 1258.066001436505,
+          "pasture": 193039.620514772,
+          "total": 196128.4936693262,
+          "water": 1830.8071531177095
+        },
+        "success": true,
+        "work_factor": 2.2100447880375547
+      }
+    },
+    {
+      "cap": {
+        "crop": 902.8526408317256,
+        "pasture": 62324.09594469184,
+        "total": 63326.94858552357,
+        "water": 100
+      },
+      "config": {
+        "adult_survival": 0.94,
+        "capture": 20,
+        "care": 120,
+        "dairy_fraction_min": 0.3,
+        "dairy_store_loss": 0.08,
+        "density": 10,
+        "draft_share": 0.35,
+        "edible": 0.6,
+        "energy_fractions": [
+          0.65,
+          0.15,
+          0.2
+        ],
+        "field_loss": 0.05,
+        "food_loss": 0.025,
+        "forage_yield": 60000,
+        "haul": 480,
+        "hay_loss": 0.06,
+        "hay_rate": 900,
+        "id": "R6_high_service_threshold",
+        "maturation": 0.85,
+        "meat_store_loss": 0.25,
+        "meat_work": 80,
+        "milk": 450,
+        "milk_work": 80,
+        "passes": 2.5,
+        "prep": 12,
+        "raw_loss": 0.02,
+        "reap": [
+          7,
+          10,
+          10
+        ],
+        "recruit": 0.7,
+        "seed": [
+          120,
+          150,
+          65
+        ],
+        "seed_loss": 0.025,
+        "storage_fraction": 0.85,
+        "team_days": [
+          0,
+          45,
+          0,
+          45
+        ],
+        "team_ha_day": 0.3,
+        "thresh": 150,
+        "water_l_head_day": 40,
+        "water_rate": 12000,
+        "weed": 4,
+        "yields": [
+          1100,
+          700,
+          450
+        ]
+      },
+      "pooled_not_local": true,
+      "result": {
+        "herd": null,
+        "land": null,
+        "success": false,
+        "work_factor": null
+      }
+    },
+    {
+      "cap": {},
+      "config": {
+        "adult_survival": 0.94,
+        "capture": 20,
+        "care": 120,
+        "dairy_fraction_min": 0.3,
+        "dairy_store_loss": 0.08,
+        "density": 10,
+        "draft_share": 0.35,
+        "edible": 0.6,
+        "energy_fractions": [
+          0.65,
+          0.15,
+          0.2
+        ],
+        "field_loss": 0.05,
+        "food_loss": 0.025,
+        "forage_yield": 60000,
+        "haul": 480,
+        "hay_loss": 0.06,
+        "hay_rate": 900,
+        "id": "R6_high_service_threshold",
+        "maturation": 0.85,
+        "meat_store_loss": 0.25,
+        "meat_work": 80,
+        "milk": 450,
+        "milk_work": 80,
+        "passes": 2.5,
+        "prep": 12,
+        "raw_loss": 0.02,
+        "reap": [
+          7,
+          10,
+          10
+        ],
+        "recruit": 0.7,
+        "seed": [
+          120,
+          150,
+          65
+        ],
+        "seed_loss": 0.025,
+        "storage_fraction": 0.85,
+        "team_days": [
+          0,
+          45,
+          0,
+          45
+        ],
+        "team_ha_day": 0.3,
+        "thresh": 150,
+        "water_l_head_day": 40,
+        "water_rate": 12000,
+        "weed": 4,
+        "yields": [
+          1100,
+          700,
+          450
+        ]
+      },
+      "pooled_not_local": true,
+      "result": {
+        "herd": 1223835.2948950045,
+        "land": {
+          "crop": 1255.7049651931009,
+          "pasture": 193039.620514772,
+          "total": 196126.13263308283,
+          "water": 1830.8071531177095
+        },
+        "success": true,
+        "work_factor": 1.7768866121869447
+      }
+    }
+  ],
+  "unique_role_days": 6084259,
+  "version": "V120n"
+}

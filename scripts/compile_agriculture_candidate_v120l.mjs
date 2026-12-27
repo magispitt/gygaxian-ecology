@@ -13,23 +13,26 @@ const DAYS=[91,91,91,92], crops=[['cereal',14,2,3],['pulse',14,3,1],['oilseed',2
  energy='RES:V120l_human_animal_energy',dairy='RES:V120l_preserved_dairy',milk='RES:V120l_net_milk',rawW='RES:V120l_raw_water',potable='RES:potable_water';
 const near=(a,b,desc='')=>assert.ok(Math.abs(a-b)<=1e-4+1e-8*Math.max(1,Math.abs(a),Math.abs(b)),desc+': '+a+' != '+b);
 const tiny=x=>Math.max(0,x);
-function run(id,t,s,hab,providers,parent,owner){
+export function run(id,t,s,hab,providers,parent,owner,extension=null){
+ const scopeCensus=extension?.census??census;
  assert(s.success);const cfg=t.config,qrs=s.quarters, N=s.herd, land=s.land;
  const L=new Ledger('V120l:'+id,'V120l:R4:conditional_local:'+id,'V119w',[{id:'MODEL',ref:planPath,evidence:'Conditional mass/time replay; sources/assumptions in V120l report. No actual allocation or new acreage.'},{id:'CENSUS',ref:root+'v119w_mandatory_census.json',evidence:'Unchanged original population pools and identity intervals'}]);
+ if(extension)L.l.sources.push({id:'R6',ref:extension.planPath,evidence:'Conditional support cohort and service rates; not primary evidence or approved policy'});
  L.habitat(hab,owner?'stipulated_human_region':'free_settlements',land.total,{conditional:true,verified:false,subparcels:land});
  const city='uncredited:mountain';
  if(owner)L.habitat(city,'stipulated_human_region',null,{conditional:true,verified:false});
  for(const [r,unit] of [[energy,'MJ'],[dairy,'kg_edible_wet'],[milk,'litre'],[rawW,'litre'],[potable,'litre']])L.l.resources.push({id:r,unit,kind:'physical',provenance:['MODEL']});
  for(const [n] of crops)L.l.resources.push({id:'RES:V120l_crop:'+n,unit:'kg_dry',kind:'physical',provenance:['MODEL']});
  const parentPop=new Map(parent.populations.map(p=>[p.id,p]));
- const ids=parent.populations.filter(p=>(p.habitat_id===hab||owner&&p.habitat_id===city&&p.id==='OWNER/human/city_captives')&&!p.id.startsWith('SUPPORT:')).map(p=>p.id);
- for(const pr of providers){assert(ids.includes(pr.pool));assert(census.get(pr.pool).stage!=='juvenile');assert(pr.start+pr.workers<=census.get(pr.pool).n);}
+ const ids=parent.populations.filter(p=>(p.habitat_id===hab||owner&&p.habitat_id===city&&p.id==='OWNER/human/city_captives')&&(!p.id.startsWith('SUPPORT:')||extension?.supportIds.includes(p.id))).map(p=>p.id);
+ for(const pr of providers){assert(ids.includes(pr.pool));assert(scopeCensus.get(pr.pool).stage!=='juvenile');assert(pr.start+pr.workers<=scopeCensus.get(pr.pool).n);}
  assert.equal(new Set(providers.map(p=>p.pool)).size,providers.length);
  for(const i of ids){
-  const p=parentPop.get(i);const orig=census.get(i);assert(orig);
-  L.pop(i,p.habitat_id,p.quantity,p.role,{census_interval:p.census_interval??{pool_id:i,start:0,n:orig.n},original_unit:p.original_unit,provenance:['CENSUS','MODEL']});
+  const p=parentPop.get(i);const orig=scopeCensus.get(i);assert(orig);
+  L.pop(i,p.habitat_id,p.quantity,p.role,{...(extension?.supportIds.includes(i)?{nonmandatory:true}:{census_interval:p.census_interval??{pool_id:i,start:0,n:orig.n}}),original_unit:p.original_unit,provenance:extension?.supportIds.includes(i)?['R6','MODEL']:['CENSUS','MODEL']});
  }
  const support='SUPPORT:V120l:'+id+':cattle';L.pop(support,hab,N,'conditional_additional_support',{nonmandatory:true});
+ if(extension)L.l.resources.push({id:'RES:V120n_housing_material',unit:'kg_dry',kind:'physical',provenance:['R6']});
  const worker=providers[0].pool, herd=makeHerd(N,{ma:300,my:100,youngFraction:.2,adultSurvival:cfg.adult_survival,youngMaturationSurvival:cfg.maturation,recruitsPerFemale:cfg.recruit,femaleFraction:.5,edibleFraction:cfg.edible});
  const acc=(n,r,opening=0,owner=null)=>{const key='STOCK:V120l:'+id+':'+n;L.addAccount(key,hab,r,opening,owner);return key;};
  const cropAcc=crops.map(([n])=>{const r='RES:V120l_crop:'+n,prev=qrs[3].crops[n];return {r,raw:acc(n+':raw',r,prev.raw),seed:acc(n+':seed',r,prev.seed),food:acc(n+':food',r,prev.food)};});
@@ -51,7 +54,7 @@ function run(id,t,s,hab,providers,parent,owner){
   function add(k,p,n){const x=group.get(k)??{p,n:0};x.n+=n;group.set(k,x);}
   for(const x of par.demands.filter(x=>ids.includes(x.population_id))){
    if(x.resource_id===R.labor)continue;
-   const p=parentPop.get(x.population_id),h=p.habitat_id,hu=census.get(p.id)?.taxon==='GROUP:HUMAN';
+   const p=parentPop.get(x.population_id),h=p.habitat_id,hu=scopeCensus.get(p.id)?.taxon==='GROUP:HUMAN';
    if([R.crop,R.managed,potable].includes(x.resource_id)){
     let n=x.required;
     // owner parent already uses 95% crop share, free parent is V120f plant-forward.
@@ -63,7 +66,7 @@ function run(id,t,s,hab,providers,parent,owner){
    held.push(L.demand('held:'+x.id,p.id,h,x.resource_id,x.required));
   }
   for(const [key,{p,n}] of group){
-   const resource=key.split('|').at(-1),hu=census.get(p.id)?.taxon==='GROUP:HUMAN',local=p.habitat_id===hab;
+   const resource=key.split('|').at(-1),hu=scopeCensus.get(p.id)?.taxon==='GROUP:HUMAN',local=p.habitat_id===hab;
    if(resource===R.crop){
     for(let i=0;i<3;i++){
      const need=hu?n*14*cfg.energy_fractions[i]/crops[i][1]:i===0?n:0;if(need===0)continue;
@@ -122,7 +125,16 @@ function run(id,t,s,hab,providers,parent,owner){
   near(task.crop,row.crop_days,'crop work');near(task.husbandry_water,row.animal_water_days,'animal/water work');near(task.freight,row.freight_days,'freight work');
   // Both passing witnesses have only general local providers; each
   // unchanged adult interval creates one bounded service stock per season.
-  for(let i=0;i<providers.length;i++){assert.equal(providers[i].role,'general');L.produce(workAcc[i],providers[i].workers*providers[i].days[q]);}
+  for(let i=0;i<providers.length;i++){assert.equal(providers[i].role,'general');
+   const housing=extension&&providers[i].pool===extension.adultId?extension.cohort.housing_days[q]:0;
+   if(housing)assert(providers[i].workers*providers[i].days[q]+housing<=extension.cohort.gross[q]);
+   L.produce(workAcc[i],providers[i].workers*providers[i].days[q]+housing);
+  }
+  if(extension&&extension.cohort.adults){
+   const dm=L.demand('housing_maintenance',extension.adultId,hab,R.labor,extension.cohort.housing_days[q]);known.push(dm);
+   L.allocate(workAcc[providers.findIndex(p=>p.pool===extension.adultId)],dm,dm.required,route(R.labor));
+   held.push(L.demand('housing_material_unknown',extension.adultId,hab,'RES:V120n_housing_material',null));
+  }
   for(const [name,requisite] of Object.entries(task)){
    const dm=L.demand('task:'+name,worker,hab,R.labor,requisite);known.push(dm);
    for(const a of workAcc)L.allocate(a,dm,Math.min(L.stock(a),dm.unmet),route(R.labor));
@@ -132,13 +144,17 @@ function run(id,t,s,hab,providers,parent,owner){
   if(q===3)for(const [a,value] of initial)near(L.stock(a),value,'annual periodic stock '+a);
   L.end();out.push({period:L.p.id,scope_rows:known.length,held_rows:held.length,held_unknown:held.filter(d=>d.required===null).length,scope_unmet:known.filter(d=>d.unmet>1e-6*Math.max(1,d.required)).length,herd_adult:herd.a,herd_young:herd.y,forage_kg:forageNeed,water_l:wneed,work_days:sum(Object.values(task)),crop_kg:sum(cropDm.flat().map(x=>x.required)),human_animal_MJ:humanNeed,nonhuman_meat_kg:otherNeed,live_harvest_kg:liveHarvest,net_milk_l:netMilk,task,peak_stock_kg:peak});
  }
- const val=L.validate(),path=root+'v120l_ledger_'+id+'.json.gz',buf=zlib.gzipSync(JSON.stringify(L.l),{mtime:0,level:9});
+ const val=L.validate();
+ if(extension)return {ledger:L.l,quarters:out,validation:val};
+ const path=root+'v120l_ledger_'+id+'.json.gz',buf=zlib.gzipSync(JSON.stringify(L.l),{mtime:0,level:9});
  if(write)fs.writeFileSync(path,buf);else assert(buf.equals(fs.readFileSync(path)),'ledger reproduction '+path);
  return {id,path,sha256:sha(path),validation:val,quarters:out,physical_placement_verified:false,resource_credit_authorized:false};
 }
+if(import.meta.url===new URL(process.argv[1], 'file://'+process.cwd()+'/').href){
 const o=P.owner.find(x=>x.id==='plant_forward_scythe_flail'),f=P.free_local.find(x=>x.id==='conditional:free_farm');
 const ownHab='surface:face:temperate_mixed:ringfenced_human';
 const ss=[run('owner_surface',o,o.repartition_or_larger,ownHab,P.owner_worker_intervals,ownerParent,true),run('free_farm',f,f.fixed,'conditional:free_farm',P.free_worker_intervals.filter(x=>x.habitat==='conditional:free_farm'),freeParent,false)];
 const path=root+'v120l_agriculture_candidate_replay.json',result={version:'V120l',plan:{path:planPath,sha256:sha(planPath)},replays:ss,active_ecology:'V120h',physical_accommodation_verified:false,global_ecological_feasibility:false,area_credit_authorized:false,resource_credit_authorized:false};
 const data=JSON.stringify(result,null,2)+'\n';if(write)fs.writeFileSync(path,data);else assert.equal(data,fs.readFileSync(path,'utf8'));
 console.log('PASS two local conditional crop/livestock/water/work witnesses, eight quarters each; city, wild, specialized and free-regional holds remain.');
+}
