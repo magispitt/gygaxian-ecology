@@ -1,3 +1,49 @@
+# Next run — M3 Prompt 13E delivered; terrestrial ecology FAILED; stop before 13F/M4
+
+V120g delivered 2026-12-26. Read [docs/TERRESTRIAL_PREY_V120G.md](docs/TERRESTRIAL_PREY_V120G.md),
+AGENTS.md, relevant PROJECT_STATE and GE-RESOURCE-1 schema. V119w and
+Option A unchanged; 12,480 wemics, 240 disjoint prides of 52, fixed
+378,594.847 km² reservation, all mandatory prey protected. MM2e pp243/357
+fresh extracted prose checksum verified, no fresh image review.
+V120a historical optimistic food pass (22,699.622 t, old 364 days)
+still exceeded 4,500 kg/km² screen (4,772.155 peak closing). No new
+area or resource credit. All historical decisions and failures retained.
+
+Four exclusive conditional branches. 365-day 7.5/.5 ration 30,222 t.
+Inherited 40k kg/km² dry forage fails young-stage replacement, despite
+66,293 t partial raw adult surplus; strict harvest zero. Bounded forage
+100k selected: 20,052.586 t delivered (66.35%), weakest pride0 Y1Q4
+30.95%; stage replacement yes, 2,790 kg/km² peak <3,000; 10,169.414 t
+annual deficit. Reference full-fed 3,000 cap permits 12.904 head/km²
+but weakest seasonal access requires 38.778; even perfect access alone
+fails winter. Productive 11.2/km² branch feeds all 960 pride-quarters,
+2,742 kg/km² peak, but ~63,029 t live stage surplus remains unregulated
+and next pulse approaches 100k winter forage proxy. Not a stationary
+or verified physical solution. Migration disruption feeds 83.44%,
+weakest quarter 37.03%. No mandatory encounter prey credit.
+
+Regional wild demand 34,906.269 t and delivered 1,767.589 t;
+33,138.680 t unmet. Local 115,027.611 km² parcel cannot even feed
+local demand; all export routes zero. Independent local producer areas
+conditional not allocated; import alone requires ~511,521 extra
+worker-days atop V120f agricultural freight lower bound 1.632M,
+already beyond 818,596 total worker-days. Prior booked wild-shipment
+days remain reserved, not reassigned. Unknown local habitat, water,
+actual prey vitals, migration, competing predators and safe stage-specific
+regulation remain held.
+
+Active `research/reconciliation/v120g_global_resource.json`
+(`--prey-v120g`) replaces only wemic/wild flows; V120f agriculture,
+V120e owner, V120d forest, V120c marine, unrelated audit exact. 1,173
+mandatory pools, 693 profiles, 1,268 inherited unresolved records,
+71 support rows, 507 global holds, 42 claims, 182 lots, 376 production
+events. 68 historical failures + four new combined failures.
+Targeted Python/Node tests, conservation, historical reproduction PASS;
+combined ecology FAILED. Full M3 re-gate deferred. Await explicit owner
+Prompt 13F or focused decision; do not start subsequent work/M4 automatically.
+
+## Prior V120f handoff (historical)
+
 # Next run — M3 Prompt 13D delivered; free agriculture FAILED; stop before 13E/M4
 
 V120f delivered 2026-12-26. Read [docs/FREE_AGRICULTURE_V120F.md](docs/FREE_AGRICULTURE_V120F.md),

@@ -15,7 +15,7 @@ def idx(rows,k='id'):
 def close(a,b):
     assert math.isclose(a,b,rel_tol=1e-9,abs_tol=1e-5),(a,b)
 def part(w,k):return [x for p in w['parts'] if p.get(k) for x in read(p['path'])[k]]
-version='v120f' if '--free-v120f' in sys.argv else 'v120e' if '--owner-v120e' in sys.argv else 'v120d' if '--forest-v120d' in sys.argv else 'v120c' if '--marine-v120c' in sys.argv else 'v120b'
+version='v120g' if '--prey-v120g' in sys.argv else 'v120f' if '--free-v120f' in sys.argv else 'v120e' if '--owner-v120e' in sys.argv else 'v120d' if '--forest-v120d' in sys.argv else 'v120c' if '--marine-v120c' in sys.argv else 'v120b'
 m=read(R+version+'_global_resource.json');w=read(R+'v119w_mandatory_census.json');g=read(R+'v119r_geographic_constraints.json')
 for item in [*m['inputs'],m['ledger'],m['audit']]:assert sha(item['path'])==item['sha256'],item
 l=read(m['ledger']['path']);a=read(m['audit']['path'])
@@ -79,7 +79,7 @@ for p in set(x['pool_id'] for x in workers):
     rows=sorted([x for x in workers if x['pool_id']==p],key=lambda x:x['start']);assert all(i['end']<=j['start'] for i,j in zip(rows,rows[1:]))
 # Exact inherited flow parity (the only extra finite demand: calendar gap and new uncredited audit).
 selected={k:read(v['ledger']) for k,v in m['selected'].items()}
-assert set(selected)=={'V119y','V119z','V120a'}|({'V120e'} if version in ('v120e','v120f') else set())
+assert set(selected)=={'V119y','V119z','V120a'}|({'V120e'} if version in ('v120e','v120f','v120g') else set())
 resources=idx(l['resources']);access=idx(l['access'])
 prior={};events=set();totals=defaultdict(lambda:dict(required=0,satisfied=0,unmet=0,unknown=0,rows=0)); counts=Counter()
 for t,p in enumerate(l['periods']):
@@ -152,5 +152,5 @@ for k,b in totals.items():
     for f,n in b.items():close(n,m['totals_assessment_year'][k][f])
 assert set(totals)==set(m['totals_assessment_year'])
 assert len(events)==m['validation']['production_events']
-assert m['excluded']['prior_failures']=={'V119m':10,'V119x':7,'V119y':12,'V119z':10,'V120a':13,**({'V120c':4} if version in ('v120d','v120e','v120f') else {}),**({'V120d':4} if version in ('v120e','v120f') else {}),**({'V120e':4} if version=='v120f' else {})}
+assert m['excluded']['prior_failures']=={'V119m':10,'V119x':7,'V119y':12,'V119z':10,'V120a':13,**({'V120c':4} if version in ('v120d','v120e','v120f','v120g') else {}),**({'V120d':4} if version in ('v120e','v120f','v120g') else {}),**({'V120e':4} if version in ('v120f','v120g') else {}),**({'V120f':4} if version=='v120g' else {})}
 print('PASS '+version.upper()+' independent: census',len(base),'profiles',len(a['profiles']),'support',len(support),'holds',len(a['inherited_obligations']),'lots',len(acs),'production events',len(events),dict(counts),'historical flows exact; global ecological feasibility FAILED.')

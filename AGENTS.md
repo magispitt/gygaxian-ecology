@@ -303,3 +303,20 @@ seasonal fuel/infrastructure/access remain held. Reproduce with
 `python scripts/validate_global_resource_v120b.py --free-v120f`.
 See report for targeted historical replay commands. Do not begin
 Prompt 13E or M4 until authorized; full M3 re-gate deferred.
+
+### Active V120g terrestrial prey handoff (M3 Prompt 13E)
+Use `docs/TERRESTRIAL_PREY_V120G.md`, `research/reconciliation/v120g_terrestrial_prey.json`,
+and `v120g_global_resource.json`. Preserve V119w, Option A, 12,480
+wemics / 240 disjoint prides, exclusive alternatives, existing land,
+mandatory prey eligibility exclusions, and exact V120f agriculture,
+V120e owner, V120d forest, V120c marine/unrelated flows. No new credit.
+Four combined screens FAILED; productive branch conditionally feeds
+every pride under the historical biomass screen for one assessment
+year but does not close stage-specific target or certify actual forage,
+water and seasonal access. Retain strict and partial quota diagnostics,
+all 68 prior failures, and four new failures. Reproduce with
+`node scripts/compile_terrestrial_prey_v120g.mjs`,
+`python scripts/validate_terrestrial_prey_v120g.py --source-pdf /authorized/MM.pdf`,
+`node scripts/compile_global_resource_v120b.mjs --prey-v120g`,
+`python scripts/validate_global_resource_v120b.py --prey-v120g`.
+Full M3 re-gate deferred; stop before 13F/M4 until authorized.

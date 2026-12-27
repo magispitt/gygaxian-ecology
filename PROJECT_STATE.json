@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3 Prompt 13D delivered: V120f free-settlement agriculture; targeted accounting passed, ecological feasibility FAILED; stop before 13E/M4",
+  "phase": "M3 Prompt 13E delivered: V120g wemic and regional terrestrial prey; targeted accounting passed, combined ecological feasibility FAILED; stop before 13F/M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -3175,14 +3175,14 @@
     "regional_assertions_passed": 21
   },
   "active_baseline": {
-    "version": "V120f",
+    "version": "V120g",
     "legacy_canonical_baseline": "V119g",
     "scoped_register": "data/scoped_requirements_v119o.json",
     "integrated": "research/reconciliation/v119p_integrated_world.json",
     "regional_bridge": "research/reconciliation/v119p_regional_bridge.json",
     "candidate": "explicit_elf_ranks",
     "area_sq_mi": 2052523.656462338,
-    "status": "V119w and V119p.1 area unchanged; V120f free agriculture revised, V120c marine/V120d forest/V120e owner and V120a wemic/wild preserved; ecological feasibility FAILED",
+    "status": "V119w and V119p.1 area unchanged; V120g wemic/wild revised; V120f agriculture/V120e owner/V120d forest/V120c marine preserved; ecological feasibility FAILED",
     "regional_atlas": "research/reconciliation/v119q_regional_atlas.json",
     "regional_atlas_visual": "research/reconciliation/v119q_regional_atlas.svg",
     "geographic_constraints": "research/reconciliation/v119r_geographic_constraints.json",
@@ -3211,14 +3211,15 @@
     "resource_ledger_schema": "GE-RESOURCE-1",
     "resource_ledger_schema_doc": "docs/RESOURCE_LEDGER_SCHEMA.md",
     "gibberling_ecology": "research/reconciliation/v119x_gibberling_ecology.json",
-    "ecology_version": "V120f",
-    "global_resource": "research/reconciliation/v120f_global_resource.json",
-    "global_resource_ledger": "research/reconciliation/v120f_global_ledger.json.gz",
-    "global_resource_audit": "research/reconciliation/v120f_global_audit.json.gz",
+    "ecology_version": "V120g",
+    "global_resource": "research/reconciliation/v120g_global_resource.json",
+    "global_resource_ledger": "research/reconciliation/v120g_global_ledger.json.gz",
+    "global_resource_audit": "research/reconciliation/v120g_global_audit.json.gz",
     "marine_trophic": "research/reconciliation/v120c_marine_trophic.json",
     "forest_trophic": "research/reconciliation/v120d_forest_trophic.json",
     "owner_economy": "research/reconciliation/v120e_owner_economy.json",
-    "free_agriculture": "research/reconciliation/v120f_free_agriculture.json"
+    "free_agriculture": "research/reconciliation/v120f_free_agriculture.json",
+    "terrestrial_prey": "research/reconciliation/v120g_terrestrial_prey.json"
   },
   "m0_verification": {
     "date": "2026-12-24",
@@ -6248,6 +6249,189 @@
     "resource_credit_authorized": false,
     "area_credit_authorized": false,
     "stop_before_13E_and_M4": true,
+    "full_M3_regate": "deferred"
+  },
+  "v120g_terrestrial_prey": {
+    "date": "2026-12-26",
+    "manifest": "research/reconciliation/v120g_terrestrial_prey.json",
+    "global_manifest": "research/reconciliation/v120g_global_resource.json",
+    "parent": "5ea05dc3d25ef804b115b20d03f8559aa423998d",
+    "selected_reference": "bounded_forage",
+    "territory": {
+      "pride_count": 240,
+      "pride_members": 52,
+      "tribe_count": 8,
+      "prides_per_tribe": 30,
+      "area_km2": 378594.8471414851,
+      "accounting_share_per_pride_km2": 1577.4785297561878,
+      "territorial_geometry_verified": false
+    },
+    "scenarios": [
+      {
+        "id": "inherited_forage",
+        "conditional_pass": false,
+        "wemic_required_kg": 30222000,
+        "wemic_delivered_kg": 0,
+        "weakest_pride_quarter": {
+          "id": "V114/wemic_hierarchy/pride0",
+          "tribe": 0,
+          "slot": 0,
+          "period": "Y1Q1",
+          "required": 31395,
+          "capacity": 0,
+          "delivered": 0,
+          "fraction": 0
+        },
+        "stage_replacement": false,
+        "peak_wemic_kg_km2": 2687.4172445630215
+      },
+      {
+        "id": "bounded_forage",
+        "conditional_pass": false,
+        "wemic_required_kg": 30222000,
+        "wemic_delivered_kg": 20052586.264655165,
+        "weakest_pride_quarter": {
+          "id": "V114/wemic_hierarchy/pride0",
+          "tribe": 0,
+          "slot": 0,
+          "period": "Y1Q4",
+          "required": 31740,
+          "capacity": 9822.150000000007,
+          "delivered": 9822.150000000007,
+          "fraction": 0.30945652173913063
+        },
+        "stage_replacement": true,
+        "peak_wemic_kg_km2": 2790.0659740245383
+      },
+      {
+        "id": "productive_cap_safe",
+        "conditional_pass": false,
+        "wemic_required_kg": 30222000,
+        "wemic_delivered_kg": 30222000,
+        "weakest_pride_quarter": {
+          "id": "V114/wemic_hierarchy/pride0",
+          "tribe": 0,
+          "slot": 0,
+          "period": "Y1Q1",
+          "required": 31395,
+          "capacity": 32934.71347766089,
+          "delivered": 31395,
+          "fraction": 1
+        },
+        "stage_replacement": true,
+        "peak_wemic_kg_km2": 2742.3899740245383
+      },
+      {
+        "id": "seasonal_migration_disruption",
+        "conditional_pass": false,
+        "wemic_required_kg": 30222000,
+        "wemic_delivered_kg": 25218161.805287573,
+        "weakest_pride_quarter": {
+          "id": "V114/wemic_hierarchy/pride0",
+          "tribe": 0,
+          "slot": 0,
+          "period": "Y1Q1",
+          "required": 31395,
+          "capacity": 11624.016521527372,
+          "delivered": 11624.016521527372,
+          "fraction": 0.37025056606234663
+        },
+        "stage_replacement": true,
+        "peak_wemic_kg_km2": 2742.3899740245383
+      }
+    ],
+    "conditional_passes": 0,
+    "selected_wemic_deficit_kg": 10169413.735344835,
+    "selected_region_wild_required_kg": 34906268.76138272,
+    "selected_region_wild_delivered_kg": 1767589.1920498752,
+    "reference_cap_bound": [
+      {
+        "q": 0,
+        "need": 31395,
+        "capacity": 818.5125000000011,
+        "required_density": 38.35616438356159,
+        "cap_density": 12.903886754653085,
+        "perfect_access_capacity_at_cap_kg": 27082.032326328197,
+        "capacity_at_cap_with_access_kg": 10561.992607267997,
+        "minimum_area_multiplier_at_cap": 2.9724504804515997,
+        "perfect_access_alone_impossible": true,
+        "impossible": true
+      },
+      {
+        "q": 1,
+        "need": 31395,
+        "capacity": 1605.543750000002,
+        "required_density": 19.554123019070616,
+        "cap_density": 12.903886754653085,
+        "perfect_access_capacity_at_cap_kg": 40623.04848949229,
+        "capacity_at_cap_with_access_kg": 20717.75472964107,
+        "minimum_area_multiplier_at_cap": 1.5153669116027764,
+        "perfect_access_alone_impossible": false,
+        "impossible": true
+      },
+      {
+        "q": 2,
+        "need": 31395,
+        "capacity": 1605.543750000002,
+        "required_density": 19.554123019070616,
+        "cap_density": 12.903886754653085,
+        "perfect_access_capacity_at_cap_kg": 40623.04848949229,
+        "capacity_at_cap_with_access_kg": 20717.75472964107,
+        "minimum_area_multiplier_at_cap": 1.5153669116027764,
+        "perfect_access_alone_impossible": false,
+        "impossible": true
+      },
+      {
+        "q": 3,
+        "need": 31740,
+        "capacity": 818.5125000000011,
+        "required_density": 38.77766069546887,
+        "cap_density": 12.903886754653085,
+        "perfect_access_capacity_at_cap_kg": 27082.032326328197,
+        "capacity_at_cap_with_access_kg": 10561.992607267997,
+        "minimum_area_multiplier_at_cap": 3.005114771445573,
+        "perfect_access_alone_impossible": true,
+        "impossible": true
+      }
+    ],
+    "coverage": {
+      "mandatory_pools": 1173,
+      "by_scope": {
+        "V120e": 9,
+        "V120b-audit": 453,
+        "V119z": 84,
+        "V120a": 462,
+        "V119y": 165
+      },
+      "by_mechanism": {
+        "owner_conditional_ledger": 9,
+        "unresolved": 105,
+        "existing_conditional_ledger": 711,
+        "specialized_dependency": 52,
+        "uncredited_diet_proxy": 296
+      },
+      "profiles": 693,
+      "inherited_unresolved_records": 1268,
+      "additional_support_rows": 71,
+      "special_profile_obligations": 44
+    },
+    "global_validation": {
+      "unresolved_holds": 507,
+      "all_finite_demands_met": false,
+      "physical_claims": 42,
+      "physical_lots": 182,
+      "production_events": 376,
+      "producing_accounts": 89,
+      "mandatory_pools": 1173,
+      "worker_claims": 6
+    },
+    "targeted_gate": "PASS: deterministic Node fixture, historical V120a/V120f replay, independent local and global Python and Node conservation, catalogue and scoped structural checks",
+    "ecological_gate": "FAILED: productive annual pride food and minimum stage replacement pass conditionally, not stationary or placed; regional wild food and all combined screens fail",
+    "global_census_changed": false,
+    "physical_placement_verified": false,
+    "resource_credit_authorized": false,
+    "area_credit_authorized": false,
+    "stop_before_13F_and_M4": true,
     "full_M3_regate": "deferred"
   }
 }
