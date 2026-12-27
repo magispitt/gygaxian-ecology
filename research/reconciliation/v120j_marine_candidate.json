@@ -1,0 +1,1437 @@
+{
+  "version": "V120j",
+  "scope": "M3-R2 conditional warm water only",
+  "inputs": [
+    {
+      "path": "research/reconciliation/v119w_mandatory_census.json",
+      "sha256": "cec1601ad9ee136b39a754bee3e0e33b06bc98a5e1187355e89eda77e838923b"
+    },
+    {
+      "path": "research/reconciliation/v119y_aquatic_ecology.json",
+      "sha256": "528ebe21bd804e4adfbe7dd16db303eaa56cd14d8f881fa4d4d921752e1493ac"
+    },
+    {
+      "path": "research/reconciliation/v120c_marine_trophic.json",
+      "sha256": "f38a7e8af598ee2ed08df05f01bbe2e6f0fcd77dc5787d81272ed26916454c47"
+    },
+    {
+      "path": "research/reconciliation/v120h_global_resource.json",
+      "sha256": "45676c0eda3d0570f6b396b15331bb726959c03e25d6f0a832a0f9ca134f8040"
+    },
+    {
+      "path": "research/reconciliation/v120i_feasibility_envelope.json",
+      "sha256": "344eda223ff8913c285c311e8518a8ecfd736723d8b19cb6190dcdb6500ef027"
+    }
+  ],
+  "primary_source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "reference_area_km2": 214739.33311739907,
+  "reference_partition_window": [
+    0.6327918,
+    0.6989859
+  ],
+  "whale_alternative": {
+    "remove_ids": [
+      "V119u/whales_1_nested_phase_reuse/common_whales",
+      "V119u/whales_1_nested_phase_reuse/giant_whales",
+      "V119u/whales_1_nested_phase_reuse/leviathans"
+    ],
+    "upserts": [
+      {
+        "id": "V119u/whales_2_distinct_contexts/common_whales",
+        "n": 380,
+        "profile": "S0471",
+        "taxon": "S0471",
+        "role": "mandatory_dependent",
+        "unit": "living_individual",
+        "h": "marine_shelf",
+        "diet": {
+          "F": 250360.80000000002,
+          "S": 1001443.2000000001,
+          "Z": 267840000
+        },
+        "basis": "V119l one size-8 sperm group; remainder provisional baleen, V119b plankton proxy; deep prey via explicit seasonal migration to shelf, not proof of whale movements",
+        "range": null,
+        "region": "ocean",
+        "site": "aquatic:anchor:temperate_shallow_sea",
+        "stock_class": "living_individual",
+        "source": {
+          "file": "research/reconciliation/v119u_membership_cases_4.json",
+          "case": "V119u/whales_2_distinct_contexts"
+        },
+        "holds": [
+          "Common-whale taxonomic and deep-foraging access unresolved."
+        ],
+        "diet_subgroups": [
+          {
+            "type": "sperm_analogue",
+            "scope": "S0471:encounter:8",
+            "start": 372,
+            "n": 8
+          },
+          {
+            "type": "baleen_candidate",
+            "start": 0,
+            "n": 372
+          },
+          {
+            "type": "baleen_candidate",
+            "start": 380,
+            "n": 0
+          }
+        ]
+      },
+      {
+        "id": "V119u/whales_2_distinct_contexts/giant_whales",
+        "n": 43,
+        "profile": "S0472",
+        "taxon": "S0472",
+        "role": "mandatory_dependent",
+        "unit": "living_individual",
+        "h": "marine_deep",
+        "diet": {
+          "F": 15120487.799894813,
+          "S": 60481951.199579254
+        },
+        "basis": "V119n giant length allometry, 80% squid/20% fish; conditional deep foraging",
+        "range": null,
+        "region": "ocean",
+        "site": "aquatic:anchor:temperate_shallow_sea",
+        "stock_class": "living_individual",
+        "source": {
+          "file": "research/reconciliation/v119u_membership_cases_4.json",
+          "case": "V119u/whales_2_distinct_contexts"
+        },
+        "holds": [
+          "Giant whale source table omnivore vs sperm-like prose; physiology and deep access unresolved."
+        ],
+        "diet_subgroups": null
+      },
+      {
+        "id": "V119u/whales_2_distinct_contexts/leviathans",
+        "n": 2,
+        "profile": "S0473",
+        "taxon": "S0473",
+        "role": "mandatory_catalogue",
+        "unit": "living_individual",
+        "h": "marine_shelf",
+        "diet": {
+          "F": 1200000,
+          "Z": 3600000
+        },
+        "basis": "V119b CEN-0247 high inherited planning ration; not measured",
+        "range": null,
+        "region": "ocean",
+        "site": "aquatic:anchor:temperate_shallow_sea",
+        "stock_class": "living_individual",
+        "source": {
+          "file": "research/reconciliation/v119u_membership_cases_4.json",
+          "case": "V119u/whales_2_distinct_contexts"
+        },
+        "holds": [
+          "Leviathan activity/hibernation, century gathering, food and space unverified."
+        ],
+        "diet_subgroups": null
+      },
+      {
+        "id": "V119u/whales_2_distinct_contexts/other_whales",
+        "n": 200,
+        "profile": null,
+        "taxon": "UNRESOLVED:CEN-0249",
+        "role": "mandatory_dependent",
+        "unit": "unassigned_whale_individual",
+        "h": "unassigned_aquatic",
+        "diet": {
+          "U": null
+        },
+        "basis": "",
+        "range": null,
+        "region": "UNASSIGNED_REGION",
+        "site": null,
+        "stock_class": "living_individual",
+        "source": {
+          "file": "research/reconciliation/v119u_membership_cases_4.json",
+          "case": "V119u/whales_2_distinct_contexts"
+        },
+        "holds": [
+          "Non-fish or unknown nutrition not converted to fish; separate diet and medium needed.",
+          "No compatible physical aquatic route established; no harvest supplied."
+        ],
+        "diet_subgroups": null
+      }
+    ]
+  },
+  "other_census_alternatives": [
+    "githzerai_city_distinct",
+    "demographic_ranks_additive",
+    "mold_duergar_large_encounters",
+    "whales_two_oceans_distinct",
+    "human_occupations_disjoint",
+    "illithid_captives_distinct_untyped",
+    "foxwoman_daughter_absent",
+    "nixie_80_member_tribe",
+    "sahuagin_offices_distinct",
+    "tinker_colony_distinct",
+    "horse_lacedon_reading_1",
+    "horse_lacedon_reading_2",
+    "guard_and_denominator_alternatives"
+  ],
+  "historical_candidate": "mixed_1pct_favourable",
+  "historical_candidate_ledger": "research/reconciliation/v120c_marine_mixed_1pct_favourable.json.gz",
+  "historical_candidate_sha256": "26c157ae6fbde73fd6542da9da7df2151233482ba9f0cfc2953cd4b184d01952",
+  "selected_id": "lower_squid_core_bounded_route",
+  "selected_parameters": {
+    "fish_core": 2520,
+    "squid_core": 150,
+    "fish_turnover": 0.25,
+    "squid_turnover": 2,
+    "fish_carry": 0.85,
+    "squid_carry": 0.5,
+    "competition": 0.15,
+    "productivity_factor": 1,
+    "migration": 0.05,
+    "squid_efficiency": 0.06666666666666667
+  },
+  "selected": {
+    "status": "analytical periodic inequalities pass",
+    "areas_km2": [
+      161032.95650418254,
+      146445.5194886838
+    ],
+    "total_km2": 307478.4759928663,
+    "shelf_fraction": 0.52372107017962,
+    "phases": {
+      "marine_shelf/f": [
+        {
+          "opening_kg": 435387018.34730923,
+          "closing_kg": 405803050.39054,
+          "bank_open_kg": 29583967.95676923,
+          "bank_close_kg": 0,
+          "gross_kg": 59421160.95004336,
+          "competition_kg": 8913174.142506504,
+          "background_loss_kg": 25362690.64940875,
+          "core_replacement_kg": 25362690.64940875,
+          "carry_loss_kg": 4437595.1935153855,
+          "carry_consumed_kg": 25146372.763253845,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": 0,
+          "harvest_live_kg": 50291668.92138195,
+          "available_live_kg": 50291668.92138195,
+          "accessible_live_kg": 50291668.92138195,
+          "expiry_kg": 0,
+          "peak_bound_kg": 439957876.88192797,
+          "capacity_kg": 563615347.7646389,
+          "core_kg": 405803050.39054,
+          "bank_cap_kg": 90178455.64234222
+        },
+        {
+          "opening_kg": 405803050.39054,
+          "closing_kg": 436240262.401453,
+          "bank_open_kg": 0,
+          "bank_close_kg": 30437212.010912996,
+          "gross_kg": 138649375.55010116,
+          "competition_kg": 20797406.332515176,
+          "background_loss_kg": 34662343.88752529,
+          "core_replacement_kg": 25362690.64940875,
+          "carry_loss_kg": 0.0,
+          "carry_consumed_kg": 0.0,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": 0,
+          "harvest_live_kg": 52752413.319147706,
+          "available_live_kg": 83189625.33006069,
+          "accessible_live_kg": 83189625.33006069,
+          "expiry_kg": 0,
+          "peak_bound_kg": 446905598.98223,
+          "capacity_kg": 563615347.7646389,
+          "core_kg": 405803050.39054,
+          "bank_cap_kg": 90178455.64234222
+        },
+        {
+          "opening_kg": 436240262.401453,
+          "closing_kg": 451653585.42771685,
+          "bank_open_kg": 30437212.010912996,
+          "bank_close_kg": 45850535.03717687,
+          "gross_kg": 118842321.90008672,
+          "competition_kg": 17826348.28501301,
+          "background_loss_kg": 29710580.47502168,
+          "core_replacement_kg": 25362690.64940875,
+          "carry_loss_kg": 4565581.80163695,
+          "carry_consumed_kg": 25871630.209276047,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": 0,
+          "harvest_live_kg": 51326488.312151186,
+          "available_live_kg": 97177023.34932809,
+          "accessible_live_kg": 97177023.34932809,
+          "expiry_kg": 2.9802322387695312e-08,
+          "peak_bound_kg": 460795302.49695426,
+          "capacity_kg": 563615347.7646389,
+          "core_kg": 405803050.39054,
+          "bank_cap_kg": 90178455.64234222
+        },
+        {
+          "opening_kg": 451653585.42771685,
+          "closing_kg": 435387018.34730923,
+          "bank_open_kg": 45850535.03717687,
+          "bank_close_kg": 29583967.95676923,
+          "gross_kg": 79228214.60005781,
+          "competition_kg": 11884232.190008672,
+          "background_loss_kg": 25362690.64940875,
+          "core_replacement_kg": 25362690.64940875,
+          "carry_loss_kg": 6877580.255576531,
+          "carry_consumed_kg": 38972954.78160034,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": 0,
+          "harvest_live_kg": 51370278.58547152,
+          "available_live_kg": 80954246.54224074,
+          "accessible_live_kg": 80954246.54224074,
+          "expiry_kg": 0,
+          "peak_bound_kg": 457748063.47387516,
+          "capacity_kg": 563615347.7646389,
+          "core_kg": 405803050.39054,
+          "bank_cap_kg": 90178455.64234222
+        }
+      ],
+      "marine_shelf/s": [
+        {
+          "opening_kg": 24154943.47562738,
+          "closing_kg": 24154943.47562738,
+          "bank_open_kg": 0,
+          "bank_close_kg": 0,
+          "gross_kg": 20612218.432535358,
+          "competition_kg": 3091832.7648803033,
+          "background_loss_kg": 12077471.73781369,
+          "core_replacement_kg": 12077471.73781369,
+          "carry_loss_kg": 0.0,
+          "carry_consumed_kg": 0.0,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": -1088582.7859682727,
+          "harvest_live_kg": 293735.1529411765,
+          "available_live_kg": 4354331.143873091,
+          "accessible_live_kg": 4354331.143873091,
+          "expiry_kg": 4060595.990931914,
+          "peak_bound_kg": 25740498.739668563,
+          "capacity_kg": 100645597.81511408,
+          "core_kg": 24154943.47562738,
+          "bank_cap_kg": 16103295.650418254
+        },
+        {
+          "opening_kg": 24154943.47562738,
+          "closing_kg": 24154943.47562738,
+          "bank_open_kg": 0,
+          "bank_close_kg": 0,
+          "gross_kg": 48095176.342582494,
+          "competition_kg": 7214276.451387374,
+          "background_loss_kg": 12077471.73781369,
+          "core_replacement_kg": 12077471.73781369,
+          "carry_loss_kg": 0.0,
+          "carry_consumed_kg": 0.0,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": 0,
+          "harvest_live_kg": 293735.1529411765,
+          "available_live_kg": 28803428.15338143,
+          "accessible_live_kg": 28803428.15338143,
+          "expiry_kg": 28509693.000440255,
+          "peak_bound_kg": 27854572.425056804,
+          "capacity_kg": 100645597.81511408,
+          "core_kg": 24154943.47562738,
+          "bank_cap_kg": 16103295.650418254
+        },
+        {
+          "opening_kg": 24154943.47562738,
+          "closing_kg": 24154943.47562738,
+          "bank_open_kg": 0,
+          "bank_close_kg": 0,
+          "gross_kg": 41224436.865070716,
+          "competition_kg": 6183665.529760607,
+          "background_loss_kg": 12077471.73781369,
+          "core_replacement_kg": 12077471.73781369,
+          "carry_loss_kg": 0.0,
+          "carry_consumed_kg": 0.0,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": 0,
+          "harvest_live_kg": 293735.1529411765,
+          "available_live_kg": 22963299.59749642,
+          "accessible_live_kg": 22963299.59749642,
+          "expiry_kg": 22669564.444555245,
+          "peak_bound_kg": 27326054.003709745,
+          "capacity_kg": 100645597.81511408,
+          "core_kg": 24154943.47562738,
+          "bank_cap_kg": 16103295.650418254
+        },
+        {
+          "opening_kg": 24154943.47562738,
+          "closing_kg": 24154943.47562738,
+          "bank_open_kg": 0,
+          "bank_close_kg": 0,
+          "gross_kg": 27482957.910047147,
+          "competition_kg": 4122443.6865070723,
+          "background_loss_kg": 12077471.73781369,
+          "core_replacement_kg": 12077471.73781369,
+          "carry_loss_kg": 0.0,
+          "carry_consumed_kg": 0.0,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": -2256608.4971452774,
+          "harvest_live_kg": 296963.01176470594,
+          "available_live_kg": 9026433.988581106,
+          "accessible_live_kg": 9026433.988581106,
+          "expiry_kg": 8729470.9768164,
+          "peak_bound_kg": 26269017.161015622,
+          "capacity_kg": 100645597.81511408,
+          "core_kg": 24154943.47562738,
+          "bank_cap_kg": 16103295.650418254
+        }
+      ],
+      "marine_deep/f": [
+        {
+          "opening_kg": 369042709.1114832,
+          "closing_kg": 369042709.1114832,
+          "bank_open_kg": 0,
+          "bank_close_kg": 0,
+          "gross_kg": 54038396.69132433,
+          "competition_kg": 8105759.503698649,
+          "background_loss_kg": 23065169.3194677,
+          "core_replacement_kg": 23065169.3194677,
+          "carry_loss_kg": 0.0,
+          "carry_consumed_kg": 0.0,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": 0,
+          "harvest_live_kg": 2767506.584243739,
+          "available_live_kg": 22867467.868157983,
+          "accessible_live_kg": 16007227.507710587,
+          "expiry_kg": 20099961.283914246,
+          "peak_bound_kg": 373199508.8569697,
+          "capacity_kg": 512559318.21039337,
+          "core_kg": 369042709.1114832,
+          "bank_cap_kg": 82009490.91366294
+        },
+        {
+          "opening_kg": 369042709.1114832,
+          "closing_kg": 369042709.1114832,
+          "bank_open_kg": 0,
+          "bank_close_kg": 0,
+          "gross_kg": 126089592.27975677,
+          "competition_kg": 18913438.841963515,
+          "background_loss_kg": 31522398.069939192,
+          "core_replacement_kg": 23065169.3194677,
+          "carry_loss_kg": 0.0,
+          "carry_consumed_kg": 0.0,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": 0,
+          "harvest_live_kg": 2767506.584243739,
+          "available_live_kg": 75653755.36785406,
+          "accessible_live_kg": 75653755.36785406,
+          "expiry_kg": 72886248.78361031,
+          "peak_bound_kg": 378741908.51761836,
+          "capacity_kg": 512559318.21039337,
+          "core_kg": 369042709.1114832,
+          "bank_cap_kg": 82009490.91366294
+        },
+        {
+          "opening_kg": 369042709.1114832,
+          "closing_kg": 369042709.1114832,
+          "bank_open_kg": 0,
+          "bank_close_kg": 0,
+          "gross_kg": 108076793.38264866,
+          "competition_kg": 16211519.007397298,
+          "background_loss_kg": 27019198.345662165,
+          "core_replacement_kg": 23065169.3194677,
+          "carry_loss_kg": 0.0,
+          "carry_consumed_kg": 0.0,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": 0,
+          "harvest_live_kg": 2767506.584243739,
+          "available_live_kg": 64846076.029589206,
+          "accessible_live_kg": 64846076.029589206,
+          "expiry_kg": 62078569.44534547,
+          "peak_bound_kg": 377356308.6024562,
+          "capacity_kg": 512559318.21039337,
+          "core_kg": 369042709.1114832,
+          "bank_cap_kg": 82009490.91366294
+        },
+        {
+          "opening_kg": 369042709.1114832,
+          "closing_kg": 369042709.1114832,
+          "bank_open_kg": 0,
+          "bank_close_kg": 0,
+          "gross_kg": 72051195.58843243,
+          "competition_kg": 10807679.338264866,
+          "background_loss_kg": 23065169.3194677,
+          "core_replacement_kg": 23065169.3194677,
+          "carry_loss_kg": 0.0,
+          "carry_consumed_kg": 0.0,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": 0,
+          "harvest_live_kg": 2797918.7445101533,
+          "available_live_kg": 38178346.93069986,
+          "accessible_live_kg": 30542677.544559892,
+          "expiry_kg": 35380428.18618971,
+          "peak_bound_kg": 374585108.77213186,
+          "capacity_kg": 512559318.21039337,
+          "core_kg": 369042709.1114832,
+          "bank_cap_kg": 82009490.91366294
+        }
+      ],
+      "marine_deep/s": [
+        {
+          "opening_kg": 33464792.692867897,
+          "closing_kg": 25503055.042143106,
+          "bank_open_kg": 11497964.769565327,
+          "bank_close_kg": 3536227.1188405342,
+          "gross_kg": 18745026.49455152,
+          "competition_kg": 2811753.974182728,
+          "background_loss_kg": 10983413.961651286,
+          "core_replacement_kg": 10983413.961651286,
+          "carry_loss_kg": 5748982.384782664,
+          "carry_consumed_kg": 5748982.384782664,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": 1088582.7859682727,
+          "harvest_live_kg": 8251196.610627908,
+          "available_live_kg": 11787423.729468442,
+          "accessible_live_kg": 8251196.610627909,
+          "expiry_kg": 0,
+          "peak_bound_kg": 34990454.945215575,
+          "capacity_kg": 91528449.68042739,
+          "core_kg": 21966827.923302572,
+          "bank_cap_kg": 14644551.94886838
+        },
+        {
+          "opening_kg": 25503055.042143106,
+          "closing_kg": 36611379.872170955,
+          "bank_open_kg": 3536227.1188405342,
+          "bank_close_kg": 14644551.948868383,
+          "gross_kg": 43738395.153953545,
+          "competition_kg": 6560759.273093032,
+          "background_loss_kg": 10983413.961651286,
+          "core_replacement_kg": 10983413.961651286,
+          "carry_loss_kg": 1768113.5594202671,
+          "carry_consumed_kg": 1768113.5594202671,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": 0,
+          "harvest_live_kg": 8251196.610627908,
+          "available_live_kg": 27962335.478629492,
+          "accessible_live_kg": 27962335.478629492,
+          "expiry_kg": 5066586.919133201,
+          "peak_bound_kg": 39975871.80709046,
+          "capacity_kg": 91528449.68042739,
+          "core_kg": 21966827.923302572,
+          "bank_cap_kg": 14644551.94886838
+        },
+        {
+          "opening_kg": 36611379.872170955,
+          "closing_kg": 36611379.872170955,
+          "bank_open_kg": 14644551.948868383,
+          "bank_close_kg": 14644551.948868383,
+          "gross_kg": 37490052.98910304,
+          "competition_kg": 5623507.948365456,
+          "background_loss_kg": 10983413.961651286,
+          "core_replacement_kg": 10983413.961651286,
+          "carry_loss_kg": 7322275.974434191,
+          "carry_consumed_kg": 7322275.974434191,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": 0,
+          "harvest_live_kg": 8251196.610627908,
+          "available_live_kg": 28205407.053520486,
+          "accessible_live_kg": 28205407.053520486,
+          "expiry_kg": 5309658.494024195,
+          "peak_bound_kg": 39495230.10210196,
+          "capacity_kg": 91528449.68042739,
+          "core_kg": 21966827.923302572,
+          "bank_cap_kg": 14644551.94886838
+        },
+        {
+          "opening_kg": 36611379.872170955,
+          "closing_kg": 33464792.692867897,
+          "bank_open_kg": 14644551.948868383,
+          "bank_close_kg": 11497964.769565327,
+          "gross_kg": 24993368.65940203,
+          "competition_kg": 3749005.298910305,
+          "background_loss_kg": 10983413.961651286,
+          "core_replacement_kg": 10983413.961651286,
+          "carry_loss_kg": 7322275.974434191,
+          "carry_consumed_kg": 7322275.974434191,
+          "prior_bank_expiry_kg": 0.0,
+          "migration_net_kg": 2256608.4971452774,
+          "harvest_live_kg": 8341869.100854588,
+          "available_live_kg": 19839833.870419912,
+          "accessible_live_kg": 15871867.09633593,
+          "expiry_kg": 0,
+          "peak_bound_kg": 38707531.96113613,
+          "capacity_kg": 91528449.68042739,
+          "core_kg": 21966827.923302572,
+          "bank_cap_kg": 14644551.94886838
+        }
+      ]
+    },
+    "migration_kg": [
+      1088582.7859682727,
+      0,
+      0,
+      2256608.4971452774
+    ]
+  },
+  "alternatives": [
+    {
+      "id": "inherited_core",
+      "parameters": {
+        "fish_core": 2520,
+        "squid_core": 450,
+        "fish_turnover": 0.25,
+        "squid_turnover": 2,
+        "fish_carry": 0.85,
+        "squid_carry": 0.5,
+        "competition": 0.15,
+        "productivity_factor": 1,
+        "migration": 0.05,
+        "squid_efficiency": 0.06666666666666667
+      },
+      "minimum": {
+        "status": "analytical core turnover/competition exceeds quarterly production",
+        "habitat": "marine_shelf",
+        "resource": "s",
+        "core_kg_km2": 450,
+        "rows": [
+          {
+            "gross": 127.99999999999994,
+            "competition": 19.199999999999992,
+            "mortality": 225.0,
+            "core_replacement": 225.0,
+            "net": -116.20000000000005
+          },
+          {
+            "gross": 298.6666666666665,
+            "competition": 44.799999999999976,
+            "mortality": 225.0,
+            "core_replacement": 225.0,
+            "net": 28.866666666666532
+          },
+          {
+            "gross": 255.9999999999999,
+            "competition": 38.399999999999984,
+            "mortality": 225.0,
+            "core_replacement": 225.0,
+            "net": -7.400000000000091
+          },
+          {
+            "gross": 170.66666666666663,
+            "competition": 25.599999999999994,
+            "mortality": 225.0,
+            "core_replacement": 225.0,
+            "net": -79.93333333333337
+          }
+        ]
+      },
+      "reservation": {
+        "status": "analytical core turnover/competition exceeds quarterly production",
+        "habitat": "marine_shelf",
+        "resource": "s",
+        "core_kg_km2": 450,
+        "rows": [
+          {
+            "gross": 127.99999999999994,
+            "competition": 19.199999999999992,
+            "mortality": 225.0,
+            "core_replacement": 225.0,
+            "net": -116.20000000000005
+          },
+          {
+            "gross": 298.6666666666665,
+            "competition": 44.799999999999976,
+            "mortality": 225.0,
+            "core_replacement": 225.0,
+            "net": 28.866666666666532
+          },
+          {
+            "gross": 255.9999999999999,
+            "competition": 38.399999999999984,
+            "mortality": 225.0,
+            "core_replacement": 225.0,
+            "net": -7.400000000000091
+          },
+          {
+            "gross": 170.66666666666663,
+            "competition": 25.599999999999994,
+            "mortality": 225.0,
+            "core_replacement": 225.0,
+            "net": -79.93333333333337
+          }
+        ]
+      }
+    },
+    {
+      "id": "lower_squid_core_no_route",
+      "parameters": {
+        "fish_core": 2520,
+        "squid_core": 150,
+        "fish_turnover": 0.25,
+        "squid_turnover": 2,
+        "fish_carry": 0.85,
+        "squid_carry": 0.5,
+        "competition": 0.15,
+        "productivity_factor": 1,
+        "migration": 0,
+        "squid_efficiency": 0.06666666666666667
+      },
+      "minimum": {
+        "status": "analytical periodic inequalities pass",
+        "areas_km2": [
+          161032.9565041825,
+          171245.86531915428
+        ],
+        "total_km2": 332278.82182333677,
+        "shelf_fraction": 0.48463201964102054,
+        "migration_kg": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reservation": {
+        "status": "linear seasonal inequalities infeasible"
+      }
+    },
+    {
+      "id": "lower_squid_core_bounded_route",
+      "parameters": {
+        "fish_core": 2520,
+        "squid_core": 150,
+        "fish_turnover": 0.25,
+        "squid_turnover": 2,
+        "fish_carry": 0.85,
+        "squid_carry": 0.5,
+        "competition": 0.15,
+        "productivity_factor": 1,
+        "migration": 0.05,
+        "squid_efficiency": 0.06666666666666667
+      },
+      "minimum": {
+        "status": "analytical periodic inequalities pass",
+        "areas_km2": [
+          161032.95650418254,
+          146445.5194886838
+        ],
+        "total_km2": 307478.4759928663,
+        "shelf_fraction": 0.52372107017962,
+        "migration_kg": [
+          1088582.7859682727,
+          0,
+          0,
+          2256608.4971452774
+        ]
+      },
+      "reservation": {
+        "status": "linear seasonal inequalities infeasible"
+      }
+    },
+    {
+      "id": "higher_carry",
+      "parameters": {
+        "fish_core": 2520,
+        "squid_core": 150,
+        "fish_turnover": 0.25,
+        "squid_turnover": 2,
+        "fish_carry": 0.95,
+        "squid_carry": 0.75,
+        "competition": 0.15,
+        "productivity_factor": 1,
+        "migration": 0.05,
+        "squid_efficiency": 0.06666666666666667
+      },
+      "minimum": {
+        "status": "analytical periodic inequalities pass",
+        "areas_km2": [
+          152960.53724426846,
+          108009.79717321793
+        ],
+        "total_km2": 260970.3344174864,
+        "shelf_fraction": 0.5861223176407874,
+        "migration_kg": [
+          1034013.2317712535,
+          0,
+          0,
+          2143486.9952496816
+        ]
+      },
+      "reservation": {
+        "status": "linear seasonal inequalities infeasible"
+      }
+    },
+    {
+      "id": "lower_carry",
+      "parameters": {
+        "fish_core": 2520,
+        "squid_core": 150,
+        "fish_turnover": 0.25,
+        "squid_turnover": 2,
+        "fish_carry": 0.7,
+        "squid_carry": 0.25,
+        "competition": 0.15,
+        "productivity_factor": 1,
+        "migration": 0.05,
+        "squid_efficiency": 0.06666666666666667
+      },
+      "minimum": {
+        "status": "analytical periodic inequalities pass",
+        "areas_km2": [
+          176711.10268591458,
+          209483.13933032422
+        ],
+        "total_km2": 386194.2420162388,
+        "shelf_fraction": 0.45757052659134206,
+        "migration_kg": [
+          1194567.054156781,
+          0,
+          0,
+          2476311.5856386153
+        ]
+      },
+      "reservation": {
+        "status": "linear seasonal inequalities infeasible"
+      }
+    },
+    {
+      "id": "more_competition",
+      "parameters": {
+        "fish_core": 2520,
+        "squid_core": 150,
+        "fish_turnover": 0.25,
+        "squid_turnover": 2,
+        "fish_carry": 0.85,
+        "squid_carry": 0.5,
+        "competition": 0.25,
+        "productivity_factor": 1,
+        "migration": 0.05,
+        "squid_efficiency": 0.06666666666666667
+      },
+      "minimum": {
+        "status": "analytical periodic inequalities pass",
+        "areas_km2": [
+          196909.31631986948,
+          208774.4257774673
+        ],
+        "total_km2": 405683.7420973368,
+        "shelf_fraction": 0.485376405033812,
+        "migration_kg": [
+          827019.12854345,
+          0,
+          0,
+          2087238.7529906156
+        ]
+      },
+      "reservation": {
+        "status": "linear seasonal inequalities infeasible"
+      }
+    },
+    {
+      "id": "lower_productivity",
+      "parameters": {
+        "fish_core": 2520,
+        "squid_core": 150,
+        "fish_turnover": 0.25,
+        "squid_turnover": 2,
+        "fish_carry": 0.85,
+        "squid_carry": 0.5,
+        "competition": 0.15,
+        "productivity_factor": 0.75,
+        "migration": 0.05,
+        "squid_efficiency": 0.06666666666666667
+      },
+      "minimum": {
+        "status": "analytical periodic inequalities pass",
+        "areas_km2": [
+          175344.64867248104,
+          466523.56939182075
+        ],
+        "total_km2": 641868.2180643018,
+        "shelf_fraction": 0.2731785804900457,
+        "migration_kg": [
+          231454.9362476748,
+          0,
+          0,
+          1185329.8250259713
+        ]
+      },
+      "reservation": {
+        "status": "linear seasonal inequalities infeasible"
+      }
+    },
+    {
+      "id": "squid_core_200",
+      "parameters": {
+        "fish_core": 2520,
+        "squid_core": 200,
+        "fish_turnover": 0.25,
+        "squid_turnover": 2,
+        "fish_carry": 0.85,
+        "squid_carry": 0.5,
+        "competition": 0.15,
+        "productivity_factor": 1,
+        "migration": 0.05,
+        "squid_efficiency": 0.06666666666666667
+      },
+      "minimum": {
+        "status": "analytical periodic inequalities pass",
+        "areas_km2": [
+          161032.95650418254,
+          343987.7830439017
+        ],
+        "total_km2": 505020.73954808427,
+        "shelf_fraction": 0.3188640463523978,
+        "migration_kg": [
+          283418.00344735984,
+          0,
+          0,
+          1451443.7146243642
+        ]
+      },
+      "reservation": {
+        "status": "linear seasonal inequalities infeasible"
+      }
+    },
+    {
+      "id": "two_step_squid_efficiency",
+      "parameters": {
+        "fish_core": 2520,
+        "squid_core": 150,
+        "fish_turnover": 0.25,
+        "squid_turnover": 2,
+        "fish_carry": 0.85,
+        "squid_carry": 0.5,
+        "competition": 0.15,
+        "productivity_factor": 1,
+        "migration": 0.05,
+        "squid_efficiency": 0.0198
+      },
+      "minimum": {
+        "status": "analytical core turnover/competition exceeds quarterly production",
+        "habitat": "marine_shelf",
+        "resource": "s",
+        "core_kg_km2": 150,
+        "rows": [
+          {
+            "gross": 38.01599999999999,
+            "competition": 5.702399999999998,
+            "mortality": 75.0,
+            "core_replacement": 75.0,
+            "net": -42.686400000000006
+          },
+          {
+            "gross": 88.70399999999998,
+            "competition": 13.305599999999997,
+            "mortality": 75.0,
+            "core_replacement": 75.0,
+            "net": 0.398399999999981
+          },
+          {
+            "gross": 76.03199999999998,
+            "competition": 11.404799999999996,
+            "mortality": 75.0,
+            "core_replacement": 75.0,
+            "net": -10.372800000000012
+          },
+          {
+            "gross": 50.68799999999999,
+            "competition": 7.6031999999999975,
+            "mortality": 75.0,
+            "core_replacement": 75.0,
+            "net": -31.915200000000013
+          }
+        ]
+      },
+      "reservation": {
+        "status": "analytical core turnover/competition exceeds quarterly production",
+        "habitat": "marine_shelf",
+        "resource": "s",
+        "core_kg_km2": 150,
+        "rows": [
+          {
+            "gross": 38.01599999999999,
+            "competition": 5.702399999999998,
+            "mortality": 75.0,
+            "core_replacement": 75.0,
+            "net": -42.686400000000006
+          },
+          {
+            "gross": 88.70399999999998,
+            "competition": 13.305599999999997,
+            "mortality": 75.0,
+            "core_replacement": 75.0,
+            "net": 0.398399999999981
+          },
+          {
+            "gross": 76.03199999999998,
+            "competition": 11.404799999999996,
+            "mortality": 75.0,
+            "core_replacement": 75.0,
+            "net": -10.372800000000012
+          },
+          {
+            "gross": 50.68799999999999,
+            "competition": 7.6031999999999975,
+            "mortality": 75.0,
+            "core_replacement": 75.0,
+            "net": -31.915200000000013
+          }
+        ]
+      }
+    }
+  ],
+  "diet_sensitivity": [
+    {
+      "id": "positive_half_percent",
+      "mammal_share": 0.005,
+      "adult_seal_ration": 3.6,
+      "annual_seal_fish_kg": 32049292.349735256,
+      "required_kg": [
+        {
+          "F": 101826001.3350638,
+          "S": 1001443.2000000001,
+          "Z": 111240000.0,
+          "M": 119784.7875
+        },
+        {
+          "F": 7215285.0232068915,
+          "S": 28131140.092827566,
+          "Z": 0.0,
+          "M": 0.0
+        }
+      ],
+      "minimum": {
+        "status": "analytical periodic inequalities pass",
+        "areas_km2": [
+          122742.2464553364,
+          152063.30394700478
+        ],
+        "total_km2": 274805.5504023412,
+        "shelf_fraction": 0.4466512640506358,
+        "migration_kg": [
+          829737.586038073,
+          0,
+          0,
+          1720028.0136607802
+        ]
+      },
+      "reservation": {
+        "status": "linear seasonal inequalities infeasible"
+      }
+    },
+    {
+      "id": "positive_two_percent",
+      "mammal_share": 0.02,
+      "adult_seal_ration": 3.6,
+      "annual_seal_fish_kg": 128197169.39894103,
+      "required_kg": [
+        {
+          "F": 197542653.14926958,
+          "S": 1001443.2000000001,
+          "Z": 111240000.0,
+          "M": 479139.15
+        },
+        {
+          "F": 7215285.0232068915,
+          "S": 28131140.092827566,
+          "Z": 0.0,
+          "M": 0.0
+        }
+      ],
+      "minimum": {
+        "status": "analytical periodic inequalities pass",
+        "areas_km2": [
+          237614.37660187494,
+          135209.95057204197
+        ],
+        "total_km2": 372824.3271739169,
+        "shelf_fraction": 0.6373360300896659,
+        "migration_kg": [
+          1606273.1858286725,
+          0,
+          0,
+          3329769.464114273
+        ]
+      },
+      "reservation": {
+        "status": "linear seasonal inequalities infeasible"
+      }
+    },
+    {
+      "id": "higher_seal_adult_ration",
+      "mammal_share": 0.01,
+      "adult_seal_ration": 4.5,
+      "annual_seal_fish_kg": 80123230.87433814,
+      "required_kg": [
+        {
+          "F": 149756198.11466667,
+          "S": 1001443.2000000001,
+          "Z": 111240000.0,
+          "M": 239569.575
+        },
+        {
+          "F": 7215285.0232068915,
+          "S": 28131140.092827566,
+          "Z": 0.0,
+          "M": 0.0
+        }
+      ],
+      "minimum": {
+        "status": "analytical periodic inequalities pass",
+        "areas_km2": [
+          180265.118829504,
+          143623.89141040397
+        ],
+        "total_km2": 323889.010239908,
+        "shelf_fraction": 0.5565644808262551,
+        "migration_kg": [
+          1218592.2032874455,
+          0,
+          0,
+          2526115.198530782
+        ]
+      },
+      "reservation": {
+        "status": "linear seasonal inequalities infeasible"
+      }
+    },
+    {
+      "id": "distinct_whale_contexts",
+      "mammal_share": 0.01,
+      "adult_seal_ration": 3.6,
+      "annual_seal_fish_kg": 64098584.69947051,
+      "required_kg": [
+        {
+          "F": 134331551.93979904,
+          "S": 1001443.2000000001,
+          "Z": 271440000.0,
+          "M": 239569.575
+        },
+        {
+          "F": 15302987.799894812,
+          "S": 60481951.19957925,
+          "Z": 0.0,
+          "M": 0.0
+        }
+      ],
+      "minimum": {
+        "status": "analytical periodic inequalities pass",
+        "areas_km2": [
+          161757.65037149363,
+          341921.2076198396
+        ],
+        "total_km2": 503678.85799133324,
+        "shelf_fraction": 0.3211523529428686,
+        "migration_kg": [
+          1093481.7165112954,
+          0,
+          0,
+          2266763.87387253
+        ]
+      },
+      "reservation": {
+        "status": "linear seasonal inequalities infeasible"
+      }
+    }
+  ],
+  "annual_relaxation": {
+    "status": "annual relaxation passes",
+    "areas_km2": [
+      149493.80500501537,
+      71246.95960970636
+    ],
+    "total_km2": 220740.76461472173,
+    "shelf_fraction": 0.6772369628506998
+  },
+  "annual_relaxation_inherited": {
+    "status": "annual relaxation infeasible"
+  },
+  "annual_reservation_contradiction": {
+    "minimum_shelf_km2": 149493.80500501534,
+    "maximum_deep_km2": 65245.528112383734,
+    "maximum_deep_squid_kg": 25833892.139510762,
+    "deep_squid_required_kg": 28131140.092827566,
+    "annual_deficit_kg": 2297247.953316804,
+    "shelf_fish_net_live_kg_km2": 1376.25,
+    "deep_squid_net_live_kg_km2": 425.33333333333314,
+    "maximum_donor_increment_kg_per_additional_shelf_km2": 20.773333333333323,
+    "maximum_migration_kg": [
+      1010578.1218339029,
+      1631138.2028095934
+    ]
+  },
+  "minimum_prior_partition": {
+    "status": "analytical periodic inequalities pass",
+    "areas_km2": [
+      233931.71552128103,
+      135750.2486275607
+    ],
+    "total_km2": 369681.96414884174,
+    "shelf_fraction": 0.6327918,
+    "migration_kg": [
+      1581378.3969238577,
+      0,
+      0,
+      3278163.106838217
+    ]
+  },
+  "annual_seal_plan": {
+    "id": "SUPPORT:marine_shelf:harbour_seal_analogue",
+    "h": "marine_shelf",
+    "age_model": true,
+    "n": 58592.10560409844,
+    "adults": 27792.31908436201,
+    "mass": 3877755.492634182,
+    "fish": 60735381.28839359,
+    "fish_per_stage_kg_year": [
+      464.20041679494176,
+      715.251004892688,
+      908.2083705159675,
+      1088.2708917726823,
+      1348.524
+    ],
+    "age_stocks": [
+      {
+        "stage": "age_0",
+        "n": 9518.869286393989,
+        "mass_kg": 25
+      },
+      {
+        "stage": "age_1",
+        "n": 8186.227586298831,
+        "mass_kg": 40
+      },
+      {
+        "stage": "age_2",
+        "n": 7040.155724216994,
+        "mass_kg": 55
+      },
+      {
+        "stage": "age_3",
+        "n": 6054.533922826615,
+        "mass_kg": 70
+      },
+      {
+        "stage": "adult",
+        "n": 27792.31908436201,
+        "mass_kg": 90
+      }
+    ],
+    "harvest_live": 368568.57692307694,
+    "edible_per_adult": 8.619992245800004,
+    "annual_removals": [
+      0,
+      0,
+      0,
+      0,
+      4095.20641025641
+    ],
+    "replacement_before_predation": 4.683757369999996,
+    "vitals": {
+      "fec": 0.685,
+      "juvenile": 0.86,
+      "adult": 0.96,
+      "adult_ration": 3.6,
+      "edible": 0.65,
+      "mass": [
+        25,
+        40,
+        55,
+        70,
+        90
+      ],
+      "milk_days": 28,
+      "lactation_extra": 1
+    },
+    "selection": "adult_only"
+  },
+  "seal_cycle": [
+    {
+      "opening": [
+        9518.869286393989,
+        8186.227586298831,
+        7040.155724216994,
+        6054.533922826615,
+        28813.315751028676
+      ],
+      "feeding_stages": [
+        9518.869286393989,
+        8186.227586298831,
+        7040.155724216994,
+        6054.533922826615,
+        28813.315751028676
+      ],
+      "closing": [
+        9518.869286393989,
+        8186.227586298831,
+        7040.155724216994,
+        6054.533922826615,
+        27792.31908436201
+      ],
+      "births": 0,
+      "production_kg": 0,
+      "natural_loss_kg": 0,
+      "harvested_live_kg": 91889.7,
+      "mammal_edible_kg": 59728.305,
+      "fish_kg": 15329036.801994443
+    },
+    {
+      "opening": [
+        9518.869286393989,
+        8186.227586298831,
+        7040.155724216994,
+        6054.533922826615,
+        27792.31908436201
+      ],
+      "feeding_stages": [
+        9518.869286393989,
+        8186.22758629883,
+        7040.155724216995,
+        6054.533922826615,
+        31887.525494618418
+      ],
+      "closing": [
+        9518.869286393989,
+        8186.22758629883,
+        7040.155724216995,
+        6054.533922826615,
+        30866.52882795175
+      ],
+      "births": 9518.869286393989,
+      "production_kg": 661323.4741326041,
+      "natural_loss_kg": 292754.89720952744,
+      "harvested_live_kg": 91889.7,
+      "mammal_edible_kg": 59728.305,
+      "fish_kg": 16928520.66054219
+    },
+    {
+      "opening": [
+        9518.869286393989,
+        8186.22758629883,
+        7040.155724216995,
+        6054.533922826615,
+        30866.52882795175
+      ],
+      "feeding_stages": [
+        9518.869286393989,
+        8186.22758629883,
+        7040.155724216995,
+        6054.533922826615,
+        30866.52882795175
+      ],
+      "closing": [
+        9518.869286393989,
+        8186.22758629883,
+        7040.155724216995,
+        6054.533922826615,
+        29845.532161285086
+      ],
+      "births": 0,
+      "production_kg": 0,
+      "natural_loss_kg": 0,
+      "harvested_live_kg": 91889.7,
+      "mammal_edible_kg": 59728.305,
+      "fish_kg": 16001669.405994443
+    },
+    {
+      "opening": [
+        9518.869286393989,
+        8186.22758629883,
+        7040.155724216995,
+        6054.533922826615,
+        29845.532161285086
+      ],
+      "feeding_stages": [
+        9518.869286393989,
+        8186.22758629883,
+        7040.155724216995,
+        6054.533922826615,
+        29845.532161285086
+      ],
+      "closing": [
+        9518.869286393989,
+        8186.22758629883,
+        7040.155724216995,
+        6054.533922826615,
+        28813.315751028676
+      ],
+      "births": 0,
+      "production_kg": 0,
+      "natural_loss_kg": 0,
+      "harvested_live_kg": 92899.47692307695,
+      "mammal_edible_kg": 60384.66,
+      "fish_kg": 15839357.830939436
+    }
+  ],
+  "demands_kg": [
+    {
+      "F": [
+        32689584.79889827,
+        34289068.65744601,
+        33362217.40289827,
+        33390681.08055649
+      ],
+      "S": [
+        249674.88,
+        249674.88,
+        249674.88,
+        252418.56000000003
+      ],
+      "Z": [
+        27733808.21917808,
+        27733808.21917808,
+        27733808.21917808,
+        28038575.342465755
+      ],
+      "M": [
+        59728.305,
+        59728.305,
+        59728.305,
+        60384.66
+      ]
+    },
+    {
+      "F": [
+        1798879.2797584306,
+        1798879.2797584306,
+        1798879.2797584306,
+        1818647.1839315998
+      ],
+      "S": [
+        7013517.119033722,
+        7013517.119033722,
+        7013517.119033722,
+        7090588.735726399
+      ],
+      "Z": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "unknown_warm_demands": [
+    "ENCOUNTER/S0069:encounter",
+    "ENCOUNTER/S0073:encounter",
+    "ENCOUNTER/S0101:encounter",
+    "ENCOUNTER/S0111:encounter",
+    "ENCOUNTER/S0377:encounter",
+    "ENCOUNTER/S0399:encounter",
+    "ENCOUNTER/S0461:encounter",
+    "ENCOUNTER/V7A013:encounter",
+    "ENCOUNTER/V7A014:encounter",
+    "ENCOUNTER/V7A015:encounter",
+    "ENCOUNTER/V7A016:encounter",
+    "ENCOUNTER/V7A017:encounter",
+    "V119u/ixitxachitl_community/residents"
+  ],
+  "candidate_only": true,
+  "owner_decision": false,
+  "area_credit_authorized": false,
+  "resource_credit_authorized": false,
+  "active_ledger_unchanged": true,
+  "global_ecology_pass": false,
+  "physical_accommodation_verified": false
+}

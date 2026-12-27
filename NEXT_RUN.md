@@ -1,3 +1,40 @@
+# Next run — M3-R2 delivered (V120j conditional marine candidate); stop before R3/M4
+
+Read [R2 candidate](docs/MARINE_CANDIDATE_V120J.md), V120i envelope,
+V120h owner register, AGENTS.md, and current fields. Active ecology **V120h
+unchanged**. V119w, Option A, all owner stipulations, all 72 failed screens,
+historical research and Twin Peaks separation unchanged.
+
+Favourable positive mixed 1% energy branch (not owner policy), explicit
+spring seal stage renewal: 58,592 target, 64,098.585 t/year seal fish,
+239.570 t edible mammals/year. Historic protected squid 450 kg/km² with
+six-month turnover cannot replace itself; candidate 150 core (explicit
+conditional reduction), protected fish 2,520, finite one-quarter surplus
+carry and bounded autumn/winter offshore squid transfer. Even lossless
+annual relaxation 220,740.765 km² exceeds 214,739.333; at minimum shelf
+allocation remaining deep edible squid deficit ≥2,297.248 t/year.
+Conditional min seasonal 307,478.476 km² (161,032.957 shelf +146,445.519
+deep), +92,739.143 km², no route ~332,279 km². At old partition range
+~369,682 km². Tested selected branch only: two annual cycles, 59 warm
+mandatory pools, all 52 known seasonal demand rows fed, 13 unknown rows
+remain, exact age/stock closure within numeric tolerance, zero winter
+margin. GE-RESOURCE-1 accounting PASS; inherited reservation FAILS;
+global ecology FAILED, physical accommodation UNVERIFIED. No resource
+or area credit; no global-ledger replacement.
+
+Critical: effective squid prey/intermediary production, core robustness,
+seal age/sex selection, mixed diet share, favourable access/oxygen/true
+productive volumes, actual local route and spatial constraints held.
+Two-step lower efficiency fails replacement at any area under its
+specified stock floor; distinct whale-context alternative ~503,679 km²
+plus unknowns, never summed. Cold freshwater/S0392 and other inherited
+holds unchanged. Do not automatically adopt the candidate or increase
+world area. Scoped Python/Node exact replays and regressions listed in
+report; full historical gate not rerun. Await explicitly authorized next
+prompt/owner decisions; do not start R3 or M4.
+
+## Prior V120i handoff (historical)
+
 # Next run — M3-R1 delivered (V120i analysis only); stop before R2/M4
 
 Read [R1 analytical feasibility envelope](docs/M3_ANALYTICAL_FEASIBILITY_V120I.md),

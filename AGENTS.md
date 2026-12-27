@@ -350,3 +350,17 @@ No new population, resource, labour or area credit; do not optimize
 incompatible mutually exclusive branches or treat necessary bounds as
 feasible geography. Await owner-authorized R2 or decisions; no automatic
 subsequent milestone.
+
+### V120j M3-R2 conditional warm marine candidate (active V120h unchanged)
+
+Read `docs/MARINE_CANDIDATE_V120J.md` and the hash-linked
+`research/reconciliation/v120j_marine_candidate*.json*` reports.
+Use `python scripts/compile_marine_candidate_v120j.py` (NumPy/SciPy),
+`node scripts/test_marine_cycle_v120j.mjs`,
+`node scripts/compile_marine_candidate_v120j.mjs`,
+and `python scripts/validate_marine_candidate_v120j.py`.
+Scoped seasonal witness closes all known warm demand only in a larger
+conditional branch; inherited reservation fails even annual relaxation.
+Do not credit the reduced squid core, route, owner-unapproved diet share,
+new area, or physical accommodation. Preserve V120h and historical
+failures; await explicitly authorized next work.
