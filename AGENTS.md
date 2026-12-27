@@ -380,3 +380,19 @@ resource/area credit, global replacement or mandatory-stock consumption.
 Preserve V120h, V120j, historical failures and unresolved remote wild
 food, unknown diets and agriculture overlap. Full gate deferred to R7;
 await owner-authorized R4 or decisions; do not begin M4.
+
+### V120l M3-R4 conditional agricultural candidates (active V120h unchanged)
+
+Read `docs/AGRICULTURE_CANDIDATE_V120L.md` and
+`research/reconciliation/v120l_agriculture_candidate*.json`.
+Use `python scripts/compile_agriculture_candidate_v120l.py` (NumPy/SciPy),
+`node scripts/compile_agriculture_candidate_v120l.mjs`, and
+`python scripts/validate_agriculture_candidate_v120l.py`.
+The two passing witnesses concern known owner **surface** and
+free-farm local requirements, not entire economies. Do not adopt
+conditional diet, faster traditional tools, labour, livestock,
+internal producer parcels or routes; city and specialty holds,
+free regional care/water/meat/work gaps and R3 wild-food bounds remain.
+No global ledger/census/area change; no mandatory stock or demographic
+exits as resource. Preserve V120h/j/k and 72 historical failed screens.
+Full M3 gate deferred R7; await authorized R5; stop before M4.

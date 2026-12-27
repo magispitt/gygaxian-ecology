@@ -1,3 +1,52 @@
+# Next run — M3-R4 delivered (V120l conditional agricultural candidates); stop before R5/M4
+
+Read [R4 report](docs/AGRICULTURE_CANDIDATE_V120L.md), V120h owner register,
+V120i envelope, V120j/V120k candidates and AGENTS.md. V120h active ledger,
+V119w census, permanent Option A, owner stipulations, all historical 72
+failed screens and Twin Peaks independence unchanged; no area or
+resource credit. Two local 8-quarter known-resource replays PASS;
+whole owner/free economies and global ecology FAIL; physical
+accommodation UNVERIFIED.
+
+Owner: 16.4M humans exact, local surface 16.396M, nested 4,000 city
+held (no route); literal stationary demography unresolved, 12.195%
+adult vs historical 10%. Conditional 95% plant energy, diversified
+cereal/pulse/oilseed and positive preserved dairy, faster hand
+reaping/threshing/traction and separate crop/hay/seed banks.
+Existing internal crop/pasture caps FAIL. Repartition within
+1,151,592 km² ring: 46,655 arable +510,354 pasture +7,621 catchment
+=564,630 km²; no ring release. 5.104M conditional support cattle;
+183.900M work-days/year, summer 54.742M/55.872M. 1.3968M adult
+workers conditional; no city, child or free-region worker. 20%
+bad harvest fixed-field minimum dry deficit 440,448 t; slower hand
+operations min work factor 1.161 even ring relaxation; nutrition,
+crop/soil, household/processing fuel/tools, physical access and
+demography still held. 24 specialty parent rows indexed; no viable
+illithid/grimlock/elder/tadpole supply, no demographic food credit.
+
+Free: conditional 65,002 adult-suitable participants (58,790
+nonhuman additional from existing pools only), 6.084M all-role
+days; ages/duties/land access not certified. Separate free local
+farm 206.959 km² fits existing producer parcel, two-year scoped
+food/water/work closes, wild-food held. Pooled free full model
+fails even area relaxation: necessary 125,468 km² vs 63,327 farm
+producer; min work factor 3.487 unbounded land (196,129 km²
+min-work witness); even ideal lossless nonhuman meat care/water
+alone 8.690M days. Regional local factors cold 2.606, mountain
+3.767, orc 12.583, urban 63.637; free-wild/unassigned lack
+eligible local capacity. Separate V120k wild conditional 141,074
+km² and remote 32,396 t deficit retained, no duplicate producer,
+habitat, worker or route credit. Shared transport caps fail.
+
+264 local scoped rows met across both replays, 56 outside-scope
+rows held; independent Python 33 feasible LP witnesses, five
+negative mutations, Node GE-RESOURCE-1, targeted exact V120e/f
+global/local, V120i and V120k reproduction PASS; prior failures
+unchanged. Full historical gate deferred to R7. Await explicitly
+authorized R5; no automatic next work, no M4.
+
+## Prior V120k handoff (historical)
+
 # Next run — M3-R3 delivered (V120k conditional terrestrial candidates); stop before R4/M4
 
 Read [R3 report](docs/TERRESTRIAL_CANDIDATE_V120K.md), V120i envelope,
