@@ -1,3 +1,40 @@
+# Next run — M3 Prompt 13D delivered; free agriculture FAILED; stop before 13E/M4
+
+V120f delivered 2026-12-26. Read [docs/FREE_AGRICULTURE_V120F.md](docs/FREE_AGRICULTURE_V120F.md),
+AGENTS.md, active PROJECT_STATE, and [GE-RESOURCE-1](docs/RESOURCE_LEDGER_SCHEMA.md).
+V119w census unchanged; no Twin Peaks integration.
+V120a reproduced: 3,535 conditional workers vs 48,152 ideal fully
+dedicated local harvest workers; 6.642M worker-days unmet.
+MM2e pp196–199 fresh extracted prose, checksum verified; source
+occupations describe roles/duties, not blanket exclusive occupation
+or permission for extra labour. Candidate adult/off-duty, access and
+role eligibility remain unresolved. No owner, captive, or new workers.
+
+Four bounded V120f screens FAILED. Selected bounded seasonal branch
+5,959 candidate workers (462 conditional drovers restricted to freight),
+818,596 worker-days available, 6,837,644 requested, 398,809 used.
+Full mixed scope 63,466 t/year crop and 31,511 t wet; delivered 1,399 t
+and 357 t; water 247.496 ML of 2,192.858 ML. Harvest, route capacity,
+existing crop/pasture footprint, seasonal work and water bind.
+15,000 conditional support cattle replace stages in assessed year
+and hay/seed reserves conditionally replenish; inadequate overall food,
+water and weakest settlement seasons zero. No demonstrated sustainable
+physical placement. Improved and plant-forward branches still fail.
+No acreage increase: 100 km² conditional water catchment partition
+within existing farm pasture. No actual access/worker certification.
+
+Active `research/reconciliation/v120f_global_resource.json`
+(`--free-v120f`) references selected local ledger, preserves exact
+V120a wild/wemic and V120c marine, V120d forest, V120e owner and unrelated
+audit flows. 1,173 mandatory pools, 693 profiles, 1,268 historical
+unresolved records, 71 support rows, 42 claims, 182 lots, 394 events.
+All 64 historical failures and 4 new failures explicit. Targeted
+fixtures, independent Python and Node replay/conservation PASS.
+Full M3 re-gate deferred. Await Prompt 13E or owner direction; do not
+start later work automatically.
+
+## Prior V120e handoff (historical)
+
 # Next run — M3 Prompt 13C delivered; owner-region feasibility FAILED; stop before 13D/M4
 
 V120e delivered 2026-12-26. Read [docs/OWNER_ECONOMY_V120E.md](docs/OWNER_ECONOMY_V120E.md),

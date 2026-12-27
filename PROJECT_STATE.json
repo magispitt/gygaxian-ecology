@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3 Prompt 13C delivered: V120e owner-region economy and abstract dependency audit; targeted accounting passed, ecological feasibility FAILED; stop before 13D/M4",
+  "phase": "M3 Prompt 13D delivered: V120f free-settlement agriculture; targeted accounting passed, ecological feasibility FAILED; stop before 13E/M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -3175,14 +3175,14 @@
     "regional_assertions_passed": 21
   },
   "active_baseline": {
-    "version": "V120e",
+    "version": "V120f",
     "legacy_canonical_baseline": "V119g",
     "scoped_register": "data/scoped_requirements_v119o.json",
     "integrated": "research/reconciliation/v119p_integrated_world.json",
     "regional_bridge": "research/reconciliation/v119p_regional_bridge.json",
     "candidate": "explicit_elf_ranks",
     "area_sq_mi": 2052523.656462338,
-    "status": "V119w and V119p.1 area unchanged; V120e owner audit replaced within existing ring-fence, V120c marine/V120d forest preserved; no sustainable or physically verified world",
+    "status": "V119w and V119p.1 area unchanged; V120f free agriculture revised, V120c marine/V120d forest/V120e owner and V120a wemic/wild preserved; ecological feasibility FAILED",
     "regional_atlas": "research/reconciliation/v119q_regional_atlas.json",
     "regional_atlas_visual": "research/reconciliation/v119q_regional_atlas.svg",
     "geographic_constraints": "research/reconciliation/v119r_geographic_constraints.json",
@@ -3211,13 +3211,14 @@
     "resource_ledger_schema": "GE-RESOURCE-1",
     "resource_ledger_schema_doc": "docs/RESOURCE_LEDGER_SCHEMA.md",
     "gibberling_ecology": "research/reconciliation/v119x_gibberling_ecology.json",
-    "ecology_version": "V120e",
-    "global_resource": "research/reconciliation/v120e_global_resource.json",
-    "global_resource_ledger": "research/reconciliation/v120e_global_ledger.json.gz",
-    "global_resource_audit": "research/reconciliation/v120e_global_audit.json.gz",
+    "ecology_version": "V120f",
+    "global_resource": "research/reconciliation/v120f_global_resource.json",
+    "global_resource_ledger": "research/reconciliation/v120f_global_ledger.json.gz",
+    "global_resource_audit": "research/reconciliation/v120f_global_audit.json.gz",
     "marine_trophic": "research/reconciliation/v120c_marine_trophic.json",
     "forest_trophic": "research/reconciliation/v120d_forest_trophic.json",
-    "owner_economy": "research/reconciliation/v120e_owner_economy.json"
+    "owner_economy": "research/reconciliation/v120e_owner_economy.json",
+    "free_agriculture": "research/reconciliation/v120f_free_agriculture.json"
   },
   "m0_verification": {
     "date": "2026-12-24",
@@ -5915,5 +5916,338 @@
     "resource_credit_authorized": false,
     "area_credit_authorized": false,
     "stop_before_13D_and_M4": true
+  },
+  "v120f_free_agriculture": {
+    "date": "2026-12-26",
+    "manifest": "research/reconciliation/v120f_free_agriculture.json",
+    "global_manifest": "research/reconciliation/v120f_global_resource.json",
+    "parent": "04c793e22ff003492be1be598ccbb8f9e48c4f8c",
+    "selected_reference": "bounded_seasonal",
+    "historical": {
+      "workers": 3535,
+      "dedicated_harvest_workers": 48152.140844358706,
+      "worker_day_gap": 6642108.042326973,
+      "failures": 13
+    },
+    "scenarios": 4,
+    "conditional_passes": 0,
+    "selected_workers": 5959,
+    "selected_work": {
+      "required": 6837644.340915825,
+      "used": 398808.6603394447,
+      "available": 818596
+    },
+    "selected_bounds": {
+      "wemic_required_kg": 30139200,
+      "wemic_delivered_kg": 21351285.99820165,
+      "wemic_potential_kg": 33537775.827823684,
+      "wemic_worst_tribe_quarter": 0.2261447802205202,
+      "wemic_ideal_area_km2": 340229.65254303487,
+      "wemic_ideal_seasonal_area_km2": 425287.0656787937,
+      "grain_net_ideal_ha": 100739.42617854227,
+      "grain_ideal_rotational_arable_ha": 75237.72006931047,
+      "grain_planned_ha": 90285.26408317256,
+      "worker_sow_needed": 32831.00512115366,
+      "worker_harvest_needed": 112747.29147831461,
+      "ideal_managed_support_cattle": 705559.4320654615,
+      "ideal_managed_pasture_km2": 117752.6084786565,
+      "herd_workers_needed_peak": 148234.62686050314,
+      "minimum_remote_haul_days": 596464.3274853805,
+      "actual_haul_days": 48329.02310274383,
+      "crop_gross_kg": 1535834.9487304685,
+      "crop_seed_sown_kg": 245733.59179687497,
+      "wemic_opening_biomass_kg_km2": 2582.3999999999996,
+      "wemic_peak_closing_biomass_kg_km2": 2783.241158140681,
+      "wemic_historical_biomass_cap_kg_km2": 3000,
+      "geographic_production_bounds": {
+        "conditional:free_farm": {
+          "crop_kg": 994397.4291103947,
+          "ideal_rotational_arable_ha": 2367.6129264533206,
+          "managed_kg": 384944.5687384146,
+          "ideal_cattle": 14385.073570194869,
+          "ideal_pasture_km2": 1438.5073570194868
+        },
+        "conditional:free_urban": {
+          "crop_kg": 30604275,
+          "ideal_rotational_arable_ha": 72867.32142857143,
+          "managed_kg": 11518704.166666668,
+          "ideal_cattle": 430444.84927752876,
+          "ideal_pasture_km2": 43044.48492775288
+        },
+        "conditional:orc_city": {
+          "crop_kg": 0,
+          "ideal_rotational_arable_ha": 0,
+          "managed_kg": 6794666.666666667,
+          "ideal_cattle": 253911.31041355262,
+          "ideal_pasture_km2": 25391.131041355264
+        },
+        "conditional:free_wild": {
+          "crop_kg": 1170,
+          "ideal_rotational_arable_ha": 2.7857142857142856,
+          "managed_kg": 182455,
+          "ideal_cattle": 6818.198804185353,
+          "ideal_pasture_km2": 681.8198804185353
+        },
+        "conditional:mountain_settlements": {
+          "crop_kg": 19830243.563347347,
+          "ideal_rotational_arable_ha": 47214.86562701749,
+          "managed_kg": 7934077.504578935,
+          "ideal_cattle": 296490.1907540709,
+          "ideal_pasture_km2": 29649.019075407086
+        },
+        "conditional:cold_settlements": {
+          "crop_kg": 11861873.490455449,
+          "ideal_rotational_arable_ha": 28242.55592965583,
+          "managed_kg": 4609419.716679196,
+          "ideal_cattle": 172250.36310460378,
+          "ideal_pasture_km2": 17225.03631046038
+        },
+        "conditional:wetland_settlements": {
+          "crop_kg": 0,
+          "ideal_rotational_arable_ha": 0,
+          "managed_kg": 0,
+          "ideal_cattle": 0,
+          "ideal_pasture_km2": 0
+        },
+        "conditional:ag_unassigned": {
+          "crop_kg": 0,
+          "ideal_rotational_arable_ha": 0,
+          "managed_kg": 0,
+          "ideal_cattle": 0,
+          "ideal_pasture_km2": 0
+        }
+      },
+      "grain_open_assessment_kg": 5142044.736731056,
+      "grain_close_assessment_kg": 3.268496584496461e-12,
+      "crop_kg": 63465838.49248163,
+      "meat_kg": 31510598.02888847,
+      "energy_MJ": 1077585327.0680735,
+      "net_ha": 100739.42617854227,
+      "loss_ha": 117445.09528991104,
+      "rotational_km2": 1761.6764293486658,
+      "dedicated_harvest_workers": 96709.84913140058,
+      "loss_adjusted_harvest_workers": 112747.29147831461,
+      "ideal_cattle": 1177526.084786565,
+      "ideal_pasture_km2": 117752.6084786565,
+      "edible_per_head": 26.759999999999994,
+      "ideal_cattle_feed_kg": 2458438959.8173904,
+      "ideal_cattle_water_l": 17191880837.88385,
+      "ideal_cattle_care_days": 8595940.418941924,
+      "arable_cap_ha": 60190.17605544837,
+      "irrigation_l": [
+        {
+          "mm": 100,
+          "litre": 100739426178.54227
+        },
+        {
+          "mm": 300,
+          "litre": 302218278535.62683
+        },
+        {
+          "mm": 500,
+          "litre": 503697130892.71136
+        }
+      ],
+      "energy_basis": "Crop and managed-food portions only; inherited wild/forage diets remain separate.",
+      "freight_lower_bounds": [
+        {
+          "h": "conditional:free_urban",
+          "delivered_kg": 42238701.63690477,
+          "minimum_dispatched_kg": 44461791.196741864,
+          "worker_days": 370514.92663951556,
+          "annual_dispatch_cap": 12000000,
+          "annual_delivered_cap": 11400000,
+          "annual_route_gap_kg": 30838701.63690477
+        },
+        {
+          "h": "conditional:orc_city",
+          "delivered_kg": 6813333.333333334,
+          "minimum_dispatched_kg": 7171929.824561404,
+          "worker_days": 59766.081871345035,
+          "annual_dispatch_cap": 12000000,
+          "annual_delivered_cap": 11400000,
+          "annual_route_gap_kg": 0
+        },
+        {
+          "h": "conditional:free_wild",
+          "delivered_kg": 184129.4642857143,
+          "minimum_dispatched_kg": 193820.48872180452,
+          "worker_days": 1615.170739348371,
+          "annual_dispatch_cap": 12000000,
+          "annual_delivered_cap": 11400000,
+          "annual_route_gap_kg": 0
+        },
+        {
+          "h": "conditional:mountain_settlements",
+          "delivered_kg": 27840596.675255757,
+          "minimum_dispatched_kg": 31637041.676426996,
+          "worker_days": 753262.8970577857,
+          "annual_dispatch_cap": 2000000,
+          "annual_delivered_cap": 1760000,
+          "annual_route_gap_kg": 26080596.675255757
+        },
+        {
+          "h": "conditional:cold_settlements",
+          "delivered_kg": 16516544.012648754,
+          "minimum_dispatched_kg": 18768800.014373586,
+          "worker_days": 446876.1908184187,
+          "annual_dispatch_cap": 2000000,
+          "annual_delivered_cap": 1760000,
+          "annual_route_gap_kg": 14756544.012648754
+        }
+      ],
+      "minimum_freight_days": 1632035.2671264135,
+      "grain_store_lower_bound_kg": 50123492.006563,
+      "grain_store_conditional_cap_kg": 47599378.86936122,
+      "yield_sensitivity": [
+        {
+          "gross_kg_ha": 500,
+          "seed_kg_ha": 120,
+          "net_cropped_ha": 167015.364453899,
+          "rotational_km2": 2505.2304668084853
+        },
+        {
+          "gross_kg_ha": 750,
+          "seed_kg_ha": 120,
+          "net_cropped_ha": 100739.42617854227,
+          "rotational_km2": 1511.091392678134
+        },
+        {
+          "gross_kg_ha": 1100,
+          "seed_kg_ha": 120,
+          "net_cropped_ha": 64761.05968620574,
+          "rotational_km2": 971.4158952930862
+        }
+      ],
+      "water_sensitivity": [
+        {
+          "litre_per_head_day": 20,
+          "ideal_cattle_litre_year": 8595940418.941925
+        },
+        {
+          "litre_per_head_day": 40,
+          "ideal_cattle_litre_year": 17191880837.88385
+        },
+        {
+          "litre_per_head_day": 60,
+          "ideal_cattle_litre_year": 25787821256.825775
+        }
+      ]
+    },
+    "selected_resource_totals": {
+      "conditional:free_farm|RES:crop_dry": {
+        "required": 997129.2901793793,
+        "satisfied": 499930.5756241819
+      },
+      "conditional:free_farm|RES:managed_animal_edible": {
+        "required": 386002.10876242124,
+        "satisfied": 341735.37233554706
+      },
+      "conditional:orc_city|RES:managed_animal_edible": {
+        "required": 6813333.333333334,
+        "satisfied": 3507.1856631037626
+      },
+      "conditional:mountain_settlements|RES:crop_dry": {
+        "required": 19884722.254455443,
+        "satisfied": 123224.19665128135
+      },
+      "conditional:mountain_settlements|RES:managed_animal_edible": {
+        "required": 7955874.420800306,
+        "satisfied": 4095.3124323999205
+      },
+      "conditional:cold_settlements|RES:crop_dry": {
+        "required": 11894461.054989666,
+        "satisfied": 59198.24540024346
+      },
+      "conditional:cold_settlements|RES:managed_animal_edible": {
+        "required": 4622082.957659084,
+        "satisfied": 1902.1606298412064
+      },
+      "conditional:free_wild|RES:managed_animal_edible": {
+        "required": 182956.25,
+        "satisfied": 94.1773293016479
+      },
+      "conditional:free_urban|RES:crop_dry": {
+        "required": 30688352.67857143,
+        "satisfied": 716853.5189950091
+      },
+      "conditional:free_urban|RES:managed_animal_edible": {
+        "required": 11550348.958333334,
+        "satisfied": 5945.579980994931
+      },
+      "conditional:free_wild|RES:crop_dry": {
+        "required": 1173.2142857142858,
+        "satisfied": 7.270324725031409
+      },
+      "conditional:free_farm|RES:potable_water": {
+        "required": 258143511.43085873,
+        "satisfied": 247495716.18793404
+      },
+      "conditional:orc_city|RES:potable_water": {
+        "required": 106288000,
+        "satisfied": 0
+      },
+      "conditional:mountain_settlements|RES:potable_water": {
+        "required": 705096050,
+        "satisfied": 0
+      },
+      "conditional:ag_unassigned|RES:potable_water": {
+        "required": 189800,
+        "satisfied": 0
+      },
+      "conditional:cold_settlements|RES:potable_water": {
+        "required": 378437110,
+        "satisfied": 0
+      },
+      "conditional:free_urban|RES:potable_water": {
+        "required": 744704025,
+        "satisfied": 0
+      },
+      "conditional:free_farm|RES:forage_dry": {
+        "required": 33268742.8856872,
+        "satisfied": 33268742.8856872
+      }
+    },
+    "selected_cattle_support": 15000,
+    "conditional_stage_replacement": true,
+    "coverage": {
+      "mandatory_pools": 1173,
+      "by_scope": {
+        "V120e": 9,
+        "V120b-audit": 453,
+        "V119z": 84,
+        "V120a": 462,
+        "V119y": 165
+      },
+      "by_mechanism": {
+        "owner_conditional_ledger": 9,
+        "unresolved": 105,
+        "existing_conditional_ledger": 711,
+        "specialized_dependency": 52,
+        "uncredited_diet_proxy": 296
+      },
+      "profiles": 693,
+      "inherited_unresolved_records": 1268,
+      "additional_support_rows": 71,
+      "special_profile_obligations": 44
+    },
+    "global_validation": {
+      "unresolved_holds": 503,
+      "all_finite_demands_met": false,
+      "physical_claims": 42,
+      "physical_lots": 182,
+      "production_events": 394,
+      "producing_accounts": 89,
+      "mandatory_pools": 1173,
+      "worker_claims": 6
+    },
+    "targeted_gate": "PASS; source checksum, deterministic fixtures, V120a and V120e byte replay, local independent and global conservation/isolation checks",
+    "ecological_gate": "FAILED",
+    "global_census_changed": false,
+    "physical_placement_verified": false,
+    "resource_credit_authorized": false,
+    "area_credit_authorized": false,
+    "stop_before_13E_and_M4": true,
+    "full_M3_regate": "deferred"
   }
 }

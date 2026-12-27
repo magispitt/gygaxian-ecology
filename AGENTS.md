@@ -286,3 +286,20 @@ Adult-only distinct worker intervals and conditional land subdivision
 inside ring-fence; no production/area/population credit. Four failed
 owner scenarios, preserve 60 prior failures and all nonowner flows.
 Full M3 re-gate deferred; stop before 13D/M4.
+
+### Active V120f free-settlement agriculture handoff (M3 Prompt 13D)
+Use `docs/FREE_AGRICULTURE_V120F.md`, `research/reconciliation/v120f_free_agriculture.json`,
+and `v120f_global_resource.json`. All four new ecological screens failed;
+targeted accounting/reproduction passed. Preserve V119w, permanent
+Option A, V120a historical/wild/wemic flows, V120c marine, V120d forest,
+V120e owner, and all 64 prior failures. No area increase, no certified
+new workers or production. Exact conditional distinct worker intervals,
+drovers freight-only, no owner/captive borrowing. Crop/pasture and
+conditional water catchment share the existing farm footprint, and
+seasonal fuel/infrastructure/access remain held. Reproduce with
+`node scripts/compile_free_agriculture_v120f.mjs`,
+`python scripts/validate_free_agriculture_v120f.py --source-pdf /authorized/MM.pdf`,
+`node scripts/compile_global_resource_v120b.mjs --free-v120f`,
+`python scripts/validate_global_resource_v120b.py --free-v120f`.
+See report for targeted historical replay commands. Do not begin
+Prompt 13E or M4 until authorized; full M3 re-gate deferred.
