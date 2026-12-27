@@ -430,3 +430,18 @@ analytical reserves provide no fish supply. Global ecological feasibility
 FAIL, physical accommodation UNVERIFIED. Keep all R5 source and demographic
 holds, prior failures, no Twin Peaks. Full M3/historical gate reserved for
 explicitly authorized R7; no M4.
+
+### V120o M3-R7 final separate ecological assessment
+
+Read `docs/FINAL_ECOLOGICAL_ASSESSMENT_V120O.md`, including owner-decision
+register and next prerequisites. Reproduce via
+`bash scripts/verify_final_ecology_v120o.sh /authorized/MM.pdf`.
+Maintain permanent Option A, V119w, active V120h, V120n original candidate,
+all original source/identity/area/alternative evidence and historical failures.
+V120o is only a separate corrected assessment, not an adopted ledger.
+905 omitted calendar rows/year restored, two compatible local historical
+periodic aquatic networks reconciled without new area. Do not import other
+unverified historic stocks, equate unknown demand with zero, or grant
+additional area credits. Full historical/independent accounting PASS;
+global ecology FAIL; physical accommodation UNVERIFIED. Await owner choices
+and focused follow-up prerequisites; no M4 optimization.

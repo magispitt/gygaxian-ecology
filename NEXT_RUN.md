@@ -1,3 +1,38 @@
+# Next run — M3-R7 delivered (V120o); accounting PASS, ecology FAIL; await owner decisions, no M4
+
+Read [final ecological assessment and ranked decision register](docs/FINAL_ECOLOGICAL_ASSESSMENT_V120O.md)
+and hash-linked `research/reconciliation/v120o_ecological_assessment.json`,
+ledger and additive crosswalk delta. V120h active, V120n historical conditional
+candidate and V119w census unchanged. Option A, exact owner counts, stable
+identities, all provenance and 72 historical failed screens preserved.
+No Twin Peaks. Full regression:
+
+`bash scripts/verify_final_ecology_v120o.sh /authorized/MM.pdf`
+
+149 historical/M3 entrypoints, 7 historical artifact groups, 26 scoped
+commands (some overlap), independent R7 accounting. Exact published revision
+must pass this command; ecological failure is an explicit result, not a test
+failure. V120o restores 905 omitted extra-day demand rows/year; restores two
+independent periodic V120h local aquatic producers, ~268.621 t annual fish
+supply, cold marine winter 27.291 t unmet; zero new area. 4,922 finite closed,
+7,247 finite unmet/partial (140 contingent reference support), 952 unknown
+rows per year; not individuals or a feasibility percentage. Full residual
+amounts by resource/habitat/quarter in manifest. Preserve 1,173 pools/1,848
+intervals, 515 holds and 1,268 unresolved entries. Candidate surface unchanged
+5,677,859.595 km²/radius 672.183 km, *not* proven sustainable or minimum.
+
+Next: ask owner to adjudicate exact human opening vs stationary age structure,
+literal illithid closed renewal contradiction and acceptable time scope,
+conditional extra agriculture support population and finite technology/diet,
+marine/forest branches. Do not adopt decisions in R7. Focused source and
+producer research still required, especially specialized dependencies, Limbo,
+city/cave access, S0392/colder freshwater and regional wild food. No
+additional area or resource credit granted; no physical certificate, no
+globally feasible upper bound. Follow shortest roadmap in report only upon
+owner direction. Do not run M4 or optimize infeasible candidate.
+
+## Prior V120n handoff (historical)
+
 # Next run — M3-R6 delivered (V120n separate integrated conditional partial world); stop before R7/M4
 
 Read [R6 report](docs/INTEGRATED_CANDIDATE_V120N.md) and

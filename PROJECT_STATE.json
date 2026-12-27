@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R6 delivered: V120n separate integrated conditional partial candidate; accounting PASS, global ecological feasibility FAIL, physical accommodation UNVERIFIED; owner decisions and R7 pending; no M4",
+  "phase": "M3-R7 delivered: V120o final separate ecological assessment; full accounting/regression PASS, global ecological feasibility FAIL, physical accommodation UNVERIFIED; owner decisions pending; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -6808,5 +6808,59 @@
     "targeted_tests_passed": true,
     "full_historical_suite_rerun": false,
     "test_command": "bash scripts/verify_integrated_candidate_v120n.sh /authorized/MM.pdf"
+  },
+  "v120o_final_ecological_assessment": {
+    "date": "2026-12-27",
+    "parent": "fc0ce25ad760c0180e41eef3d9856d51eae182e1",
+    "scope": "R7 final ecological assessment; no M4 or active change",
+    "report": "docs/FINAL_ECOLOGICAL_ASSESSMENT_V120O.md",
+    "manifest": "research/reconciliation/v120o_ecological_assessment.json",
+    "ledger": {
+      "path": "research/reconciliation/v120o_ecological_assessment_ledger.json.gz",
+      "sha256": "92c1efccbbb411922e701bb74002b86a80c4abf161825fd94deadad026741d7e"
+    },
+    "crosswalk_delta": {
+      "path": "research/reconciliation/v120o_ecological_assessment_crosswalk_delta.json.gz",
+      "sha256": "7812dd5061d0c92bf8bfe48edc01aae4993d33296bcd509c326083c3d13b00c2"
+    },
+    "active_ecology": "V120h",
+    "historical_candidate": "V120n",
+    "mandatory_census": "V119w",
+    "mandatory_pools": 1173,
+    "mandatory_identity_rows": 1848,
+    "catalogue_profiles": 693,
+    "assessment_rows_annual": {
+      "closed": 4922,
+      "held": 7247,
+      "unknown": 952,
+      "known": 12169,
+      "rows": 13121
+    },
+    "calendar_rows_restored_two_years": 1810,
+    "historical_periodic_rows_restored_two_years": 24,
+    "restored_fish_edible_kg_annual": 268620.84121297725,
+    "new_area_added_km2": 0,
+    "conditional_surface_km2": 5677859.594557437,
+    "conditional_radius_km": 672.1827953226566,
+    "baseline_surface_km2": 5316011.86642083,
+    "conditional_support_rows": 58,
+    "historical_reference_only_support_rows": 33,
+    "original_holds_retained": 515,
+    "original_unresolved_retained": 1268,
+    "historical_failed_screens_preserved": 72,
+    "historical_artifact_groups_reproduced": 7,
+    "full_historical_entrypoints_passed": 149,
+    "scoped_regression_commands_passed": 26,
+    "independent_r7_validation_passed": true,
+    "accounting_gate": "PASS",
+    "global_ecological_feasibility": false,
+    "physical_accommodation_verified": false,
+    "global_census_changed": false,
+    "active_ledger_changed": false,
+    "area_credit_authorized": false,
+    "resource_credit_authorized": false,
+    "owner_decisions_pending": true,
+    "full_historical_suite_rerun": true,
+    "test_command": "bash scripts/verify_final_ecology_v120o.sh /authorized/MM.pdf"
   }
 }
