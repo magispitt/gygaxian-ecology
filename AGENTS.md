@@ -364,3 +364,19 @@ conditional branch; inherited reservation fails even annual relaxation.
 Do not credit the reduced squid core, route, owner-unapproved diet share,
 new area, or physical accommodation. Preserve V120h and historical
 failures; await explicitly authorized next work.
+
+### V120k M3-R3 conditional terrestrial candidates (active V120h unchanged)
+
+Read `docs/TERRESTRIAL_CANDIDATE_V120K.md` and hash-linked
+`research/reconciliation/v120k_terrestrial_candidate*.json*`.
+Use `python scripts/compile_terrestrial_candidate_v120k.py` (NumPy/SciPy),
+`node scripts/test_terrestrial_cycle_v120k.mjs`,
+`node scripts/compile_terrestrial_candidate_v120k.mjs`,
+and `python scripts/validate_terrestrial_candidate_v120k.py`.
+Local periodic witnesses are conditional only: forest improved plant
+production/strong access, wemic required density feedback, larger
+free-wild producer. No new owner decisions, physical geography,
+resource/area credit, global replacement or mandatory-stock consumption.
+Preserve V120h, V120j, historical failures and unresolved remote wild
+food, unknown diets and agriculture overlap. Full gate deferred to R7;
+await owner-authorized R4 or decisions; do not begin M4.

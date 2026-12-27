@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {verifyCohort,verifyPlant,refugeLoop,checkHunt} from './lib/terrestrial_cycle_v120k.mjs';
+const cohort={opening:[10],pre:[14],target:[10],closing:[10],mass:[2],production:10,natural:2,competition:[1],other:[0],focal:[2],density_loss:[1],density_loss_fraction:[1/11],peak_kg:28};
+verifyCohort(cohort,[10]);
+for(const c of [{density_loss:[0]},{closing:[9]},{production:12},{focal:[3]},{density_loss_fraction:[.5]}])assert.throws(()=>verifyCohort({...cohort,...c},[10]));
+const p={ages:2,gross:40,bank_fraction:.3,survival:.75,phases:[{opening:[4,2],closing:[2,1],use:[3,2,1],gross:10,eligible:8,inaccessible:2,storage_loss:1.5,expiry:3.5,need:6}]};
+verifyPlant(p,0,[4,2]);
+assert.throws(()=>verifyPlant({...p,phases:[{...p.phases[0],closing:[2,2]}]},0,[4,2]));
+assert.throws(()=>verifyPlant({...p,phases:[{...p.phases[0],use:[3,2,2]}]},0,[4,2]));
+refugeLoop();
+const h={group:{n:10,step_km:2,cells:92,cell_area_km2:4,area_km2:368},food:{large_per_member_day:2,small_per_member_day:.3,large_quota_edible_kg_km2:10,small_quota_edible_kg_km2:2,large_capture_count_per_member_day:.05,small_capture_count_per_member_day:20},access:.65,days:91,largeCap:.08,smallCap:30,ration:2.3};
+checkHunt(h);assert.throws(()=>checkHunt({...h,access:.4}));assert.throws(()=>checkHunt({...h,smallCap:10}));assert.throws(()=>checkHunt({...h,group:{...h.group,step_km:21}}));
+console.log('PASS R3 cohort, finite age bank, parcel path, harvest effort fixtures; ten rejecting mutations');

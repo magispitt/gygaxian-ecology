@@ -1,3 +1,39 @@
+# Next run — M3-R3 delivered (V120k conditional terrestrial candidates); stop before R4/M4
+
+Read [R3 report](docs/TERRESTRIAL_CANDIDATE_V120K.md), V120i envelope,
+V120j conditional marine candidate, V120h owner register and AGENTS.md.
+V120h active global ledger, V119w census, Option A, owner stipulations,
+historical 72 failures and Twin Peaks separation unchanged.
+No area or resource credit or physical accommodation.
+
+Forest: 79,420/361 disjoint herds, existing 2,331,716 km²; prey-only
+bound 2,161,928 at 65% eligible access, but inherited 30k dry
+kg/km²/year fails. Conditional finite mast min 39,452, selected
+41,425 gross, 33.66% mast. No actual access/refuge verification:
+92-cell route per herd, capture and daytime shelter conditional.
+60% access deficit 83.66 t, 25% recruitment shock fails deer stage
+replacement regardless area at fixed rates. Wemic: 12,480/240,
+378,595 km², existing productive branch closes with explicit
+conditional extra stage density loss 63,029 t live/year (4.94% max
+local stage-quarter); known peak 2,742 vs 4,500 cap, 90,751 dry
+forage vs 100k. Not calibrated actual mortality or movement.
+Free-wild: 115,028 km² fails, conditional joint bound 141,074 km²,
++26,046 unapproved; 32,396 t/year other regional wild-food held.
+No borrowed crop/pasture/prey/transport, no mandatory prey harvest.
+
+Two seasonal cycles of local conditional candidate close 6,664 known
+target rows, 72 unknown diet rows and 592 known outside-scope/unmet
+rows retained; GE-RESOURCE-1 accounting PASS, ecological feasibility
+FAILED, physical accommodation UNVERIFIED. Other forest and unusual
+dependencies remain held. Priority decisions: forest plant/mast,
+prey capture/refuges and density regulation, regional independent
+land and competing freight, wemic access/forage. Do not sum area
+alternatives or assume conditional producers fit geographical atlas.
+Targeted Python/Node tests and exact affected historical replays passed;
+full M3 gate deferred to R7. Await explicitly authorized R4/decisions.
+
+## Prior V120j handoff (historical)
+
 # Next run — M3-R2 delivered (V120j conditional marine candidate); stop before R3/M4
 
 Read [R2 candidate](docs/MARINE_CANDIDATE_V120J.md), V120i envelope,
