@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3 Prompt 13E delivered: V120g wemic and regional terrestrial prey; targeted accounting passed, combined ecological feasibility FAILED; stop before 13F/M4",
+  "phase": "M3 Prompt 13F delivered: V120h specialized dependencies and full re-gate; accounting PASS, ecological feasibility FAILED, physical accommodation NOT VERIFIED; awaiting owner decisions; stop before M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -3175,14 +3175,14 @@
     "regional_assertions_passed": 21
   },
   "active_baseline": {
-    "version": "V120g",
+    "version": "V120h",
     "legacy_canonical_baseline": "V119g",
     "scoped_register": "data/scoped_requirements_v119o.json",
     "integrated": "research/reconciliation/v119p_integrated_world.json",
     "regional_bridge": "research/reconciliation/v119p_regional_bridge.json",
     "candidate": "explicit_elf_ranks",
     "area_sq_mi": 2052523.656462338,
-    "status": "V119w and V119p.1 area unchanged; V120g wemic/wild revised; V120f agriculture/V120e owner/V120d forest/V120c marine preserved; ecological feasibility FAILED",
+    "status": "V119w and V119p.1 area unchanged; exact V120g flows with specialized dependency refinement; full M3 regression PASS, ecological feasibility FAILED; physical accommodation NOT VERIFIED",
     "regional_atlas": "research/reconciliation/v119q_regional_atlas.json",
     "regional_atlas_visual": "research/reconciliation/v119q_regional_atlas.svg",
     "geographic_constraints": "research/reconciliation/v119r_geographic_constraints.json",
@@ -3211,15 +3211,17 @@
     "resource_ledger_schema": "GE-RESOURCE-1",
     "resource_ledger_schema_doc": "docs/RESOURCE_LEDGER_SCHEMA.md",
     "gibberling_ecology": "research/reconciliation/v119x_gibberling_ecology.json",
-    "ecology_version": "V120g",
-    "global_resource": "research/reconciliation/v120g_global_resource.json",
-    "global_resource_ledger": "research/reconciliation/v120g_global_ledger.json.gz",
-    "global_resource_audit": "research/reconciliation/v120g_global_audit.json.gz",
+    "ecology_version": "V120h",
+    "global_resource": "research/reconciliation/v120h_global_resource.json",
+    "global_resource_ledger": "research/reconciliation/v120h_global_ledger.json.gz",
+    "global_resource_audit": "research/reconciliation/v120h_global_audit.json.gz",
     "marine_trophic": "research/reconciliation/v120c_marine_trophic.json",
     "forest_trophic": "research/reconciliation/v120d_forest_trophic.json",
     "owner_economy": "research/reconciliation/v120e_owner_economy.json",
     "free_agriculture": "research/reconciliation/v120f_free_agriculture.json",
-    "terrestrial_prey": "research/reconciliation/v120g_terrestrial_prey.json"
+    "terrestrial_prey": "research/reconciliation/v120g_terrestrial_prey.json",
+    "special_dependencies": "research/reconciliation/v120h_special_dependencies.json",
+    "owner_decision_register": "docs/M3_OWNER_DECISIONS_V120H.md"
   },
   "m0_verification": {
     "date": "2026-12-24",
@@ -6433,5 +6435,136 @@
     "area_credit_authorized": false,
     "stop_before_13F_and_M4": true,
     "full_M3_regate": "deferred"
+  },
+  "v120h_special_dependencies": {
+    "date": "2026-12-27",
+    "parent": "dbf6fd2ed30e7e3e5823841b3b95a8ecb4e1ca1e",
+    "manifest": "research/reconciliation/v120h_special_dependencies.json",
+    "global_manifest": "research/reconciliation/v120h_global_resource.json",
+    "source_review": "data/special_dependencies_v120h.json",
+    "decision_register": "docs/M3_OWNER_DECISIONS_V120H.md",
+    "coverage": {
+      "special_profiles": 88,
+      "inherited_special_profiles": 44,
+      "profile_only": 9,
+      "route_profiles": 112,
+      "historical_phase_rows": 87,
+      "focused_pools": 382,
+      "all_mandatory_pools": 1173,
+      "new_dependencies": 1064,
+      "new_demand_rows": 184,
+      "new_certified_producers": 0,
+      "new_eligible_host_events": 0,
+      "new_allocations": 0,
+      "new_transfers": 0,
+      "actual_physical_capacities": 0
+    },
+    "global_validation": {
+      "periods": [
+        {
+          "period": "Y0Q1",
+          "stock_rows": 182,
+          "demands": 2898,
+          "unmet_demands": 2513,
+          "unknown_demands": 232,
+          "max_residual": 0.0003446340560913086
+        },
+        {
+          "period": "Y0Q2",
+          "stock_rows": 182,
+          "demands": 2897,
+          "unmet_demands": 2215,
+          "unknown_demands": 232,
+          "max_residual": 0.0004993081092834473
+        },
+        {
+          "period": "Y0Q3",
+          "stock_rows": 182,
+          "demands": 2897,
+          "unmet_demands": 2222,
+          "unknown_demands": 232,
+          "max_residual": 0.0003077983856201172
+        },
+        {
+          "period": "Y0Q4",
+          "stock_rows": 182,
+          "demands": 4199,
+          "unmet_demands": 3735,
+          "unknown_demands": 232,
+          "max_residual": 0.00023484230041503906
+        },
+        {
+          "period": "Y1Q1",
+          "stock_rows": 182,
+          "demands": 2895,
+          "unmet_demands": 2513,
+          "unknown_demands": 232,
+          "max_residual": 0.0003478527069091797
+        },
+        {
+          "period": "Y1Q2",
+          "stock_rows": 182,
+          "demands": 2900,
+          "unmet_demands": 2155,
+          "unknown_demands": 232,
+          "max_residual": 0.0001671314239501953
+        },
+        {
+          "period": "Y1Q3",
+          "stock_rows": 182,
+          "demands": 2897,
+          "unmet_demands": 2165,
+          "unknown_demands": 232,
+          "max_residual": 0.0005214214324951172
+        },
+        {
+          "period": "Y1Q4",
+          "stock_rows": 182,
+          "demands": 4196,
+          "unmet_demands": 3735,
+          "unknown_demands": 232,
+          "max_residual": 0.0007405281066894531
+        }
+      ],
+      "unresolved_holds": 515,
+      "all_finite_demands_met": false,
+      "physical_claims": 42,
+      "physical_lots": 182,
+      "production_events": 376,
+      "producing_accounts": 89,
+      "mandatory_pools": 1173,
+      "worker_claims": 6
+    },
+    "historical_failed_screens": {
+      "V119m": 10,
+      "V119x": 7,
+      "V119y": 12,
+      "V119z": 10,
+      "V120a": 13,
+      "V120c": 4,
+      "V120d": 4,
+      "V120e": 4,
+      "V120f": 4,
+      "V120g": 4
+    },
+    "new_certified_production": false,
+    "full_gate_command": "python scripts/verify_baseline_v119p.py --m3 --source-pdf /authorized/MM.pdf",
+    "full_gate_results": {
+      "entrypoints": 138,
+      "passed": 138,
+      "failed": 0,
+      "historical_artifact_groups": 7,
+      "historical_groups_reproduced": 7,
+      "primary_pdf_checksum_matched": true,
+      "note": "Full precommit read-only suite verified; repeat at resulting GitHub commit."
+    },
+    "accounting_gate": "PASS",
+    "ecological_gate": "FAILED",
+    "physical_accommodation": "NOT VERIFIED",
+    "global_census_changed": false,
+    "resource_credit_authorized": false,
+    "area_credit_authorized": false,
+    "physical_placement_verified": false,
+    "stop_before_M4": true
   }
 }

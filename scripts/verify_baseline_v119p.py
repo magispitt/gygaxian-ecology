@@ -112,8 +112,11 @@ def source_checksum(path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--active-only", action="store_true", help="Run only the current active dependency regression subset")
+    parser.add_argument("--m3", action="store_true", help="Full M3 gate: historical suite plus every focused follow-up and V120h independent validation")
     parser.add_argument("--source-pdf", type=Path, help="Optional externally supplied primary PDF; checksum only")
     args = parser.parse_args()
+    if args.m3 and args.active_only:
+        parser.error("--m3 requires the full historical suite")
     print(f"Python {sys.version.split()[0]}; {subprocess.check_output(['node', '--version'], text=True).strip()}", flush=True)
     failures = []
     if args.source_pdf is not None:
@@ -134,6 +137,17 @@ def main():
                 ("validate_agriculture_v120a.py", [sys.executable, "scripts/validate_agriculture_v120a.py"]),
                 ("validate_global_resource_v120b.py", [sys.executable, "scripts/validate_global_resource_v120b.py"])]
     commands += [(s, ["node", "scripts/" + s]) for s in scripts]
+    if args.m3:
+        # Default Node suite already replays local C/E/F/G/H compilers and
+        # fixtures; D is an explicit branch of V119z. Global branches are flags.
+        pdf = ["--source-pdf", str(args.source_pdf.resolve())] if args.source_pdf else []
+        for flag in ("--marine-v120c", "--forest-v120d", "--owner-v120e", "--free-v120f", "--prey-v120g"):
+            commands += [(f"compile_global_resource_v120b.mjs {flag}", ["node", "scripts/compile_global_resource_v120b.mjs", flag]),
+                         (f"validate_global_resource_v120b.py {flag}", [sys.executable, "scripts/validate_global_resource_v120b.py", flag])]
+        commands += [("compile_forest_ecology_v119z.mjs --forest-v120d", ["node", "scripts/compile_forest_ecology_v119z.mjs", "--forest-v120d"]),
+                     ("validate_forest_ecology_v119z.py --forest-v120d", [sys.executable, "scripts/validate_forest_ecology_v119z.py", "--forest-v120d", *pdf])]
+        for name in ("validate_marine_trophic_v120c.py", "validate_owner_economy_v120e.py", "validate_free_agriculture_v120f.py", "validate_terrestrial_prey_v120g.py", "validate_special_dependencies_v120h.py"):
+            commands.append((name, [sys.executable, "scripts/"+name, *pdf]))
     passed = 0
     artifact_groups = 0
     for name, command in commands:
@@ -201,6 +215,13 @@ def main():
         require(not any(global_ledger[k] for k in ("feasible", "physical_placement_verified", "global_census_changed", "area_credit_authorized", "resource_credit_authorized")), "Unexpected V120b credit or feasibility")
         require(global_ledger["coverage"]["mandatory_pools"] == 1173 and global_ledger["coverage"]["profiles"] == 693 and global_ledger["excluded"]["prior_failures"] == {"V119m":10,"V119x":7,"V119y":12,"V119z":10,"V120a":13}, "V120b census coverage or historical result discrepancy")
         print("V120b integrated global finite-demand gate FAILED (expected measured result); no ecological/physical feasibility.")
+        if args.m3:
+            h = read("v120h_global_resource")
+            require(h["coverage"]["mandatory_pools"] == 1173 and h["coverage"]["profiles"] == 693, "V120h census discrepancy")
+            require(h["excluded"]["prior_failures"] == {"V119m":10,"V119x":7,"V119y":12,"V119z":10,"V120a":13,"V120c":4,"V120d":4,"V120e":4,"V120f":4,"V120g":4}, "Historical feasibility failure preservation")
+            require(not any(h[k] for k in ("feasible", "physical_placement_verified", "global_census_changed", "area_credit_authorized", "resource_credit_authorized")), "Unexpected V120h credit or feasibility")
+            require(not h["validation"]["all_finite_demands_met"], "Unexpected global finite-demand pass")
+            print("M3 V120h resource feasibility FAILED; physical accommodation NOT VERIFIED; 72 historical failed screens retained; no new area.")
     except (ValueError, OSError, KeyError, StopIteration) as exc:
         failures.append(f"Baseline status: {exc}")
     print(f"Executed {len(commands)} entrypoints: {passed} passed, {len(commands)-passed} failed; "

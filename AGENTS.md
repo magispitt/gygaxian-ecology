@@ -320,3 +320,20 @@ all 68 prior failures, and four new failures. Reproduce with
 `node scripts/compile_global_resource_v120b.mjs --prey-v120g`,
 `python scripts/validate_global_resource_v120b.py --prey-v120g`.
 Full M3 re-gate deferred; stop before 13F/M4 until authorized.
+
+### Active V120h remaining dependencies and M3 re-gate (Prompt 13F)
+Use `docs/SPECIAL_DEPENDENCIES_V120H.md`, ranked
+`docs/M3_OWNER_DECISIONS_V120H.md`, `data/special_dependencies_v120h.json`,
+`research/reconciliation/v120h_special_dependencies.json` and active
+`v120h_global_resource.json`. Exact V120g stock/transaction and
+ownership rows; append-only dependency and unmet cadence/air screens.
+No host, producer, transfer, resource/area or mandatory population
+credit; no recurring charge of preopening construct schedule.
+88 special profiles, 112 routes, 87 historical phase rows, 72 earlier
+failed screens retained. Full accounting regression PASS 138/138 and
+historical reproduction 7/7; ecological feasibility FAILED and
+physical accommodation NOT VERIFIED. Run
+`python scripts/verify_baseline_v119p.py --m3 --source-pdf /authorized/MM.pdf`
+to reproduce full gate, including C–G focused branches and V120h.
+Owner register is recommendations only; stop before M4 until explicitly
+authorized.

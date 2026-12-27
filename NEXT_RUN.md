@@ -1,3 +1,51 @@
+# Next run — M3 Prompt 13F delivered; re-gate accounting PASS, ecology FAILED; stop before M4
+
+V120h delivered 2026-12-27. Read [specialized dependency audit](docs/SPECIAL_DEPENDENCIES_V120H.md),
+[ranked owner-decision register](docs/M3_OWNER_DECISIONS_V120H.md),
+AGENTS.md and active state. V119w, permanent Option A, existing
+2,052,523.656 mi² reservation, all owner stipulations and prior
+ecology remain exact. Gygaxian Ecology independent of Twin Peaks.
+MM2e checksum matched, specific extracted prose and inherited
+table labels distinguished, no fresh original image statistical review.
+
+88 special profiles (44 inherited +44 supplementary), 112 support
+routes, 87 historical phase rows, 382 focused mandatory pools and
+1,064 new unresolved links. 184 unmet quantified seasonal rows,
+not new supply. Six thought eaters 157,680 PSP/year; 144 brain moles
+~7,509 annual feeding-event equivalents; one aerial servant ~12.17
+homewind events; six vampiric mists 8,760 blood game-points; ten
+galeb duhr 40–60 rock meal events, unknown kg. Gauth can survive
+on meat; mudman eats dweomer, historical fish allocation stays as
+conditional competition, not proof of specialized supply.
+286 living dragons plus one dracolich reviewed, no common meat
+ration or inorganic yield assigned. 59 explicit candidate cave
+pools, 20,731 living; 132 additional source options not occupants.
+9,005 explicitly below-ground humans conditional 45.025 m³/s air
+throughput (30–90 sensitivity) and existing 42.729 ML/y unmet water;
+not verified volumes. Limbo 2,003,000 githzerai, ~391,658 t crop and
+304,623 t wet proxies all unmet, not Prime area. Myconid garden,
+inorganic supply, host/corpse events, magic and planar producers
+unknown. Construct 99 items, 8,663,100 gp, 10,501 creator-days
+preopening, not annual; flesh at least six historical body inputs.
+No new host/producer/transfer or area credit.
+
+Active `research/reconciliation/v120h_global_resource.json`, linked
+GE-RESOURCE-1 ledger/audit and `v120h_special_dependencies.json`.
+V120g all population, ownership, stock, prior demand, allocation,
+transfer and conversion rows unchanged. 1,173 pools, 693 profiles,
+71 support rows, 1,268 inherited records, 515 global holds, 42 claims,
+182 lots, 376 production events; 72 historical failed screens retained.
+Targeted tests and full baseline/M3 suite 138/138 passed, historical
+artifact groups 7/7 reproduced, PDF SHA matched. Accounting PASS;
+ecological finite-demand and persistence gate FAILED; physical
+accommodation NOT VERIFIED. Reproduce with
+`python scripts/verify_baseline_v119p.py --m3 --source-pdf /authorized/MM.pdf`
+(default read-only) and consult report. Recommendation ranking and
+prerequisites are distinct from owner approvals. Await owner decision
+or explicit follow-up; do not begin M4 automatically.
+
+## Prior V120g handoff (historical)
+
 # Next run — M3 Prompt 13E delivered; terrestrial ecology FAILED; stop before 13F/M4
 
 V120g delivered 2026-12-26. Read [docs/TERRESTRIAL_PREY_V120G.md](docs/TERRESTRIAL_PREY_V120G.md),

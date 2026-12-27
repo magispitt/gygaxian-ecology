@@ -149,3 +149,19 @@ V119z supersedes V119x production, with all historical ledgers unchanged.
 See [GLOBAL_RESOURCE_V120B.md](GLOBAL_RESOURCE_V120B.md) for the integrated
 reference, conservative calendar alignment, and remaining unmet obligations.
 No cross-domain credit or proof of physical/sustainable capacity.
+
+## V120h unusual dependencies and full M3 re-gate
+
+`compile_special_dependencies_v120h.mjs` overlays unmet requirements
+and explicit dependency links on precise V120g stocks/flows, without a
+new accounting system. New service IDs separate feeding-event cadence,
+home-plane wind and rock meal events, blood game-points, air throughput,
+host events, planar access, emotion/memory and light. A service event
+does not imply a new physical stock or a donor identity. No PSP/blood
+game point/spell-to-mass equivalence; water elemental shell is capacity
+rather than time-additive draw. Alternative diets or dimensional
+sensitivities are diagnostic, not added production or demands. Historical
+construct manufacture and host events not annual debit or current stock.
+`verify_baseline_v119p.py --m3` replays all historical and focused branches,
+independent validators and current overlay. Passing accounting tests is
+not verified resource sufficiency or physical accommodation.
