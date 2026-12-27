@@ -1,3 +1,61 @@
+# Next run — M3-R5 delivered (V120m specialized dependency analytical overlay); stop before R6/M4
+
+Read [R5 report](docs/SPECIAL_DEPENDENCY_CANDIDATES_V120M.md),
+`data/special_dependencies_v120m.json`,
+`research/reconciliation/v120m_special_dependency_candidates.json`
+(including six-row integration register), V120h owner decisions,
+V120i envelope, V120j/k/l candidates and AGENTS.md. No active replacement:
+V120h ledger, V119w census, Option A, all identities/owner decisions,
+72 historical failures, no Twin Peaks dependency. 18 original printed
+page images reviewed, 20 nonadditive scoped GE dependency views,
+all 1,173 pools/693 profiles, 515 holds and 1,268 inherited unresolved
+retained. Synthetic two-period transfer PASS, nine invalid claims
+rejected; actual ecological replay not warranted. Global ecological
+feasibility FAIL; accommodation UNVERIFIED.
+
+Aquatic: cold freshwater 1,265 quippers, 11.787 t annual known fish,
+94.45 km² ideal temperate-yield comparator, 235.48 no-carry (100%
+access), actual cold area/depth null. Sahuagin table temperate salt,
+prose warm coastal saline 30.48–457.2 m, lairs usually 35.41–64.37 km
+offshore, 80.47 km range; possible warm temperate intersection, no
+silent correction of subtropical anchor. 13,629 +224 sharks, 1,520
+eggs, 17,547.5 t proxy, 43,939 km² ideal not allocated; no-carry
+109,547 comparator. No overlap credit with R2 or whale alternatives.
+Limbo 2.003M githzerai, 391,658 t dry +304,623 t wet/year known
+unserved; innate planar travel source-backed, cargo/renewable supply
+unknown. Prime 500 separate and exclusion radius held. No Prime area
+for Limbo. 59 subsurface candidate pools +132 options; 9,005 humans
+45.025 m³/s illustrative flow plus 42.729 ML/y existing water unmet.
+Grimlock mountainous cave requirement clashes with surface site label;
+no placement or physiological credit.
+
+Illithid p251 direct tadpole growth, no additional host requirement
+stated, two lifetime tadpoles and most die -> R<1; 2,000 adults,
+elder one, tadpoles unknown. Human exact 16.4M and demographics
+conflict unchanged, 59,730 grimlocks exact, no demographic or mandatory
+stock food. Myconid king explicitly outside circles, CEN-0013 held;
+distinct king +1 alternative, not adopted (table/lair count conflict);
+10 stage entries/year conditional, early stage unknown. Mold men
+carnivores, not compulsory fungal consumption. Thought-eater 157,680
+PSP/y; source-specific spell absorption not infinite magic. Golem
+historical schedule and bounded material quantities, hosts and
+maintenance/renewal all distinct; no new eligible events.
+
+R2 warm candidate conditional 307,478 km²; R3 forest/wemic/regional
+and R4 owner surface/local farm witnesses unchanged. R4 free JSON
+display total double-counted 4,797,586 reap-window subset; genuine
+role-days 6,084,259 vs 8,689,816 care/water alone, deficit 2,605,557,
+minimum full factor 3.487 even relaxed land. No correction to
+historical artifacts, use R5 reconciliation for later work.
+R6 must not add incompatible areas or approve assumptions, and
+requires authorized choices plus spatial/producer/service/identity
+certificates. Reproduce scoped with
+`bash scripts/verify_special_dependency_candidates_v120m.sh /authorized/MM.pdf`.
+Full historical gate deferred R7. Await explicit R6 authorization;
+do not start M4.
+
+## Prior V120l handoff (historical)
+
 # Next run — M3-R4 delivered (V120l conditional agricultural candidates); stop before R5/M4
 
 Read [R4 report](docs/AGRICULTURE_CANDIDATE_V120L.md), V120h owner register,

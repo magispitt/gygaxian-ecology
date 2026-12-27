@@ -396,3 +396,22 @@ free regional care/water/meat/work gaps and R3 wild-food bounds remain.
 No global ledger/census/area change; no mandatory stock or demographic
 exits as resource. Preserve V120h/j/k and 72 historical failed screens.
 Full M3 gate deferred R7; await authorized R5; stop before M4.
+
+### V120m M3-R5 specialized dependency overlay (active V120h unchanged)
+
+Read `docs/SPECIAL_DEPENDENCY_CANDIDATES_V120M.md`,
+`data/special_dependencies_v120m.json` and
+`research/reconciliation/v120m_special_dependency_candidates.json`.
+Run `bash scripts/verify_special_dependency_candidates_v120m.sh /authorized/MM.pdf`.
+Original page images constrain cold freshwater, S0392 warm temperate
+saline geometry, Limbo innate travel, literal illithid renewal,
+myconid distinct king and source-specific magical/material mechanisms.
+Do not resolve biological identity, actual provider/route or area
+from source interpretation alone. Retain all inherited obligations,
+unknowns, 72 historical failures and R2–R4 conditional witnesses.
+Free actual role-days 6,084,259; historical available_all_days
+includes nested harvest-window subset; use overlay reconciliation,
+not a new worker credit. Six-lane R6 register is preparatory only.
+No new active flows, area, owner decisions or actual ecology replay;
+accounting PASS, global ecology FAIL, accommodation UNVERIFIED.
+Full gate deferred R7; await authorized R6; no M4.
