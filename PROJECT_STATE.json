@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R7 delivered: V120o final separate ecological assessment; full accounting/regression PASS, global ecological feasibility FAIL, physical accommodation UNVERIFIED; owner decisions pending; no M4",
+  "phase": "M3-R8 delivered: V120p conventions; captive age structure intentional, exact opening arithmetic PASS; physical accommodation UNVERIFIED, periodic global ecology FAIL, literal closed illithid persistence FAIL; R9/M4 not started",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -6862,5 +6862,75 @@
     "owner_decisions_pending": true,
     "full_historical_suite_rerun": true,
     "test_command": "bash scripts/verify_final_ecology_v120o.sh /authorized/MM.pdf"
+  },
+  "v120p_demographic_conventions": {
+    "date": "2026-12-27",
+    "parent": "13ea94628e1655853438e62a1a76c42a2fd60c03",
+    "scope": "M3-R8 conventions only; R9/M4 not started",
+    "report": "docs/DEMOGRAPHIC_CONVENTIONS_V120P.md",
+    "manifest": "research/reconciliation/v120p_demographic_conventions.json",
+    "manifest_sha256": "dfb2a719287388ebbcb336b06f84186d8cbd7e091735789ad5e930f320934ce2",
+    "active_ecology": "V120h",
+    "mandatory_census": "V119w",
+    "conditional_assessment": "V120o",
+    "historical_candidate": "V120n",
+    "owner_clarified_captive_age_intent": true,
+    "exact_owner_human_opening_counts": [
+      14400000,
+      1000000,
+      1000000
+    ],
+    "historical_adult_fraction_retained": 0.1,
+    "actual_adult_fraction": 0.12195121951219513,
+    "ordinary_free_human_demography_required": false,
+    "human_demographic_stationarity_verified": false,
+    "illithid_source_printed_page": 251,
+    "fresh_source_page_image_review": true,
+    "source_checksum_matched": true,
+    "illithid_closed_literal_indefinite_persistence": false,
+    "tadpoles": null,
+    "conditional_extra_support_humans": 153203,
+    "candidate_testing_authorized_only": true,
+    "gates": {
+      "opening_census_arithmetic": "PASS",
+      "opening_physical_accommodation": "UNVERIFIED",
+      "periodic_global_resource_balance": "FAIL",
+      "indefinite_closed_illithid_persistence": "FAIL_LITERAL_SOURCE",
+      "human_stationary_demography": "UNVERIFIED_NOT_REQUIRED_FOR_OPENING",
+      "global_ecological_feasibility": "FAIL",
+      "minimum_world_optimization": "NOT_STARTED"
+    },
+    "inherited_summary": {
+      "mandatory_pools": 1173,
+      "mandatory_identity_rows": 1848,
+      "catalogue_profiles": 693,
+      "historical_failed_screens": 72,
+      "holds": 515,
+      "unresolved": 1268,
+      "annual_assessment": {
+        "closed": 4922,
+        "held": 7247,
+        "unknown": 952,
+        "known": 12169,
+        "rows": 13121
+      },
+      "candidate_area_km2": 5677859.594557437,
+      "radius_km": 672.1827953226566
+    },
+    "new_area_added_km2": 0,
+    "new_resource_credit": 0,
+    "global_ecological_feasibility": false,
+    "physical_accommodation_verified": false,
+    "active_ledger_changed": false,
+    "global_census_changed": false,
+    "permanent_new_candidate_adoptions": false,
+    "targeted_tests_passed": true,
+    "targeted_commands": 6,
+    "negative_r8_fixtures_rejected": 9,
+    "byte_identical_inherited_inputs": 14,
+    "full_historical_suite_rerun": false,
+    "test_command": "bash scripts/verify_demographic_conventions_v120p.sh /authorized/MM.pdf",
+    "r9_started": false,
+    "m4_started": false
   }
 }

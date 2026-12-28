@@ -1,3 +1,49 @@
+# Next run — M3-R8 conventions delivered (V120p); await R9 authorization
+
+Read [R8 demographic conventions](docs/DEMOGRAPHIC_CONVENTIONS_V120P.md)
+and `research/reconciliation/v120p_demographic_conventions.json` (14 hash-linked
+unchanged inputs, five R9 prerequisites). V120h active, V120n original
+candidate and V120o corrected assessment unchanged, V119w permanent Option A,
+1,173 pools/1,848 intervals, exact owner populations, 72 failed historical
+screens, source/identity/placement holds and independence from Twin Peaks.
+
+Owner clarification: 14.4M juveniles, 1M adult women, 1M adult men intentionally
+captive-human context, not ordinary free-human age pyramid. Exact 16.4M
+opening counts govern; historical 10% annotation (actual 12.195122%) retained.
+No demographic transition rates selected; no owner/mandatory identity or
+population outflow counts as resource. Nested 4,000 city captive reference
+and distinct untyped alternative remain separate. Grimlocks exactly 59,730,
+adult illithids 2,000, one composite elder, tadpoles unknown.
+
+Fresh authorized p251 original image reviewed and checksum/text corroborated.
+Literal two lifetime tadpoles and majority mortality imply R <= 2s < 1 for
+closed renewal. No new host/biology or extinction projection. Opening census
+arithmetic PASS, physical accommodation UNVERIFIED, global periodic resource
+balance FAIL, indefinite closed illithid persistence FAIL; human stationary
+model unknown/not required for opening. Final finite horizon/exception and
+permanent candidate adoption still decisions, no source override.
+
+Retain 153,203 extra free support humans, bounded traditional technology,
+plant-forward diets and R2/R3/R4/R6 witnesses as reversible test candidates.
+No permission to permanently adopt new population, resource, area, diet or
+technology. R9 if authorized: focused source/analytical plausibility and
+missing producer mechanisms; V120o 4,922 closed, 7,247 held/partial,
+952 unknown resource rows; retain all 515 holds/1,268 unresolved. Prioritize
+Limbo, S0392/cold freshwater, regional wild food, city/caves, specialized
+dependencies. Native/trade/magic branches bounded, source compatible, conserved
+finite unique production; no additional resource/area credit without evidence.
+Check necessary inequalities first and replay only passing local branches.
+Separate opening placement, periodic balances and indefinite persistence.
+
+Candidate area 5,677,859.595 km²/radius 672.183 km unchanged (not feasible
+or minimum); no new area, census or ledger. Targeted actual gate:
+`bash scripts/verify_demographic_conventions_v120p.sh /authorized/MM.pdf`
+runs six checks, nine R8 invalid fixtures, exact R7 Node/Python reproduction;
+full historical gate not repeated. Await explicit owner direction for R9.
+Do not begin M4 or optimize infeasible world.
+
+## Prior V120o handoff (historical)
+
 # Next run — M3-R7 delivered (V120o); accounting PASS, ecology FAIL; await owner decisions, no M4
 
 Read [final ecological assessment and ranked decision register](docs/FINAL_ECOLOGICAL_ASSESSMENT_V120O.md)

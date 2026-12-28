@@ -445,3 +445,21 @@ unverified historic stocks, equate unknown demand with zero, or grant
 additional area credits. Full historical/independent accounting PASS;
 global ecology FAIL; physical accommodation UNVERIFIED. Await owner choices
 and focused follow-up prerequisites; no M4 optimization.
+
+### V120p M3-R8 demographic conventions (active V120h unchanged)
+
+Read `docs/DEMOGRAPHIC_CONVENTIONS_V120P.md`,
+`research/reconciliation/v120p_demographic_conventions.json` and
+`bash scripts/verify_demographic_conventions_v120p.sh /authorized/MM.pdf`.
+Owner clarification: unusual captive-human age structure is intentional;
+use exact 16.4M opening count, not ordinary free-human stationary age
+requirements. Historical 10% annotation retained (actual 12.195122%).
+No inferred outflow, demographic resource credit or new transition rate.
+Literal MM p251 illithid closed lifetime replacement <1; source reviewed
+visually, no new canon; opening arithmetic not physical accommodation or
+indefinite renewal. V119w/V120h/V120n/V120o and historical failures unchanged.
+R2/R3/R4/R6 candidates authorized only for reversible testing. All finite
+supplies require unique conserved producers, bounded native/trade/magic
+and access; all unresolved and unknown requirements held. Final duration/
+exception and permanent adoptions require owner decision. Scoped gate only;
+stop before authorized R9/M4. No global resource/physical feasibility claim.

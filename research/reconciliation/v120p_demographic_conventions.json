@@ -1,0 +1,323 @@
+{
+  "version": "V120p",
+  "scope": "M3-R8 conventions only; R9/M4 not started",
+  "parent": "13ea94628e1655853438e62a1a76c42a2fd60c03",
+  "inputs": {
+    "research/reconciliation/v119w_mandatory_census.json": "cec1601ad9ee136b39a754bee3e0e33b06bc98a5e1187355e89eda77e838923b",
+    "research/reconciliation/v120h_global_resource.json": "45676c0eda3d0570f6b396b15331bb726959c03e25d6f0a832a0f9ca134f8040",
+    "research/reconciliation/v120i_feasibility_envelope.json": "344eda223ff8913c285c311e8518a8ecfd736723d8b19cb6190dcdb6500ef027",
+    "research/reconciliation/v120j_marine_candidate.json": "e51b97bae109e4e7e83d6c9acff8e568c100fe0e3e59999b590fb05f3ca4b1b4",
+    "research/reconciliation/v120k_terrestrial_candidate.json": "d46f4fde7e5484e877b8fa35e86312806060e70eca35cb6acdd5bb07ff945e7b",
+    "research/reconciliation/v120l_agriculture_candidate.json": "1034effcde74f56b2417bfcbef003cb34b1a209cb3eaa1c0a055402f743dca01",
+    "research/reconciliation/v120m_special_dependency_candidates.json": "81bc91d440239c135ccce2cac574393c1069cdfc9de1c83765f62ac79bce8f59",
+    "research/reconciliation/v120n_integrated_candidate.json": "6da13c79e3d91662f7590147f9fccc8f4848210a21acb3844a5a19b7530f3eaf",
+    "research/reconciliation/v120o_ecological_assessment.json": "8181f6f50aded7a6f86007ca9d6542fa7cd0ecd62509daa677ea25e08dec22da",
+    "research/reconciliation/v120h_global_ledger.json.gz": "ab33eb947c9454a7494b0a0fcb94923965b5c4c13d24ef5e6bb68ece46a66b50",
+    "research/reconciliation/v120n_integrated_candidate_ledger.json.gz": "94c8f0515ad676be1c2f8b24b96e02de5ee5bc5e404afbc8aeadacd64849b056",
+    "research/reconciliation/v120n_integrated_candidate_crosswalk.json.gz": "b348343e1b6c56b843f7770255455fda26193fffa3c9e78234c3aa21879806b1",
+    "research/reconciliation/v120o_ecological_assessment_ledger.json.gz": "92c1efccbbb411922e701bb74002b86a80c4abf161825fd94deadad026741d7e",
+    "research/reconciliation/v120o_ecological_assessment_crosswalk_delta.json.gz": "7812dd5061d0c92bf8bfe48edc01aae4993d33296bcd509c326083c3d13b00c2"
+  },
+  "active_ecology": "V120h",
+  "mandatory_census": "V119w",
+  "conditional_assessment": "V120o",
+  "historical_candidate": "V120n",
+  "policy": "Permanent Option A; exact owner counts; no Twin Peaks; no historical rewrite",
+  "owner_decision": {
+    "id": "OWNER-V120P:captive_age_intent",
+    "authorization": "R8 owner prompt explicitly clarifies juvenile-heavy captive-human composition is intentional in fictional illithid economy; retain exact opening counts and assess abstractly, not as ordinary free-human society. Conditional witnesses may continue to be tested, not adopted.",
+    "prior_owner_record": {
+      "source": "Recovered prior Gygaxian Ecology 8 owner decision (2026-12-04 Pacific / Dec 5 UTC), subsequently reconfirmed Dec 24: 16.4M exact, ~16M shorthand; prior assistant numerical handoff retained, not primary MM evidence.",
+      "enslaved_human": {
+        "juvenile": 14400000,
+        "adult_female": 1000000,
+        "adult_male": 1000000,
+        "stipulated_adult_fraction": 0.1,
+        "maturation_years": 18,
+        "exact_total": 16400000,
+        "recorded_adult_fraction": 0.12195121951219512,
+        "conflict": "Exact stipulated counts take precedence; recorded adult share 12.195%, not 10%; no revised demography."
+      },
+      "grimlock": {
+        "adult_male": 19910,
+        "adult_female": 19910,
+        "juvenile": 19910,
+        "total": 59730
+      },
+      "illithid": {
+        "adult": 2000,
+        "elder_brain": 1,
+        "tadpoles": null
+      },
+      "human_region_historical_agricultural_reservation_sq_mi": 444632,
+      "area_reference_sq_mi": 2052523.6564623385,
+      "choice": "The 16.4M owner-stipulated slave support stock is counted once, separately from catalogue-driven mandatory living stocks; 4,000 city captive positions provisionally a subset of adult males, not additional. Free occupational encounter stock distinct from enslaved region; no stipulated free-human total recovered."
+    },
+    "historical_10pct": "Retained as contradictory historical annotation; exact counts govern. No separate 10% equality imposed in R9.",
+    "recovered_context": "Earlier Gygaxian Ecology 8 conversation and V119w recovery: captive human stock stipulated separately from free occupations; adult men described as labourers; approx. 16M shorthand after fixing 16.4M. No recovered actual age distribution, time series or full demographic transition schedule."
+  },
+  "human_opening": {
+    "juveniles": 14400000,
+    "adult_females": 1000000,
+    "adult_males": 1000000,
+    "total": 16400000,
+    "adult_fraction": 0.12195121951219512,
+    "historical_adult_fraction": 0.1,
+    "historical_maturation_years": 18,
+    "reference_city_captive_subset": 4000,
+    "reference_other_adult_males": 996000,
+    "alternative": "illithid_captives_distinct_untyped",
+    "opening_arithmetic_pass": true,
+    "physical_accommodation_verified": false,
+    "demographic_stationarity_verified": false,
+    "uniform_ordinary_society_model_required": false,
+    "transition_quantities": null,
+    "eligible_resource_credit_from_population_changes": 0,
+    "stock_equations": [
+      "J_next = J + I_J - T - O_J",
+      "A_next = A + I_A + T - O_A",
+      "N_next = N + I_J + I_A - O_J - O_A"
+    ],
+    "equation_legend": {
+      "I_J": "external or new juvenile entries, unknown",
+      "I_A": "external adult entries, unknown",
+      "T": "juvenile-to-adult transition, unknown",
+      "O_J": "juvenile outflow of any kind, unknown",
+      "O_A": "adult outflow of any kind, unknown"
+    },
+    "repeatability": "A fixed-count demand envelope is not a demographic simulation. No selected transition, inflow/outflow rates or new resource eligibility. If stationary branch desired, independently justify net balance and age composition; no inferred resource supply from exits."
+  },
+  "illithid": {
+    "source_id": "MM2E_1994",
+    "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "printed_page": 251,
+    "pdf_page": 254,
+    "evidence_level": "Fresh direct visual review of authorized original page image; extracted text corroboration; no scans committed.",
+    "source_facts": {
+      "adult_life_span_total_years_approx": 125,
+      "tadpole_years": 10,
+      "lifetime_tadpole_ceiling": 2,
+      "most_tadpoles_die": true,
+      "direct_tadpole_to_adult": true,
+      "separate_transformation_host_required_by_page": false,
+      "city_adult_range": [
+        200,
+        2000
+      ],
+      "minimum_captive_association_per_adult": 2,
+      "elder_brain_pool_briny": true,
+      "feeding_interval_quantified": false,
+      "psionic_variant_renewal_exception_stated": false
+    },
+    "adult": 2000,
+    "elder_brain": 1,
+    "tadpoles": null,
+    "survival_to_adult": null,
+    "survival_upper_bound_exclusive": 0.5,
+    "replacement_factor_upper_bound_exclusive": 1,
+    "closed_literal_indefinite_persistence": false,
+    "opening_arithmetic_pass": true,
+    "physical_accommodation_verified": false,
+    "new_reproduction_mechanism": null,
+    "source_supported_external_renewal_certified": false,
+    "finite_horizon_demographic_projection": null,
+    "bound": "R <= 2s < 1 for a closed cohort under literal published majority mortality; no rate or extinction date inferred. Immigration only moves individuals and cannot solve a closed global population deficit.",
+    "special_dependencies": "Source-compatible abstract diet/host/pool/elder maintenance mechanisms still unquantified or unserved. Preserve grimlock shared-kind dependency and explicit identity eligibility; zero new eligible resource events."
+  },
+  "conditional_candidates": [
+    {
+      "id": "R6:free_support",
+      "status": "authorized_for_conditional_testing_only",
+      "manifest": "research/reconciliation/v120n_integrated_candidate.json",
+      "individuals": 153203,
+      "adults": 83135,
+      "juveniles": 70068,
+      "workers": 66506,
+      "sites": 6,
+      "replay_scope": "known local managed food/water/work/husbandry; two cycles; not all requirements",
+      "approval_to_adopt": false,
+      "plausibility_checks": [
+        "real eligible role intervals and seasonal work",
+        "self-support food, water, housing materials and renewal",
+        "yield/forage bad-year sensitivity",
+        "non-overlap and local freight"
+      ]
+    },
+    {
+      "id": "R4/R6:traditional_plant_forward",
+      "status": "authorized_for_conditional_testing_only",
+      "manifest": "research/reconciliation/v120l_agriculture_candidate.json",
+      "companion": "research/reconciliation/v120n_integrated_candidate.json",
+      "approval_to_adopt": false,
+      "plausibility_checks": [
+        "historical tool/service productivity within finite budgets",
+        "crop mix and nutritional adequacy",
+        "water infrastructure, labour and animal care",
+        "storage, transport, bad harvest and soil constraints"
+      ]
+    },
+    {
+      "id": "R2:warm_marine",
+      "status": "authorized_for_conditional_testing_only",
+      "manifest": "research/reconciliation/v120j_marine_candidate.json",
+      "selected_id": "lower_squid_core_bounded_route",
+      "warm_area_km2": 307478.4759928663,
+      "approval_to_adopt": false,
+      "plausibility_checks": [
+        "positive mixed diet, seal/fish/squid stage renewal",
+        "productive oxygenated shelf and deep volume",
+        "bounded seasonal prey movement and competing demand",
+        "sahuagin and cold freshwater are separate unsolved habitats"
+      ]
+    },
+    {
+      "id": "R3:terrestrial",
+      "status": "authorized_for_conditional_testing_only",
+      "manifest": "research/reconciliation/v120k_terrestrial_candidate.json",
+      "forest_area_km2": 2331716.2179040737,
+      "wemic_area_km2": 378594.8471414851,
+      "approval_to_adopt": false,
+      "plausibility_checks": [
+        "renewable mixed prey, finite forage carry and group access",
+        "wemic density feedback and no duplicate harvest",
+        "regional wild-food shortfall, refuges and local routes",
+        "no duplicate farm or mandatory stock credit"
+      ]
+    }
+  ],
+  "conventions": [
+    {
+      "id": "C1",
+      "status": "resolved",
+      "subject": "opening census",
+      "rule": "exact owner counts, captive context intentional; historical fraction retained; no ordinary free-human demography requirement"
+    },
+    {
+      "id": "C2",
+      "status": "resolved",
+      "subject": "source interpretation",
+      "rule": "literal illithid lifetime ceiling and majority mortality; closed indefinite replacement fails, not an opening-count contradiction"
+    },
+    {
+      "id": "C3",
+      "status": "resolved",
+      "subject": "candidate scope",
+      "rule": "R2/R3/R4/R6 reversible testing authorized only; no permanent adoption or supply"
+    },
+    {
+      "id": "C4",
+      "status": "resolved",
+      "subject": "accounting",
+      "rule": "opening stock, periodic resource balance, indefinite biological persistence and physical geography are distinct; known unmet/unknown held separately"
+    },
+    {
+      "id": "C5",
+      "status": "unresolved",
+      "subject": "human and grimlock transitions",
+      "rule": "age composition within cohorts, transitions and changes unknown; stationary comparison is not a source or owner constraint; any chosen temporal scenario remains separate"
+    },
+    {
+      "id": "C6",
+      "status": "unresolved",
+      "subject": "illithid temporal exception",
+      "rule": "no canon change; owner must decide eventual acceptance of finite opening or explicit source-compatible exception only if documented; no stationary label for declining branch"
+    },
+    {
+      "id": "C7",
+      "status": "unresolved",
+      "subject": "identity alternatives",
+      "rule": "nested city captives reference remains conditional, distinct untyped branch separate; no new allocation"
+    },
+    {
+      "id": "C8",
+      "status": "unresolved",
+      "subject": "mechanisms and acceptance",
+      "rule": "empirical rate, producer, local capacity and physical certificates required; owner approval for permanent speculative technology/diet/area/support or final time horizon withheld"
+    }
+  ],
+  "gates": {
+    "opening_census_arithmetic": "PASS",
+    "opening_physical_accommodation": "UNVERIFIED",
+    "periodic_global_resource_balance": "FAIL",
+    "indefinite_closed_illithid_persistence": "FAIL_LITERAL_SOURCE",
+    "human_stationary_demography": "UNVERIFIED_NOT_REQUIRED_FOR_OPENING",
+    "global_ecological_feasibility": "FAIL",
+    "minimum_world_optimization": "NOT_STARTED"
+  },
+  "r9_prerequisites": [
+    {
+      "id": "R9-01",
+      "topic": "time and identity",
+      "requirements": [
+        "same opening census, no new biological rate assumed",
+        "separate explicitly finite convention from stationary biological test",
+        "all flows identity compatible; no mandatory identities or demographic attrition as resource credit"
+      ]
+    },
+    {
+      "id": "R9-02",
+      "topic": "remaining dependencies",
+      "requirements": [
+        "retain all V120o finite and unknown row IDs, 515 holds and 1268 unresolved entries",
+        "prioritize Limbo food/water, S0392 and cold freshwater, remote wild food, city/cave air/water/access and specialised mechanisms",
+        "bounded native, trade, magic alternatives only with compatible source, producer, throughput, energy/material/service and replenishment; no unverified route or infinite resource"
+      ]
+    },
+    {
+      "id": "R9-03",
+      "topic": "candidate plausibility",
+      "requirements": [
+        "test retained R2/R3/R4/R6 assumptions against focused existing/source evidence and analytical inequalities first",
+        "prove independent net production and local routes; do not grant historical omitted supply unless certificates reconcile",
+        "charge all support populations own food, water, housing, labour and replacement"
+      ]
+    },
+    {
+      "id": "R9-04",
+      "topic": "resource conservation and replay",
+      "requirements": [
+        "GE-RESOURCE-1 conserved units, exclusive area/stock and role intervals, bounded transfer/storage/loss, separate planar/subsurface/aerial footprints",
+        "only replay locally necessary-bound-pass branches, two cycles with explicit periodic balances and stage replacement where source possible",
+        "unknown quantities not zero; no global pass from accounting-only checks"
+      ]
+    },
+    {
+      "id": "R9-05",
+      "topic": "decision and outcome",
+      "requirements": [
+        "record non-area contradictions honestly; no arbitrary expansion or minimum search",
+        "report finite resource closure separately from actual physical accommodation and long-run persistence; no active ledger replacement unless separately approved"
+      ]
+    }
+  ],
+  "bounded_mechanism_policy": {
+    "native": "exclusive suitable productive parcel or bounded planar capacity; net renewed output after own needs, inputs, seasonality and local access",
+    "trade": "unique supplier surplus, finite route throughput, losses, labour and recipient compatibility; no duplicate credit",
+    "magic": "specific edition-supported ability/producer, frequency, input, finite capacity and cost; transport ability is not production; no automatic credit",
+    "all_new_supply_credit": 0
+  },
+  "inherited_summary": {
+    "mandatory_pools": 1173,
+    "mandatory_identity_rows": 1848,
+    "catalogue_profiles": 693,
+    "historical_failed_screens": 72,
+    "holds": 515,
+    "unresolved": 1268,
+    "annual_assessment": {
+      "closed": 4922,
+      "held": 7247,
+      "unknown": 952,
+      "known": 12169,
+      "rows": 13121
+    },
+    "candidate_area_km2": 5677859.594557437,
+    "radius_km": 672.1827953226566
+  },
+  "active_ledger_changed": false,
+  "global_census_changed": false,
+  "area_credit_authorized": false,
+  "resource_credit_authorized": false,
+  "permanent_new_candidate_adoptions": false,
+  "r9_started": false,
+  "m4_started": false
+}
