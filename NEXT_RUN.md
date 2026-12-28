@@ -1,3 +1,51 @@
+# Next run — M3-R9 missing supplies delivered (V120q); await R10 authorization
+
+Read [R9 missing supplies](docs/MISSING_SUPPLIES_V120Q.md) and the
+hash-linked manifest `research/reconciliation/v120q_missing_supplies.json`.
+V120h active, V119w permanent Option A, exact owner counts including the
+intentional captive-human age pyramid, all earlier candidate artifacts,
+72 failed historical screens and independent Twin Peaks boundary unchanged.
+R9 is separate, not an adopted surface or resource credit.
+
+R9 reconciles 260 Y1Q4 duplicate held rows, retaining originals and exact
+origin-linked supersession (8.631M kg wet animal and 1.091M kg dry forage
+duplicated demand, not food production). Corrected global assessment 4,922
+closed/6,987 held/952 unknown; with 300 conditional local closures 5,222/
+6,687/952. 600 new allocations across two cycles. Preserve original holds,
+source conflicts, and literal illithid indefinite renewal FAIL.
+
+Conditional prey production in warm-temperate S0392 existing reserve,
+cold and temperate freshwater: 18.226M kg edible/year, no opening-stock
+withdrawal or mandatory harvest. Local gravity spring 18.98 ML/y and passive
+fresh throughput 45.025 m³/s (1.420B m³/y). Conditional core replacement,
+not verified stage population, oxygen/productive volume, cave quality,
+maintenance, access or actual placement. Added surface 29,173.034 km²
+(almost all freshwater no-carry winter bound) to separate candidate:
+5,707,032.629 km², radius 673.907 km; cross-sections 180.1 m² separately.
+No individual support population added. No planar area credited.
+
+Limbo 391.658M kg dry crops/304.623M kg wet animal food still unmet;
+native cattle/rotation and finite trade analytical comparisons need
+verified terrain, productivity, work, water, stock and cargo capacity.
+Remote R3 wild-food subset 32.396M kg/y would require optimistic
+1.821M km² local replication before habitat/access/labour certificates,
+not granted. City crop and animal-energy deficits still held; conditional
+traditional crop-area/work bounds only. Original specialized demands and
+unknowns remain. Full gate: ecology FAIL, physical accommodation
+UNVERIFIED, indefinite closed illithid persistence FAIL; acceptance
+convention awaiting owner, not a simulation target.
+
+Targeted gate:
+`bash scripts/verify_missing_supplies_v120q.sh /authorized/MM.pdf`
+(nine commands, three independent new negative fixtures, R7/R8 inherited
+and deterministic R2 replay checks; no full historical suite). R10 if
+authorized: establish actual planar capacity, resolve high remote and
+freshwater access/production constraints without duplicate area/labour,
+city and specialized producer/physical certificates. Do not begin M4
+or optimize an infeasible world. No source/owner changes without approval.
+
+## Prior V120p handoff (historical)
+
 # Next run — M3-R8 conventions delivered (V120p); await R9 authorization
 
 Read [R8 demographic conventions](docs/DEMOGRAPHIC_CONVENTIONS_V120P.md)

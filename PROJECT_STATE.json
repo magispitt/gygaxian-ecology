@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R8 delivered: V120p conventions; captive age structure intentional, exact opening arithmetic PASS; physical accommodation UNVERIFIED, periodic global ecology FAIL, literal closed illithid persistence FAIL; R9/M4 not started",
+  "phase": "M3-R9 delivered: V120q conditional missing supplies; accounting PASS, global ecology FAIL, physical accommodation UNVERIFIED, literal closed illithid persistence FAIL; R10/M4 not started",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -6931,6 +6931,113 @@
     "full_historical_suite_rerun": false,
     "test_command": "bash scripts/verify_demographic_conventions_v120p.sh /authorized/MM.pdf",
     "r9_started": false,
+    "m4_started": false
+  },
+  "v120q_missing_supplies": {
+    "manifest": "research/reconciliation/v120q_missing_supplies.json",
+    "ledger": {
+      "path": "research/reconciliation/v120q_missing_supply_ledger.json.gz",
+      "sha256": "982a39a7dfb3969aef7f422fb32290d8fd54a57ea8b6a6b14ad40a3e2454bae9"
+    },
+    "delta": {
+      "path": "research/reconciliation/v120q_missing_supply_delta.json.gz",
+      "sha256": "0d643da564edf237cbc13e77e29c2f62a2887d958ac77d62377c8568d0409586"
+    },
+    "active_baseline": "V120h",
+    "mandatory_census": "V119w",
+    "original_assessment": {
+      "closed": 4922,
+      "held": 7247,
+      "unknown": 952
+    },
+    "corrected_assessment": {
+      "closed": 4922,
+      "held": 6987,
+      "unknown": 952
+    },
+    "conditional_assessment": {
+      "closed": 5222,
+      "held": 6687,
+      "unknown": 952
+    },
+    "duplicate_held_rows_superseded": 260,
+    "new_conditional_allocations_two_cycles": 600,
+    "annual_fish_edible_kg": 18225689.699961293,
+    "annual_potable_water_l": 18980000,
+    "annual_ventilation_m3": 1419908400,
+    "area": {
+      "prior_km2": 5677859.594557437,
+      "added_surface_km2": 29173.03438431806,
+      "total_surface_km2": 5707032.628941755,
+      "radius_km": 673.9074318045524,
+      "additions": [
+        {
+          "face_id": "R9:fish:cold_freshwater:extension",
+          "habitat_id": "R6:cold:analytical_reserve",
+          "area_km2": 811.0909723173872,
+          "medium": "freshwater",
+          "purpose": "conditional_water_column"
+        },
+        {
+          "face_id": "R9:fish:temperate_freshwater:extension",
+          "habitat_id": "freshwater_temperate",
+          "area_km2": 28361.70973298833,
+          "medium": "freshwater",
+          "purpose": "conditional_water_column"
+        },
+        {
+          "face_id": "R9:city_spring_catchment",
+          "habitat_id": "R9:city_gravity_spring",
+          "area_km2": 0.233679012345679,
+          "medium": "land",
+          "purpose": "natural_recharge_catchment"
+        },
+        {
+          "face_id": "R9:air:city:inlet",
+          "habitat_id": "R9:passive_air:city",
+          "area_km2": 4e-05,
+          "medium": "subsurface_cross_section",
+          "purpose": "air_inlet"
+        },
+        {
+          "face_id": "R9:air:city:outlet",
+          "habitat_id": "R9:passive_air:city",
+          "area_km2": 4e-05,
+          "medium": "subsurface_cross_section",
+          "purpose": "air_outlet"
+        },
+        {
+          "face_id": "R9:air:cavemen:inlet",
+          "habitat_id": "R9:passive_air:cavemen",
+          "area_km2": 5.005e-05,
+          "medium": "subsurface_cross_section",
+          "purpose": "air_inlet"
+        },
+        {
+          "face_id": "R9:air:cavemen:outlet",
+          "habitat_id": "R9:passive_air:cavemen",
+          "area_km2": 5.005e-05,
+          "medium": "subsurface_cross_section",
+          "purpose": "air_outlet"
+        }
+      ],
+      "by_medium": {
+        "freshwater": 29172.800705305715,
+        "land": 0.233679012345679
+      },
+      "planar_area_credited_km2": 0,
+      "physical_verified": false
+    },
+    "targeted_commands": 9,
+    "new_negative_fixtures_rejected": 3,
+    "full_historical_suite_rerun": false,
+    "test_command": "bash scripts/verify_missing_supplies_v120q.sh /authorized/MM.pdf",
+    "global_ecological_feasibility": false,
+    "physical_accommodation_verified": false,
+    "active_ledger_changed": false,
+    "global_census_changed": false,
+    "permanent_new_candidate_adoptions": false,
+    "r10_started": false,
     "m4_started": false
   }
 }

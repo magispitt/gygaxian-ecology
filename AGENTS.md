@@ -463,3 +463,18 @@ supplies require unique conserved producers, bounded native/trade/magic
 and access; all unresolved and unknown requirements held. Final duration/
 exception and permanent adoptions require owner decision. Scoped gate only;
 stop before authorized R9/M4. No global resource/physical feasibility claim.
+
+### V120q M3-R9 conditional missing supplies (active V120h unchanged)
+
+Use `docs/MISSING_SUPPLIES_V120Q.md`, V120q manifest/ledger/delta, and
+`bash scripts/verify_missing_supplies_v120q.sh /authorized/MM.pdf`.
+260 exact Y1Q4 held duplicates superseded with explicit provenance, not
+production. Separate conditional fish/core replacement, gravity water and
+passive air witness; no verified physical geometry, maintenance or species
+stage renewal. Additional freshwater footprint conditional only; no
+planetary planar credit, no new individual support populations. Limbo,
+remote regional wild food, underground food and specialized requirements
+remain held, not zero. Preserve V119w, all prior candidate/active artifacts,
+owner stipulations, original obligations, unknowns and 72 historical
+failures. Periodic global ecology FAIL, physical accommodation UNVERIFIED,
+literal closed illithid persistence FAIL. Wait for R10, no M4.

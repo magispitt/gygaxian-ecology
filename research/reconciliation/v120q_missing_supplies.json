@@ -1,0 +1,2948 @@
+{
+  "version": "V120q",
+  "scope": "M3-R9 separate conditional missing supply model; no R10/M4",
+  "parent": "8ec44c6e66f352f32e7298ed299bb10217a89ac9",
+  "inputs": {
+    "research/reconciliation/v120o_ecological_assessment.json": "8181f6f50aded7a6f86007ca9d6542fa7cd0ecd62509daa677ea25e08dec22da",
+    "research/reconciliation/v120p_demographic_conventions.json": "dfb2a719287388ebbcb336b06f84186d8cbd7e091735789ad5e930f320934ce2",
+    "research/reconciliation/v120k_terrestrial_candidate.json": "d46f4fde7e5484e877b8fa35e86312806060e70eca35cb6acdd5bb07ff945e7b",
+    "research/reconciliation/v120m_special_dependency_candidates.json": "81bc91d440239c135ccce2cac574393c1069cdfc9de1c83765f62ac79bce8f59",
+    "research/reconciliation/v120n_integrated_candidate.json": "6da13c79e3d91662f7590147f9fccc8f4848210a21acb3844a5a19b7530f3eaf",
+    "research/reconciliation/v120h_global_resource.json": "45676c0eda3d0570f6b396b15331bb726959c03e25d6f0a832a0f9ca134f8040",
+    "research/reconciliation/v119y_aquatic_ecology.json": "528ebe21bd804e4adfbe7dd16db303eaa56cd14d8f881fa4d4d921752e1493ac",
+    "research/reconciliation/v120j_marine_candidate.json": "e51b97bae109e4e7e83d6c9acff8e568c100fe0e3e59999b590fb05f3ca4b1b4",
+    "research/reconciliation/v120l_agriculture_candidate.json": "1034effcde74f56b2417bfcbef003cb34b1a209cb3eaa1c0a055402f743dca01",
+    "research/reconciliation/v120o_ecological_assessment_ledger.json.gz": "92c1efccbbb411922e701bb74002b86a80c4abf161825fd94deadad026741d7e",
+    "research/reconciliation/v120o_ecological_assessment_crosswalk_delta.json.gz": "7812dd5061d0c92bf8bfe48edc01aae4993d33296bcd509c326083c3d13b00c2",
+    "research/reconciliation/v120n_integrated_candidate_crosswalk.json.gz": "b348343e1b6c56b843f7770255455fda26193fffa3c9e78234c3aa21879806b1",
+    "research/reconciliation/v120n_integrated_candidate_ledger.json.gz": "94c8f0515ad676be1c2f8b24b96e02de5ee5bc5e404afbc8aeadacd64849b056",
+    "research/reconciliation/v120h_global_ledger.json.gz": "ab33eb947c9454a7494b0a0fcb94923965b5c4c13d24ef5e6bb68ece46a66b50"
+  },
+  "ledger": {
+    "path": "research/reconciliation/v120q_missing_supply_ledger.json.gz",
+    "sha256": "982a39a7dfb3969aef7f422fb32290d8fd54a57ea8b6a6b14ad40a3e2454bae9"
+  },
+  "delta": {
+    "path": "research/reconciliation/v120q_missing_supply_delta.json.gz",
+    "sha256": "0d643da564edf237cbc13e77e29c2f62a2887d958ac77d62377c8568d0409586"
+  },
+  "active": "V120h",
+  "mandatory": "V119w",
+  "conventions": "V120p",
+  "historical_candidate": "V120o",
+  "validation": {
+    "mandatory_identity_rows": 1848,
+    "mandatory_pools": 1173,
+    "physical_lots": 244,
+    "worker_claims": 15,
+    "production_events": 572,
+    "area_claims": 121,
+    "resource_validation": {
+      "periods": [
+        {
+          "period": "Y0Q1",
+          "stock_rows": 244,
+          "demands": 2982,
+          "unmet_demands": 1440,
+          "unknown_demands": 238,
+          "max_residual": 4.470348358154297e-7
+        },
+        {
+          "period": "Y0Q2",
+          "stock_rows": 244,
+          "demands": 2982,
+          "unmet_demands": 1438,
+          "unknown_demands": 238,
+          "max_residual": 7.450580596923828e-7
+        },
+        {
+          "period": "Y0Q3",
+          "stock_rows": 244,
+          "demands": 2982,
+          "unmet_demands": 1438,
+          "unknown_demands": 238,
+          "max_residual": 0.000004589557647705078
+        },
+        {
+          "period": "Y0Q4",
+          "stock_rows": 244,
+          "demands": 4175,
+          "unmet_demands": 2631,
+          "unknown_demands": 238,
+          "max_residual": 5.960464477539062e-7
+        },
+        {
+          "period": "Y1Q1",
+          "stock_rows": 244,
+          "demands": 2982,
+          "unmet_demands": 1440,
+          "unknown_demands": 238,
+          "max_residual": 4.470348358154297e-7
+        },
+        {
+          "period": "Y1Q2",
+          "stock_rows": 244,
+          "demands": 2982,
+          "unmet_demands": 1438,
+          "unknown_demands": 238,
+          "max_residual": 7.450580596923828e-7
+        },
+        {
+          "period": "Y1Q3",
+          "stock_rows": 244,
+          "demands": 2982,
+          "unmet_demands": 1438,
+          "unknown_demands": 238,
+          "max_residual": 0.000004589557647705078
+        },
+        {
+          "period": "Y1Q4",
+          "stock_rows": 244,
+          "demands": 3915,
+          "unmet_demands": 2371,
+          "unknown_demands": 238,
+          "max_residual": 5.960464477539062e-7
+        }
+      ],
+      "unresolved_holds": 1080,
+      "all_finite_demands_met": false
+    }
+  },
+  "duplicate_rows_superseded": 260,
+  "duplicate_quantities": {
+    "RES:animal_edible": 8630705.737110103,
+    "RES:forage_dry": 1091143.5861234807
+  },
+  "original_assessment": {
+    "closed": 4922,
+    "held": 7247,
+    "unknown": 952
+  },
+  "corrected_assessment": {
+    "closed": 4922,
+    "held": 6987,
+    "unknown": 952
+  },
+  "new_assessment": {
+    "closed": 5222,
+    "held": 6687,
+    "unknown": 952
+  },
+  "original_by_resource": {
+    "RES:fish_edible": {
+      "unit": "kg_edible_wet",
+      "known": 588,
+      "unknown": 0,
+      "required": 160436764.97972357,
+      "satisfied": 141215457.8042189,
+      "unmet": 19221307.17550434,
+      "closed": 194,
+      "held": 394
+    },
+    "RES:aquatic_diet_unresolved": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 132,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:marine_mammal_edible": {
+      "unit": "kg_edible_wet",
+      "known": 8,
+      "unknown": 0,
+      "required": 239569.57500000004,
+      "satisfied": 239569.57499999955,
+      "unmet": 4.711182555183768e-10,
+      "closed": 8,
+      "held": 0
+    },
+    "RES:squid_edible": {
+      "unit": "kg_edible_wet",
+      "known": 8,
+      "unknown": 0,
+      "required": 29132583.292827565,
+      "satisfied": 29132583.29282756,
+      "unmet": 1.0186340659856796e-9,
+      "closed": 8,
+      "held": 0
+    },
+    "RES:plankton_edible": {
+      "unit": "kg_edible_wet",
+      "known": 8,
+      "unknown": 0,
+      "required": 111239999.99999999,
+      "satisfied": 111239999.99999999,
+      "unmet": 0,
+      "closed": 8,
+      "held": 0
+    },
+    "RES:forage_dry:browse": {
+      "unit": "kg_dry",
+      "known": 28,
+      "unknown": 0,
+      "required": 37609621246.58747,
+      "satisfied": 37609621246.58747,
+      "unmet": 0,
+      "closed": 28,
+      "held": 0
+    },
+    "RES:forage_dry:mast": {
+      "unit": "kg_dry",
+      "known": 28,
+      "unknown": 0,
+      "required": 19870835069.000343,
+      "satisfied": 19870835069.000343,
+      "unmet": 0,
+      "closed": 28,
+      "held": 0
+    },
+    "RES:animal_edible": {
+      "unit": "kg_edible_wet",
+      "known": 6080,
+      "unknown": 0,
+      "required": 501123394.89541954,
+      "satisfied": 108500364.72304167,
+      "unmet": 392623030.1723821,
+      "closed": 2848,
+      "held": 3232
+    },
+    "RES:forage_dry": {
+      "unit": "kg_dry",
+      "known": 1600,
+      "unknown": 0,
+      "required": 31936880859.80279,
+      "satisfied": 23214077400.776672,
+      "unmet": 8722803459.026005,
+      "closed": 460,
+      "held": 1140
+    },
+    "RES:ag_diet_unresolved": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 44,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:V120l_crop:cereal": {
+      "unit": "kg_dry",
+      "known": 284,
+      "unknown": 0,
+      "required": 1511174515.4366763,
+      "satisfied": 1510550365.4366763,
+      "unmet": 624150.0000001247,
+      "closed": 280,
+      "held": 4
+    },
+    "RES:V120l_crop:pulse": {
+      "unit": "kg_dry",
+      "known": 152,
+      "unknown": 0,
+      "required": 351911202.234375,
+      "satisfied": 351762595.09151787,
+      "unmet": 148607.14285714476,
+      "closed": 148,
+      "held": 4
+    },
+    "RES:V120l_crop:oilseed": {
+      "unit": "kg_dry",
+      "known": 152,
+      "unknown": 0,
+      "required": 300292879.515625,
+      "satisfied": 300165737.8489582,
+      "unmet": 127141.66666675798,
+      "closed": 148,
+      "held": 4
+    },
+    "RES:V120l_human_animal_energy": {
+      "unit": "MJ",
+      "known": 152,
+      "unknown": 0,
+      "required": 1720908745.6250012,
+      "satisfied": 1720178745.6250012,
+      "unmet": 730000.0000001201,
+      "closed": 148,
+      "held": 4
+    },
+    "RES:potable_water": {
+      "unit": "litre",
+      "known": 336,
+      "unknown": 0,
+      "required": 166013581392.2334,
+      "satisfied": 165994601392.23337,
+      "unmet": 18980000.000003815,
+      "closed": 332,
+      "held": 4
+    },
+    "RES:ag_worker_day": {
+      "unit": "worker_day",
+      "known": 120,
+      "unknown": 0,
+      "required": 200088037.59798178,
+      "satisfied": 200088037.59798178,
+      "unmet": 0,
+      "closed": 120,
+      "held": 0
+    },
+    "RES:managed_animal_edible": {
+      "unit": "kg_edible_wet",
+      "known": 1291,
+      "unknown": 0,
+      "required": 20872484.420277342,
+      "satisfied": 19195650.1122218,
+      "unmet": 1676834.308055847,
+      "closed": 164,
+      "held": 1127
+    },
+    "RES:V120n_housing_material": {
+      "unit": "kg_dry",
+      "known": 0,
+      "unknown": 24,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:forest_diet_unresolved": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 32,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:crop_dry": {
+      "unit": "kg_dry",
+      "known": 1222,
+      "unknown": 0,
+      "required": 396727565.0477531,
+      "satisfied": 0,
+      "unmet": 396727565.0477531,
+      "closed": 0,
+      "held": 1222
+    },
+    "RES:fungal_substrate_dry": {
+      "unit": "kg_dry",
+      "known": 0,
+      "unknown": 88,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:humanoid_flesh": {
+      "unit": "kg_edible_wet",
+      "known": 12,
+      "unknown": 12,
+      "required": 30279791.666666664,
+      "satisfied": 0,
+      "unmet": 30279791.666666664,
+      "closed": 0,
+      "held": 12
+    },
+    "RES:brain_victim_equivalent": {
+      "unit": "individual",
+      "known": 4,
+      "unknown": 4,
+      "required": 104285.71428571429,
+      "satisfied": 0,
+      "unmet": 104285.71428571429,
+      "closed": 0,
+      "held": 4
+    },
+    "RES:maintenance": {
+      "unit": "unit",
+      "known": 0,
+      "unknown": 152,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:unknown_food": {
+      "unit": "unit",
+      "known": 0,
+      "unknown": 280,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:psionic_point": {
+      "unit": "unit",
+      "known": 4,
+      "unknown": 80,
+      "required": 157680,
+      "satisfied": 0,
+      "unmet": 157680,
+      "closed": 0,
+      "held": 4
+    },
+    "RES:magical_dependency": {
+      "unit": "unit",
+      "known": 0,
+      "unknown": 24,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:habitat_water": {
+      "unit": "m3",
+      "known": 0,
+      "unknown": 12,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:mineral_food": {
+      "unit": "kg_dry",
+      "known": 0,
+      "unknown": 16,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:substrate_dry": {
+      "unit": "kg_dry",
+      "known": 0,
+      "unknown": 16,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:corpse_food": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 12,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:blood_food": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 20,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:enchanted_metal": {
+      "unit": "unit",
+      "known": 0,
+      "unknown": 4,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:ventilation_air": {
+      "unit": "m3",
+      "known": 8,
+      "unknown": 0,
+      "required": 1419908400,
+      "satisfied": 0,
+      "unmet": 1419908400,
+      "closed": 0,
+      "held": 8
+    },
+    "RES:psionic_feed_event": {
+      "unit": "unit",
+      "known": 72,
+      "unknown": 0,
+      "required": 7508.571428571424,
+      "satisfied": 0,
+      "unmet": 7508.571428571424,
+      "closed": 0,
+      "held": 72
+    },
+    "RES:homewind_feed_event": {
+      "unit": "unit",
+      "known": 4,
+      "unknown": 0,
+      "required": 12.166666666666664,
+      "satisfied": 0,
+      "unmet": 12.166666666666664,
+      "closed": 0,
+      "held": 4
+    },
+    "RES:mineral_meal_event": {
+      "unit": "unit",
+      "known": 4,
+      "unknown": 0,
+      "required": 40,
+      "satisfied": 0,
+      "unmet": 40,
+      "closed": 0,
+      "held": 4
+    },
+    "RES:blood_game_point": {
+      "unit": "unit",
+      "known": 4,
+      "unknown": 0,
+      "required": 8760,
+      "satisfied": 0,
+      "unmet": 8760,
+      "closed": 0,
+      "held": 4
+    }
+  },
+  "corrected_by_resource": {
+    "RES:fish_edible": {
+      "unit": "kg_edible_wet",
+      "known": 588,
+      "unknown": 0,
+      "required": 160436764.97972357,
+      "satisfied": 141215457.8042189,
+      "unmet": 19221307.17550434,
+      "closed": 194,
+      "held": 394
+    },
+    "RES:aquatic_diet_unresolved": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 132,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:marine_mammal_edible": {
+      "unit": "kg_edible_wet",
+      "known": 8,
+      "unknown": 0,
+      "required": 239569.57500000004,
+      "satisfied": 239569.57499999955,
+      "unmet": 4.711182555183768e-10,
+      "closed": 8,
+      "held": 0
+    },
+    "RES:squid_edible": {
+      "unit": "kg_edible_wet",
+      "known": 8,
+      "unknown": 0,
+      "required": 29132583.292827565,
+      "satisfied": 29132583.29282756,
+      "unmet": 1.0186340659856796e-9,
+      "closed": 8,
+      "held": 0
+    },
+    "RES:plankton_edible": {
+      "unit": "kg_edible_wet",
+      "known": 8,
+      "unknown": 0,
+      "required": 111239999.99999999,
+      "satisfied": 111239999.99999999,
+      "unmet": 0,
+      "closed": 8,
+      "held": 0
+    },
+    "RES:forage_dry:browse": {
+      "unit": "kg_dry",
+      "known": 28,
+      "unknown": 0,
+      "required": 37609621246.58747,
+      "satisfied": 37609621246.58747,
+      "unmet": 0,
+      "closed": 28,
+      "held": 0
+    },
+    "RES:forage_dry:mast": {
+      "unit": "kg_dry",
+      "known": 28,
+      "unknown": 0,
+      "required": 19870835069.000343,
+      "satisfied": 19870835069.000343,
+      "unmet": 0,
+      "closed": 28,
+      "held": 0
+    },
+    "RES:animal_edible": {
+      "unit": "kg_edible_wet",
+      "known": 5903,
+      "unknown": 0,
+      "required": 492492689.1583095,
+      "satisfied": 108500364.72304167,
+      "unmet": 383992324.4352721,
+      "closed": 2848,
+      "held": 3055
+    },
+    "RES:forage_dry": {
+      "unit": "kg_dry",
+      "known": 1517,
+      "unknown": 0,
+      "required": 31935789716.21664,
+      "satisfied": 23214077400.776672,
+      "unmet": 8721712315.439884,
+      "closed": 460,
+      "held": 1057
+    },
+    "RES:ag_diet_unresolved": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 44,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:V120l_crop:cereal": {
+      "unit": "kg_dry",
+      "known": 284,
+      "unknown": 0,
+      "required": 1511174515.4366763,
+      "satisfied": 1510550365.4366763,
+      "unmet": 624150.0000001247,
+      "closed": 280,
+      "held": 4
+    },
+    "RES:V120l_crop:pulse": {
+      "unit": "kg_dry",
+      "known": 152,
+      "unknown": 0,
+      "required": 351911202.234375,
+      "satisfied": 351762595.09151787,
+      "unmet": 148607.14285714476,
+      "closed": 148,
+      "held": 4
+    },
+    "RES:V120l_crop:oilseed": {
+      "unit": "kg_dry",
+      "known": 152,
+      "unknown": 0,
+      "required": 300292879.515625,
+      "satisfied": 300165737.8489582,
+      "unmet": 127141.66666675798,
+      "closed": 148,
+      "held": 4
+    },
+    "RES:V120l_human_animal_energy": {
+      "unit": "MJ",
+      "known": 152,
+      "unknown": 0,
+      "required": 1720908745.6250012,
+      "satisfied": 1720178745.6250012,
+      "unmet": 730000.0000001201,
+      "closed": 148,
+      "held": 4
+    },
+    "RES:potable_water": {
+      "unit": "litre",
+      "known": 336,
+      "unknown": 0,
+      "required": 166013581392.2334,
+      "satisfied": 165994601392.23337,
+      "unmet": 18980000.000003815,
+      "closed": 332,
+      "held": 4
+    },
+    "RES:ag_worker_day": {
+      "unit": "worker_day",
+      "known": 120,
+      "unknown": 0,
+      "required": 200088037.59798178,
+      "satisfied": 200088037.59798178,
+      "unmet": 0,
+      "closed": 120,
+      "held": 0
+    },
+    "RES:managed_animal_edible": {
+      "unit": "kg_edible_wet",
+      "known": 1291,
+      "unknown": 0,
+      "required": 20872484.420277342,
+      "satisfied": 19195650.1122218,
+      "unmet": 1676834.308055847,
+      "closed": 164,
+      "held": 1127
+    },
+    "RES:V120n_housing_material": {
+      "unit": "kg_dry",
+      "known": 0,
+      "unknown": 24,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:forest_diet_unresolved": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 32,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:crop_dry": {
+      "unit": "kg_dry",
+      "known": 1222,
+      "unknown": 0,
+      "required": 396727565.0477531,
+      "satisfied": 0,
+      "unmet": 396727565.0477531,
+      "closed": 0,
+      "held": 1222
+    },
+    "RES:fungal_substrate_dry": {
+      "unit": "kg_dry",
+      "known": 0,
+      "unknown": 88,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:humanoid_flesh": {
+      "unit": "kg_edible_wet",
+      "known": 12,
+      "unknown": 12,
+      "required": 30279791.666666664,
+      "satisfied": 0,
+      "unmet": 30279791.666666664,
+      "closed": 0,
+      "held": 12
+    },
+    "RES:brain_victim_equivalent": {
+      "unit": "individual",
+      "known": 4,
+      "unknown": 4,
+      "required": 104285.71428571429,
+      "satisfied": 0,
+      "unmet": 104285.71428571429,
+      "closed": 0,
+      "held": 4
+    },
+    "RES:maintenance": {
+      "unit": "unit",
+      "known": 0,
+      "unknown": 152,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:unknown_food": {
+      "unit": "unit",
+      "known": 0,
+      "unknown": 280,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:psionic_point": {
+      "unit": "unit",
+      "known": 4,
+      "unknown": 80,
+      "required": 157680,
+      "satisfied": 0,
+      "unmet": 157680,
+      "closed": 0,
+      "held": 4
+    },
+    "RES:magical_dependency": {
+      "unit": "unit",
+      "known": 0,
+      "unknown": 24,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:habitat_water": {
+      "unit": "m3",
+      "known": 0,
+      "unknown": 12,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:mineral_food": {
+      "unit": "kg_dry",
+      "known": 0,
+      "unknown": 16,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:substrate_dry": {
+      "unit": "kg_dry",
+      "known": 0,
+      "unknown": 16,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:corpse_food": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 12,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:blood_food": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 20,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:enchanted_metal": {
+      "unit": "unit",
+      "known": 0,
+      "unknown": 4,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:ventilation_air": {
+      "unit": "m3",
+      "known": 8,
+      "unknown": 0,
+      "required": 1419908400,
+      "satisfied": 0,
+      "unmet": 1419908400,
+      "closed": 0,
+      "held": 8
+    },
+    "RES:psionic_feed_event": {
+      "unit": "unit",
+      "known": 72,
+      "unknown": 0,
+      "required": 7508.571428571424,
+      "satisfied": 0,
+      "unmet": 7508.571428571424,
+      "closed": 0,
+      "held": 72
+    },
+    "RES:homewind_feed_event": {
+      "unit": "unit",
+      "known": 4,
+      "unknown": 0,
+      "required": 12.166666666666664,
+      "satisfied": 0,
+      "unmet": 12.166666666666664,
+      "closed": 0,
+      "held": 4
+    },
+    "RES:mineral_meal_event": {
+      "unit": "unit",
+      "known": 4,
+      "unknown": 0,
+      "required": 40,
+      "satisfied": 0,
+      "unmet": 40,
+      "closed": 0,
+      "held": 4
+    },
+    "RES:blood_game_point": {
+      "unit": "unit",
+      "known": 4,
+      "unknown": 0,
+      "required": 8760,
+      "satisfied": 0,
+      "unmet": 8760,
+      "closed": 0,
+      "held": 4
+    }
+  },
+  "assessment_by_resource": {
+    "RES:fish_edible": {
+      "unit": "kg_edible_wet",
+      "known": 588,
+      "unknown": 0,
+      "required": 160436764.97972357,
+      "satisfied": 159441147.50418046,
+      "unmet": 995617.4755430197,
+      "closed": 482,
+      "held": 106
+    },
+    "RES:aquatic_diet_unresolved": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 132,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:marine_mammal_edible": {
+      "unit": "kg_edible_wet",
+      "known": 8,
+      "unknown": 0,
+      "required": 239569.57500000004,
+      "satisfied": 239569.57499999955,
+      "unmet": 4.711182555183768e-10,
+      "closed": 8,
+      "held": 0
+    },
+    "RES:squid_edible": {
+      "unit": "kg_edible_wet",
+      "known": 8,
+      "unknown": 0,
+      "required": 29132583.292827565,
+      "satisfied": 29132583.29282756,
+      "unmet": 1.0186340659856796e-9,
+      "closed": 8,
+      "held": 0
+    },
+    "RES:plankton_edible": {
+      "unit": "kg_edible_wet",
+      "known": 8,
+      "unknown": 0,
+      "required": 111239999.99999999,
+      "satisfied": 111239999.99999999,
+      "unmet": 0,
+      "closed": 8,
+      "held": 0
+    },
+    "RES:forage_dry:browse": {
+      "unit": "kg_dry",
+      "known": 28,
+      "unknown": 0,
+      "required": 37609621246.58747,
+      "satisfied": 37609621246.58747,
+      "unmet": 0,
+      "closed": 28,
+      "held": 0
+    },
+    "RES:forage_dry:mast": {
+      "unit": "kg_dry",
+      "known": 28,
+      "unknown": 0,
+      "required": 19870835069.000343,
+      "satisfied": 19870835069.000343,
+      "unmet": 0,
+      "closed": 28,
+      "held": 0
+    },
+    "RES:animal_edible": {
+      "unit": "kg_edible_wet",
+      "known": 5903,
+      "unknown": 0,
+      "required": 492492689.1583095,
+      "satisfied": 108500364.72304167,
+      "unmet": 383992324.4352721,
+      "closed": 2848,
+      "held": 3055
+    },
+    "RES:forage_dry": {
+      "unit": "kg_dry",
+      "known": 1517,
+      "unknown": 0,
+      "required": 31935789716.21664,
+      "satisfied": 23214077400.776672,
+      "unmet": 8721712315.439884,
+      "closed": 460,
+      "held": 1057
+    },
+    "RES:ag_diet_unresolved": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 44,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:V120l_crop:cereal": {
+      "unit": "kg_dry",
+      "known": 284,
+      "unknown": 0,
+      "required": 1511174515.4366763,
+      "satisfied": 1510550365.4366763,
+      "unmet": 624150.0000001247,
+      "closed": 280,
+      "held": 4
+    },
+    "RES:V120l_crop:pulse": {
+      "unit": "kg_dry",
+      "known": 152,
+      "unknown": 0,
+      "required": 351911202.234375,
+      "satisfied": 351762595.09151787,
+      "unmet": 148607.14285714476,
+      "closed": 148,
+      "held": 4
+    },
+    "RES:V120l_crop:oilseed": {
+      "unit": "kg_dry",
+      "known": 152,
+      "unknown": 0,
+      "required": 300292879.515625,
+      "satisfied": 300165737.8489582,
+      "unmet": 127141.66666675798,
+      "closed": 148,
+      "held": 4
+    },
+    "RES:V120l_human_animal_energy": {
+      "unit": "MJ",
+      "known": 152,
+      "unknown": 0,
+      "required": 1720908745.6250012,
+      "satisfied": 1720178745.6250012,
+      "unmet": 730000.0000001201,
+      "closed": 148,
+      "held": 4
+    },
+    "RES:potable_water": {
+      "unit": "litre",
+      "known": 336,
+      "unknown": 0,
+      "required": 166013581392.2334,
+      "satisfied": 166013581392.23337,
+      "unmet": 0.000003814697265625,
+      "closed": 336,
+      "held": 0
+    },
+    "RES:ag_worker_day": {
+      "unit": "worker_day",
+      "known": 120,
+      "unknown": 0,
+      "required": 200088037.59798178,
+      "satisfied": 200088037.59798178,
+      "unmet": 0,
+      "closed": 120,
+      "held": 0
+    },
+    "RES:managed_animal_edible": {
+      "unit": "kg_edible_wet",
+      "known": 1291,
+      "unknown": 0,
+      "required": 20872484.420277342,
+      "satisfied": 19195650.1122218,
+      "unmet": 1676834.308055847,
+      "closed": 164,
+      "held": 1127
+    },
+    "RES:V120n_housing_material": {
+      "unit": "kg_dry",
+      "known": 0,
+      "unknown": 24,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:forest_diet_unresolved": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 32,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:crop_dry": {
+      "unit": "kg_dry",
+      "known": 1222,
+      "unknown": 0,
+      "required": 396727565.0477531,
+      "satisfied": 0,
+      "unmet": 396727565.0477531,
+      "closed": 0,
+      "held": 1222
+    },
+    "RES:fungal_substrate_dry": {
+      "unit": "kg_dry",
+      "known": 0,
+      "unknown": 88,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:humanoid_flesh": {
+      "unit": "kg_edible_wet",
+      "known": 12,
+      "unknown": 12,
+      "required": 30279791.666666664,
+      "satisfied": 0,
+      "unmet": 30279791.666666664,
+      "closed": 0,
+      "held": 12
+    },
+    "RES:brain_victim_equivalent": {
+      "unit": "individual",
+      "known": 4,
+      "unknown": 4,
+      "required": 104285.71428571429,
+      "satisfied": 0,
+      "unmet": 104285.71428571429,
+      "closed": 0,
+      "held": 4
+    },
+    "RES:maintenance": {
+      "unit": "unit",
+      "known": 0,
+      "unknown": 152,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:unknown_food": {
+      "unit": "unit",
+      "known": 0,
+      "unknown": 280,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:psionic_point": {
+      "unit": "unit",
+      "known": 4,
+      "unknown": 80,
+      "required": 157680,
+      "satisfied": 0,
+      "unmet": 157680,
+      "closed": 0,
+      "held": 4
+    },
+    "RES:magical_dependency": {
+      "unit": "unit",
+      "known": 0,
+      "unknown": 24,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:habitat_water": {
+      "unit": "m3",
+      "known": 0,
+      "unknown": 12,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:mineral_food": {
+      "unit": "kg_dry",
+      "known": 0,
+      "unknown": 16,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:substrate_dry": {
+      "unit": "kg_dry",
+      "known": 0,
+      "unknown": 16,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:corpse_food": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 12,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:blood_food": {
+      "unit": "kg_edible_wet",
+      "known": 0,
+      "unknown": 20,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:enchanted_metal": {
+      "unit": "unit",
+      "known": 0,
+      "unknown": 4,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0,
+      "closed": 0,
+      "held": 0
+    },
+    "RES:ventilation_air": {
+      "unit": "m3",
+      "known": 8,
+      "unknown": 0,
+      "required": 1419908400,
+      "satisfied": 1419908400,
+      "unmet": 0,
+      "closed": 8,
+      "held": 0
+    },
+    "RES:psionic_feed_event": {
+      "unit": "unit",
+      "known": 72,
+      "unknown": 0,
+      "required": 7508.571428571424,
+      "satisfied": 0,
+      "unmet": 7508.571428571424,
+      "closed": 0,
+      "held": 72
+    },
+    "RES:homewind_feed_event": {
+      "unit": "unit",
+      "known": 4,
+      "unknown": 0,
+      "required": 12.166666666666664,
+      "satisfied": 0,
+      "unmet": 12.166666666666664,
+      "closed": 0,
+      "held": 4
+    },
+    "RES:mineral_meal_event": {
+      "unit": "unit",
+      "known": 4,
+      "unknown": 0,
+      "required": 40,
+      "satisfied": 0,
+      "unmet": 40,
+      "closed": 0,
+      "held": 4
+    },
+    "RES:blood_game_point": {
+      "unit": "unit",
+      "known": 4,
+      "unknown": 0,
+      "required": 8760,
+      "satisfied": 0,
+      "unmet": 8760,
+      "closed": 0,
+      "held": 4
+    }
+  },
+  "fish": [
+    {
+      "id": "warm_temperate_sahuagin",
+      "target": "S0392_conflict",
+      "producer": "R6:sahuagin:analytical_reserve",
+      "scope": "R9:fish:warm_temperate_sahuagin",
+      "need_kg": [
+        4374860.936835355,
+        4374860.936835355,
+        4374860.936835355,
+        4422936.331745632
+      ],
+      "selected_area_km2": 109546.79829816105,
+      "prior_reservation_km2": 109546.79829816105,
+      "additional_area_km2": 0,
+      "necessary_no_carry_area_km2": 97374.93182058749,
+      "prior_quarter_supply_cap_kg": [
+        4921718.55393978,
+        15312013.278923761,
+        13944869.236162711,
+        7109149.022357461
+      ],
+      "annual_at_half_productivity_area_km2": 194749.86364117498,
+      "annual_at_half_access_area_km2": 194749.86364117498,
+      "plankton_kg_km2_year": 40000,
+      "gross_fish_kg_km2_year": 1920,
+      "competition": 0.35,
+      "turnover": 0.25,
+      "access": [
+        0.6,
+        0.8,
+        0.85,
+        0.65
+      ],
+      "edible": 0.65,
+      "eff": 0.06,
+      "protected_core_kg": 306731035.23485094,
+      "oxygenated_cap_kg": 876374386.3852885,
+      "depth_m": 100,
+      "oxygenated_depth_m": 80,
+      "productive_depth_m": 50,
+      "phases": [
+        {
+          "period": "Y0Q1",
+          "required_kg": 4374860.936835355,
+          "plankton_kg": 657280789.7889663,
+          "per_km2_quota_kg": 44.928000000000004,
+          "phase": {
+            "core_kg": 306731035.23485094,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 31549477.909870382,
+            "competition_kg": 11042317.268454634,
+            "background_loss_kg": 7887369.477467596,
+            "core_replacement_kg": 7887369.477467596,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 6730555.287439007,
+            "expiry_kg": 5889235.876509145,
+            "opening_kg": 306731035.23485094,
+            "closing_kg": 306731035.23485094,
+            "carry_loss_kg": 0,
+            "available_live_kg": 12619791.163948152,
+            "accessible_live_kg": 7571874.698368891,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 309157918.15099484,
+            "capacity_kg": 876374386.3852885
+          },
+          "witness": {
+            "peak_kg": 309157918.15099484,
+            "min_kg": 306731035.23485094,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": -5.820766091346741e-11,
+            "core_replacement_kg": 7887369.477467596,
+            "minimum_access_fraction": 0.5333333333333328
+          }
+        },
+        {
+          "period": "Y0Q2",
+          "required_kg": 4374860.936835355,
+          "plankton_kg": 1533655176.1742547,
+          "per_km2_quota_kg": 139.776,
+          "phase": {
+            "core_kg": 306731035.23485094,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 73615448.45636423,
+            "competition_kg": 25765406.959727477,
+            "background_loss_kg": 18403862.114091057,
+            "core_replacement_kg": 18403862.114091057,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 6730555.287439007,
+            "expiry_kg": 22715624.095106684,
+            "opening_kg": 306731035.23485094,
+            "closing_kg": 306731035.23485094,
+            "carry_loss_kg": 0,
+            "available_live_kg": 29446179.38254569,
+            "accessible_live_kg": 23556943.506036554,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 312393762.03918666,
+            "capacity_kg": 876374386.3852885
+          },
+          "witness": {
+            "peak_kg": 312393762.03918666,
+            "min_kg": 306731035.23485094,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": 0,
+            "core_replacement_kg": 18403862.114091057,
+            "minimum_access_fraction": 0.22857142857142831
+          }
+        },
+        {
+          "period": "Y0Q3",
+          "required_kg": 4374860.936835355,
+          "plankton_kg": 1314561579.5779326,
+          "per_km2_quota_kg": 127.296,
+          "phase": {
+            "core_kg": 306731035.23485094,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 63098955.819740765,
+            "competition_kg": 22084634.536909267,
+            "background_loss_kg": 15774738.954935191,
+            "core_replacement_kg": 15774738.954935191,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 6730555.287439007,
+            "expiry_kg": 18509027.040457297,
+            "opening_kg": 306731035.23485094,
+            "closing_kg": 306731035.23485094,
+            "carry_loss_kg": 0,
+            "available_live_kg": 25239582.327896304,
+            "accessible_live_kg": 21453644.97871186,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 311584801.0671387,
+            "capacity_kg": 876374386.3852885
+          },
+          "witness": {
+            "peak_kg": 311584801.0671387,
+            "min_kg": 306731035.23485094,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": -2.3283064365386963e-10,
+            "core_replacement_kg": 15774738.954935191,
+            "minimum_access_fraction": 0.2666666666666664
+          }
+        },
+        {
+          "period": "Y0Q4",
+          "required_kg": 4422936.331745632,
+          "plankton_kg": 876374386.3852885,
+          "per_km2_quota_kg": 64.89600000000002,
+          "phase": {
+            "core_kg": 306731035.23485094,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 42065970.54649385,
+            "competition_kg": 14723089.691272847,
+            "background_loss_kg": 10516492.636623463,
+            "core_replacement_kg": 10516492.636623463,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 6804517.433454818,
+            "expiry_kg": 10021870.78514272,
+            "opening_kg": 306731035.23485094,
+            "closing_kg": 306731035.23485094,
+            "carry_loss_kg": 0,
+            "available_live_kg": 16826388.21859754,
+            "accessible_live_kg": 10937152.342088401,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 309966879.12304276,
+            "capacity_kg": 876374386.3852885
+          },
+          "witness": {
+            "peak_kg": 309966879.12304276,
+            "min_kg": 306731035.23485094,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": -1.1641532182693481e-10,
+            "core_replacement_kg": 10516492.636623463,
+            "minimum_access_fraction": 0.40439560439560374
+          }
+        },
+        {
+          "period": "Y1Q1",
+          "required_kg": 4374860.936835355,
+          "plankton_kg": 657280789.7889663,
+          "per_km2_quota_kg": 44.928000000000004,
+          "phase": {
+            "core_kg": 306731035.23485094,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 31549477.909870382,
+            "competition_kg": 11042317.268454634,
+            "background_loss_kg": 7887369.477467596,
+            "core_replacement_kg": 7887369.477467596,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 6730555.287439007,
+            "expiry_kg": 5889235.876509145,
+            "opening_kg": 306731035.23485094,
+            "closing_kg": 306731035.23485094,
+            "carry_loss_kg": 0,
+            "available_live_kg": 12619791.163948152,
+            "accessible_live_kg": 7571874.698368891,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 309157918.15099484,
+            "capacity_kg": 876374386.3852885
+          },
+          "witness": {
+            "peak_kg": 309157918.15099484,
+            "min_kg": 306731035.23485094,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": -5.820766091346741e-11,
+            "core_replacement_kg": 7887369.477467596,
+            "minimum_access_fraction": 0.5333333333333328
+          }
+        },
+        {
+          "period": "Y1Q2",
+          "required_kg": 4374860.936835355,
+          "plankton_kg": 1533655176.1742547,
+          "per_km2_quota_kg": 139.776,
+          "phase": {
+            "core_kg": 306731035.23485094,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 73615448.45636423,
+            "competition_kg": 25765406.959727477,
+            "background_loss_kg": 18403862.114091057,
+            "core_replacement_kg": 18403862.114091057,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 6730555.287439007,
+            "expiry_kg": 22715624.095106684,
+            "opening_kg": 306731035.23485094,
+            "closing_kg": 306731035.23485094,
+            "carry_loss_kg": 0,
+            "available_live_kg": 29446179.38254569,
+            "accessible_live_kg": 23556943.506036554,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 312393762.03918666,
+            "capacity_kg": 876374386.3852885
+          },
+          "witness": {
+            "peak_kg": 312393762.03918666,
+            "min_kg": 306731035.23485094,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": 0,
+            "core_replacement_kg": 18403862.114091057,
+            "minimum_access_fraction": 0.22857142857142831
+          }
+        },
+        {
+          "period": "Y1Q3",
+          "required_kg": 4374860.936835355,
+          "plankton_kg": 1314561579.5779326,
+          "per_km2_quota_kg": 127.296,
+          "phase": {
+            "core_kg": 306731035.23485094,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 63098955.819740765,
+            "competition_kg": 22084634.536909267,
+            "background_loss_kg": 15774738.954935191,
+            "core_replacement_kg": 15774738.954935191,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 6730555.287439007,
+            "expiry_kg": 18509027.040457297,
+            "opening_kg": 306731035.23485094,
+            "closing_kg": 306731035.23485094,
+            "carry_loss_kg": 0,
+            "available_live_kg": 25239582.327896304,
+            "accessible_live_kg": 21453644.97871186,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 311584801.0671387,
+            "capacity_kg": 876374386.3852885
+          },
+          "witness": {
+            "peak_kg": 311584801.0671387,
+            "min_kg": 306731035.23485094,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": -2.3283064365386963e-10,
+            "core_replacement_kg": 15774738.954935191,
+            "minimum_access_fraction": 0.2666666666666664
+          }
+        },
+        {
+          "period": "Y1Q4",
+          "required_kg": 4422936.331745632,
+          "plankton_kg": 876374386.3852885,
+          "per_km2_quota_kg": 64.89600000000002,
+          "phase": {
+            "core_kg": 306731035.23485094,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 42065970.54649385,
+            "competition_kg": 14723089.691272847,
+            "background_loss_kg": 10516492.636623463,
+            "core_replacement_kg": 10516492.636623463,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 6804517.433454818,
+            "expiry_kg": 10021870.78514272,
+            "opening_kg": 306731035.23485094,
+            "closing_kg": 306731035.23485094,
+            "carry_loss_kg": 0,
+            "available_live_kg": 16826388.21859754,
+            "accessible_live_kg": 10937152.342088401,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 309966879.12304276,
+            "capacity_kg": 876374386.3852885
+          },
+          "witness": {
+            "peak_kg": 309966879.12304276,
+            "min_kg": 306731035.23485094,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": -1.1641532182693481e-10,
+            "core_replacement_kg": 10516492.636623463,
+            "minimum_access_fraction": 0.40439560439560374
+          }
+        }
+      ]
+    },
+    {
+      "id": "cold_freshwater",
+      "target": "cold_freshwater_unallocated",
+      "producer": "R6:cold:analytical_reserve",
+      "scope": "R9:fish:cold_freshwater",
+      "need_kg": [
+        2938.765742280288,
+        2938.765742280288,
+        2938.765742280288,
+        2971.0598713163354
+      ],
+      "selected_area_km2": 1046.568996538564,
+      "prior_reservation_km2": 235.4780242211769,
+      "additional_area_km2": 811.0909723173872,
+      "necessary_no_carry_area_km2": 1046.568996538564,
+      "prior_quarter_supply_cap_kg": [
+        661.2222920130648,
+        3342.846031843828,
+        3526.518890736346,
+        1469.382871140144
+      ],
+      "annual_at_half_productivity_area_km2": 2093.137993077128,
+      "annual_at_half_access_area_km2": 2093.137993077128,
+      "plankton_kg_km2_year": 5000,
+      "gross_fish_kg_km2_year": 240,
+      "competition": 0.35,
+      "turnover": 0.25,
+      "access": [
+        0.3,
+        0.65,
+        0.8,
+        0.5
+      ],
+      "edible": 0.65,
+      "eff": 0.06,
+      "protected_core_kg": 1046568.9965385641,
+      "oxygenated_cap_kg": 1569853.4948078461,
+      "depth_m": 30,
+      "oxygenated_depth_m": 15,
+      "productive_depth_m": 10,
+      "phases": [
+        {
+          "period": "Y0Q1",
+          "required_kg": 2938.765742280288,
+          "plankton_kg": 784926.747403923,
+          "per_km2_quota_kg": 2.8080000000000003,
+          "phase": {
+            "core_kg": 1046568.9965385641,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 37676.4838753883,
+            "competition_kg": 13186.769356385905,
+            "background_loss_kg": 9419.120968847075,
+            "core_replacement_kg": 9419.120968847075,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 4521.178065046597,
+            "expiry_kg": 10549.415485108722,
+            "opening_kg": 1046568.9965385641,
+            "closing_kg": 1046568.9965385641,
+            "carry_loss_kg": 0,
+            "available_live_kg": 15070.59355015532,
+            "accessible_live_kg": 4521.178065046595,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 1049467.1876059016,
+            "capacity_kg": 1569853.4948078461
+          },
+          "witness": {
+            "peak_kg": 1049467.1876059016,
+            "min_kg": 1046568.9965385641,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": 0,
+            "core_replacement_kg": 9419.120968847075,
+            "minimum_access_fraction": 0.3000000000000001
+          }
+        },
+        {
+          "period": "Y0Q2",
+          "required_kg": 2938.765742280288,
+          "plankton_kg": 1831495.7439424868,
+          "per_km2_quota_kg": 14.196000000000003,
+          "phase": {
+            "core_kg": 1046568.9965385641,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 87911.79570923938,
+            "competition_kg": 30769.12849823378,
+            "background_loss_kg": 21977.948927309844,
+            "core_replacement_kg": 21977.948927309844,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 4521.178065046597,
+            "expiry_kg": 30643.540218649156,
+            "opening_kg": 1046568.9965385641,
+            "closing_kg": 1046568.9965385641,
+            "carry_loss_kg": 0,
+            "available_live_kg": 35164.71828369575,
+            "accessible_live_kg": 22857.06688440224,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 1053331.4423623518,
+            "capacity_kg": 1569853.4948078461
+          },
+          "witness": {
+            "peak_kg": 1053331.4423623518,
+            "min_kg": 1046568.9965385641,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": -4.547473508864641e-13,
+            "core_replacement_kg": 21977.948927309844,
+            "minimum_access_fraction": 0.1285714285714286
+          }
+        },
+        {
+          "period": "Y0Q3",
+          "required_kg": 2938.765742280288,
+          "plankton_kg": 1569853.494807846,
+          "per_km2_quota_kg": 14.976000000000003,
+          "phase": {
+            "core_kg": 1046568.9965385641,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 75352.9677507766,
+            "competition_kg": 26373.53871277181,
+            "background_loss_kg": 18838.24193769415,
+            "core_replacement_kg": 18838.24193769415,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 4521.178065046597,
+            "expiry_kg": 25620.00903526404,
+            "opening_kg": 1046568.9965385641,
+            "closing_kg": 1046568.9965385641,
+            "carry_loss_kg": 0,
+            "available_live_kg": 30141.18710031064,
+            "accessible_live_kg": 24112.949680248512,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 1052365.3786732391,
+            "capacity_kg": 1569853.4948078461
+          },
+          "witness": {
+            "peak_kg": 1052365.3786732391,
+            "min_kg": 1046568.9965385641,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": 2.2737367544323206e-13,
+            "core_replacement_kg": 18838.24193769415,
+            "minimum_access_fraction": 0.15000000000000005
+          }
+        },
+        {
+          "period": "Y0Q4",
+          "required_kg": 2971.0598713163354,
+          "plankton_kg": 1046568.9965385641,
+          "per_km2_quota_kg": 6.240000000000001,
+          "phase": {
+            "core_kg": 1046568.9965385641,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 50235.311833851076,
+            "competition_kg": 17582.359141847875,
+            "background_loss_kg": 12558.827958462769,
+            "core_replacement_kg": 12558.827958462769,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 4570.86134048667,
+            "expiry_kg": 15523.263393053763,
+            "opening_kg": 1046568.9965385641,
+            "closing_kg": 1046568.9965385641,
+            "carry_loss_kg": 0,
+            "available_live_kg": 20094.124733540433,
+            "accessible_live_kg": 10047.062366770217,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 1050433.2512950143,
+            "capacity_kg": 1569853.4948078461
+          },
+          "witness": {
+            "peak_kg": 1050433.2512950143,
+            "min_kg": 1046568.9965385641,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": -2.2737367544323206e-13,
+            "core_replacement_kg": 12558.827958462769,
+            "minimum_access_fraction": 0.22747252747252747
+          }
+        },
+        {
+          "period": "Y1Q1",
+          "required_kg": 2938.765742280288,
+          "plankton_kg": 784926.747403923,
+          "per_km2_quota_kg": 2.8080000000000003,
+          "phase": {
+            "core_kg": 1046568.9965385641,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 37676.4838753883,
+            "competition_kg": 13186.769356385905,
+            "background_loss_kg": 9419.120968847075,
+            "core_replacement_kg": 9419.120968847075,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 4521.178065046597,
+            "expiry_kg": 10549.415485108722,
+            "opening_kg": 1046568.9965385641,
+            "closing_kg": 1046568.9965385641,
+            "carry_loss_kg": 0,
+            "available_live_kg": 15070.59355015532,
+            "accessible_live_kg": 4521.178065046595,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 1049467.1876059016,
+            "capacity_kg": 1569853.4948078461
+          },
+          "witness": {
+            "peak_kg": 1049467.1876059016,
+            "min_kg": 1046568.9965385641,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": 0,
+            "core_replacement_kg": 9419.120968847075,
+            "minimum_access_fraction": 0.3000000000000001
+          }
+        },
+        {
+          "period": "Y1Q2",
+          "required_kg": 2938.765742280288,
+          "plankton_kg": 1831495.7439424868,
+          "per_km2_quota_kg": 14.196000000000003,
+          "phase": {
+            "core_kg": 1046568.9965385641,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 87911.79570923938,
+            "competition_kg": 30769.12849823378,
+            "background_loss_kg": 21977.948927309844,
+            "core_replacement_kg": 21977.948927309844,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 4521.178065046597,
+            "expiry_kg": 30643.540218649156,
+            "opening_kg": 1046568.9965385641,
+            "closing_kg": 1046568.9965385641,
+            "carry_loss_kg": 0,
+            "available_live_kg": 35164.71828369575,
+            "accessible_live_kg": 22857.06688440224,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 1053331.4423623518,
+            "capacity_kg": 1569853.4948078461
+          },
+          "witness": {
+            "peak_kg": 1053331.4423623518,
+            "min_kg": 1046568.9965385641,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": -4.547473508864641e-13,
+            "core_replacement_kg": 21977.948927309844,
+            "minimum_access_fraction": 0.1285714285714286
+          }
+        },
+        {
+          "period": "Y1Q3",
+          "required_kg": 2938.765742280288,
+          "plankton_kg": 1569853.494807846,
+          "per_km2_quota_kg": 14.976000000000003,
+          "phase": {
+            "core_kg": 1046568.9965385641,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 75352.9677507766,
+            "competition_kg": 26373.53871277181,
+            "background_loss_kg": 18838.24193769415,
+            "core_replacement_kg": 18838.24193769415,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 4521.178065046597,
+            "expiry_kg": 25620.00903526404,
+            "opening_kg": 1046568.9965385641,
+            "closing_kg": 1046568.9965385641,
+            "carry_loss_kg": 0,
+            "available_live_kg": 30141.18710031064,
+            "accessible_live_kg": 24112.949680248512,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 1052365.3786732391,
+            "capacity_kg": 1569853.4948078461
+          },
+          "witness": {
+            "peak_kg": 1052365.3786732391,
+            "min_kg": 1046568.9965385641,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": 2.2737367544323206e-13,
+            "core_replacement_kg": 18838.24193769415,
+            "minimum_access_fraction": 0.15000000000000005
+          }
+        },
+        {
+          "period": "Y1Q4",
+          "required_kg": 2971.0598713163354,
+          "plankton_kg": 1046568.9965385641,
+          "per_km2_quota_kg": 6.240000000000001,
+          "phase": {
+            "core_kg": 1046568.9965385641,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 50235.311833851076,
+            "competition_kg": 17582.359141847875,
+            "background_loss_kg": 12558.827958462769,
+            "core_replacement_kg": 12558.827958462769,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 4570.86134048667,
+            "expiry_kg": 15523.263393053763,
+            "opening_kg": 1046568.9965385641,
+            "closing_kg": 1046568.9965385641,
+            "carry_loss_kg": 0,
+            "available_live_kg": 20094.124733540433,
+            "accessible_live_kg": 10047.062366770217,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 1050433.2512950143,
+            "capacity_kg": 1569853.4948078461
+          },
+          "witness": {
+            "peak_kg": 1050433.2512950143,
+            "min_kg": 1046568.9965385641,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": -2.2737367544323206e-13,
+            "core_replacement_kg": 12558.827958462769,
+            "minimum_access_fraction": 0.22747252747252747
+          }
+        }
+      ]
+    },
+    {
+      "id": "temperate_freshwater",
+      "target": "freshwater_temperate",
+      "producer": "freshwater_temperate",
+      "scope": "R9:fish:temperate_freshwater",
+      "need_kg": [
+        166139.3733031258,
+        166139.3733031258,
+        166139.3733031258,
+        167965.0807020615
+      ],
+      "selected_area_km2": 29583.221742009573,
+      "prior_reservation_km2": 1221.5120090212454,
+      "additional_area_km2": 28361.70973298833,
+      "necessary_no_carry_area_km2": 29583.221742009573,
+      "prior_quarter_supply_cap_kg": [
+        6860.0114426633145,
+        34681.16896013121,
+        36586.727694204346,
+        15244.469872585145
+      ],
+      "annual_at_half_productivity_area_km2": 59166.443484019146,
+      "annual_at_half_access_area_km2": 59166.443484019146,
+      "plankton_kg_km2_year": 10000,
+      "gross_fish_kg_km2_year": 480,
+      "competition": 0.35,
+      "turnover": 0.25,
+      "access": [
+        0.3,
+        0.65,
+        0.8,
+        0.5
+      ],
+      "edible": 0.65,
+      "eff": 0.06,
+      "protected_core_kg": 29583221.742009573,
+      "oxygenated_cap_kg": 44374832.61301436,
+      "depth_m": 30,
+      "oxygenated_depth_m": 15,
+      "productive_depth_m": 10,
+      "phases": [
+        {
+          "period": "Y0Q1",
+          "required_kg": 166139.3733031258,
+          "plankton_kg": 44374832.61301436,
+          "per_km2_quota_kg": 5.6160000000000005,
+          "phase": {
+            "core_kg": 29583221.742009573,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 2129991.965424689,
+            "competition_kg": 745497.1878986411,
+            "background_loss_kg": 532497.9913561722,
+            "core_replacement_kg": 532497.9913561722,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 255599.03585096274,
+            "expiry_kg": 596397.750318913,
+            "opening_kg": 29583221.742009573,
+            "closing_kg": 29583221.742009573,
+            "carry_loss_kg": 0,
+            "available_live_kg": 851996.7861698758,
+            "accessible_live_kg": 255599.0358509627,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 29747067.27781147,
+            "capacity_kg": 44374832.61301436
+          },
+          "witness": {
+            "peak_kg": 29747067.27781147,
+            "min_kg": 29583221.742009573,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": -7.275957614183426e-12,
+            "core_replacement_kg": 532497.9913561722,
+            "minimum_access_fraction": 0.3
+          }
+        },
+        {
+          "period": "Y0Q2",
+          "required_kg": 166139.3733031258,
+          "plankton_kg": 103541276.0970335,
+          "per_km2_quota_kg": 28.392000000000007,
+          "phase": {
+            "core_kg": 29583221.742009573,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 4969981.252657608,
+            "competition_kg": 1739493.4384301628,
+            "background_loss_kg": 1242495.313164402,
+            "core_replacement_kg": 1242495.313164402,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 255599.03585096274,
+            "expiry_kg": 1732393.4652120802,
+            "opening_kg": 29583221.742009573,
+            "closing_kg": 29583221.742009573,
+            "carry_loss_kg": 0,
+            "available_live_kg": 1987992.501063043,
+            "accessible_live_kg": 1292195.125690978,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 29965527.992214005,
+            "capacity_kg": 44374832.61301436
+          },
+          "witness": {
+            "peak_kg": 29965527.992214005,
+            "min_kg": 29583221.742009573,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": 8.731149137020111e-11,
+            "core_replacement_kg": 1242495.313164402,
+            "minimum_access_fraction": 0.12857142857142861
+          }
+        },
+        {
+          "period": "Y0Q3",
+          "required_kg": 166139.3733031258,
+          "plankton_kg": 88749665.22602873,
+          "per_km2_quota_kg": 29.952000000000005,
+          "phase": {
+            "core_kg": 29583221.742009573,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 4259983.930849378,
+            "competition_kg": 1490994.3757972822,
+            "background_loss_kg": 1064995.9827123445,
+            "core_replacement_kg": 1064995.9827123445,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 255599.03585096274,
+            "expiry_kg": 1448394.5364887887,
+            "opening_kg": 29583221.742009573,
+            "closing_kg": 29583221.742009573,
+            "carry_loss_kg": 0,
+            "available_live_kg": 1703993.5723397515,
+            "accessible_live_kg": 1363194.8578718014,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 29910912.81361337,
+            "capacity_kg": 44374832.61301436
+          },
+          "witness": {
+            "peak_kg": 29910912.81361337,
+            "min_kg": 29583221.742009573,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": 0,
+            "core_replacement_kg": 1064995.9827123445,
+            "minimum_access_fraction": 0.15
+          }
+        },
+        {
+          "period": "Y0Q4",
+          "required_kg": 167965.0807020615,
+          "plankton_kg": 59166443.48401915,
+          "per_km2_quota_kg": 12.480000000000002,
+          "phase": {
+            "core_kg": 29583221.742009573,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 2839989.287232919,
+            "competition_kg": 993996.2505315216,
+            "background_loss_kg": 709997.3218082298,
+            "core_replacement_kg": 709997.3218082298,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 258407.81646471,
+            "expiry_kg": 877587.8984284578,
+            "opening_kg": 29583221.742009573,
+            "closing_kg": 29583221.742009573,
+            "carry_loss_kg": 0,
+            "available_live_kg": 1135995.7148931678,
+            "accessible_live_kg": 567997.8574465839,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 29801682.456412107,
+            "capacity_kg": 44374832.61301436
+          },
+          "witness": {
+            "peak_kg": 29801682.456412107,
+            "min_kg": 29583221.742009573,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": -4.3655745685100555e-11,
+            "core_replacement_kg": 709997.3218082298,
+            "minimum_access_fraction": 0.2274725274725278
+          }
+        },
+        {
+          "period": "Y1Q1",
+          "required_kg": 166139.3733031258,
+          "plankton_kg": 44374832.61301436,
+          "per_km2_quota_kg": 5.6160000000000005,
+          "phase": {
+            "core_kg": 29583221.742009573,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 2129991.965424689,
+            "competition_kg": 745497.1878986411,
+            "background_loss_kg": 532497.9913561722,
+            "core_replacement_kg": 532497.9913561722,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 255599.03585096274,
+            "expiry_kg": 596397.750318913,
+            "opening_kg": 29583221.742009573,
+            "closing_kg": 29583221.742009573,
+            "carry_loss_kg": 0,
+            "available_live_kg": 851996.7861698758,
+            "accessible_live_kg": 255599.0358509627,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 29747067.27781147,
+            "capacity_kg": 44374832.61301436
+          },
+          "witness": {
+            "peak_kg": 29747067.27781147,
+            "min_kg": 29583221.742009573,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": -7.275957614183426e-12,
+            "core_replacement_kg": 532497.9913561722,
+            "minimum_access_fraction": 0.3
+          }
+        },
+        {
+          "period": "Y1Q2",
+          "required_kg": 166139.3733031258,
+          "plankton_kg": 103541276.0970335,
+          "per_km2_quota_kg": 28.392000000000007,
+          "phase": {
+            "core_kg": 29583221.742009573,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 4969981.252657608,
+            "competition_kg": 1739493.4384301628,
+            "background_loss_kg": 1242495.313164402,
+            "core_replacement_kg": 1242495.313164402,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 255599.03585096274,
+            "expiry_kg": 1732393.4652120802,
+            "opening_kg": 29583221.742009573,
+            "closing_kg": 29583221.742009573,
+            "carry_loss_kg": 0,
+            "available_live_kg": 1987992.501063043,
+            "accessible_live_kg": 1292195.125690978,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 29965527.992214005,
+            "capacity_kg": 44374832.61301436
+          },
+          "witness": {
+            "peak_kg": 29965527.992214005,
+            "min_kg": 29583221.742009573,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": 8.731149137020111e-11,
+            "core_replacement_kg": 1242495.313164402,
+            "minimum_access_fraction": 0.12857142857142861
+          }
+        },
+        {
+          "period": "Y1Q3",
+          "required_kg": 166139.3733031258,
+          "plankton_kg": 88749665.22602873,
+          "per_km2_quota_kg": 29.952000000000005,
+          "phase": {
+            "core_kg": 29583221.742009573,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 4259983.930849378,
+            "competition_kg": 1490994.3757972822,
+            "background_loss_kg": 1064995.9827123445,
+            "core_replacement_kg": 1064995.9827123445,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 255599.03585096274,
+            "expiry_kg": 1448394.5364887887,
+            "opening_kg": 29583221.742009573,
+            "closing_kg": 29583221.742009573,
+            "carry_loss_kg": 0,
+            "available_live_kg": 1703993.5723397515,
+            "accessible_live_kg": 1363194.8578718014,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 29910912.81361337,
+            "capacity_kg": 44374832.61301436
+          },
+          "witness": {
+            "peak_kg": 29910912.81361337,
+            "min_kg": 29583221.742009573,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": 0,
+            "core_replacement_kg": 1064995.9827123445,
+            "minimum_access_fraction": 0.15
+          }
+        },
+        {
+          "period": "Y1Q4",
+          "required_kg": 167965.0807020615,
+          "plankton_kg": 59166443.48401915,
+          "per_km2_quota_kg": 12.480000000000002,
+          "phase": {
+            "core_kg": 29583221.742009573,
+            "bank_open_kg": 0,
+            "bank_close_kg": 0,
+            "bank_cap_kg": 0,
+            "gross_kg": 2839989.287232919,
+            "competition_kg": 993996.2505315216,
+            "background_loss_kg": 709997.3218082298,
+            "core_replacement_kg": 709997.3218082298,
+            "migration_net_kg": 0,
+            "harvest_live_kg": 258407.81646471,
+            "expiry_kg": 877587.8984284578,
+            "opening_kg": 29583221.742009573,
+            "closing_kg": 29583221.742009573,
+            "carry_loss_kg": 0,
+            "available_live_kg": 1135995.7148931678,
+            "accessible_live_kg": 567997.8574465839,
+            "prior_bank_expiry_kg": 0,
+            "carry_consumed_kg": 0,
+            "peak_bound_kg": 29801682.456412107,
+            "capacity_kg": 44374832.61301436
+          },
+          "witness": {
+            "peak_kg": 29801682.456412107,
+            "min_kg": 29583221.742009573,
+            "old_bank_end_kg": 0,
+            "new_bank_end_kg": -4.3655745685100555e-11,
+            "core_replacement_kg": 709997.3218082298,
+            "minimum_access_fraction": 0.2274725274725278
+          }
+        }
+      ]
+    }
+  ],
+  "water": {
+    "target": "uncredited:mountain",
+    "prior_demand_l": [
+      4732000,
+      4732000,
+      4732000,
+      4784000
+    ],
+    "area_km2": 0.233679012345679,
+    "recharge_mm": 150,
+    "recovery": 0.9,
+    "seasonal_shares": [
+      0.15,
+      0.35,
+      0.3,
+      0.2
+    ],
+    "halved_recharge_area_km2": 0.467358024691358,
+    "phases": [
+      {
+        "period": "Y0Q1",
+        "raw_l": 5257777.777777778,
+        "credited_l": 4732000,
+        "raw_input_l": 5257777.777777778
+      },
+      {
+        "period": "Y0Q2",
+        "raw_l": 12268148.148148147,
+        "credited_l": 4732000,
+        "raw_input_l": 5257777.777777778
+      },
+      {
+        "period": "Y0Q3",
+        "raw_l": 10515555.555555556,
+        "credited_l": 4732000,
+        "raw_input_l": 5257777.777777778
+      },
+      {
+        "period": "Y0Q4",
+        "raw_l": 7010370.37037037,
+        "credited_l": 4784000,
+        "raw_input_l": 5315555.555555555
+      },
+      {
+        "period": "Y1Q1",
+        "raw_l": 5257777.777777778,
+        "credited_l": 4732000,
+        "raw_input_l": 5257777.777777778
+      },
+      {
+        "period": "Y1Q2",
+        "raw_l": 12268148.148148147,
+        "credited_l": 4732000,
+        "raw_input_l": 5257777.777777778
+      },
+      {
+        "period": "Y1Q3",
+        "raw_l": 10515555.555555556,
+        "credited_l": 4732000,
+        "raw_input_l": 5257777.777777778
+      },
+      {
+        "period": "Y1Q4",
+        "raw_l": 7010370.37037037,
+        "credited_l": 4784000,
+        "raw_input_l": 5315555.555555555
+      }
+    ]
+  },
+  "air": [
+    {
+      "id": "city",
+      "target": "uncredited:mountain",
+      "annual_m3": 630720000,
+      "flow_m3_s": 20,
+      "velocity_m_s": 0.5,
+      "inlet_m2": 40,
+      "outlet_m2": 40,
+      "half_velocity_cross_m2": 80,
+      "actual_pressure_gradient": null
+    },
+    {
+      "id": "cavemen",
+      "target": "conditional:mountain_settlements",
+      "annual_m3": 789188400,
+      "flow_m3_s": 25.025,
+      "velocity_m_s": 0.5,
+      "inlet_m2": 50.05,
+      "outlet_m2": 50.05,
+      "half_velocity_cross_m2": 100.1,
+      "actual_pressure_gradient": null
+    }
+  ],
+  "limbo": {
+    "seasonal_analytical": [
+      {
+        "period": "Y1Q1",
+        "days": 91,
+        "dry_kg": 97646250,
+        "wet_kg": 75947083.33333334,
+        "forage_kg": 5925348302.8151455,
+        "fresh_forage_at_density_area_kg": 6830110239.16293,
+        "no_carry_feed_area_km2": 987558.0504691909,
+        "hay_shortfall_at_density_area_kg": 0,
+        "livestock_water_l": 41436002117.58844,
+        "food_freight_worker_days": 507582.84600389865,
+        "care_days": 12948750.661746386
+      },
+      {
+        "period": "Y1Q2",
+        "days": 91,
+        "dry_kg": 97646250,
+        "wet_kg": 75947083.33333334,
+        "forage_kg": 6941773434.759591,
+        "fresh_forage_at_density_area_kg": 23905385837.07025,
+        "no_carry_feed_area_km2": 330560.6397504567,
+        "hay_shortfall_at_density_area_kg": 0,
+        "livestock_water_l": 41436002117.58844,
+        "food_freight_worker_days": 507582.84600389865,
+        "care_days": 12948750.661746386
+      },
+      {
+        "period": "Y1Q3",
+        "days": 91,
+        "dry_kg": 97646250,
+        "wet_kg": 75947083.33333334,
+        "forage_kg": 5925348302.8151455,
+        "fresh_forage_at_density_area_kg": 23905385837.07025,
+        "no_carry_feed_area_km2": 282159.4429911974,
+        "hay_shortfall_at_density_area_kg": 0,
+        "livestock_water_l": 41436002117.58844,
+        "food_freight_worker_days": 507582.84600389865,
+        "care_days": 12948750.661746386
+      },
+      {
+        "period": "Y1Q4",
+        "days": 92,
+        "dry_kg": 98719285.71428572,
+        "wet_kg": 76781666.66666667,
+        "forage_kg": 5990462020.428499,
+        "fresh_forage_at_density_area_kg": 13660220478.32586,
+        "no_carry_feed_area_km2": 499205.1683690416,
+        "hay_shortfall_at_density_area_kg": 0,
+        "livestock_water_l": 41891342800.1993,
+        "food_freight_worker_days": 513160.679476469,
+        "care_days": 13091044.625062281
+      }
+    ],
+    "one_harvest_crop_storage_peak_kg_upper_comparator": 412271616.5413534,
+    "harvest_peak_workers_at_25_days": 418815.61045470816,
+    "livestock_export_loss_sensitivity_head": 11982649.542391105,
+    "known_food_kg": {
+      "crop_dry": 391658035.71428573,
+      "animal_edible": 304622916.6666667
+    },
+    "reference_people": 2003000,
+    "native_analytical": {
+      "arable_planar_km2_before_storage": 9815.990870032223,
+      "cattle_opening_head": 11383517.065271549,
+      "renewable_wet_kg_per_head": 26.76,
+      "forage_dry_kg_lower_bound": 23766506928.873936,
+      "pasture_km2_feed_bound": 396108.4488145656,
+      "pasture_km2_density_bound": 1138351.706527155,
+      "cattle_water_l": 166199349152.9646,
+      "human_water_sensitivity_l": 14621900000,
+      "care_worker_days": 51937296.61030144,
+      "harvest_worker_days": 10470390.261367705,
+      "water_service_days": 22602656.144120574,
+      "food_haul_days": 2035909.2174881648,
+      "combined_service_days_lower_bound": 87046252.23327789,
+      "eligible_actual_workers": null,
+      "stable_planar_productive_area": null,
+      "water_source": null,
+      "storage_and_care_peak_unresolved": true
+    },
+    "import_best_case_kg_per_day": 1907619.0476190476,
+    "trade_shipments_per_day": [
+      {
+        "kg_per_successful_trip": 25,
+        "minimum_trips_per_day": 76304.76190476191
+      },
+      {
+        "kg_per_successful_trip": 100,
+        "minimum_trips_per_day": 19076.190476190477
+      },
+      {
+        "kg_per_successful_trip": 1000,
+        "minimum_trips_per_day": 1907.6190476190475
+      }
+    ],
+    "magic": {
+      "known": "Innate planar travel (MM pp155–156), not established trade throughput or food creation",
+      "verified_daily_cargo": null,
+      "credit": 0
+    },
+    "decision": "No native producer terrain/light/water and eligible work certificate; no trade surplus or cargo capability. Necessary input bounds only, no seasonal model or physical credit."
+  },
+  "remote_wild": [
+    {
+      "habitat": "conditional:free_farm",
+      "remaining_r3_wild_kg": 386002.10876242124,
+      "quarter_kg": [
+        96236.14218460365,
+        96236.14218460365,
+        96236.14218460365,
+        97293.68220861029
+      ],
+      "optimistic_local_producer_km2": 21693.073717814044,
+      "comparator_support_prey": 112505.57182572345,
+      "gross_forage_dry_kg_year": 867722948.7125617,
+      "quarter_freight_worker_days_lower_bound": [
+        281.3922286099522,
+        281.3922286099522,
+        281.3922286099522,
+        284.48445090236925
+      ],
+      "reason": "R3 prey affinity, actual local hunting/access + distinct adult work/route not established; no local wildlife/harvest or transport credit"
+    },
+    {
+      "habitat": "conditional:orc_city",
+      "remaining_r3_wild_kg": 6813333.333333334,
+      "quarter_kg": [
+        1698666.666666667,
+        1698666.666666667,
+        1698666.666666667,
+        1717333.3333333335
+      ],
+      "optimistic_local_producer_km2": 382905.01245683554,
+      "comparator_support_prey": 1985838.7954500068,
+      "gross_forage_dry_kg_year": 15316200498.273422,
+      "quarter_freight_worker_days_lower_bound": [
+        4966.861598440547,
+        4966.861598440547,
+        4966.861598440547,
+        5021.4424951267065
+      ],
+      "reason": "R3 prey affinity, actual local hunting/access + distinct adult work/route not established; no local wildlife/harvest or transport credit"
+    },
+    {
+      "habitat": "conditional:mountain_settlements",
+      "remaining_r3_wild_kg": 7955874.420800306,
+      "quarter_kg": [
+        1983519.3761447337,
+        1983519.3761447337,
+        1983519.3761447337,
+        2005316.2923661044
+      ],
+      "optimistic_local_producer_km2": 447115.0969963151,
+      "comparator_support_prey": 2318847.9564413307,
+      "gross_forage_dry_kg_year": 17884603879.852604,
+      "quarter_freight_worker_days_lower_bound": [
+        5799.76425773314,
+        5799.76425773314,
+        5799.76425773314,
+        5863.497930895042
+      ],
+      "reason": "R3 prey affinity, actual local hunting/access + distinct adult work/route not established; no local wildlife/harvest or transport credit"
+    },
+    {
+      "habitat": "conditional:cold_settlements",
+      "remaining_r3_wild_kg": 4622082.957659084,
+      "quarter_kg": [
+        1152354.929169799,
+        1152354.929169799,
+        1152354.929169799,
+        1165018.1701496872
+      ],
+      "optimistic_local_producer_km2": 259758.13099006543,
+      "comparator_support_prey": 1347169.0293210943,
+      "gross_forage_dry_kg_year": 10390325239.602617,
+      "quarter_freight_worker_days_lower_bound": [
+        3369.4588572216344,
+        3369.4588572216344,
+        3369.4588572216344,
+        3406.485877630664
+      ],
+      "reason": "R3 prey affinity, actual local hunting/access + distinct adult work/route not established; no local wildlife/harvest or transport credit"
+    },
+    {
+      "habitat": "conditional:ag_unassigned",
+      "remaining_r3_wild_kg": 11762.324019260293,
+      "quarter_kg": [
+        2932.5246185005117,
+        2932.5246185005117,
+        2932.5246185005117,
+        2964.7501637587593
+      ],
+      "optimistic_local_producer_km2": 661.0351504573678,
+      "comparator_support_prey": 3428.289534554875,
+      "gross_forage_dry_kg_year": 26441406.01829471,
+      "quarter_freight_worker_days_lower_bound": [
+        8.574633387428397,
+        8.574633387428397,
+        8.574633387428397,
+        8.66886012794959
+      ],
+      "reason": "R3 prey affinity, actual local hunting/access + distinct adult work/route not established; no local wildlife/harvest or transport credit"
+    },
+    {
+      "habitat": "conditional:free_urban",
+      "remaining_r3_wild_kg": 12318369.791666668,
+      "quarter_kg": [
+        3071155.2083333335,
+        3071155.2083333335,
+        3071155.2083333335,
+        3104904.166666667
+      ],
+      "optimistic_local_producer_km2": 692284.570233762,
+      "comparator_support_prey": 3590356.6480906685,
+      "gross_forage_dry_kg_year": 27691382809.350483,
+      "quarter_freight_worker_days_lower_bound": [
+        8979.985989278754,
+        8979.985989278754,
+        8979.985989278754,
+        9078.667153996103
+      ],
+      "reason": "R3 prey affinity, actual local hunting/access + distinct adult work/route not established; no local wildlife/harvest or transport credit"
+    },
+    {
+      "habitat": "conditional:wetland_settlements",
+      "remaining_r3_wild_kg": 288602.89275431994,
+      "quarter_kg": [
+        71953.0499743647,
+        71953.0499743647,
+        71953.0499743647,
+        72743.74283122584
+      ],
+      "optimistic_local_producer_km2": 16219.299546747305,
+      "comparator_support_prey": 84117.24377357528,
+      "gross_forage_dry_kg_year": 648771981.8698922,
+      "quarter_freight_worker_days_lower_bound": [
+        210.38903501276226,
+        210.38903501276226,
+        210.38903501276226,
+        212.70100243048492
+      ],
+      "reason": "R3 prey affinity, actual local hunting/access + distinct adult work/route not established; no local wildlife/harvest or transport credit"
+    }
+  ],
+  "ordinary_underground_remaining": {
+    "uncredited:mountain": {
+      "RES:crop_dry": 171184.3268184225,
+      "RES:animal_edible": 34148633.362613715,
+      "RES:managed_animal_edible": 3802.0833333333335,
+      "RES:fish_edible": 964639.8033957031,
+      "RES:V120l_crop:cereal": 624150,
+      "RES:V120l_crop:pulse": 148607.14285714284,
+      "RES:V120l_crop:oilseed": 127141.66666666667,
+      "RES:V120l_human_animal_energy": 730000.0000000007
+    },
+    "conditional:mountain_settlements": {
+      "RES:animal_edible": 7955874.420800306
+    }
+  },
+  "city_food_analytical": {
+    "population_id": "OWNER/human/city_captives",
+    "crop_comparator": [
+      {
+        "resource_id": "RES:V120l_crop:cereal",
+        "quarter_kg": [
+          155610,
+          155610,
+          155610,
+          157320
+        ],
+        "net_delivered_kg_ha": 568.5749999999999,
+        "planted_ha": 1097.7443609022557,
+        "rotation_km2": 16.466165413533837,
+        "harvest_worker_days_at_16_per_ha": 17563.90977443609,
+        "harvest_workers_at_25_days": 702.5563909774437,
+        "one_harvest_storage_kg": 657000,
+        "freight_worker_days": 1825
+      },
+      {
+        "resource_id": "RES:V120l_crop:pulse",
+        "quarter_kg": [
+          37050,
+          37050,
+          37050,
+          37457.142857142855
+        ],
+        "net_delivered_kg_ha": 315.875,
+        "planted_ha": 470.4618689581095,
+        "rotation_km2": 7.0569280343716425,
+        "harvest_worker_days_at_16_per_ha": 7527.389903329752,
+        "harvest_workers_at_25_days": 301.0955961331901,
+        "one_harvest_storage_kg": 156428.57142857142,
+        "freight_worker_days": 434.52380952380946
+      },
+      {
+        "resource_id": "RES:V120l_crop:oilseed",
+        "quarter_kg": [
+          31698.333333333332,
+          31698.333333333332,
+          31698.333333333332,
+          32046.666666666668
+        ],
+        "net_delivered_kg_ha": 257.2125,
+        "planted_ha": 494.30594028931984,
+        "rotation_km2": 7.414589104339798,
+        "harvest_worker_days_at_16_per_ha": 7908.895044629117,
+        "harvest_workers_at_25_days": 316.3558017851647,
+        "one_harvest_storage_kg": 133833.33333333334,
+        "freight_worker_days": 371.7592592592593
+      }
+    ],
+    "crop_rotation_km2": 30.937682552245278,
+    "peak_harvest_workers_if_concurrent": 1320.0077888957985,
+    "food_freight_worker_days": 2631.2830687830688,
+    "animal_energy_MJ": 730000.0000000007,
+    "fungal_input_per_edible_kg": null,
+    "native_subterranean_input_rate": null,
+    "credit": 0
+  },
+  "restored_historical_audit": [
+    {
+      "key": "freshwater_temperate|RES:fish_edible",
+      "historical_satisfied": 90779.54771875526,
+      "restored": 0,
+      "still_unincorporated": 90779.54771875526,
+      "unit": "kg_edible_wet",
+      "r9_credit_from_historical_stock": 0,
+      "reason": "New conditional replacement model, not previous nonperiodic stock."
+    },
+    {
+      "key": "freshwater_tropical|RES:fish_edible",
+      "historical_satisfied": 9018.3346649734,
+      "restored": 9018.3346649734,
+      "still_unincorporated": 0,
+      "unit": "kg_edible_wet",
+      "r9_credit_from_historical_stock": 0,
+      "reason": "No independent periodic, eligible producer recovered."
+    },
+    {
+      "key": "cold_marine|RES:fish_edible",
+      "historical_satisfied": 259602.50654800382,
+      "restored": 259602.50654800382,
+      "still_unincorporated": 0,
+      "unit": "kg_edible_wet",
+      "r9_credit_from_historical_stock": 0,
+      "reason": "No independent periodic, eligible producer recovered."
+    },
+    {
+      "key": "surface:face:other_forest|RES:forage_dry",
+      "historical_satisfied": 479137704.47569895,
+      "restored": 0,
+      "still_unincorporated": 479137704.47569895,
+      "unit": "kg_dry",
+      "r9_credit_from_historical_stock": 0,
+      "reason": "No independent periodic, eligible producer recovered."
+    },
+    {
+      "key": "surface:face:other_forest|RES:animal_edible",
+      "historical_satisfied": 35224.20420390227,
+      "restored": 0,
+      "still_unincorporated": 35224.20420390227,
+      "unit": "kg_edible_wet",
+      "r9_credit_from_historical_stock": 0,
+      "reason": "No independent periodic, eligible producer recovered."
+    },
+    {
+      "key": "surface:face:other_forest|RES:crop_dry",
+      "historical_satisfied": 3070766.0706220334,
+      "restored": 0,
+      "still_unincorporated": 3070766.0706220334,
+      "unit": "kg_dry",
+      "r9_credit_from_historical_stock": 0,
+      "reason": "No independent periodic, eligible producer recovered."
+    },
+    {
+      "key": "surface:face:mold_wood|RES:forage_dry",
+      "historical_satisfied": 7528894319.504439,
+      "restored": 0,
+      "still_unincorporated": 7528894319.504439,
+      "unit": "kg_dry",
+      "r9_credit_from_historical_stock": 0,
+      "reason": "No independent periodic, eligible producer recovered."
+    },
+    {
+      "key": "surface:face:mold_wood|RES:animal_edible",
+      "historical_satisfied": 39345.58007525541,
+      "restored": 0,
+      "still_unincorporated": 39345.58007525541,
+      "unit": "kg_edible_wet",
+      "r9_credit_from_historical_stock": 0,
+      "reason": "No independent periodic, eligible producer recovered."
+    },
+    {
+      "key": "surface:face:tropical_island|RES:forage_dry",
+      "historical_satisfied": 28247721.83699517,
+      "restored": 0,
+      "still_unincorporated": 28247721.83699517,
+      "unit": "kg_dry",
+      "r9_credit_from_historical_stock": 0,
+      "reason": "No independent periodic, eligible producer recovered."
+    },
+    {
+      "key": "surface:face:tropical_island|RES:animal_edible",
+      "historical_satisfied": 10330.309363892537,
+      "restored": 0,
+      "still_unincorporated": 10330.309363892537,
+      "unit": "kg_edible_wet",
+      "r9_credit_from_historical_stock": 0,
+      "reason": "No independent periodic, eligible producer recovered."
+    },
+    {
+      "key": "surface:face:subtropical_volcanic|RES:forage_dry",
+      "historical_satisfied": 50316960.69408011,
+      "restored": 0,
+      "still_unincorporated": 50316960.69408011,
+      "unit": "kg_dry",
+      "r9_credit_from_historical_stock": 0,
+      "reason": "No independent periodic, eligible producer recovered."
+    },
+    {
+      "key": "surface:face:subtropical_volcanic|RES:animal_edible",
+      "historical_satisfied": 5316.1359673673005,
+      "restored": 0,
+      "still_unincorporated": 5316.1359673673005,
+      "unit": "kg_edible_wet",
+      "r9_credit_from_historical_stock": 0,
+      "reason": "No independent periodic, eligible producer recovered."
+    }
+  ],
+  "conditional_support": [
+    {
+      "id": "SUPPORT:R9:warm_temperate_sahuagin:plankton",
+      "role": "conditional_additional_support_biomass_not_individuals",
+      "quantity": null,
+      "unit": "kg_live_wet",
+      "habitat_id": "R6:sahuagin:analytical_reserve",
+      "provenance": [
+        "R9"
+      ],
+      "candidate_support": true,
+      "source_scope": "R9"
+    },
+    {
+      "id": "SUPPORT:R9:warm_temperate_sahuagin:fish_core",
+      "role": "conditional_additional_support_biomass_not_individuals",
+      "quantity": 306731035.23485094,
+      "unit": "kg_live_wet",
+      "habitat_id": "R6:sahuagin:analytical_reserve",
+      "provenance": [
+        "R9"
+      ],
+      "candidate_support": true,
+      "source_scope": "R9"
+    },
+    {
+      "id": "SUPPORT:R9:cold_freshwater:plankton",
+      "role": "conditional_additional_support_biomass_not_individuals",
+      "quantity": null,
+      "unit": "kg_live_wet",
+      "habitat_id": "R6:cold:analytical_reserve",
+      "provenance": [
+        "R9"
+      ],
+      "candidate_support": true,
+      "source_scope": "R9"
+    },
+    {
+      "id": "SUPPORT:R9:cold_freshwater:fish_core",
+      "role": "conditional_additional_support_biomass_not_individuals",
+      "quantity": 1046568.9965385641,
+      "unit": "kg_live_wet",
+      "habitat_id": "R6:cold:analytical_reserve",
+      "provenance": [
+        "R9"
+      ],
+      "candidate_support": true,
+      "source_scope": "R9"
+    },
+    {
+      "id": "SUPPORT:R9:temperate_freshwater:plankton",
+      "role": "conditional_additional_support_biomass_not_individuals",
+      "quantity": null,
+      "unit": "kg_live_wet",
+      "habitat_id": "freshwater_temperate",
+      "provenance": [
+        "R9"
+      ],
+      "candidate_support": true,
+      "source_scope": "R9"
+    },
+    {
+      "id": "SUPPORT:R9:temperate_freshwater:fish_core",
+      "role": "conditional_additional_support_biomass_not_individuals",
+      "quantity": 29583221.742009573,
+      "unit": "kg_live_wet",
+      "habitat_id": "freshwater_temperate",
+      "provenance": [
+        "R9"
+      ],
+      "candidate_support": true,
+      "source_scope": "R9"
+    }
+  ],
+  "area": {
+    "prior_km2": 5677859.594557437,
+    "added_surface_km2": 29173.03438431806,
+    "total_surface_km2": 5707032.628941755,
+    "radius_km": 673.9074318045524,
+    "additions": [
+      {
+        "face_id": "R9:fish:cold_freshwater:extension",
+        "habitat_id": "R6:cold:analytical_reserve",
+        "area_km2": 811.0909723173872,
+        "medium": "freshwater",
+        "purpose": "conditional_water_column"
+      },
+      {
+        "face_id": "R9:fish:temperate_freshwater:extension",
+        "habitat_id": "freshwater_temperate",
+        "area_km2": 28361.70973298833,
+        "medium": "freshwater",
+        "purpose": "conditional_water_column"
+      },
+      {
+        "face_id": "R9:city_spring_catchment",
+        "habitat_id": "R9:city_gravity_spring",
+        "area_km2": 0.233679012345679,
+        "medium": "land",
+        "purpose": "natural_recharge_catchment"
+      },
+      {
+        "face_id": "R9:air:city:inlet",
+        "habitat_id": "R9:passive_air:city",
+        "area_km2": 0.00004,
+        "medium": "subsurface_cross_section",
+        "purpose": "air_inlet"
+      },
+      {
+        "face_id": "R9:air:city:outlet",
+        "habitat_id": "R9:passive_air:city",
+        "area_km2": 0.00004,
+        "medium": "subsurface_cross_section",
+        "purpose": "air_outlet"
+      },
+      {
+        "face_id": "R9:air:cavemen:inlet",
+        "habitat_id": "R9:passive_air:cavemen",
+        "area_km2": 0.00005005,
+        "medium": "subsurface_cross_section",
+        "purpose": "air_inlet"
+      },
+      {
+        "face_id": "R9:air:cavemen:outlet",
+        "habitat_id": "R9:passive_air:cavemen",
+        "area_km2": 0.00005005,
+        "medium": "subsurface_cross_section",
+        "purpose": "air_outlet"
+      }
+    ],
+    "by_medium": {
+      "freshwater": 29172.800705305715,
+      "land": 0.233679012345679
+    },
+    "planar_area_credited_km2": 0,
+    "physical_verified": false
+  },
+  "specialized_remaining": {
+    "original_holds_preserved": 515,
+    "original_unresolved_preserved": 1268,
+    "original_unknown_rows_annual": 952,
+    "source_illithid_closed_persistence": false,
+    "eligible_new_host_events": 0,
+    "all_unquantified_dependencies_held": true
+  },
+  "historical_failed_screens_preserved": 72,
+  "global_ecological_feasibility": false,
+  "physical_accommodation_verified": false,
+  "active_ledger_changed": false,
+  "global_census_changed": false,
+  "area_credit_authorized": false,
+  "resource_credit_authorized": false
+}
