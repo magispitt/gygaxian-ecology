@@ -511,3 +511,22 @@ acceptance exception, never a producer. Full global ecology FAIL;
 physical accommodation UNVERIFIED. Run
 `bash scripts/verify_constructive_feasibility_v120s.sh /authorized/MM.pdf`.
 Do not perform M4 or minimum optimization before a feasible upper bound.
+
+### V120t M3-R12 resource closure (active V120h unchanged)
+
+Use `docs/RESOURCE_CLOSURE_V120T.md` and V120t manifest, compressed plan,
+ledger, delta and residual index. Five additional conditional R4/R6/R11
+regional producer LPs and eight-quarter replays, finite expiring R11
+forage/time reallocation and R9 fish-access quota, two new independent
+water columns. Source-compatible RAT/plant/flesh alternatives explicit,
+not permanent policy. 259,448 additional support humans and 1.182M
+cattle head-equivalents; no change to V119w, owner region, prior candidate
+identities, V120h, or historical failures. 6,039,295.024 km² conditional
+surface, no physical credit; Limbo remains 459,767.337 km² separate.
+Global resource balance FAIL, physical accommodation UNVERIFIED, no
+minimum claim. 20% shock remains sensitivity, not a new required gate.
+Targeted `bash scripts/verify_resource_closure_v120t.sh /authorized/MM.pdf`.
+Do not start M4/optimization; geographic placement and freight of known
+conditional witnesses are the next distinct work, with unresolved
+source/resource mechanisms explicit. Final historical gate only after
+complete M3 acceptance conditions.

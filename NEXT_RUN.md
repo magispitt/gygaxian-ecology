@@ -1,3 +1,48 @@
+# Next run — V120t M3-R12 resource closure delivered
+
+Read `docs/RESOURCE_CLOSURE_V120T.md`, V120t manifest/plan/ledger/delta/
+residual index and V120s approved conventions. R12 preserved V119w,
+V120h, Option A, exact owner stipulations, all stable mandatory identities
+and all historical evidence. No M4 and no active area/resource credit.
+
+Five regional agricultural producer candidates with own households,
+water, fuel, labour, housing, renewable livestock and eight-quarter
+replays pass local accounting. Additional 259,448 humans, 1.182M cattle
+head-equivalents, 129,573.857 km² land; 13,770.403 km² separate added
+water columns and R9/R11 actually accessible expiry reuse. Conditional
+surface 6,039,295.024 km², radius 693.247 km, Limbo 459,767.337 km²
+excluded from planetary surface. New rates and support heads conditional.
+
+Mandatory finite annual proxy deficits: 4,035.605 t dry forage,
+9,761.406 t ordinary animal wet, 379.047 t crop dry, 670.352 t fish
+wet, zero remaining quantified managed-meat deficit. Specialized
+30,279.792 t humanoid flesh, 104,285.714 brain-victim equivalents,
+psionic, mineral, magical and unknown dependencies retained; no
+mandatory body or demographic loss used as renewable supply.
+37,492.921 t dry forage proxy switched to grain; old oversized rat
+proxy replaced under small-omnivore analogue, not source-defined food
+rate. 3,873 finite unmet and 936 unknown mandatory annual rows;
+reference-only forage not additive. Cyclic wind/rock events and
+bounded PSP donor thresholds are analytical mechanisms, not certified
+production.
+
+Accounting PASS, conditional local numerical balances PASS; global
+resource feasibility FAIL, opening physical accommodation UNVERIFIED.
+Do not require a 20% shock pass for the minimum sustainable candidate.
+Next work only when instructed: remaining source/identity requirements
+explicitly distinguished from geographic placement and freight; close
+actual route, climate, exclusive land/water, depth, cave and planar
+access certificates. Do not add arbitrary land or producer credits.
+M3 final gate only once complete acceptance passes; source-impossible
+literal illithid replacement exception remains approved. No M4.
+
+Targeted reproduction:
+`bash scripts/verify_resource_closure_v120t.sh /authorized/MM.pdf`
+
+---
+
+## Retained V120s handoff (historical)
+
 # Next run — V120s M3-R11 constructive feasibility delivered
 
 Read `docs/CONSTRUCTIVE_FEASIBILITY_V120S.md`,

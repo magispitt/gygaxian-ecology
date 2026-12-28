@@ -1,0 +1,14 @@
+import fs from 'node:fs';import zlib from 'node:zlib';import assert from 'node:assert/strict';
+import {validateIntegratedCandidate} from './lib/integrated_candidate_v120n.mjs';
+const read=p=>JSON.parse(zlib.gunzipSync(fs.readFileSync('research/reconciliation/'+p+'.json.gz')));
+const base=read('v120s_constructive_candidate_ledger'),l=read('v120t_resource_closure_ledger');
+const v=validateIntegratedCandidate(l,base);assert.equal(v.mandatory_pools,1173);assert.equal(v.resource_validation.all_finite_demands_met,false);
+const bad=(name,fn)=>{const x=structuredClone(l);fn(x);assert.throws(()=>validateIntegratedCandidate(x,base));console.log('PASS reject '+name);};
+bad('duplicate R12 pasture claim',x=>{const c=x.ownership.claims.find(c=>c.id.startsWith('R12:')&&c.purpose==='pasture');x.ownership.claims.push({...c,id:c.id+':duplicate'});});
+bad('duplicate R12 worker interval',x=>{const w=x.ownership.workers.find(w=>w.id.startsWith('R12:'));x.ownership.workers.push({...w,id:w.id+':duplicate'});});
+bad('expired forage counted again',x=>{const p=x.periods.find(p=>p.allocations.some(a=>a.id.startsWith('R12:surplus|')));const a=p.allocations.find(a=>a.id.startsWith('R12:surplus|'));p.stocks.find(s=>s.id===a.account_id).losses.push({amount:a.amount,reason:'double expiry'});});
+bad('overdraw accessible fish route',x=>{const a=x.access.find(a=>a.id.startsWith('R12:fishreuse|')&&a.capacity_per_period>0);a.capacity_per_period=0;});
+bad('fish core depleted',x=>{const s=x.periods[3].stocks.find(s=>s.id.startsWith('R12:fish:')&&s.id.endsWith(':f'));s.closing*=.9;});
+bad('mandatory identity altered',x=>{x.populations.find(p=>p.id==='OWNER/illithid/adult').quantity++;});
+bad('unknown specialized supply fabricated',x=>{const d=x.periods[0].demands.find(d=>d.required===null&&d.scope==='H:held');d.satisfied=1;});
+console.log('PASS R12 seven negative fixtures, no global feasibility claim');

@@ -47,7 +47,7 @@ export function run(id,t,s,hab,providers,parent,owner,extension=null){
  const out=[];
  for(let t0=0;t0<8;t0++){
   const q=t0%4,d=DAYS[q],row=qrs[q], par=parent.periods[4+q];L.begin(t0);L.p.days=d;
-  let known=[],held=[],animalHuman=[],animalOther=[],water=[],cropDm=crops.map(()=>[]);
+  let known=[],held=[],animalHuman=[],animalOther=[],externalForage=[],water=[],cropDm=crops.map(()=>[]);
   // Exact historical local population IDs, preserving known/unquantified outside-R4
   // requirements as unallocated. Energy substitutions only for humans.
   const group=new Map();
@@ -55,7 +55,7 @@ export function run(id,t,s,hab,providers,parent,owner,extension=null){
   for(const x of par.demands.filter(x=>ids.includes(x.population_id))){
    if(x.resource_id===R.labor)continue;
    const p=parentPop.get(x.population_id),h=p.habitat_id,hu=scopeCensus.get(p.id)?.taxon==='GROUP:HUMAN';
-   if([R.crop,R.managed,potable].includes(x.resource_id)){
+   if([R.crop,R.managed,potable].includes(x.resource_id)||extension?.externalForage&&x.resource_id===R.forage){
     let n=x.required;
     // owner parent already uses 95% crop share, free parent is V120f plant-forward.
     assert(Number.isFinite(n));
@@ -66,7 +66,7 @@ export function run(id,t,s,hab,providers,parent,owner,extension=null){
    held.push(L.demand('held:'+x.id,p.id,h,x.resource_id,x.required));
   }
   for(const [key,{p,n}] of group){
-   const resource=key.split('|').at(-1),hu=(scopeCensus.get(p.id)?.taxon==='GROUP:HUMAN'||extension?.energyDietIds?.includes(p.id))&&!(resource===R.managed&&extension?.meatOnlyIds?.includes(p.id)),local=p.habitat_id===hab;
+   const resource=key.split('|').at(-1),hu=!extension?.massDietIds?.includes(p.id)&&(scopeCensus.get(p.id)?.taxon==='GROUP:HUMAN'||extension?.energyDietIds?.includes(p.id))&&!(resource===R.managed&&extension?.meatOnlyIds?.includes(p.id)),local=p.habitat_id===hab;
    if(resource===R.crop){
     for(let i=0;i<3;i++){
      const need=hu?n*14*cfg.energy_fractions[i]/crops[i][1]:i===0?n:0;if(need===0)continue;
@@ -75,6 +75,8 @@ export function run(id,t,s,hab,providers,parent,owner,extension=null){
    } else if(resource===R.managed){
     const dm=L.demand(hu?'animal_energy':'managed_meat',p.id,p.habitat_id,hu?energy:R.managed,hu?n*6:n);
     if(local){(hu?animalHuman:animalOther).push(dm);known.push(dm);}else held.push(dm);
+   } else if(resource===R.forage){
+    const dm=L.demand('external_forage',p.id,p.habitat_id,R.forage,n);if(local){externalForage.push(dm);known.push(dm);}else held.push(dm);
    } else{
     const dm=L.demand('water',p.id,p.habitat_id,potable,n);if(local){water.push(dm);known.push(dm);}else held.push(dm);
    }
@@ -107,7 +109,10 @@ export function run(id,t,s,hab,providers,parent,owner,extension=null){
   const forageGross=land.pasture*cfg.forage_yield*[.1,.35,.35,.2][q],accessible=forageGross*[.55,.85,.85,.65][q];
   loss(hay,cfg.hay_loss,'hay storage loss');L.produce(fresh,forageGross);L.loss(fresh,forageGross-accessible,'inaccessible forage');
   const feed=L.demand('livestock_forage',support,hab,R.forage,forageNeed);known.push(feed);
-  L.allocate(hay,feed,row.hay_feed,route(R.forage));L.allocate(fresh,feed,tiny(forageNeed-row.hay_feed),route(R.forage));L.transfer(fresh,hay,row.hay_cut,route(R.forage));L.loss(fresh,L.stock(fresh),'unused forage expires');near(L.stock(hay),row.hay);
+  L.allocate(hay,feed,row.hay_feed,route(R.forage));L.allocate(fresh,feed,tiny(forageNeed-row.hay_feed),route(R.forage));L.transfer(fresh,hay,row.hay_cut,route(R.forage));
+  const externalNeed=sum(externalForage.map(d=>d.required)),externalSent=externalNeed/(1-cfg.field_loss);
+  if(externalNeed){L.loss(hay,externalSent-externalNeed,'external hay delivery loss');fill(hay,externalForage,R.forage);dispatch+=externalSent;}
+  L.loss(fresh,L.stock(fresh),'unused forage expires');near(L.stock(hay),row.hay);
   near(herd.a,herd.targetA);near(herd.y,herd.targetY);
   const cowWater=L.demand('livestock_water',support,hab,potable,N*cfg.water_l_head_day*d);known.push(cowWater);water.push(cowWater);
   const wneed=sum(water.map(x=>x.required)),rawNeed=wneed/.9,available=land.water*cfg.capture*1e6*[.15,.35,.30,.20][q];

@@ -182,7 +182,8 @@ def solve(demand,work,c,cap,scale,objective="area",force_work=None):
         peak=300*a+100*y if q==1 else 260
         feed=N*(peak*.022*days)+milk+team*2*1.32
         accessible=P*c["forage_yield"]*[.1,.35,.35,.2][q]*[.55,.85,.85,.65][q]
-        eq(hay[q]-hay[prev]*(1-c["hay_loss"])-h_cut[q]+h_feed[q],0,"hay bank")
+        external_forage=d.get("other_forage",0)/scale/(1-c["field_loss"])
+        eq(hay[q]-hay[prev]*(1-c["hay_loss"])-h_cut[q]+h_feed[q],-external_forage,"hay bank")
         le(h_feed[q]-hay[prev]*(1-c["hay_loss"]),0,"hay from prior stock")
         le(h_feed[q]-feed,0,"no excess hay feeding")
         le(feed-h_feed[q]+h_cut[q]-accessible,0,"fresh pasture")
@@ -194,7 +195,7 @@ def solve(demand,work,c,cap,scale,objective="area",force_work=None):
         cropwork=sow+reap+weed+thresh
         # one shared labour budget; local haul rate is a finite service proxy.
         fwork=(m_use[q]+d_use[q])*(1/(c["haul"]*(1-c["field_loss"])))
-        fconstant=(sum(need)+other)/(c["haul"]*(1-c["field_loss"]))
+        fconstant=(sum(need)+other)/(c["haul"]*(1-c["field_loss"]))+external_forage/c["haul"]
         animalwork=N*(days/c["care"])+h_cut[q]*(1/c["hay_rate"])+milk*(1/c["milk_work"])+mg*(1/c["meat_work"])
         waterwork=rawwater*(1/c["water_rate"]);waterconstant=rawconstant/c["water_rate"]
         # split restricted workforce by max noncrop and freight activity, not reassigned crop.

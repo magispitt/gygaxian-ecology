@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R11 V120s constructive conditional candidate; approved four conventions; local replay/accounting PASS, global resource balance FAIL, actual opening accommodation UNVERIFIED; literal illithid renewal exception recorded; no M4",
+  "phase": "M3-R12 V120t conditional resource closure; scoped accounting and local periodic replay PASS, global resource balance FAIL, actual opening accommodation UNVERIFIED; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -7124,6 +7124,48 @@
     "new_negative_fixtures": 6,
     "full_historical_suite_rerun": false,
     "test_command": "bash scripts/verify_constructive_feasibility_v120s.sh /authorized/MM.pdf",
+    "m4_started": false
+  },
+  "v120t_resource_closure": {
+    "parent": "V120s",
+    "active_baseline": "V120h",
+    "mandatory_census": "V119w",
+    "approved_owner_conventions": "data/owner_conventions_v120s.json",
+    "manifest": "research/reconciliation/v120t_resource_closure.json",
+    "plan": {
+      "path": "research/reconciliation/v120t_resource_closure_plan.json.gz",
+      "sha256": "348d3f0f463fe7bc06666c8242ce97edcf1c894a3aaefaeb967c056a4e7b10c4"
+    },
+    "ledger": {
+      "path": "research/reconciliation/v120t_resource_closure_ledger.json.gz",
+      "sha256": "3706d1d60f0cb3a2eeab3c9197b1ec6afd2cd64e239ff5d890adc3b55d1e1d0e"
+    },
+    "delta": {
+      "path": "research/reconciliation/v120t_resource_closure_delta.json.gz",
+      "sha256": "e9cf93f1ef94093db6ff2587b64f5f4b4b26bbe98c99b6df27d0ef59066d76b5"
+    },
+    "residual_index": {
+      "path": "research/reconciliation/v120t_resource_closure_residual.json.gz",
+      "sha256": "b8cff7f4f6ba9a6ca3b00ed58fc4d482641ce99135ae96118cb5e577d9e098e9"
+    },
+    "additional_conditional_humans": 259448,
+    "additional_conditional_cattle_head_equivalents": 1182245.2122226455,
+    "candidate_surface_km2": 6039295.0244082725,
+    "candidate_radius_km": 693.2473064948991,
+    "separate_planar_km2": 459767.3366354925,
+    "annual_mandatory_finite_unmet_rows": 3873,
+    "annual_mandatory_unknown_rows": 936,
+    "conditional_local_two_year_agriculture_replays": 5,
+    "conditional_additional_aquatic_producers": 2,
+    "new_negative_fixtures": 7,
+    "global_ecological_feasibility": false,
+    "physical_accommodation_verified": false,
+    "minimum_proven": false,
+    "active_ledger_changed": false,
+    "global_census_changed": false,
+    "permanent_candidate_parameters_adopted": false,
+    "full_historical_suite_rerun": false,
+    "test_command": "bash scripts/verify_resource_closure_v120t.sh /authorized/MM.pdf",
     "m4_started": false
   }
 }
