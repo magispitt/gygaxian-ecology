@@ -1,0 +1,5890 @@
+{
+  "version": "V120r",
+  "parent": "abcdb6ed3de1b4fd7e5883f2ed890f6fd3a1bf80",
+  "active": "V120h",
+  "mandatory": "V119w",
+  "inputs": {
+    "research/reconciliation/v120q_missing_supplies.json": "b16602a53c7b0d14055727f1e01fa1074aa1046ecef8f9e5e503e18df7583f7a",
+    "research/reconciliation/v120q_missing_supply_ledger.json.gz": "982a39a7dfb3969aef7f422fb32290d8fd54a57ea8b6a6b14ad40a3e2454bae9",
+    "research/reconciliation/v120q_missing_supply_delta.json.gz": "0d643da564edf237cbc13e77e29c2f62a2887d958ac77d62377c8568d0409586",
+    "research/reconciliation/v119w_mandatory_census.json": "cec1601ad9ee136b39a754bee3e0e33b06bc98a5e1187355e89eda77e838923b",
+    "research/reconciliation/v120n_candidate_agriculture.json": "23535a4e4f6f4cf834a36fb0c46c348858500323b6770ccded53d17e5c9100b8",
+    "research/reconciliation/v120l_agriculture_candidate.json": "1034effcde74f56b2417bfcbef003cb34b1a209cb3eaa1c0a055402f743dca01",
+    "research/reconciliation/v120p_demographic_conventions.json": "dfb2a719287388ebbcb336b06f84186d8cbd7e091735789ad5e930f320934ce2",
+    "research/reconciliation/v119r_geographic_constraints.json": "02310d7d68cce4d7544a431b5ec5f74c032a623ba87715f44b7f90cc4e371417",
+    "research/reconciliation/v119s_aquatic_ledger.json": "365078e7ace09fcb1d051b0eb8daae639229671b0c7465ad92280ffa2eb33b8f",
+    "research/reconciliation/v119s_planar_ledger.json": "d49fac55e2bec9da7421b6cd3a95a0e4959cbd718b3f7c7e663517cbdf13b5a6",
+    "data/residual_diets_v120r.json": "fe63d3d2fed74eeab5c5a2ee988efc64d1c39f2e78e04b5f6f7a8e97c833640a",
+    "data/full_profiles.csv": "ccf505ae5b66dfa96a7041c7271c8722eda1795592bed02c37d628f1b17c3e32",
+    "data/compact_profiles.csv": "25b3f1a9436340536af9243a681d93abdc79d260b9ac4552ece5d7db3d0f25e6",
+    "research/reconciliation/v119w_pools_1.json": "26b9856580684bdd79fe50c6fff7d0a830e704d247ad07229774ab4901cd91c5",
+    "research/reconciliation/v119w_pools_2.json": "9066381f0f14199133648ebd0097fc7776dc11732b7bd0a401aaba57a6c411a1",
+    "research/reconciliation/v119w_pools_3.json": "9d48465a3a571868e6cb11fed3ce86a3d98f54c0442a89696f17745e9f0f5ad5",
+    "research/reconciliation/v119w_pools_4.json": "8bbca3732896fc96abedd722efca07a4d0d3a6bea911d1a1979bfd58e4ded44a",
+    "research/reconciliation/v119w_pools_5.json": "c2d8feda5c117f5b5f1f51b7a4eb9df34f9f81fc6e4b0f999ee082ec5e5a83ba",
+    "research/reconciliation/v119w_pools_6.json": "50c0a8399186801ce4127030042e1d3105bd795d3d56074b5d2a08a339d6f2cd",
+    "research/reconciliation/v119w_pools_7.json": "5974958a8cb8f4dbc45801a391a1512180123f3d7fa0c3eb39a34c671bc43f30",
+    "research/reconciliation/v119w_pools_8.json": "f1c17e6bc50a52967e949dafff959e08ff08478f5ac655ca6b8503688d24c926",
+    "research/reconciliation/v119w_pools_9.json": "7d24964268bedc008862d0a214c8d7852e55a2b013c5f0086a4e26e04e8bf173",
+    "research/reconciliation/v119w_pools_10.json": "0ee0f3b9f9b1dcc44e4d656a2e6f2d2c0547f0651dddbcaafb1519e068c3b2f1",
+    "research/reconciliation/v119w_profile_index_1.json": "4083b07ffe5feb5237d47688150d02e4e3e3e534e53f1eee14b12eddc5b1924c",
+    "research/reconciliation/v119w_profile_index_2.json": "0e8a72e0a7750d72f8c72da43601081df2bee1b5b99e9cb3c3366f10bbfe35bf",
+    "research/reconciliation/v119w_support_profile_index_1.json": "da476f1af8cd5e02f8f51be8c90096454b2cfcd02ffd3ae5522e767658410176",
+    "research/reconciliation/v119w_support_profile_index_2.json": "701213d5305567c4f41577de2322324a3b5c374d14d575bd3e8c82d63b23fd2d"
+  },
+  "ledger": {
+    "path": "research/reconciliation/v120r_residual_candidate_ledger.json.gz",
+    "sha256": "eeac96c6a93a333077361bab61f2ad2f7b478ffe2a47b69746b26425f0f3cbec"
+  },
+  "delta": {
+    "path": "research/reconciliation/v120r_residual_candidate_delta.json.gz",
+    "sha256": "046a3bba24bd8cbbd38522fc15603415469bc832835ef3f024f0e20f197bffdf"
+  },
+  "remote_source_audit": [
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119v/human_occupations_nested_candidate/peasant_groups:wild",
+      "pool": "V119v/human_occupations_nested_candidate/peasant_groups",
+      "profile": "V6A020",
+      "habitat": "conditional:free_farm",
+      "kg_wet": 95739.58333333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/S0233:encounter:wild",
+      "pool": "ENCOUNTER/S0233:encounter",
+      "profile": "S0233",
+      "habitat": "conditional:free_farm",
+      "kg_wet": 496.55885127031183,
+      "classification": "omnivore",
+      "source_pages": [
+        183
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V115b/orc_distinct_sites/fort:wild",
+      "pool": "V119u/overlay/V115b/orc_distinct_sites/fort",
+      "profile": "S0354",
+      "habitat": "conditional:orc_city",
+      "kg_wet": 30333.33333333333,
+      "classification": "explicit_livestock_or_game",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V115b/orc_distinct_sites/mine:wild",
+      "pool": "V119u/overlay/V115b/orc_distinct_sites/mine",
+      "profile": "S0354",
+      "habitat": "conditional:orc_city",
+      "kg_wet": 151666.6666666667,
+      "classification": "explicit_livestock_or_game",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V115b/orc_distinct_sites/city:wild",
+      "pool": "V119u/overlay/V115b/orc_distinct_sites/city",
+      "profile": "S0354",
+      "habitat": "conditional:orc_city",
+      "kg_wet": 1516666.666666667,
+      "classification": "explicit_livestock_or_game",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V115b/derro_lair/ordinary:wild",
+      "pool": "V119u/overlay/V115b/derro_lair/ordinary",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 607.8956374332877,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V115b/derro_lair/savants:wild",
+      "pool": "V119u/overlay/V115b/derro_lair/savants",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 43.42111695952055,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V115b/derro_lair/students:wild",
+      "pool": "V119u/overlay/V115b/derro_lair/students",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 72.36852826586758,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V106/kobold_boar/males:wild",
+      "pool": "V119u/overlay/V106/kobold_boar/males",
+      "profile": "S0277",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 4299.210833509194,
+      "classification": "omnivore",
+      "source_pages": [
+        214
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V106/kobold_boar/females:wild",
+      "pool": "V119u/overlay/V106/kobold_boar/females",
+      "profile": "S0277",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 2149.605416754597,
+      "classification": "omnivore",
+      "source_pages": [
+        214
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V106/kobold_boar/young:wild",
+      "pool": "V119u/overlay/V106/kobold_boar/young",
+      "profile": "S0277",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 214.9605416754597,
+      "classification": "omnivore",
+      "source_pages": [
+        214
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V106/goblin_nested_worg_guards/males:wild",
+      "pool": "V119u/overlay/V106/goblin_nested_worg_guards/males",
+      "profile": "S0202",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 23157.92904507763,
+      "classification": "general_carnivore_meat_analogue",
+      "source_pages": [
+        163
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V106/goblin_nested_worg_guards/females:wild",
+      "pool": "V119u/overlay/V106/goblin_nested_worg_guards/females",
+      "profile": "S0202",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 13894.75742704658,
+      "classification": "general_carnivore_meat_analogue",
+      "source_pages": [
+        163
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V106/goblin_nested_worg_guards/children:wild",
+      "pool": "V119u/overlay/V106/goblin_nested_worg_guards/children",
+      "profile": "S0202",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 18526.343236062105,
+      "classification": "general_carnivore_meat_analogue",
+      "source_pages": [
+        163
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V106/hobgoblin_base_and_offices/males:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/males",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 3791.666666666667,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V106/hobgoblin_base_and_offices/females:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/females",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 5687.499999999999,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V106/hobgoblin_base_and_offices/children:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/children",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 5687.499999999999,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V106/hobgoblin_base_and_offices/officers:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/officers",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 568.7499999999999,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V106/hobgoblin_base_and_offices/chief_group:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/chief_group",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 398.125,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V111/rock_gnome_badgers/adults:wild",
+      "pool": "V119u/overlay/V111/rock_gnome_badgers/adults",
+      "profile": "S0197",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 3224.4081251318958,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V111/rock_gnome_badgers/children:wild",
+      "pool": "V119u/overlay/V111/rock_gnome_badgers/children",
+      "profile": "S0197",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 537.4013541886493,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/S0121_nested_balanced/ordinary:wild",
+      "pool": "V119u/S0121_nested_balanced/ordinary",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 1149501.7029750405,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/S0121_nested_balanced/home_fighters:wild",
+      "pool": "V119u/S0121_nested_balanced/home_fighters",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 173.6844678380822,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/S0121_nested_balanced/home_fighter_priests:wild",
+      "pool": "V119u/S0121_nested_balanced/home_fighter_priests",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 115.78964522538814,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/S0121_nested_balanced/home_children:wild",
+      "pool": "V119u/S0121_nested_balanced/home_children",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 506.57969786107304,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/duergar_candidate_settlement/residents:wild",
+      "pool": "V119u/duergar_candidate_settlement/residents",
+      "profile": "S0124",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 4342.111695952055,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V114/tinker_gnome_nested/named:wild",
+      "pool": "V114/tinker_gnome_nested/named",
+      "profile": "S0199",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 634133.5979426062,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V111/svirfneblin_reported_city/residents:wild",
+      "pool": "V111/svirfneblin_reported_city/residents",
+      "profile": "S0198",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 10748.027083772984,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/S0123:encounter:wild",
+      "pool": "ENCOUNTER/S0123:encounter",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 6078.956374332877,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/S0244:encounter:wild",
+      "pool": "ENCOUNTER/S0244:encounter",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 170.62500000000003,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A008:encounter:wild",
+      "pool": "ENCOUNTER/V6A008:encounter",
+      "profile": "V6A008",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/overlay/V114/local_119/stock:wild",
+      "pool": "V119u/overlay/V114/local_119/stock",
+      "profile": "S0200",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 1064.0546812935256,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/S0122_nested_balanced/ordinary:wild",
+      "pool": "V119u/S0122_nested_balanced/ordinary",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 1149501.7029750405,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/S0122_nested_balanced/home_fighters:wild",
+      "pool": "V119u/S0122_nested_balanced/home_fighters",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 173.6844678380822,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/S0122_nested_balanced/home_fighter_priests:wild",
+      "pool": "V119u/S0122_nested_balanced/home_fighter_priests",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 115.78964522538814,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V119u/S0122_nested_balanced/home_children:wild",
+      "pool": "V119u/S0122_nested_balanced/home_children",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 506.57969786107304,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/S0234:encounter:wild",
+      "pool": "ENCOUNTER/S0234:encounter",
+      "profile": "S0234",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 496.558851270312,
+      "classification": "omnivore",
+      "source_pages": [
+        183
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/S0235:encounter:wild",
+      "pool": "ENCOUNTER/S0235:encounter",
+      "profile": "S0235",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 496.558851270312,
+      "classification": "omnivore",
+      "source_pages": [
+        183
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V114/termite_chamber/king:wild",
+      "pool": "V114/termite_chamber/king",
+      "profile": "C0063",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 8.495484743908262,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V114/termite_chamber/queen:wild",
+      "pool": "V114/termite_chamber/queen",
+      "profile": "C0064",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 8.495484743908262,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V114/termite_chamber/workers:wild",
+      "pool": "V114/termite_chamber/workers",
+      "profile": "C0066",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 1019.4581692689914,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V114/termite_chamber/soldiers:wild",
+      "pool": "V114/termite_chamber/soldiers",
+      "profile": "C0065",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 305.83745078069745,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V114/jungle_giant_dragonflies/dragonflies:wild",
+      "pool": "V114/jungle_giant_dragonflies/dragonflies",
+      "profile": "C0052",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 1111.9581199089923,
+      "classification": "live_prey_access",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V114/jackalwere_companions/jackals:wild",
+      "pool": "V114/jackalwere_companions/jackals",
+      "profile": "C0083",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 308.3702141758487,
+      "classification": "associated_hunter",
+      "source_pages": [
+        210,
+        241,
+        242
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:V114/tasloi_associates/wasps:wild",
+      "pool": "V114/tasloi_associates/wasps",
+      "profile": "C0068",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 169.90969487816525,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A009:encounter:wild",
+      "pool": "ENCOUNTER/V6A009:encounter",
+      "profile": "V6A009",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 682.5,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A010:encounter:wild",
+      "pool": "ENCOUNTER/V6A010:encounter",
+      "profile": "V6A010",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 377460.41666666674,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A011:encounter:wild",
+      "pool": "ENCOUNTER/V6A011:encounter",
+      "profile": "V6A011",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 847721.8750000001,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A012:encounter:wild",
+      "pool": "ENCOUNTER/V6A012:encounter",
+      "profile": "V6A012",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A014:encounter:wild",
+      "pool": "ENCOUNTER/V6A014:encounter",
+      "profile": "V6A014",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 3981.2499999999995,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A015:encounter:wild",
+      "pool": "ENCOUNTER/V6A015:encounter",
+      "profile": "V6A015",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 189.58333333333337,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A016:encounter:wild",
+      "pool": "ENCOUNTER/V6A016:encounter",
+      "profile": "V6A016",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A017:encounter:wild",
+      "pool": "ENCOUNTER/V6A017:encounter",
+      "profile": "V6A017",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 61311.25,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A018:encounter:wild",
+      "pool": "ENCOUNTER/V6A018:encounter",
+      "profile": "V6A018",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 87587.50000000001,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A019:encounter:wild",
+      "pool": "ENCOUNTER/V6A019:encounter",
+      "profile": "V6A019",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 15526.875,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A021:encounter:wild",
+      "pool": "ENCOUNTER/V6A021:encounter",
+      "profile": "V6A021",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A022:encounter:wild",
+      "pool": "ENCOUNTER/V6A022:encounter",
+      "profile": "V6A022",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 847721.8750000001,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A023:encounter:wild",
+      "pool": "ENCOUNTER/V6A023:encounter",
+      "profile": "V6A023",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 3962.291666666666,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A024:encounter:wild",
+      "pool": "ENCOUNTER/V6A024:encounter",
+      "profile": "V6A024",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 682.5,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A025:encounter:wild",
+      "pool": "ENCOUNTER/V6A025:encounter",
+      "profile": "V6A025",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 61311.25,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A026:encounter:wild",
+      "pool": "ENCOUNTER/V6A026:encounter",
+      "profile": "V6A026",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 95739.58333333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A027:encounter:wild",
+      "pool": "ENCOUNTER/V6A027:encounter",
+      "profile": "V6A027",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A028:encounter:wild",
+      "pool": "ENCOUNTER/V6A028:encounter",
+      "profile": "V6A028",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 682.5,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A030:encounter:wild",
+      "pool": "ENCOUNTER/V6A030:encounter",
+      "profile": "V6A030",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/V6A031:encounter:wild",
+      "pool": "ENCOUNTER/V6A031:encounter",
+      "profile": "V6A031",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 682.5,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/S0325:encounter:wild",
+      "pool": "ENCOUNTER/S0325:encounter",
+      "profile": "S0325",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 191479.1666666667,
+      "classification": "omnivore_meat_preference",
+      "source_pages": [
+        257
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q1",
+      "id": "R3|Y1Q1:ENCOUNTER/S0355:encounter:wild",
+      "pool": "ENCOUNTER/S0355:encounter",
+      "profile": "S0355",
+      "habitat": "conditional:wetland_settlements",
+      "kg_wet": 71953.0499743647,
+      "classification": "orc_family_meat_analogue",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119v/human_occupations_nested_candidate/peasant_groups:wild",
+      "pool": "V119v/human_occupations_nested_candidate/peasant_groups",
+      "profile": "V6A020",
+      "habitat": "conditional:free_farm",
+      "kg_wet": 95739.58333333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/S0233:encounter:wild",
+      "pool": "ENCOUNTER/S0233:encounter",
+      "profile": "S0233",
+      "habitat": "conditional:free_farm",
+      "kg_wet": 496.55885127031183,
+      "classification": "omnivore",
+      "source_pages": [
+        183
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V115b/orc_distinct_sites/fort:wild",
+      "pool": "V119u/overlay/V115b/orc_distinct_sites/fort",
+      "profile": "S0354",
+      "habitat": "conditional:orc_city",
+      "kg_wet": 30333.33333333333,
+      "classification": "explicit_livestock_or_game",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V115b/orc_distinct_sites/mine:wild",
+      "pool": "V119u/overlay/V115b/orc_distinct_sites/mine",
+      "profile": "S0354",
+      "habitat": "conditional:orc_city",
+      "kg_wet": 151666.6666666667,
+      "classification": "explicit_livestock_or_game",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V115b/orc_distinct_sites/city:wild",
+      "pool": "V119u/overlay/V115b/orc_distinct_sites/city",
+      "profile": "S0354",
+      "habitat": "conditional:orc_city",
+      "kg_wet": 1516666.666666667,
+      "classification": "explicit_livestock_or_game",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V115b/derro_lair/ordinary:wild",
+      "pool": "V119u/overlay/V115b/derro_lair/ordinary",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 607.8956374332877,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V115b/derro_lair/savants:wild",
+      "pool": "V119u/overlay/V115b/derro_lair/savants",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 43.42111695952055,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V115b/derro_lair/students:wild",
+      "pool": "V119u/overlay/V115b/derro_lair/students",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 72.36852826586758,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V106/kobold_boar/males:wild",
+      "pool": "V119u/overlay/V106/kobold_boar/males",
+      "profile": "S0277",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 4299.210833509194,
+      "classification": "omnivore",
+      "source_pages": [
+        214
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V106/kobold_boar/females:wild",
+      "pool": "V119u/overlay/V106/kobold_boar/females",
+      "profile": "S0277",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 2149.605416754597,
+      "classification": "omnivore",
+      "source_pages": [
+        214
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V106/kobold_boar/young:wild",
+      "pool": "V119u/overlay/V106/kobold_boar/young",
+      "profile": "S0277",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 214.9605416754597,
+      "classification": "omnivore",
+      "source_pages": [
+        214
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V106/goblin_nested_worg_guards/males:wild",
+      "pool": "V119u/overlay/V106/goblin_nested_worg_guards/males",
+      "profile": "S0202",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 23157.92904507763,
+      "classification": "general_carnivore_meat_analogue",
+      "source_pages": [
+        163
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V106/goblin_nested_worg_guards/females:wild",
+      "pool": "V119u/overlay/V106/goblin_nested_worg_guards/females",
+      "profile": "S0202",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 13894.75742704658,
+      "classification": "general_carnivore_meat_analogue",
+      "source_pages": [
+        163
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V106/goblin_nested_worg_guards/children:wild",
+      "pool": "V119u/overlay/V106/goblin_nested_worg_guards/children",
+      "profile": "S0202",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 18526.343236062105,
+      "classification": "general_carnivore_meat_analogue",
+      "source_pages": [
+        163
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V106/hobgoblin_base_and_offices/males:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/males",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 3791.666666666667,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V106/hobgoblin_base_and_offices/females:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/females",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 5687.499999999999,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V106/hobgoblin_base_and_offices/children:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/children",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 5687.499999999999,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V106/hobgoblin_base_and_offices/officers:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/officers",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 568.7499999999999,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V106/hobgoblin_base_and_offices/chief_group:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/chief_group",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 398.125,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V111/rock_gnome_badgers/adults:wild",
+      "pool": "V119u/overlay/V111/rock_gnome_badgers/adults",
+      "profile": "S0197",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 3224.4081251318958,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V111/rock_gnome_badgers/children:wild",
+      "pool": "V119u/overlay/V111/rock_gnome_badgers/children",
+      "profile": "S0197",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 537.4013541886493,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/S0121_nested_balanced/ordinary:wild",
+      "pool": "V119u/S0121_nested_balanced/ordinary",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 1149501.7029750405,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/S0121_nested_balanced/home_fighters:wild",
+      "pool": "V119u/S0121_nested_balanced/home_fighters",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 173.6844678380822,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/S0121_nested_balanced/home_fighter_priests:wild",
+      "pool": "V119u/S0121_nested_balanced/home_fighter_priests",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 115.78964522538814,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/S0121_nested_balanced/home_children:wild",
+      "pool": "V119u/S0121_nested_balanced/home_children",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 506.57969786107304,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/duergar_candidate_settlement/residents:wild",
+      "pool": "V119u/duergar_candidate_settlement/residents",
+      "profile": "S0124",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 4342.111695952055,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V114/tinker_gnome_nested/named:wild",
+      "pool": "V114/tinker_gnome_nested/named",
+      "profile": "S0199",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 634133.5979426062,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V111/svirfneblin_reported_city/residents:wild",
+      "pool": "V111/svirfneblin_reported_city/residents",
+      "profile": "S0198",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 10748.027083772984,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/S0123:encounter:wild",
+      "pool": "ENCOUNTER/S0123:encounter",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 6078.956374332877,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/S0244:encounter:wild",
+      "pool": "ENCOUNTER/S0244:encounter",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 170.62500000000003,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A008:encounter:wild",
+      "pool": "ENCOUNTER/V6A008:encounter",
+      "profile": "V6A008",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/overlay/V114/local_119/stock:wild",
+      "pool": "V119u/overlay/V114/local_119/stock",
+      "profile": "S0200",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 1064.0546812935256,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/S0122_nested_balanced/ordinary:wild",
+      "pool": "V119u/S0122_nested_balanced/ordinary",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 1149501.7029750405,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/S0122_nested_balanced/home_fighters:wild",
+      "pool": "V119u/S0122_nested_balanced/home_fighters",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 173.6844678380822,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/S0122_nested_balanced/home_fighter_priests:wild",
+      "pool": "V119u/S0122_nested_balanced/home_fighter_priests",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 115.78964522538814,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V119u/S0122_nested_balanced/home_children:wild",
+      "pool": "V119u/S0122_nested_balanced/home_children",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 506.57969786107304,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/S0234:encounter:wild",
+      "pool": "ENCOUNTER/S0234:encounter",
+      "profile": "S0234",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 496.558851270312,
+      "classification": "omnivore",
+      "source_pages": [
+        183
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/S0235:encounter:wild",
+      "pool": "ENCOUNTER/S0235:encounter",
+      "profile": "S0235",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 496.558851270312,
+      "classification": "omnivore",
+      "source_pages": [
+        183
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V114/termite_chamber/king:wild",
+      "pool": "V114/termite_chamber/king",
+      "profile": "C0063",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 8.495484743908262,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V114/termite_chamber/queen:wild",
+      "pool": "V114/termite_chamber/queen",
+      "profile": "C0064",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 8.495484743908262,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V114/termite_chamber/workers:wild",
+      "pool": "V114/termite_chamber/workers",
+      "profile": "C0066",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 1019.4581692689914,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V114/termite_chamber/soldiers:wild",
+      "pool": "V114/termite_chamber/soldiers",
+      "profile": "C0065",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 305.83745078069745,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V114/jungle_giant_dragonflies/dragonflies:wild",
+      "pool": "V114/jungle_giant_dragonflies/dragonflies",
+      "profile": "C0052",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 1111.9581199089923,
+      "classification": "live_prey_access",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V114/jackalwere_companions/jackals:wild",
+      "pool": "V114/jackalwere_companions/jackals",
+      "profile": "C0083",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 308.3702141758487,
+      "classification": "associated_hunter",
+      "source_pages": [
+        210,
+        241,
+        242
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:V114/tasloi_associates/wasps:wild",
+      "pool": "V114/tasloi_associates/wasps",
+      "profile": "C0068",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 169.90969487816525,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A009:encounter:wild",
+      "pool": "ENCOUNTER/V6A009:encounter",
+      "profile": "V6A009",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 682.5,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A010:encounter:wild",
+      "pool": "ENCOUNTER/V6A010:encounter",
+      "profile": "V6A010",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 377460.41666666674,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A011:encounter:wild",
+      "pool": "ENCOUNTER/V6A011:encounter",
+      "profile": "V6A011",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 847721.8750000001,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A012:encounter:wild",
+      "pool": "ENCOUNTER/V6A012:encounter",
+      "profile": "V6A012",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A014:encounter:wild",
+      "pool": "ENCOUNTER/V6A014:encounter",
+      "profile": "V6A014",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 3981.2499999999995,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A015:encounter:wild",
+      "pool": "ENCOUNTER/V6A015:encounter",
+      "profile": "V6A015",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 189.58333333333337,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A016:encounter:wild",
+      "pool": "ENCOUNTER/V6A016:encounter",
+      "profile": "V6A016",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A017:encounter:wild",
+      "pool": "ENCOUNTER/V6A017:encounter",
+      "profile": "V6A017",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 61311.25,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A018:encounter:wild",
+      "pool": "ENCOUNTER/V6A018:encounter",
+      "profile": "V6A018",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 87587.50000000001,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A019:encounter:wild",
+      "pool": "ENCOUNTER/V6A019:encounter",
+      "profile": "V6A019",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 15526.875,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A021:encounter:wild",
+      "pool": "ENCOUNTER/V6A021:encounter",
+      "profile": "V6A021",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A022:encounter:wild",
+      "pool": "ENCOUNTER/V6A022:encounter",
+      "profile": "V6A022",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 847721.8750000001,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A023:encounter:wild",
+      "pool": "ENCOUNTER/V6A023:encounter",
+      "profile": "V6A023",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 3962.291666666666,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A024:encounter:wild",
+      "pool": "ENCOUNTER/V6A024:encounter",
+      "profile": "V6A024",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 682.5,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A025:encounter:wild",
+      "pool": "ENCOUNTER/V6A025:encounter",
+      "profile": "V6A025",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 61311.25,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A026:encounter:wild",
+      "pool": "ENCOUNTER/V6A026:encounter",
+      "profile": "V6A026",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 95739.58333333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A027:encounter:wild",
+      "pool": "ENCOUNTER/V6A027:encounter",
+      "profile": "V6A027",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A028:encounter:wild",
+      "pool": "ENCOUNTER/V6A028:encounter",
+      "profile": "V6A028",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 682.5,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A030:encounter:wild",
+      "pool": "ENCOUNTER/V6A030:encounter",
+      "profile": "V6A030",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/V6A031:encounter:wild",
+      "pool": "ENCOUNTER/V6A031:encounter",
+      "profile": "V6A031",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 682.5,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/S0325:encounter:wild",
+      "pool": "ENCOUNTER/S0325:encounter",
+      "profile": "S0325",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 191479.1666666667,
+      "classification": "omnivore_meat_preference",
+      "source_pages": [
+        257
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q2",
+      "id": "R3|Y1Q2:ENCOUNTER/S0355:encounter:wild",
+      "pool": "ENCOUNTER/S0355:encounter",
+      "profile": "S0355",
+      "habitat": "conditional:wetland_settlements",
+      "kg_wet": 71953.0499743647,
+      "classification": "orc_family_meat_analogue",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119v/human_occupations_nested_candidate/peasant_groups:wild",
+      "pool": "V119v/human_occupations_nested_candidate/peasant_groups",
+      "profile": "V6A020",
+      "habitat": "conditional:free_farm",
+      "kg_wet": 95739.58333333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/S0233:encounter:wild",
+      "pool": "ENCOUNTER/S0233:encounter",
+      "profile": "S0233",
+      "habitat": "conditional:free_farm",
+      "kg_wet": 496.55885127031183,
+      "classification": "omnivore",
+      "source_pages": [
+        183
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V115b/orc_distinct_sites/fort:wild",
+      "pool": "V119u/overlay/V115b/orc_distinct_sites/fort",
+      "profile": "S0354",
+      "habitat": "conditional:orc_city",
+      "kg_wet": 30333.33333333333,
+      "classification": "explicit_livestock_or_game",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V115b/orc_distinct_sites/mine:wild",
+      "pool": "V119u/overlay/V115b/orc_distinct_sites/mine",
+      "profile": "S0354",
+      "habitat": "conditional:orc_city",
+      "kg_wet": 151666.6666666667,
+      "classification": "explicit_livestock_or_game",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V115b/orc_distinct_sites/city:wild",
+      "pool": "V119u/overlay/V115b/orc_distinct_sites/city",
+      "profile": "S0354",
+      "habitat": "conditional:orc_city",
+      "kg_wet": 1516666.666666667,
+      "classification": "explicit_livestock_or_game",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V115b/derro_lair/ordinary:wild",
+      "pool": "V119u/overlay/V115b/derro_lair/ordinary",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 607.8956374332877,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V115b/derro_lair/savants:wild",
+      "pool": "V119u/overlay/V115b/derro_lair/savants",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 43.42111695952055,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V115b/derro_lair/students:wild",
+      "pool": "V119u/overlay/V115b/derro_lair/students",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 72.36852826586758,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V106/kobold_boar/males:wild",
+      "pool": "V119u/overlay/V106/kobold_boar/males",
+      "profile": "S0277",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 4299.210833509194,
+      "classification": "omnivore",
+      "source_pages": [
+        214
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V106/kobold_boar/females:wild",
+      "pool": "V119u/overlay/V106/kobold_boar/females",
+      "profile": "S0277",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 2149.605416754597,
+      "classification": "omnivore",
+      "source_pages": [
+        214
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V106/kobold_boar/young:wild",
+      "pool": "V119u/overlay/V106/kobold_boar/young",
+      "profile": "S0277",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 214.9605416754597,
+      "classification": "omnivore",
+      "source_pages": [
+        214
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V106/goblin_nested_worg_guards/males:wild",
+      "pool": "V119u/overlay/V106/goblin_nested_worg_guards/males",
+      "profile": "S0202",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 23157.92904507763,
+      "classification": "general_carnivore_meat_analogue",
+      "source_pages": [
+        163
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V106/goblin_nested_worg_guards/females:wild",
+      "pool": "V119u/overlay/V106/goblin_nested_worg_guards/females",
+      "profile": "S0202",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 13894.75742704658,
+      "classification": "general_carnivore_meat_analogue",
+      "source_pages": [
+        163
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V106/goblin_nested_worg_guards/children:wild",
+      "pool": "V119u/overlay/V106/goblin_nested_worg_guards/children",
+      "profile": "S0202",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 18526.343236062105,
+      "classification": "general_carnivore_meat_analogue",
+      "source_pages": [
+        163
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V106/hobgoblin_base_and_offices/males:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/males",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 3791.666666666667,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V106/hobgoblin_base_and_offices/females:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/females",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 5687.499999999999,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V106/hobgoblin_base_and_offices/children:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/children",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 5687.499999999999,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V106/hobgoblin_base_and_offices/officers:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/officers",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 568.7499999999999,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V106/hobgoblin_base_and_offices/chief_group:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/chief_group",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 398.125,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V111/rock_gnome_badgers/adults:wild",
+      "pool": "V119u/overlay/V111/rock_gnome_badgers/adults",
+      "profile": "S0197",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 3224.4081251318958,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V111/rock_gnome_badgers/children:wild",
+      "pool": "V119u/overlay/V111/rock_gnome_badgers/children",
+      "profile": "S0197",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 537.4013541886493,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/S0121_nested_balanced/ordinary:wild",
+      "pool": "V119u/S0121_nested_balanced/ordinary",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 1149501.7029750405,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/S0121_nested_balanced/home_fighters:wild",
+      "pool": "V119u/S0121_nested_balanced/home_fighters",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 173.6844678380822,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/S0121_nested_balanced/home_fighter_priests:wild",
+      "pool": "V119u/S0121_nested_balanced/home_fighter_priests",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 115.78964522538814,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/S0121_nested_balanced/home_children:wild",
+      "pool": "V119u/S0121_nested_balanced/home_children",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 506.57969786107304,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/duergar_candidate_settlement/residents:wild",
+      "pool": "V119u/duergar_candidate_settlement/residents",
+      "profile": "S0124",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 4342.111695952055,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V114/tinker_gnome_nested/named:wild",
+      "pool": "V114/tinker_gnome_nested/named",
+      "profile": "S0199",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 634133.5979426062,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V111/svirfneblin_reported_city/residents:wild",
+      "pool": "V111/svirfneblin_reported_city/residents",
+      "profile": "S0198",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 10748.027083772984,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/S0123:encounter:wild",
+      "pool": "ENCOUNTER/S0123:encounter",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 6078.956374332877,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/S0244:encounter:wild",
+      "pool": "ENCOUNTER/S0244:encounter",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 170.62500000000003,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A008:encounter:wild",
+      "pool": "ENCOUNTER/V6A008:encounter",
+      "profile": "V6A008",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/overlay/V114/local_119/stock:wild",
+      "pool": "V119u/overlay/V114/local_119/stock",
+      "profile": "S0200",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 1064.0546812935256,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/S0122_nested_balanced/ordinary:wild",
+      "pool": "V119u/S0122_nested_balanced/ordinary",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 1149501.7029750405,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/S0122_nested_balanced/home_fighters:wild",
+      "pool": "V119u/S0122_nested_balanced/home_fighters",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 173.6844678380822,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/S0122_nested_balanced/home_fighter_priests:wild",
+      "pool": "V119u/S0122_nested_balanced/home_fighter_priests",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 115.78964522538814,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V119u/S0122_nested_balanced/home_children:wild",
+      "pool": "V119u/S0122_nested_balanced/home_children",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 506.57969786107304,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/S0234:encounter:wild",
+      "pool": "ENCOUNTER/S0234:encounter",
+      "profile": "S0234",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 496.558851270312,
+      "classification": "omnivore",
+      "source_pages": [
+        183
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/S0235:encounter:wild",
+      "pool": "ENCOUNTER/S0235:encounter",
+      "profile": "S0235",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 496.558851270312,
+      "classification": "omnivore",
+      "source_pages": [
+        183
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V114/termite_chamber/king:wild",
+      "pool": "V114/termite_chamber/king",
+      "profile": "C0063",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 8.495484743908262,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V114/termite_chamber/queen:wild",
+      "pool": "V114/termite_chamber/queen",
+      "profile": "C0064",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 8.495484743908262,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V114/termite_chamber/workers:wild",
+      "pool": "V114/termite_chamber/workers",
+      "profile": "C0066",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 1019.4581692689914,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V114/termite_chamber/soldiers:wild",
+      "pool": "V114/termite_chamber/soldiers",
+      "profile": "C0065",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 305.83745078069745,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V114/jungle_giant_dragonflies/dragonflies:wild",
+      "pool": "V114/jungle_giant_dragonflies/dragonflies",
+      "profile": "C0052",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 1111.9581199089923,
+      "classification": "live_prey_access",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V114/jackalwere_companions/jackals:wild",
+      "pool": "V114/jackalwere_companions/jackals",
+      "profile": "C0083",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 308.3702141758487,
+      "classification": "associated_hunter",
+      "source_pages": [
+        210,
+        241,
+        242
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:V114/tasloi_associates/wasps:wild",
+      "pool": "V114/tasloi_associates/wasps",
+      "profile": "C0068",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 169.90969487816525,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A009:encounter:wild",
+      "pool": "ENCOUNTER/V6A009:encounter",
+      "profile": "V6A009",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 682.5,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A010:encounter:wild",
+      "pool": "ENCOUNTER/V6A010:encounter",
+      "profile": "V6A010",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 377460.41666666674,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A011:encounter:wild",
+      "pool": "ENCOUNTER/V6A011:encounter",
+      "profile": "V6A011",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 847721.8750000001,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A012:encounter:wild",
+      "pool": "ENCOUNTER/V6A012:encounter",
+      "profile": "V6A012",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A014:encounter:wild",
+      "pool": "ENCOUNTER/V6A014:encounter",
+      "profile": "V6A014",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 3981.2499999999995,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A015:encounter:wild",
+      "pool": "ENCOUNTER/V6A015:encounter",
+      "profile": "V6A015",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 189.58333333333337,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A016:encounter:wild",
+      "pool": "ENCOUNTER/V6A016:encounter",
+      "profile": "V6A016",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A017:encounter:wild",
+      "pool": "ENCOUNTER/V6A017:encounter",
+      "profile": "V6A017",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 61311.25,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A018:encounter:wild",
+      "pool": "ENCOUNTER/V6A018:encounter",
+      "profile": "V6A018",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 87587.50000000001,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A019:encounter:wild",
+      "pool": "ENCOUNTER/V6A019:encounter",
+      "profile": "V6A019",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 15526.875,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A021:encounter:wild",
+      "pool": "ENCOUNTER/V6A021:encounter",
+      "profile": "V6A021",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A022:encounter:wild",
+      "pool": "ENCOUNTER/V6A022:encounter",
+      "profile": "V6A022",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 847721.8750000001,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A023:encounter:wild",
+      "pool": "ENCOUNTER/V6A023:encounter",
+      "profile": "V6A023",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 3962.291666666666,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A024:encounter:wild",
+      "pool": "ENCOUNTER/V6A024:encounter",
+      "profile": "V6A024",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 682.5,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A025:encounter:wild",
+      "pool": "ENCOUNTER/V6A025:encounter",
+      "profile": "V6A025",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 61311.25,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A026:encounter:wild",
+      "pool": "ENCOUNTER/V6A026:encounter",
+      "profile": "V6A026",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 95739.58333333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A027:encounter:wild",
+      "pool": "ENCOUNTER/V6A027:encounter",
+      "profile": "V6A027",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A028:encounter:wild",
+      "pool": "ENCOUNTER/V6A028:encounter",
+      "profile": "V6A028",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 682.5,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A030:encounter:wild",
+      "pool": "ENCOUNTER/V6A030:encounter",
+      "profile": "V6A030",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 94886.45833333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/V6A031:encounter:wild",
+      "pool": "ENCOUNTER/V6A031:encounter",
+      "profile": "V6A031",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 682.5,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/S0325:encounter:wild",
+      "pool": "ENCOUNTER/S0325:encounter",
+      "profile": "S0325",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 191479.1666666667,
+      "classification": "omnivore_meat_preference",
+      "source_pages": [
+        257
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q3",
+      "id": "R3|Y1Q3:ENCOUNTER/S0355:encounter:wild",
+      "pool": "ENCOUNTER/S0355:encounter",
+      "profile": "S0355",
+      "habitat": "conditional:wetland_settlements",
+      "kg_wet": 71953.0499743647,
+      "classification": "orc_family_meat_analogue",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119v/human_occupations_nested_candidate/peasant_groups:wild",
+      "pool": "V119v/human_occupations_nested_candidate/peasant_groups",
+      "profile": "V6A020",
+      "habitat": "conditional:free_farm",
+      "kg_wet": 96791.66666666669,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/S0233:encounter:wild",
+      "pool": "ENCOUNTER/S0233:encounter",
+      "profile": "S0233",
+      "habitat": "conditional:free_farm",
+      "kg_wet": 502.01554194361194,
+      "classification": "omnivore",
+      "source_pages": [
+        183
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V115b/orc_distinct_sites/fort:wild",
+      "pool": "V119u/overlay/V115b/orc_distinct_sites/fort",
+      "profile": "S0354",
+      "habitat": "conditional:orc_city",
+      "kg_wet": 30666.666666666664,
+      "classification": "explicit_livestock_or_game",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V115b/orc_distinct_sites/mine:wild",
+      "pool": "V119u/overlay/V115b/orc_distinct_sites/mine",
+      "profile": "S0354",
+      "habitat": "conditional:orc_city",
+      "kg_wet": 153333.33333333337,
+      "classification": "explicit_livestock_or_game",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V115b/orc_distinct_sites/city:wild",
+      "pool": "V119u/overlay/V115b/orc_distinct_sites/city",
+      "profile": "S0354",
+      "habitat": "conditional:orc_city",
+      "kg_wet": 1533333.3333333335,
+      "classification": "explicit_livestock_or_game",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V115b/derro_lair/ordinary:wild",
+      "pool": "V119u/overlay/V115b/derro_lair/ordinary",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 614.5758092732138,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V115b/derro_lair/savants:wild",
+      "pool": "V119u/overlay/V115b/derro_lair/savants",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 43.898272090943856,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V115b/derro_lair/students:wild",
+      "pool": "V119u/overlay/V115b/derro_lair/students",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 73.16378681823976,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V106/kobold_boar/males:wild",
+      "pool": "V119u/overlay/V106/kobold_boar/males",
+      "profile": "S0277",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 4346.454908602702,
+      "classification": "omnivore",
+      "source_pages": [
+        214
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V106/kobold_boar/females:wild",
+      "pool": "V119u/overlay/V106/kobold_boar/females",
+      "profile": "S0277",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 2173.227454301351,
+      "classification": "omnivore",
+      "source_pages": [
+        214
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V106/kobold_boar/young:wild",
+      "pool": "V119u/overlay/V106/kobold_boar/young",
+      "profile": "S0277",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 217.3227454301351,
+      "classification": "omnivore",
+      "source_pages": [
+        214
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V106/goblin_nested_worg_guards/males:wild",
+      "pool": "V119u/overlay/V106/goblin_nested_worg_guards/males",
+      "profile": "S0202",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 23412.411781836727,
+      "classification": "general_carnivore_meat_analogue",
+      "source_pages": [
+        163
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V106/goblin_nested_worg_guards/females:wild",
+      "pool": "V119u/overlay/V106/goblin_nested_worg_guards/females",
+      "profile": "S0202",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 14047.447069102036,
+      "classification": "general_carnivore_meat_analogue",
+      "source_pages": [
+        163
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V106/goblin_nested_worg_guards/children:wild",
+      "pool": "V119u/overlay/V106/goblin_nested_worg_guards/children",
+      "profile": "S0202",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 18729.92942546938,
+      "classification": "general_carnivore_meat_analogue",
+      "source_pages": [
+        163
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V106/hobgoblin_base_and_offices/males:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/males",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 3833.333333333334,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V106/hobgoblin_base_and_offices/females:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/females",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 5749.999999999999,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V106/hobgoblin_base_and_offices/children:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/children",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 5749.999999999999,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V106/hobgoblin_base_and_offices/officers:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/officers",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 574.9999999999999,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V106/hobgoblin_base_and_offices/chief_group:wild",
+      "pool": "V119u/overlay/V106/hobgoblin_base_and_offices/chief_group",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 402.5,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V111/rock_gnome_badgers/adults:wild",
+      "pool": "V119u/overlay/V111/rock_gnome_badgers/adults",
+      "profile": "S0197",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 3259.8411814520264,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V111/rock_gnome_badgers/children:wild",
+      "pool": "V119u/overlay/V111/rock_gnome_badgers/children",
+      "profile": "S0197",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 543.3068635753377,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/S0121_nested_balanced/ordinary:wild",
+      "pool": "V119u/S0121_nested_balanced/ordinary",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 1162133.58982092,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/S0121_nested_balanced/home_fighters:wild",
+      "pool": "V119u/S0121_nested_balanced/home_fighters",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 175.59308836377542,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/S0121_nested_balanced/home_fighter_priests:wild",
+      "pool": "V119u/S0121_nested_balanced/home_fighter_priests",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 117.06205890918362,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/S0121_nested_balanced/home_children:wild",
+      "pool": "V119u/S0121_nested_balanced/home_children",
+      "profile": "S0121",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 512.1465077276782,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/duergar_candidate_settlement/residents:wild",
+      "pool": "V119u/duergar_candidate_settlement/residents",
+      "profile": "S0124",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 4389.827209094386,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V114/tinker_gnome_nested/named:wild",
+      "pool": "V114/tinker_gnome_nested/named",
+      "profile": "S0199",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 641102.0990188986,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V111/svirfneblin_reported_city/residents:wild",
+      "pool": "V111/svirfneblin_reported_city/residents",
+      "profile": "S0198",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 10866.137271506754,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/S0123:encounter:wild",
+      "pool": "ENCOUNTER/S0123:encounter",
+      "profile": "S0123",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 6145.75809273214,
+      "classification": "omnivore",
+      "source_pages": [
+        96,
+        97
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/S0244:encounter:wild",
+      "pool": "ENCOUNTER/S0244:encounter",
+      "profile": "S0244",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 172.50000000000003,
+      "classification": "omnivore",
+      "source_pages": [
+        191
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A008:encounter:wild",
+      "pool": "ENCOUNTER/V6A008:encounter",
+      "profile": "V6A008",
+      "habitat": "conditional:mountain_settlements",
+      "kg_wet": 95929.16666666669,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/overlay/V114/local_119/stock:wild",
+      "pool": "V119u/overlay/V114/local_119/stock",
+      "profile": "S0200",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 1075.7475898791688,
+      "classification": "omnivore",
+      "source_pages": [
+        159,
+        160,
+        161
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/S0122_nested_balanced/ordinary:wild",
+      "pool": "V119u/S0122_nested_balanced/ordinary",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 1162133.58982092,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/S0122_nested_balanced/home_fighters:wild",
+      "pool": "V119u/S0122_nested_balanced/home_fighters",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 175.59308836377542,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/S0122_nested_balanced/home_fighter_priests:wild",
+      "pool": "V119u/S0122_nested_balanced/home_fighter_priests",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 117.06205890918362,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V119u/S0122_nested_balanced/home_children:wild",
+      "pool": "V119u/S0122_nested_balanced/home_children",
+      "profile": "S0122",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 512.1465077276782,
+      "classification": "omnivore",
+      "source_pages": [
+        94,
+        95,
+        96
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/S0234:encounter:wild",
+      "pool": "ENCOUNTER/S0234:encounter",
+      "profile": "S0234",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 502.01554194361216,
+      "classification": "omnivore",
+      "source_pages": [
+        183
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/S0235:encounter:wild",
+      "pool": "ENCOUNTER/S0235:encounter",
+      "profile": "S0235",
+      "habitat": "conditional:cold_settlements",
+      "kg_wet": 502.01554194361216,
+      "classification": "omnivore",
+      "source_pages": [
+        183
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V114/termite_chamber/king:wild",
+      "pool": "V114/termite_chamber/king",
+      "profile": "C0063",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 8.588841719116045,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V114/termite_chamber/queen:wild",
+      "pool": "V114/termite_chamber/queen",
+      "profile": "C0064",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 8.588841719116045,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V114/termite_chamber/workers:wild",
+      "pool": "V114/termite_chamber/workers",
+      "profile": "C0066",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 1030.6610062939255,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V114/termite_chamber/soldiers:wild",
+      "pool": "V114/termite_chamber/soldiers",
+      "profile": "C0065",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 309.19830188817764,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V114/jungle_giant_dragonflies/dragonflies:wild",
+      "pool": "V114/jungle_giant_dragonflies/dragonflies",
+      "profile": "C0052",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 1124.1774399079923,
+      "classification": "live_prey_access",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V114/jackalwere_companions/jackals:wild",
+      "pool": "V114/jackalwere_companions/jackals",
+      "profile": "C0083",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 311.75889784811073,
+      "classification": "associated_hunter",
+      "source_pages": [
+        210,
+        241,
+        242
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:V114/tasloi_associates/wasps:wild",
+      "pool": "V114/tasloi_associates/wasps",
+      "profile": "C0068",
+      "habitat": "conditional:ag_unassigned",
+      "kg_wet": 171.7768343823209,
+      "classification": "unresolved_insect_diet",
+      "source_pages": [
+        204,
+        205
+      ],
+      "managed_flesh_compatible_conditional": false
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A009:encounter:wild",
+      "pool": "ENCOUNTER/V6A009:encounter",
+      "profile": "V6A009",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 690,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A010:encounter:wild",
+      "pool": "ENCOUNTER/V6A010:encounter",
+      "profile": "V6A010",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 381608.3333333334,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A011:encounter:wild",
+      "pool": "ENCOUNTER/V6A011:encounter",
+      "profile": "V6A011",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 857037.5000000001,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A012:encounter:wild",
+      "pool": "ENCOUNTER/V6A012:encounter",
+      "profile": "V6A012",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 95929.16666666669,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A014:encounter:wild",
+      "pool": "ENCOUNTER/V6A014:encounter",
+      "profile": "V6A014",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 4024.9999999999995,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A015:encounter:wild",
+      "pool": "ENCOUNTER/V6A015:encounter",
+      "profile": "V6A015",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 191.6666666666667,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A016:encounter:wild",
+      "pool": "ENCOUNTER/V6A016:encounter",
+      "profile": "V6A016",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 95929.16666666669,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A017:encounter:wild",
+      "pool": "ENCOUNTER/V6A017:encounter",
+      "profile": "V6A017",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 61985,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A018:encounter:wild",
+      "pool": "ENCOUNTER/V6A018:encounter",
+      "profile": "V6A018",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 88550.00000000001,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A019:encounter:wild",
+      "pool": "ENCOUNTER/V6A019:encounter",
+      "profile": "V6A019",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 15697.5,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A021:encounter:wild",
+      "pool": "ENCOUNTER/V6A021:encounter",
+      "profile": "V6A021",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 95929.16666666669,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A022:encounter:wild",
+      "pool": "ENCOUNTER/V6A022:encounter",
+      "profile": "V6A022",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 857037.5000000001,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A023:encounter:wild",
+      "pool": "ENCOUNTER/V6A023:encounter",
+      "profile": "V6A023",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 4005.833333333333,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A024:encounter:wild",
+      "pool": "ENCOUNTER/V6A024:encounter",
+      "profile": "V6A024",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 690,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A025:encounter:wild",
+      "pool": "ENCOUNTER/V6A025:encounter",
+      "profile": "V6A025",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 61985,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A026:encounter:wild",
+      "pool": "ENCOUNTER/V6A026:encounter",
+      "profile": "V6A026",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 96791.66666666669,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A027:encounter:wild",
+      "pool": "ENCOUNTER/V6A027:encounter",
+      "profile": "V6A027",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 95929.16666666669,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A028:encounter:wild",
+      "pool": "ENCOUNTER/V6A028:encounter",
+      "profile": "V6A028",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 690,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A030:encounter:wild",
+      "pool": "ENCOUNTER/V6A030:encounter",
+      "profile": "V6A030",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 95929.16666666669,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/V6A031:encounter:wild",
+      "pool": "ENCOUNTER/V6A031:encounter",
+      "profile": "V6A031",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 690,
+      "classification": "ordinary_human_occupation",
+      "source_pages": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/S0325:encounter:wild",
+      "pool": "ENCOUNTER/S0325:encounter",
+      "profile": "S0325",
+      "habitat": "conditional:free_urban",
+      "kg_wet": 193583.33333333337,
+      "classification": "omnivore_meat_preference",
+      "source_pages": [
+        257
+      ],
+      "managed_flesh_compatible_conditional": true
+    },
+    {
+      "period": "Y1Q4",
+      "id": "R3|Y1Q4:ENCOUNTER/S0355:encounter:wild",
+      "pool": "ENCOUNTER/S0355:encounter",
+      "profile": "S0355",
+      "habitat": "conditional:wetland_settlements",
+      "kg_wet": 72743.74283122584,
+      "classification": "orc_family_meat_analogue",
+      "source_pages": [
+        281,
+        282
+      ],
+      "managed_flesh_compatible_conditional": true
+    }
+  ],
+  "remote_wild_by_class": {
+    "ordinary_human_occupation": 12314947.91666666,
+    "omnivore": 11976433.651487503,
+    "explicit_livestock_or_game": 6813333.333333334,
+    "general_carnivore_meat_analogue": 222926.87740096706,
+    "unresolved_insect_diet": 6065.402679249667,
+    "live_prey_access": 4460.051799634969,
+    "associated_hunter": 1236.8695403756567,
+    "omnivore_meat_preference": 768020.8333333334,
+    "orc_family_meat_analogue": 288602.89275431994
+  },
+  "remote_compatible_kg": 32384265.50497613,
+  "remote_specialized_or_unresolved_kg": 11762.324019245803,
+  "remote_distinct_pools": 67,
+  "local_meat_LP_alternatives": [
+    {
+      "habitat": "conditional:ag_unassigned",
+      "eligible_meat_kg": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "existing_land": {
+        "crop": 0.2909805965801192,
+        "pasture": 3.2058607246709507,
+        "total": 3.5872631102799675,
+        "water": 0.09042178902889725
+      },
+      "existing_work": {
+        "freight": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "general": [
+          1484,
+          1764,
+          1344,
+          1484
+        ],
+        "husbandry": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reap_window": [
+          700,
+          700,
+          700,
+          700
+        ]
+      },
+      "fixed": {
+        "success": true,
+        "land": {
+          "crop": 0.2909805965801192,
+          "pasture": 3.2058607246709507,
+          "water": 0.09042178902889725,
+          "total": 3.5872631102799675
+        },
+        "herd": 32.05860724670951,
+        "stage": {
+          "target_adult": 0.8,
+          "target_young": 0.2,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999
+        },
+        "work_factor": 1.0,
+        "quarter_days": [
+          151.15665428318158,
+          249.24764959063663,
+          293.60267697006634,
+          278.6222792241652
+        ],
+        "quarter_hay": [
+          -0.0,
+          -0.0,
+          -0.0,
+          6497.665800684145
+        ],
+        "quarter_meat_bank": [
+          0.0,
+          390.91464571142,
+          -0.0,
+          -0.0
+        ],
+        "quarter_dairy_bank": [
+          0.0,
+          201.9692256542699,
+          335.25628338029236,
+          159.86355226641996
+        ],
+        "crop_ha": {
+          "cereal": 10.341530201892422,
+          "pulse": 4.292564308092211,
+          "oilseed": 4.764611928689985
+        },
+        "max_equality_residual_scaled": 0.0
+      },
+      "relaxed_land": {
+        "success": true,
+        "land": {
+          "crop": 0.2909805965801192,
+          "pasture": 3.2058607246709507,
+          "water": 0.09042178902889725,
+          "total": 3.5872631102799675
+        },
+        "herd": 32.05860724670951,
+        "stage": {
+          "target_adult": 0.8,
+          "target_young": 0.2,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999
+        },
+        "work_factor": 1.0,
+        "quarter_days": [
+          151.15665428318158,
+          249.24764959063663,
+          293.60267697006634,
+          278.6222792241652
+        ],
+        "quarter_hay": [
+          -0.0,
+          -0.0,
+          -0.0,
+          6497.665800684145
+        ],
+        "quarter_meat_bank": [
+          0.0,
+          390.91464571142,
+          -0.0,
+          -0.0
+        ],
+        "quarter_dairy_bank": [
+          0.0,
+          201.9692256542699,
+          335.25628338029236,
+          159.86355226641996
+        ],
+        "crop_ha": {
+          "cereal": 10.341530201892422,
+          "pulse": 4.292564308092211,
+          "oilseed": 4.764611928689985
+        },
+        "max_equality_residual_scaled": 0.0
+      },
+      "minimum_work_factor_relaxed_land": {
+        "success": true,
+        "land": {
+          "crop": 0.2924314181393254,
+          "pasture": 5.056710983047647,
+          "water": 0.09042178902889725,
+          "total": 5.43956419021587
+        },
+        "herd": 32.05860724670951,
+        "stage": {
+          "target_adult": 0.8,
+          "target_young": 0.2,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999
+        },
+        "work_factor": 0.21229449992100152,
+        "quarter_days": [
+          151.4333971239809,
+          259.0419464065344,
+          285.3238078938261,
+          272.2366735507096
+        ],
+        "quarter_hay": [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "quarter_meat_bank": [
+          0.0,
+          390.91464571142,
+          -0.0,
+          -0.0
+        ],
+        "quarter_dairy_bank": [
+          0.0,
+          201.9692256542699,
+          335.25628338029236,
+          159.86355226641996
+        ],
+        "crop_ha": {
+          "cereal": 10.406356880349168,
+          "pulse": 4.298174593341238,
+          "oilseed": 4.790896402264618
+        },
+        "max_equality_residual_scaled": 0.0
+      },
+      "independent_cattle_ideal": 0.0,
+      "status": "analytical alternative not adopted; no new stage/route/site certified"
+    },
+    {
+      "habitat": "conditional:cold_settlements",
+      "eligible_meat_kg": [
+        1152354.9291697992,
+        1152354.9291697992,
+        1152354.9291697992,
+        1165018.170149687
+      ],
+      "existing_land": {
+        "crop": 245.14884615189487,
+        "pasture": 29468.49013420127,
+        "total": 30150.471994940177,
+        "water": 436.83301458700976
+      },
+      "existing_work": {
+        "freight": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "general": [
+          612850,
+          899310,
+          946140,
+          731980
+        ],
+        "husbandry": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reap_window": [
+          477890,
+          716150,
+          716150,
+          597020
+        ]
+      },
+      "fixed": {
+        "success": false,
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "relaxed_land": {
+        "success": false,
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "minimum_work_factor_relaxed_land": {
+        "success": true,
+        "land": {
+          "crop": 245.38064504742124,
+          "pasture": 92963.26354336027,
+          "water": 834.1119186184641,
+          "total": 94042.75610702614
+        },
+        "herd": 589369.8026840256,
+        "stage": {
+          "target_adult": 0.8,
+          "target_young": 0.2,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999
+        },
+        "work_factor": 1.86702431675915,
+        "quarter_days": [
+          1110546.0362117586,
+          1679033.638304671,
+          1618844.1457592198,
+          1221674.2775130102
+        ],
+        "quarter_hay": [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "quarter_meat_bank": [
+          0.0,
+          13345525.542624945,
+          7583133.77976913,
+          3234680.5029327697
+        ],
+        "quarter_dairy_bank": [
+          0.0,
+          0.0,
+          3689519.0766182076,
+          25738.42750377331
+        ],
+        "crop_ha": {
+          "cereal": 14898.39987958555,
+          "pulse": 692.0864846783663,
+          "oilseed": 768.2233055641685
+        },
+        "max_equality_residual_scaled": 0.0
+      },
+      "independent_cattle_ideal": 172723.57838785814,
+      "status": "analytical alternative not adopted; no new stage/route/site certified"
+    },
+    {
+      "habitat": "conditional:free_farm",
+      "eligible_meat_kg": [
+        96236.14218460365,
+        96236.14218460365,
+        96236.14218460365,
+        97293.68220861029
+      ],
+      "existing_land": {
+        "crop": 22.732360137834085,
+        "pasture": 179.55995085479162,
+        "total": 206.95943070044586,
+        "water": 4.667119707820154
+      },
+      "existing_work": {
+        "freight": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "general": [
+          249975,
+          295425,
+          181800,
+          249975
+        ],
+        "husbandry": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reap_window": [
+          113625,
+          113625,
+          113625,
+          113625
+        ]
+      },
+      "fixed": {
+        "success": false,
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "relaxed_land": {
+        "success": true,
+        "land": {
+          "crop": 22.732360137834082,
+          "pasture": 2473.688074718395,
+          "water": 35.59536552583318,
+          "total": 2532.0158003820625
+        },
+        "herd": 24736.880747183954,
+        "stage": {
+          "target_adult": 0.8,
+          "target_young": 0.2,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999
+        },
+        "work_factor": 1.0,
+        "quarter_days": [
+          80007.64830778462,
+          112183.16187091802,
+          113478.18815960785,
+          97745.87749749127
+        ],
+        "quarter_hay": [
+          -0.0,
+          -0.0,
+          -0.0,
+          5013692.042503709
+        ],
+        "quarter_meat_bank": [
+          0.0,
+          560135.0329674067,
+          318277.37889831926,
+          135765.1944363143
+        ],
+        "quarter_dairy_bank": [
+          0.0,
+          0.0,
+          147801.51024141343,
+          127848.19009399287
+        ],
+        "crop_ha": {
+          "cereal": 812.9026833916033,
+          "pulse": 333.0139068550441,
+          "oilseed": 369.574085608958
+        },
+        "max_equality_residual_scaled": 0.0
+      },
+      "minimum_work_factor_relaxed_land": {
+        "success": true,
+        "land": {
+          "crop": 22.849091746708904,
+          "pasture": 3901.830656522481,
+          "water": 35.59536552583318,
+          "total": 3960.2751137950236
+        },
+        "herd": 24736.880747183954,
+        "stage": {
+          "target_adult": 0.8,
+          "target_young": 0.2,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999
+        },
+        "work_factor": 0.6187344687329782,
+        "quarter_days": [
+          80030.68325433445,
+          113338.804864788,
+          112485.92641565546,
+          90651.59744764249
+        ],
+        "quarter_hay": [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "quarter_meat_bank": [
+          0.0,
+          560135.0329674067,
+          318277.37889831926,
+          135765.1944363143
+        ],
+        "quarter_dairy_bank": [
+          0.0,
+          0.0,
+          147801.51024141343,
+          127848.19009399287
+        ],
+        "crop_ha": {
+          "cereal": 818.1419839940088,
+          "pulse": 333.452702396634,
+          "oilseed": 371.67809672328434
+        },
+        "max_equality_residual_scaled": 0.0
+      },
+      "independent_cattle_ideal": 14424.593003080015,
+      "status": "analytical alternative not adopted; no new stage/route/site certified"
+    },
+    {
+      "habitat": "conditional:free_urban",
+      "eligible_meat_kg": [
+        3071155.208333334,
+        3071155.208333334,
+        3071155.208333334,
+        3104904.166666667
+      ],
+      "existing_land": {
+        "crop": 855.8774557354856,
+        "pasture": 7037.043437116136,
+        "total": 8072.347206411262,
+        "water": 179.4263135596398
+      },
+      "existing_work": {
+        "freight": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "general": [
+          885502,
+          1055094,
+          807324,
+          885502
+        ],
+        "husbandry": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reap_window": [
+          422998,
+          427410,
+          427410,
+          422998
+        ]
+      },
+      "fixed": {
+        "success": false,
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "relaxed_land": {
+        "success": false,
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "minimum_work_factor_relaxed_land": {
+        "success": true,
+        "land": {
+          "crop": 860.2621425740523,
+          "pasture": 123878.7650348941,
+          "water": 1143.3494063238816,
+          "total": 125882.37658379204
+        },
+        "herd": 785368.3328501319,
+        "stage": {
+          "target_adult": 0.8,
+          "target_young": 0.2,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999
+        },
+        "work_factor": 3.103781964238924,
+        "quarter_days": [
+          1571646.0002215563,
+          2652509.6582978503,
+          2505757.670497225,
+          1941492.9695010874
+        ],
+        "quarter_hay": [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "quarter_meat_bank": [
+          0.0,
+          17783661.630929176,
+          10104951.267056532,
+          4310393.274853801
+        ],
+        "quarter_dairy_bank": [
+          0.0,
+          0.0,
+          4625418.015852808,
+          3928924.692165771
+        ],
+        "crop_ha": {
+          "cereal": 31127.69064054645,
+          "pulse": 12400.777077831262,
+          "oilseed": 13822.341786559113
+        },
+        "max_equality_residual_scaled": 0.0
+      },
+      "independent_cattle_ideal": 460327.7201669158,
+      "status": "analytical alternative not adopted; no new stage/route/site certified"
+    },
+    {
+      "habitat": "conditional:mountain_settlements",
+      "eligible_meat_kg": [
+        1983519.376144734,
+        1983519.376144734,
+        1983519.376144734,
+        2005316.2923661047
+      ],
+      "existing_land": {
+        "crop": 498.21934101809956,
+        "pasture": 48296.891085239804,
+        "total": 49527.151093666325,
+        "water": 732.0406674084182
+      },
+      "existing_work": {
+        "freight": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "general": [
+          1282984,
+          1711224,
+          1582584,
+          1402564
+        ],
+        "husbandry": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reap_window": [
+          819640,
+          1082400,
+          1082400,
+          939220
+        ]
+      },
+      "fixed": {
+        "success": false,
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "relaxed_land": {
+        "success": false,
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "minimum_work_factor_relaxed_land": {
+        "success": true,
+        "land": {
+          "crop": 501.1647247153821,
+          "pasture": 156187.95263122884,
+          "water": 1415.8667907085087,
+          "total": 158104.9841466527
+        },
+        "herd": 990202.5737398278,
+        "stage": {
+          "target_adult": 0.8,
+          "target_young": 0.2,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999
+        },
+        "work_factor": 1.7501912783794673,
+        "quarter_days": [
+          1851060.9601353472,
+          2932126.184279284,
+          2769824.7141028913,
+          2114580.2573811957
+        ],
+        "quarter_hay": [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "quarter_meat_bank": [
+          0.0,
+          22421871.090166062,
+          12740453.534512825,
+          5434599.710815628
+        ],
+        "quarter_dairy_bank": [
+          0.0,
+          0.0,
+          6149615.663749045,
+          96999.60669336384
+        ],
+        "crop_ha": {
+          "cereal": 27689.191403475717,
+          "pulse": 2705.8049681874504,
+          "oilseed": 3015.9852760289705
+        },
+        "max_equality_residual_scaled": 0.0
+      },
+      "independent_cattle_ideal": 297304.7242451534,
+      "status": "analytical alternative not adopted; no new stage/route/site certified"
+    },
+    {
+      "habitat": "conditional:orc_city",
+      "eligible_meat_kg": [
+        1698666.666666667,
+        1698666.666666667,
+        1698666.666666667,
+        1717333.3333333335
+      ],
+      "existing_land": {
+        "crop": 270.50812747168015,
+        "pasture": 43438.99665012614,
+        "total": 44331.55178095507,
+        "water": 622.047003357256
+      },
+      "existing_work": {
+        "freight": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "general": [
+          1475361,
+          1753731,
+          1336176,
+          1475361
+        ],
+        "husbandry": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reap_window": [
+          695925,
+          695925,
+          695925,
+          695925
+        ]
+      },
+      "fixed": {
+        "success": false,
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "relaxed_land": {
+        "success": false,
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "minimum_work_factor_relaxed_land": {
+        "success": true,
+        "land": {
+          "crop": 271.8542502740389,
+          "pasture": 137035.55476559792,
+          "water": 1207.6690322700676,
+          "total": 138515.07804814202
+        },
+        "herd": 868779.9330025227,
+        "stage": {
+          "target_adult": 0.8,
+          "target_young": 0.2,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999
+        },
+        "work_factor": 1.72959589885088,
+        "quarter_days": [
+          1526398.54192456,
+          2566962.4718073765,
+          2311044.529742973,
+          1653926.293476818
+        ],
+        "quarter_hay": [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "quarter_meat_bank": [
+          0.0,
+          19672410.65627031,
+          11178167.641325539,
+          4768187.134502925
+        ],
+        "quarter_dairy_bank": [
+          0.0,
+          0.0,
+          5337575.9099427685,
+          148599.79033789376
+        ],
+        "crop_ha": {
+          "cereal": 9674.105353630508,
+          "pulse": 3995.7301409488027,
+          "oilseed": 4453.781190356617
+        },
+        "max_equality_residual_scaled": 0.0
+      },
+      "independent_cattle_ideal": 254608.86895864474,
+      "status": "analytical alternative not adopted; no new stage/route/site certified"
+    },
+    {
+      "habitat": "conditional:wetland_settlements",
+      "eligible_meat_kg": [
+        71953.0499743647,
+        71953.0499743647,
+        71953.0499743647,
+        72743.74283122584
+      ],
+      "status": "no existing local farm labour/parcel certificate",
+      "independent_cattle_ideal": 10784.861463165917
+    }
+  ],
+  "limbo_planar_alternatives": [
+    {
+      "branch": "inherited_meat_and_crop",
+      "quarter_demands": [
+        {
+          "other_crop": 103547946.42857143,
+          "other_meat": 80537291.66666667,
+          "human_crop": 0,
+          "other_water": 3645460000
+        },
+        {
+          "other_crop": 104620982.14285715,
+          "other_meat": 81371875.0,
+          "human_crop": 0,
+          "other_water": 3645460000
+        },
+        {
+          "other_crop": 103011428.57142857,
+          "other_meat": 80120000.0,
+          "human_crop": 0,
+          "other_water": 3645460000
+        },
+        {
+          "other_crop": 104620982.14285715,
+          "other_meat": 81371875.0,
+          "human_crop": 0,
+          "other_water": 3685520000
+        }
+      ],
+      "resident_workers_proxy": 801200,
+      "gross_role_calorie_debit_MJ": [
+        110165000.0,
+        130195000.0,
+        100150000.0,
+        110165000.0
+      ],
+      "minimum_existing_worker_equivalents": 1105297.7560357307,
+      "worker_factor": {
+        "success": true,
+        "land": {
+          "crop": 6973.2489715554775,
+          "pasture": 3249738.89555011,
+          "water": 29125.716486183283,
+          "total": 3285837.8610078488
+        },
+        "herd": 20602740.25074035,
+        "stage": {
+          "target_adult": 0.8,
+          "target_young": 0.2,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999
+        },
+        "work_factor": 1.3795528657460443,
+        "quarter_days": [
+          37482206.962359466,
+          58968995.477677114,
+          55264887.80178654,
+          41591938.79926574
+        ],
+        "quarter_hay": [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "quarter_meat_bank": [
+          0.0,
+          465674723.8466537,
+          264919200.7797271,
+          113034795.32163744
+        ],
+        "quarter_dairy_bank": [
+          0.0,
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "crop_ha": {
+          "cereal": 464883.2647703652,
+          "pulse": 0.0,
+          "oilseed": 0.0
+        },
+        "max_equality_residual_scaled": 0.0
+      },
+      "fixed_worker_planar": {
+        "success": false,
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      "daily_food_transport_kg": 2025212.0026092627,
+      "verified_eligible_workers": null,
+      "verified_light_soil_recharge": null,
+      "planetary_area_credit": 0
+    },
+    {
+      "branch": "plant_forward_95pct_energy",
+      "quarter_demands": [
+        {
+          "other_crop": 0,
+          "other_meat": 16107458.333333349,
+          "human_crop": 131160732.14285715,
+          "other_water": 3645460000
+        },
+        {
+          "other_crop": 0,
+          "other_meat": 16274375.000000015,
+          "human_crop": 132519910.71428572,
+          "other_water": 3645460000
+        },
+        {
+          "other_crop": 0,
+          "other_meat": 16024000.000000015,
+          "human_crop": 130481142.85714285,
+          "other_water": 3645460000
+        },
+        {
+          "other_crop": 0,
+          "other_meat": 16274375.000000015,
+          "human_crop": 132519910.71428572,
+          "other_water": 3685520000
+        }
+      ],
+      "resident_workers_proxy": 801200,
+      "gross_role_calorie_debit_MJ": [
+        110165000.0,
+        130195000.0,
+        100150000.0,
+        110165000.0
+      ],
+      "minimum_existing_worker_equivalents": 350222.3366917093,
+      "worker_factor": {
+        "success": true,
+        "land": {
+          "crop": 10755.854671471589,
+          "pasture": 649947.7791100226,
+          "water": 6905.279593532958,
+          "total": 667608.9133750271
+        },
+        "herd": 4120548.0501480727,
+        "stage": {
+          "target_adult": 0.8,
+          "target_young": 0.2,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999
+        },
+        "work_factor": 0.43712223750837403,
+        "quarter_days": [
+          10290452.950605966,
+          17514463.405545376,
+          17511116.83458547,
+          14785762.426389698
+        ],
+        "quarter_hay": [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "quarter_meat_bank": [
+          0.0,
+          93134944.76933083,
+          52983840.15594547,
+          22606959.06432751
+        ],
+        "quarter_dairy_bank": [
+          0.0,
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "crop_ha": {
+          "cereal": 382753.8879942673,
+          "pulse": 158090.19965345826,
+          "oilseed": 176212.89045038036
+        },
+        "max_equality_residual_scaled": 0.0
+      },
+      "fixed_worker_planar": {
+        "success": true,
+        "land": {
+          "crop": 10702.162027152639,
+          "pasture": 412054.8050148074,
+          "water": 6905.279593532958,
+          "total": 429662.246635493
+        },
+        "herd": 4120548.0501480727,
+        "stage": {
+          "target_adult": 0.8,
+          "target_young": 0.2,
+          "post_adult": 0.922,
+          "post_young": 0.27999999999999997,
+          "edible_kg_head": 26.759999999999994,
+          "net_milk_l_head": 125.99999999999999
+        },
+        "work_factor": 1.0,
+        "quarter_days": [
+          10280211.440550158,
+          17152579.313280646,
+          17816924.037777774,
+          15682856.166794958
+        ],
+        "quarter_hay": [
+          -0.0,
+          -0.0,
+          -0.0,
+          835156185.6534156
+        ],
+        "quarter_meat_bank": [
+          0.0,
+          93134944.76933083,
+          52983840.15594547,
+          22606959.06432751
+        ],
+        "quarter_dairy_bank": [
+          21972080.778765574,
+          0.0,
+          25959452.71593286,
+          23882696.498658232
+        ],
+        "crop_ha": {
+          "cereal": 380354.6934586533,
+          "pulse": 157883.47539745268,
+          "oilseed": 175239.2996207367
+        },
+        "max_equality_residual_scaled": 0.0
+      },
+      "daily_food_transport_kg": 1499922.6394324854,
+      "verified_eligible_workers": null,
+      "verified_light_soil_recharge": null,
+      "planetary_area_credit": 0
+    }
+  ],
+  "limbo_trade": {
+    "source_payload_kg": null,
+    "source_roundtrips_day": null,
+    "verified_export_supply_kg": 0,
+    "annual_inherited_food_kg": 696280952.3809524,
+    "water_l_at_20_per_day": 14621900000,
+    "trade_trips_per_day": [
+      {
+        "kg_per_successful_trip": 25,
+        "minimum_trips_per_day": 76304.76190476191
+      },
+      {
+        "kg_per_successful_trip": 100,
+        "minimum_trips_per_day": 19076.190476190477
+      },
+      {
+        "kg_per_successful_trip": 1000,
+        "minimum_trips_per_day": 1907.6190476190475
+      }
+    ]
+  },
+  "conditional_dairy": [
+    {
+      "period": "Y1Q1",
+      "habitat": "conditional:cold_settlements",
+      "dairy_account": "R6:cold_settlements|STOCK:V120l:R6_cold_settlements:dairy",
+      "worker_account": "R6:cold_settlements|STOCK:V120l:R6_cold_settlements:time:SUPPORT:V120n:cold_settlements:adult",
+      "old_uncredited_surplus_kg": 2932714.099352695,
+      "raw_dairy_used_kg": 386170.7848740338,
+      "delivered_dairy_kg": 366862.2456303321,
+      "added_handling_loss_kg": 19308.53924370173,
+      "old_idle_worker_days": 7612.17548079516,
+      "used_worker_days": 1072.696624650094,
+      "substituted_meat_proxy_kg": 1149501.7029750405,
+      "energy_MJ": 6897010.217850244
+    },
+    {
+      "period": "Y1Q1",
+      "habitat": "conditional:mountain_settlements",
+      "dairy_account": "R6:mountain_settlements|STOCK:V120l:R6_mountain_settlements:dairy",
+      "worker_account": "R6:mountain_settlements|STOCK:V120l:R6_mountain_settlements:time:SUPPORT:V120n:mountain_settlements:adult",
+      "old_uncredited_surplus_kg": 4627050.091921315,
+      "raw_dairy_used_kg": 599205.5882142151,
+      "delivered_dairy_kg": 569245.3088035043,
+      "added_handling_loss_kg": 29960.27941071079,
+      "old_idle_worker_days": 271851.8701614661,
+      "used_worker_days": 1664.4599672617087,
+      "substituted_meat_proxy_kg": 1783635.3009176468,
+      "energy_MJ": 10701811.805505881
+    }
+  ],
+  "original_assessment": {
+    "closed": 5222,
+    "held": 6687,
+    "unknown": 952
+  },
+  "new_assessment": {
+    "closed": 5227,
+    "held": 6684,
+    "unknown": 952
+  },
+  "assessment_by_resource": {
+    "RES:fish_edible": {
+      "closed": 482,
+      "held": 106,
+      "unknown": 0,
+      "required": 160436764.97972357,
+      "satisfied": 159441147.50418046,
+      "unmet": 995617.4755430197
+    },
+    "RES:aquatic_diet_unresolved": {
+      "closed": 0,
+      "held": 0,
+      "unknown": 132,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0
+    },
+    "RES:marine_mammal_edible": {
+      "closed": 8,
+      "held": 0,
+      "unknown": 0,
+      "required": 239569.57500000004,
+      "satisfied": 239569.57499999955,
+      "unmet": 4.711182555183768e-10
+    },
+    "RES:squid_edible": {
+      "closed": 8,
+      "held": 0,
+      "unknown": 0,
+      "required": 29132583.292827565,
+      "satisfied": 29132583.29282756,
+      "unmet": 1.0186340659856796e-09
+    },
+    "RES:plankton_edible": {
+      "closed": 8,
+      "held": 0,
+      "unknown": 0,
+      "required": 111239999.99999999,
+      "satisfied": 111239999.99999999,
+      "unmet": 0
+    },
+    "RES:forage_dry:browse": {
+      "closed": 28,
+      "held": 0,
+      "unknown": 0,
+      "required": 37609621246.58747,
+      "satisfied": 37609621246.58747,
+      "unmet": 0
+    },
+    "RES:forage_dry:mast": {
+      "closed": 28,
+      "held": 0,
+      "unknown": 0,
+      "required": 19870835069.000343,
+      "satisfied": 19870835069.000343,
+      "unmet": 0
+    },
+    "RES:animal_edible": {
+      "closed": 2848,
+      "held": 3052,
+      "unknown": 0,
+      "required": 489559552.1544158,
+      "satisfied": 108500364.72304167,
+      "unmet": 381059187.4313793
+    },
+    "RES:forage_dry": {
+      "closed": 460,
+      "held": 1057,
+      "unknown": 0,
+      "required": 31935789716.21664,
+      "satisfied": 23214077400.776672,
+      "unmet": 8721712315.439884
+    },
+    "RES:ag_diet_unresolved": {
+      "closed": 0,
+      "held": 0,
+      "unknown": 44,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0
+    },
+    "RES:R10_omnivore_animal_energy": {
+      "closed": 3,
+      "held": 0,
+      "unknown": 0,
+      "required": 17598822.023356125,
+      "satisfied": 17598822.023356125,
+      "unmet": 0
+    },
+    "RES:V120l_crop:cereal": {
+      "closed": 280,
+      "held": 4,
+      "unknown": 0,
+      "required": 1511174515.4366763,
+      "satisfied": 1510550365.4366763,
+      "unmet": 624150.0000001247
+    },
+    "RES:V120l_crop:pulse": {
+      "closed": 148,
+      "held": 4,
+      "unknown": 0,
+      "required": 351911202.234375,
+      "satisfied": 351762595.09151787,
+      "unmet": 148607.14285714476
+    },
+    "RES:V120l_crop:oilseed": {
+      "closed": 148,
+      "held": 4,
+      "unknown": 0,
+      "required": 300292879.515625,
+      "satisfied": 300165737.8489582,
+      "unmet": 127141.66666675798
+    },
+    "RES:V120l_human_animal_energy": {
+      "closed": 148,
+      "held": 4,
+      "unknown": 0,
+      "required": 1720908745.6250012,
+      "satisfied": 1720178745.6250012,
+      "unmet": 730000.0000001201
+    },
+    "RES:potable_water": {
+      "closed": 336,
+      "held": 0,
+      "unknown": 0,
+      "required": 166013581392.2334,
+      "satisfied": 166013581392.23337,
+      "unmet": 3.814697265625e-06
+    },
+    "RES:ag_worker_day": {
+      "closed": 122,
+      "held": 0,
+      "unknown": 0,
+      "required": 200090774.7545737,
+      "satisfied": 200090774.7545737,
+      "unmet": 0
+    },
+    "RES:managed_animal_edible": {
+      "closed": 164,
+      "held": 1127,
+      "unknown": 0,
+      "required": 20872484.420277342,
+      "satisfied": 19195650.1122218,
+      "unmet": 1676834.308055847
+    },
+    "RES:V120n_housing_material": {
+      "closed": 0,
+      "held": 0,
+      "unknown": 24,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0
+    },
+    "RES:forest_diet_unresolved": {
+      "closed": 0,
+      "held": 0,
+      "unknown": 32,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0
+    },
+    "RES:crop_dry": {
+      "closed": 0,
+      "held": 1222,
+      "unknown": 0,
+      "required": 396727565.0477531,
+      "satisfied": 0,
+      "unmet": 396727565.0477531
+    },
+    "RES:fungal_substrate_dry": {
+      "closed": 0,
+      "held": 0,
+      "unknown": 88,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0
+    },
+    "RES:humanoid_flesh": {
+      "closed": 0,
+      "held": 12,
+      "unknown": 12,
+      "required": 30279791.666666664,
+      "satisfied": 0,
+      "unmet": 30279791.666666664
+    },
+    "RES:brain_victim_equivalent": {
+      "closed": 0,
+      "held": 4,
+      "unknown": 4,
+      "required": 104285.71428571429,
+      "satisfied": 0,
+      "unmet": 104285.71428571429
+    },
+    "RES:maintenance": {
+      "closed": 0,
+      "held": 0,
+      "unknown": 152,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0
+    },
+    "RES:unknown_food": {
+      "closed": 0,
+      "held": 0,
+      "unknown": 280,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0
+    },
+    "RES:psionic_point": {
+      "closed": 0,
+      "held": 4,
+      "unknown": 80,
+      "required": 157680,
+      "satisfied": 0,
+      "unmet": 157680
+    },
+    "RES:magical_dependency": {
+      "closed": 0,
+      "held": 0,
+      "unknown": 24,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0
+    },
+    "RES:habitat_water": {
+      "closed": 0,
+      "held": 0,
+      "unknown": 12,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0
+    },
+    "RES:mineral_food": {
+      "closed": 0,
+      "held": 0,
+      "unknown": 16,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0
+    },
+    "RES:substrate_dry": {
+      "closed": 0,
+      "held": 0,
+      "unknown": 16,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0
+    },
+    "RES:corpse_food": {
+      "closed": 0,
+      "held": 0,
+      "unknown": 12,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0
+    },
+    "RES:blood_food": {
+      "closed": 0,
+      "held": 0,
+      "unknown": 20,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0
+    },
+    "RES:enchanted_metal": {
+      "closed": 0,
+      "held": 0,
+      "unknown": 4,
+      "required": 0,
+      "satisfied": 0,
+      "unmet": 0
+    },
+    "RES:ventilation_air": {
+      "closed": 8,
+      "held": 0,
+      "unknown": 0,
+      "required": 1419908400,
+      "satisfied": 1419908400,
+      "unmet": 0
+    },
+    "RES:psionic_feed_event": {
+      "closed": 0,
+      "held": 72,
+      "unknown": 0,
+      "required": 7508.571428571424,
+      "satisfied": 0,
+      "unmet": 7508.571428571424
+    },
+    "RES:homewind_feed_event": {
+      "closed": 0,
+      "held": 4,
+      "unknown": 0,
+      "required": 12.166666666666664,
+      "satisfied": 0,
+      "unmet": 12.166666666666664
+    },
+    "RES:mineral_meal_event": {
+      "closed": 0,
+      "held": 4,
+      "unknown": 0,
+      "required": 40.0,
+      "satisfied": 0,
+      "unmet": 40.0
+    },
+    "RES:blood_game_point": {
+      "closed": 0,
+      "held": 4,
+      "unknown": 0,
+      "required": 8760,
+      "satisfied": 0,
+      "unmet": 8760
+    }
+  },
+  "underground_city_analytical": {
+    "population_id": "OWNER/human/city_captives",
+    "crop_comparator": [
+      {
+        "resource_id": "RES:V120l_crop:cereal",
+        "quarter_kg": [
+          155610,
+          155610,
+          155610,
+          157320
+        ],
+        "net_delivered_kg_ha": 568.5749999999999,
+        "planted_ha": 1097.7443609022557,
+        "rotation_km2": 16.466165413533837,
+        "harvest_worker_days_at_16_per_ha": 17563.90977443609,
+        "harvest_workers_at_25_days": 702.5563909774437,
+        "one_harvest_storage_kg": 657000,
+        "freight_worker_days": 1825
+      },
+      {
+        "resource_id": "RES:V120l_crop:pulse",
+        "quarter_kg": [
+          37050,
+          37050,
+          37050,
+          37457.142857142855
+        ],
+        "net_delivered_kg_ha": 315.875,
+        "planted_ha": 470.4618689581095,
+        "rotation_km2": 7.0569280343716425,
+        "harvest_worker_days_at_16_per_ha": 7527.389903329752,
+        "harvest_workers_at_25_days": 301.0955961331901,
+        "one_harvest_storage_kg": 156428.57142857142,
+        "freight_worker_days": 434.52380952380946
+      },
+      {
+        "resource_id": "RES:V120l_crop:oilseed",
+        "quarter_kg": [
+          31698.333333333332,
+          31698.333333333332,
+          31698.333333333332,
+          32046.666666666668
+        ],
+        "net_delivered_kg_ha": 257.2125,
+        "planted_ha": 494.30594028931984,
+        "rotation_km2": 7.414589104339798,
+        "harvest_worker_days_at_16_per_ha": 7908.895044629117,
+        "harvest_workers_at_25_days": 316.3558017851647,
+        "one_harvest_storage_kg": 133833.33333333334,
+        "freight_worker_days": 371.7592592592593
+      }
+    ],
+    "crop_rotation_km2": 30.937682552245278,
+    "peak_harvest_workers_if_concurrent": 1320.0077888957985,
+    "food_freight_worker_days": 2631.2830687830688,
+    "animal_energy_MJ": 730000.0000000007,
+    "fungal_input_per_edible_kg": null,
+    "native_subterranean_input_rate": null,
+    "credit": 0
+  },
+  "geometry_bounds": [
+    {
+      "id": "warm_temperate_sahuagin",
+      "annual_demand_kg": 17547519.142251696,
+      "area_km2": 109546.79829816105,
+      "prior_area_km2": 109546.79829816105,
+      "no_carry_km2": 97374.93182058749,
+      "ideal_annual_access_km2": 46557.9871960745,
+      "ideal_perfect_access_km2": 35151.28033303625,
+      "conditional_disk_radius_km": 186.73464835987542,
+      "productive_volume_m3": 5477339914908.053,
+      "oxygenated_volume_m3": 8763743863852.885,
+      "actual_site_verified": false,
+      "typical_lair_band_width_km": 28.960000000000008,
+      "rectangular_band_length_km": 3782.693311400588,
+      "whole_travel_strip_length_km": 1361.3371231286326,
+      "capital_canyon_hold": true,
+      "relocation_authorized": false
+    },
+    {
+      "id": "cold_freshwater",
+      "annual_demand_kg": 11787.3570981572,
+      "area_km2": 1046.568996538564,
+      "prior_area_km2": 235.4780242211769,
+      "no_carry_km2": 1046.568996538564,
+      "ideal_annual_access_km2": 308.408087340586,
+      "ideal_perfect_access_km2": 188.89995349610894,
+      "conditional_disk_radius_km": 18.25193847709537,
+      "productive_volume_m3": 10465689965.385641,
+      "oxygenated_volume_m3": 15698534948.07846,
+      "actual_site_verified": false
+    },
+    {
+      "id": "temperate_freshwater",
+      "annual_demand_kg": 666383.2006114388,
+      "area_km2": 29583.221742009573,
+      "prior_area_km2": 1221.5120090212454,
+      "no_carry_km2": 29583.221742009573,
+      "ideal_annual_access_km2": 8717.728945727875,
+      "ideal_perfect_access_km2": 5339.608979258323,
+      "conditional_disk_radius_km": 97.03933195178597,
+      "productive_volume_m3": 295832217420.09576,
+      "oxygenated_volume_m3": 443748326130.1436,
+      "actual_site_verified": false
+    }
+  ],
+  "residual_fish_source_audit": [
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0149",
+      "name": "Frog, Giant",
+      "table_diet": "Carnivore",
+      "wet_fish_proxy_kg": 221723.09593934932,
+      "classification": "alternative_small_prey",
+      "pages": [
+        119
+      ],
+      "note": "Frogs hunt insects, fish and small mammals; no fixed fish proportion.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0173",
+      "name": "Giant, Cyclopskin",
+      "table_diet": "Omnivore",
+      "wet_fish_proxy_kg": 200946.47300205432,
+      "classification": "omnivore_meat_preference",
+      "pages": [
+        133
+      ],
+      "note": "Cyclopskin can eat diverse animal/plant food and prefer meat.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0186",
+      "name": "Giant, Stone",
+      "table_diet": "Omnivorous",
+      "wet_fish_proxy_kg": 200946.4730020543,
+      "classification": "fresh_food_livestock",
+      "pages": [
+        145
+      ],
+      "note": "Image review: stone giants require fresh food; trade for herd animals and keep giant goats for milk/cheese/butter. No old preserved or mandatory stock use.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0227",
+      "name": "Griffon",
+      "table_diet": "Carnivore",
+      "wet_fish_proxy_kg": 76191.16368714046,
+      "classification": "horse_like_prey",
+      "pages": [
+        178
+      ],
+      "note": "Griffon horse and horse-kin prey preference; generic fish proxy not a verified replacement.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0001",
+      "name": "Aarakocra",
+      "table_diet": "Carnivore",
+      "wet_fish_proxy_kg": 54422.25977652888,
+      "classification": "detail_unresolved",
+      "pages": [
+        5
+      ],
+      "note": "Existing table label only; no new dietary or area credit.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0242",
+      "name": "Hippocampus",
+      "table_diet": "Herbivore",
+      "wet_fish_proxy_kg": 34632.347130518385,
+      "classification": "wrong_herbivore_proxy",
+      "pages": [
+        189
+      ],
+      "note": "Image review: hippocampus grazes seaweed/soft vegetation; molluscs/coral fallback, no fish diet assumption. Replace only after plant/substrate rates established.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0118",
+      "name": "Dragonet, Pseudodragon",
+      "table_diet": "Omnivore",
+      "wet_fish_proxy_kg": 32112.37295737178,
+      "classification": "detail_unresolved",
+      "pages": [
+        91
+      ],
+      "note": "Existing table label only; no new dietary or area credit.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0117",
+      "name": "Dragonet, Firedrake",
+      "table_diet": "Carnivore",
+      "wet_fish_proxy_kg": 31220.36259744478,
+      "classification": "detail_unresolved",
+      "pages": [
+        90
+      ],
+      "note": "Existing table label only; no new dietary or area credit.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "cold_marine",
+      "profile": "S0475",
+      "name": "Whale, Narwhal",
+      "table_diet": "Fish",
+      "wet_fish_proxy_kg": 27197.360905739442,
+      "classification": "fish_specific",
+      "pages": [
+        358
+      ],
+      "note": "Narwhal fish diet table; retain cold-marine seasonal prey requirement.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0174",
+      "name": "Giant, Cyclops",
+      "table_diet": "Omnivore",
+      "wet_fish_proxy_kg": 25118.30912525679,
+      "classification": "omnivore_table",
+      "pages": [
+        133
+      ],
+      "note": "Cyclops omnivore table; separate source/identity, no mandated fish percentage.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0460",
+      "name": "Troll, Freshwater",
+      "table_diet": "Carnivore",
+      "wet_fish_proxy_kg": 20779.40827831103,
+      "classification": "detail_unresolved",
+      "pages": [
+        349
+      ],
+      "note": "Existing table label only; no new dietary or area credit.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0160",
+      "name": "Gargantua, Insectoid",
+      "table_diet": "Omnivore",
+      "wet_fish_proxy_kg": 17440.748999070558,
+      "classification": "detail_unresolved",
+      "pages": [
+        123
+      ],
+      "note": "Existing table label only; no new dietary or area credit.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0085",
+      "name": "Displacer Beast",
+      "table_diet": "Carnivorous",
+      "wet_fish_proxy_kg": 13852.938852207357,
+      "classification": "detail_unresolved",
+      "pages": [
+        56
+      ],
+      "note": "Existing table label only; no new dietary or area credit.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0110",
+      "name": "Mercury Dragon",
+      "table_diet": "Omnivore",
+      "wet_fish_proxy_kg": 13380.15539890491,
+      "classification": "detail_unresolved",
+      "pages": [
+        83
+      ],
+      "note": "Existing table label only; no new dietary or area credit.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0333",
+      "name": "Naga, Water",
+      "table_diet": "Omnivore",
+      "wet_fish_proxy_kg": 9894.956323005254,
+      "classification": "detail_unresolved",
+      "pages": [
+        266
+      ],
+      "note": "Existing table label only; no new dietary or area credit.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0467",
+      "name": "Vodyanoi",
+      "table_diet": "Carnivore",
+      "wet_fish_proxy_kg": 5936.973793803152,
+      "classification": "detail_unresolved",
+      "pages": [
+        352
+      ],
+      "note": "Existing table label only; no new dietary or area credit.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0150",
+      "name": "Frog, Killer",
+      "table_diet": "Carnivore",
+      "wet_fish_proxy_kg": 5101.280214530408,
+      "classification": "alternative_small_prey",
+      "pages": [
+        119
+      ],
+      "note": "Frog entry; retain prey size, capture and access, no assigned replacement mass.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "unassigned_aquatic",
+      "profile": "S0435",
+      "name": "Giant Squid",
+      "table_diet": "Carnivore",
+      "wet_fish_proxy_kg": 3686.1830629886113,
+      "classification": "aquatic_carnivore",
+      "pages": [
+        331
+      ],
+      "note": "Giant squid carnivore, actual accessible prey/placement held.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0115",
+      "name": "Dragon Turtle",
+      "table_diet": "Carnivore",
+      "wet_fish_proxy_kg": 892.0103599269939,
+      "classification": "detail_unresolved",
+      "pages": [
+        88
+      ],
+      "note": "Existing table label only; no new dietary or area credit.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "cold_marine",
+      "profile": "V5003",
+      "name": "Eye of the Deep",
+      "table_diet": "Omnivore",
+      "wet_fish_proxy_kg": 94.12817855728133,
+      "classification": "detail_unresolved",
+      "pages": [
+        21
+      ],
+      "note": "Existing table label only; no new dietary or area credit.",
+      "new_credit": 0
+    },
+    {
+      "habitat": "uncredited:mountain",
+      "profile": "S0030",
+      "name": "Beetle, Water",
+      "table_diet": "Omnivore",
+      "wet_fish_proxy_kg": 48.47395822429791,
+      "classification": "detail_unresolved",
+      "pages": [
+        18
+      ],
+      "note": "Existing table label only; no new dietary or area credit.",
+      "new_credit": 0
+    }
+  ],
+  "area": {
+    "prior_km2": 5677859.594557437,
+    "added_surface_km2": 29173.03438431806,
+    "total_surface_km2": 5707032.628941755,
+    "radius_km": 673.9074318045524,
+    "additions": [
+      {
+        "face_id": "R9:fish:cold_freshwater:extension",
+        "habitat_id": "R6:cold:analytical_reserve",
+        "area_km2": 811.0909723173872,
+        "medium": "freshwater",
+        "purpose": "conditional_water_column"
+      },
+      {
+        "face_id": "R9:fish:temperate_freshwater:extension",
+        "habitat_id": "freshwater_temperate",
+        "area_km2": 28361.70973298833,
+        "medium": "freshwater",
+        "purpose": "conditional_water_column"
+      },
+      {
+        "face_id": "R9:city_spring_catchment",
+        "habitat_id": "R9:city_gravity_spring",
+        "area_km2": 0.233679012345679,
+        "medium": "land",
+        "purpose": "natural_recharge_catchment"
+      },
+      {
+        "face_id": "R9:air:city:inlet",
+        "habitat_id": "R9:passive_air:city",
+        "area_km2": 4e-05,
+        "medium": "subsurface_cross_section",
+        "purpose": "air_inlet"
+      },
+      {
+        "face_id": "R9:air:city:outlet",
+        "habitat_id": "R9:passive_air:city",
+        "area_km2": 4e-05,
+        "medium": "subsurface_cross_section",
+        "purpose": "air_outlet"
+      },
+      {
+        "face_id": "R9:air:cavemen:inlet",
+        "habitat_id": "R9:passive_air:cavemen",
+        "area_km2": 5.005e-05,
+        "medium": "subsurface_cross_section",
+        "purpose": "air_inlet"
+      },
+      {
+        "face_id": "R9:air:cavemen:outlet",
+        "habitat_id": "R9:passive_air:cavemen",
+        "area_km2": 5.005e-05,
+        "medium": "subsurface_cross_section",
+        "purpose": "air_outlet"
+      }
+    ],
+    "by_medium": {
+      "freshwater": 29172.800705305715,
+      "land": 0.233679012345679
+    },
+    "planar_area_credited_km2": 0,
+    "physical_verified": false
+  },
+  "opening_physical_accommodation": "UNVERIFIED",
+  "global_periodic_feasibility": "FAIL",
+  "closed_illithid_persistence": "FAIL",
+  "all_indefinite_persistence": "NOT_ESTABLISHED",
+  "active_ledger_changed": false,
+  "global_census_changed": false,
+  "area_credit_authorized": false,
+  "resource_credit_authorized": false,
+  "historical_failed_screens_preserved": 72,
+  "global_ecological_feasibility": false,
+  "physical_accommodation_verified": false
+}

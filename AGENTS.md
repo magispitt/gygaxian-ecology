@@ -478,3 +478,19 @@ remain held, not zero. Preserve V119w, all prior candidate/active artifacts,
 owner stipulations, original obligations, unknowns and 72 historical
 failures. Periodic global ecology FAIL, physical accommodation UNVERIFIED,
 literal closed illithid persistence FAIL. Wait for R10, no M4.
+
+### V120r M3-R10 decision gate (active V120h unchanged)
+
+Use `docs/RESIDUAL_DECISION_GATE_V120R.md`, manifest/ledger/delta and
+`bash scripts/verify_residual_gate_v120r.sh /authorized/MM.pdf`.
+Source-backed conditional general meat compatibility is not a mandatory
+wild-prey requirement; retain source feeding modes and all actual
+unresolved amounts. Conditional local unused dairy and pre-budgeted work
+converted on reversible animal-energy branch, no new land or workers.
+Separate planar LP candidate without native terrain/work/source proof;
+never add Limbo acreage to Prime. Global ecology FAIL, opening physical
+accommodation UNVERIFIED, literal indefinite closed illithid persistence
+FAIL. Preserve V119w/Owner/V120h/prior candidates, exact IDs/provenance
+and all 72 historical failures. Resolve owner decisions about acceptance
+and conditional modelling before new work; do not automatically create
+R11 or begin M4. Full historical gate only after feasible candidate.

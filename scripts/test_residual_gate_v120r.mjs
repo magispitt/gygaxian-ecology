@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+import zlib from 'node:zlib';
+import assert from 'node:assert/strict';
+import {validateIntegratedCandidate} from './lib/integrated_candidate_v120n.mjs';
+const read=p=>JSON.parse(p.endsWith('.gz')?zlib.gunzipSync(fs.readFileSync(p)):fs.readFileSync(p));
+const q=read('research/reconciliation/v120q_missing_supplies.json'),r=read('research/reconciliation/v120r_residual_gate.json');
+const b=read(q.ledger.path),l=read(r.ledger.path),d=read(r.delta.path);
+const x=validateIntegratedCandidate(l,b);
+assert.equal(x.mandatory_pools,1173);assert.equal(x.mandatory_identity_rows,1848);assert.equal(x.resource_validation.all_finite_demands_met,false);
+const invalid=(name,fn)=>{const m=structuredClone(l);fn(m);assert.throws(()=>validateIntegratedCandidate(m,b),undefined,name);console.log('PASS reject '+name);};
+const a=d.loss_reallocations[0];
+invalid('credit dairy while still discarding same surplus',m=>m.periods[0].stocks.find(s=>s.id===a.dairy_account).losses.push({amount:a.raw_dairy_used_kg,reason:'duplicate surplus debit'}));
+invalid('additional work without withdrawing idle worker-days',m=>m.periods[0].stocks.find(s=>s.id===a.worker_account).losses.push({amount:a.used_worker_days,reason:'duplicate unused time'}));
+invalid('unbounded energy conversion',m=>{let c=m.periods[0].conversions.find(c=>c.id.startsWith('R10:'));c.output*=2;});
+invalid('fixed mandatory identity changed',m=>m.populations.find(p=>p.id==='OWNER/illithid/adult').quantity++);
+console.log('PASS R10 GE-RESOURCE-1/ownership, exact identity, four invalid fixtures; periodic global ecology FAIL');

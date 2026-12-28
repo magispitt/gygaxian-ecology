@@ -1,3 +1,60 @@
+# Next run — M3-R10 residual feasibility decision gate delivered (V120r)
+
+Read [R10 decision gate](docs/RESIDUAL_DECISION_GATE_V120R.md) and
+`research/reconciliation/v120r_residual_gate.json` / candidate ledger / delta.
+No automatic R11, no M4. Await owner decisions regarding success horizon and
+permitted modelling conventions. V120h active, V119w Option A, exact owner
+stipulations, all prior conditional artifacts, source and historical failures
+unchanged. Full global ecology FAIL, opening physical accommodation
+UNVERIFIED, literal closed illithid persistence FAIL; no invented renewal.
+
+Remote 32,396 t/y old wild proxy, 32,384 t ordinary managed flesh compatible
+conditionally (explicit livestock p282 for orcs); remaining 11.762 t live
+prey/hunting/insect diet unresolved. Source doesn't mandate the old
+wild category. Existing farms' same-work LPs fail all nontrivial fixed
+area branches; free farm relaxed to 2,532 km² passes analytical LP only.
+Cold/urban/mountain/orc minimum work factors 1.867/3.104/1.750/1.730 even
+unlimited land. No new workers, producer area or distant import credited.
+
+Conditional R10 local surplus dairy, actual previously uncredited output
+only, 936.108 t delivered / 17.599M MJ/y displaces 2,933.137 t wet-meat
+energy proxy for three omnivore pools; 2,737.157 already-budgeted unused
+worker-days consumed, handling losses and conservation explicit. Nutrient
+acceptability and physical route held. 260 analogous Y0Q4 duplicates with
+embedded Y1Q4 label superseded; final-year 5,227 closed/6,684 held/952 unknown,
+including two new service rows and three reversible food-energy rows.
+Candidate area remains 5,707,032.629 km² / radius 673.907 km. No new
+support individuals or production events.
+
+Limbo separate planar LP: hypothetical 40% eligible worker sensitivity
+with gross-work calorie debit; inherited mixed diet fails labour
+(1.105M work equivalents relaxed land); 95% plant energy conditional LP
+passes at ~429,662 planar km², 4.121M support cattle, no actual terrain,
+light/water, stage/work or access certificate; no planetary area credit.
+Trade source travel insufficient payload/surplus evidence. Underground
+city food and actual geometry/water/air service holds remain. Freshwater
+annual vs winter no-carry bounds indexed; S0392 historic conflict unplaced.
+Fish proxy source conflicts including hippocampus (p189 herbivore),
+stone giants fresh livestock (p145), frogs alternate prey p119, griffon
+horse-like prey p178; no automatic new producer or zeroing of demand.
+
+Owner decisions ranked: (1) success definition/opening vs periodic where
+biology permits/source-impossible closed replacement exception; (2) bounded
+native Limbo modelling vs additional authorized planar source evidence;
+(3) permitted support cohort/technology/diet alternatives with self-cost;
+(4) warm-temperate S0392 rebind/explicit provisional geography convention.
+Separate genuine research for terrain, roles, access, specialized
+resource quantities, actual physical placement, stage renewal.
+Recommend settle these choices before further large modelling. No adoption.
+
+Targeted gate:
+`bash scripts/verify_residual_gate_v120r.sh /authorized/MM.pdf`
+12 commands, new four invalid fixtures, independent reconciliation and
+eight-season accounting; full historical gate deferred because global
+feasible candidate NOT established. Stop here.
+
+## Prior V120q handoff (historical)
+
 # Next run — M3-R9 missing supplies delivered (V120q); await R10 authorization
 
 Read [R9 missing supplies](docs/MISSING_SUPPLIES_V120Q.md) and the

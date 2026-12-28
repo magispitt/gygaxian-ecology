@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R9 delivered: V120q conditional missing supplies; accounting PASS, global ecology FAIL, physical accommodation UNVERIFIED, literal closed illithid persistence FAIL; R10/M4 not started",
+  "phase": "M3-R10 decision gate delivered: V120r; conditional local accounting PASS, opening physical accommodation UNVERIFIED, global periodic ecology FAIL, literal closed illithid persistence FAIL; await owner acceptance/choices; no R11/M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -7038,6 +7038,50 @@
     "global_census_changed": false,
     "permanent_new_candidate_adoptions": false,
     "r10_started": false,
+    "m4_started": false
+  },
+  "v120r_residual_gate": {
+    "manifest": "research/reconciliation/v120r_residual_gate.json",
+    "ledger": {
+      "path": "research/reconciliation/v120r_residual_candidate_ledger.json.gz",
+      "sha256": "eeac96c6a93a333077361bab61f2ad2f7b478ffe2a47b69746b26425f0f3cbec"
+    },
+    "delta": {
+      "path": "research/reconciliation/v120r_residual_candidate_delta.json.gz",
+      "sha256": "046a3bba24bd8cbbd38522fc15603415469bc832835ef3f024f0e20f197bffdf"
+    },
+    "active_baseline": "V120h",
+    "mandatory_census": "V119w",
+    "original_assessment": {
+      "closed": 5222,
+      "held": 6687,
+      "unknown": 952
+    },
+    "conditional_assessment": {
+      "closed": 5227,
+      "held": 6684,
+      "unknown": 952
+    },
+    "replay_cycle_duplicates_superseded": 260,
+    "remote_compatible_kg": 32384265.50497613,
+    "remote_specialized_or_unresolved_kg": 11762.324019245803,
+    "conditional_animal_energy_MJ": 17598822.023356125,
+    "conditional_substituted_wet_proxy_kg": 2933137.003892687,
+    "additional_surface_km2": 0,
+    "candidate_surface_km2": 5707032.628941755,
+    "candidate_radius_km": 673.9074318045524,
+    "global_ecological_feasibility": false,
+    "physical_accommodation_verified": false,
+    "closed_illithid_persistence": false,
+    "active_ledger_changed": false,
+    "global_census_changed": false,
+    "permanent_new_candidate_adoptions": false,
+    "targeted_commands": 12,
+    "new_negative_fixtures": 4,
+    "full_historical_suite_rerun": false,
+    "test_command": "bash scripts/verify_residual_gate_v120r.sh /authorized/MM.pdf",
+    "decision_gate": "Await owner acceptance horizon, bounded planar and support-economy modelling conventions, source-compatible placement adjudication; no automatic R11",
+    "r11_started": false,
     "m4_started": false
   }
 }
