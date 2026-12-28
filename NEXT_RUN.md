@@ -1,3 +1,50 @@
+# Next run — V120s M3-R11 constructive feasibility delivered
+
+Read `docs/CONSTRUCTIVE_FEASIBILITY_V120S.md`,
+`data/owner_conventions_v120s.json`, and
+`research/reconciliation/v120s_constructive_candidate.json` / plan / ledger / delta.
+Owner approved all four R10 conventions, not candidate quantities.
+V119w mandatory census, Option A, V120h active baseline, all identities
+and historical evidence/failures unchanged; no M4 or minimum claim.
+
+**Conditional** regional meat and city producer replays: 29,451.129 t/y
+remaining compatible wild-food proxy replaced; 311,409 additional
+self-support humans, 1.794M Prime cattle head-equivalents, 188,841.828 km²
+new land. Prior 153,203 support humans retained. Limbo capital/fortress
+native two-cycle LP/replay, 4.121M additional cattle head-equivalents and
+459,767.337 km² separate planar productive footprint; no Prime charge.
+Housing/fuel/wood and labour costs finite, capital, actual geography,
+nutrition, tools and source-native terrain/recharge remain held.
+S0392 warm-temperate source candidate, real coast/canyon held. Hippocampus
+vegetation instead of fish; 76.307 km² additional conditional freshwater
+and two-cycle renewable mass balance (winter light/access still held).
+Candidate planetary surface 5,895,950.764 km², radius 684.971 km; not a
+feasible upper bound. 20% crop/forage shock fails all nine fixed areas,
+city fails even relaxed land. Regional service proxy insufficient proof
+of real freight routes; producer footprints much larger than direct cart
+disk comparator.
+
+Accounting PASS, actual opening accommodation UNVERIFIED, global
+periodic balance FAIL. Literal illithid closed replacement FAIL is now
+approved source-impossible exception only; exact stipulated census and
+specialized inputs remain. 6,056 closed / 6,411 finite held or partial /
+988 unknown final-year rows (not a feasibility percentage).
+Remaining mandatory forage 114.412M kg dry, animal food 46.985M kg wet,
+specialized inputs and other source holds indexed; 8.607B kg
+historical reference-only forage is nonadditive. Do not re-add reference
+stock. First focus actual geography/freight and largest mandatory
+forage/animal food scopes, capital/nutrition, source-compatible specialized
+dependencies and support stages, not another broad catalogue audit or
+blind area expansion. Full historical/M3 gate only when acceptance passes.
+
+Targeted gate:
+`bash scripts/verify_constructive_feasibility_v120s.sh /authorized/MM.pdf`.
+Stop before M4, await next owner-authorized pass.
+
+---
+
+# Archived prior handoffs (historical, not current instructions)
+
 # Next run — M3-R10 residual feasibility decision gate delivered (V120r)
 
 Read [R10 decision gate](docs/RESIDUAL_DECISION_GATE_V120R.md) and

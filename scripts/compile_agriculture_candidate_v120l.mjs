@@ -66,7 +66,7 @@ export function run(id,t,s,hab,providers,parent,owner,extension=null){
    held.push(L.demand('held:'+x.id,p.id,h,x.resource_id,x.required));
   }
   for(const [key,{p,n}] of group){
-   const resource=key.split('|').at(-1),hu=scopeCensus.get(p.id)?.taxon==='GROUP:HUMAN',local=p.habitat_id===hab;
+   const resource=key.split('|').at(-1),hu=(scopeCensus.get(p.id)?.taxon==='GROUP:HUMAN'||extension?.energyDietIds?.includes(p.id))&&!(resource===R.managed&&extension?.meatOnlyIds?.includes(p.id)),local=p.habitat_id===hab;
    if(resource===R.crop){
     for(let i=0;i<3;i++){
      const need=hu?n*14*cfg.energy_fractions[i]/crops[i][1]:i===0?n:0;if(need===0)continue;

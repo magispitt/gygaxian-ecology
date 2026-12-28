@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R10 decision gate delivered: V120r; conditional local accounting PASS, opening physical accommodation UNVERIFIED, global periodic ecology FAIL, literal closed illithid persistence FAIL; await owner acceptance/choices; no R11/M4",
+  "phase": "M3-R11 V120s constructive conditional candidate; approved four conventions; local replay/accounting PASS, global resource balance FAIL, actual opening accommodation UNVERIFIED; literal illithid renewal exception recorded; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -7082,6 +7082,48 @@
     "test_command": "bash scripts/verify_residual_gate_v120r.sh /authorized/MM.pdf",
     "decision_gate": "Await owner acceptance horizon, bounded planar and support-economy modelling conventions, source-compatible placement adjudication; no automatic R11",
     "r11_started": false,
+    "m4_started": false
+  },
+  "v120s_constructive_candidate": {
+    "manifest": "research/reconciliation/v120s_constructive_candidate.json",
+    "plan": {
+      "path": "research/reconciliation/v120s_constructive_plans.json",
+      "sha256": "449342c5075d34a9b78bfeb8be3505f3531e0db61b8dce02daa79ae992258579"
+    },
+    "ledger": {
+      "path": "research/reconciliation/v120s_constructive_candidate_ledger.json.gz",
+      "sha256": "5cb444b8e1b781e471b294bc40bf79749ccd2597513775f56be1c9442f194324"
+    },
+    "delta": {
+      "path": "research/reconciliation/v120s_constructive_candidate_delta.json.gz",
+      "sha256": "2a03af5e07bb10daab99560d35810cb4ea158503114f50486788c151996d0882"
+    },
+    "approved_owner_conventions": "data/owner_conventions_v120s.json",
+    "active_baseline": "V120h",
+    "mandatory_census": "V119w",
+    "additional_conditional_humans": 311409,
+    "additional_conditional_cattle_head_equivalents": 5914837.98993005,
+    "candidate_surface_km2": 5895950.764395374,
+    "candidate_radius_km": 684.9706958622254,
+    "separate_planar_km2": 459767.3366354925,
+    "additional_surface_km2": 188918.13545361906,
+    "annual_remote_meat_proxy_replaced_kg": 29451128.501083445,
+    "conditional_assessment": {
+      "closed": 6056,
+      "held": 6411,
+      "unknown": 988
+    },
+    "conditional_local_two_year_agriculture_replays": 9,
+    "literal_illithid_renewal_impossible_exception_approved": true,
+    "global_ecological_feasibility": false,
+    "physical_accommodation_verified": false,
+    "minimum_proven": false,
+    "active_ledger_changed": false,
+    "global_census_changed": false,
+    "permanent_candidate_parameters_adopted": false,
+    "new_negative_fixtures": 6,
+    "full_historical_suite_rerun": false,
+    "test_command": "bash scripts/verify_constructive_feasibility_v120s.sh /authorized/MM.pdf",
     "m4_started": false
   }
 }

@@ -494,3 +494,20 @@ FAIL. Preserve V119w/Owner/V120h/prior candidates, exact IDs/provenance
 and all 72 historical failures. Resolve owner decisions about acceptance
 and conditional modelling before new work; do not automatically create
 R11 or begin M4. Full historical gate only after feasible candidate.
+
+### V120s M3-R11 constructive candidate (active V120h unchanged)
+
+Owner approved the four conventions in `data/owner_conventions_v120s.json`
+and objective amendment, not permanent candidate rates. Read
+`docs/CONSTRUCTIVE_FEASIBILITY_V120S.md`, candidate plan/manifest/ledger/delta.
+Nine local eight-quarter crop/animal/water/work replays and separate
+aquatic vegetation witness pass accounting. Additional conditional
+311,409 self-support humans and 1.794M Prime cattle head-equivalents,
+4.121M Limbo cattle separate; actual local freight, terrain, opening
+capital, nutrition, integer stages, physical accommodation and specialist
+dependencies remain held. V119w/V120h/Option A and all historic failures
+unchanged; literal illithid renewal impossibility is now an approved
+acceptance exception, never a producer. Full global ecology FAIL;
+physical accommodation UNVERIFIED. Run
+`bash scripts/verify_constructive_feasibility_v120s.sh /authorized/MM.pdf`.
+Do not perform M4 or minimum optimization before a feasible upper bound.

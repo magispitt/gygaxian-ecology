@@ -38,3 +38,25 @@ Adopt Option A: in addition to all existing maximum applicable population/settle
 For finite attainable encounter outcomes S, require one group of size k for each k in S. Within a simultaneous partition for the same profile/context, the groups are disjoint: minimum encounter slots are sum(S), not max(S), and not an enumeration of every dice combination. A larger compatible resident population may supply these groups through explicit disjoint membership; no automatic addition to existing populations and no repeated counting of the same individuals in different group sizes. Cross-profile and life-stage reuse remains governed by existing identity/phase constraints. Retain the maximum settlement or civilization obligation, not all possible settlement sizes. For dice use exact outcome support; distinguish continuous printed ranges, contradictory dice/ranges, qualified alternatives, nonindividual units, presence-only, unbounded and unresolved entries. Never manufacture a finite maximum or claim independent individuals from raw group sums. Evaluate scope, actual habitat, simultaneous placement and food capacity before claiming accommodation.
 
 The V119e atlas is a historical conditional area budget under the former objective, not a demonstrated feasible world for either objective. Recalculate the expanded objective before further geographical optimization; preserve earlier scenarios for comparison. Report separately source obligation coverage, membership allocation, physical site capacity, annual resource balance and resilience/persistence. The preliminary 400 straightforward individual encounter ranges sum to 621,217 slots rather than 8,500 maxima; this is a raw screening subtotal, not a world census or incremental population. No change to canonical transcription.
+
+## V120s M3-R11 acceptance and modelling conventions — owner approved 2026-12-27
+
+See `data/owner_conventions_v120s.json` (four stable decision IDs). Require
+simultaneous mandatory opening accommodation, renewable periodic resource
+balance, and indefinite persistence **where literal source biology permits**;
+explicitly record impossible renewal exceptions. Literal closed illithid
+replacement remains mathematically below one (MM p251, V120m/V120p); it is an
+approved exception to universal replacement, not a supply mechanism or a
+reason to change the exact opening census. Other demographic limitations
+remain unresolved, not automatically excepted.
+
+Bounded source-compatible native extraplanar ecology is permitted, with
+independent plane area/resource/transport ledgers and no unlimited magic or
+imports. Additional self-supporting populations and defensible technology may
+be tested with complete resource costs, no free labour or unverified credit.
+Explicit primary-source habitat requirements supersede incompatible
+provisional placements; preserve historical alternatives. These approvals
+are modelling conventions, not blanket approval of conditional parameter
+values or new populations, and do not waive physical accommodation or
+conservation. V119w, Option A and V120h remain unchanged. No minimum claim
+before a demonstrated feasible upper bound.

@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import zlib from 'node:zlib';
+import assert from 'node:assert/strict';
+import {validateIntegratedCandidate} from './lib/integrated_candidate_v120n.mjs';
+const read=p=>JSON.parse(zlib.gunzipSync(fs.readFileSync('research/reconciliation/'+p+'.json.gz')));
+const base=read('v120r_residual_candidate_ledger'), l=read('v120s_constructive_candidate_ledger');
+const v=validateIntegratedCandidate(l,base);assert.equal(v.mandatory_pools,1173);assert.equal(v.resource_validation.all_finite_demands_met,false);
+const invalid=(name,fn)=>{const x=structuredClone(l);fn(x);assert.throws(()=>validateIntegratedCandidate(x,base));console.log('PASS reject '+name);};
+invalid('shared additional pasture parcel',x=>{const c=x.ownership.claims.find(c=>c.id.startsWith('R11:')&&c.purpose==='pasture');x.ownership.claims.push({...c,id:c.id+':dup'});});
+invalid('duplicated worker interval',x=>{const w=x.ownership.workers.find(w=>w.id.startsWith('R11:'));x.ownership.workers.push({...w,id:w.id+':dup'});});
+invalid('renewal without harvest debit',x=>{const a=x.periods[0].conversions.find(a=>a.id.startsWith('R11:')&&a.id.endsWith(':harvest'));a.input*=.9;a.output*=.9;});
+invalid('regional freight exceeds finite route',x=>{const a=x.access.find(a=>a.id.startsWith('R11:')&&a.capacity_per_period>0);a.capacity_per_period=0;});
+invalid('mandatory count changed',x=>{x.populations.find(p=>p.id==='OWNER/illithid/adult').quantity++;});
+invalid('illithid resource credit from held row',x=>{const d=x.periods[0].demands.find(d=>d.scope==='H:held'&&d.population_id==='OWNER/illithid/adult');assert(d);d.satisfied=1;});
+console.log('PASS R11 shared Node GE-RESOURCE-1, ownership, identity and six negative fixtures; global ecological feasibility remains false');
