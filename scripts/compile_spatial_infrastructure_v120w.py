@@ -3,7 +3,8 @@ All V120t flows and census remain intact; additional budgets are candidate only.
 """
 import sys,math,json,gzip,hashlib,collections as C,heapq
 import numpy as np
-sys.argv.append("--r15-layout")
+R16="--r16-layout" in sys.argv
+if not R16:sys.argv.append("--r15-layout")
 import compile_geographic_freight_v120v as r
 from climate_envelope_v120w import PARAMS,screen,overlap,climate,N
 v=r.v;R=v.R;L=r.L;A=r.A;P=r.P;G=v.geometry
@@ -24,8 +25,11 @@ for face,profile,kind in [("gibberling_forest","V6A001","temperate forest or und
     source_drivers.append(dict(face=face,profile=profile,kind=kind,conditional_production_area_km2=sum(t["area"] for t in v.tiles if t.get("face")==face),area_is_source_fact=False,source=next(x for x in source_rows if x["profile_id"]==profile)))
 # Screen all bounded parameter branches then select the best temperature
 # result only (not a chosen owner/convention). No mixed climate branches.
-climates=[screen(v.tiles,v.farms,p) for p in PARAMS]
-best=min(climates,key=lambda z:z["mismatch_km2"]);btiles={t["tile"]:t for t in best["tiles"]}
+if R16:
+    pset=[PARAMS[0],dict(id="maritime_seasonal",tilt=18,ecc=.0167,A=205,D=.9),dict(id="maritime_mild",tilt=12,ecc=.0167,A=203,D=1.1)]
+else:pset=PARAMS
+climates=[screen(v.tiles,v.farms,p) for p in pset]
+best=min(climates,key=lambda z:sum(t["thermal_gap_km2"] for t in z["tiles"] if not v.tmap[t["tile"]].get("conditional_latitude_slack"))) if R16 else min(climates,key=lambda z:z["mismatch_km2"]);btiles={t["tile"]:t for t in best["tiles"]}
 # Distinguish source-driver mismatch, whole analog labels, and producer
 # calendar; crop suitability is not the same as an actual climate label.
 for z in climates:
@@ -351,13 +355,13 @@ for s,f in resmap.items():
 from compile_integrated_candidate_v120n import augmented
 from compile_constructive_feasibility_v120s import housing,work,tech,empty
 from compile_agriculture_candidate_v120l import solve,DAYS
-def support_lp(scope,need):
+def support_lp(scope,need,external=None,margin_days=None,branch="R15"):
     climate_factor=.8 if "mountain" in scope or "cold" in scope else 1
-    cfg=tech|dict(id="R15:"+scope,yields=[z*climate_factor for z in tech["yields"]],forage_yield=tech["forage_yield"]*climate_factor)
+    cfg=tech|dict(id=branch+":"+scope,yields=[z*climate_factor for z in tech["yields"]],forage_yield=tech["forage_yield"]*climate_factor)
     fuel=3 if climate_factor==.8 else 2
     def test(b):
         if b<=0:return None
-        local={"demand":[{} for _ in DAYS],"work":empty}
+        local={"demand":external if external is not None else [{} for _ in DAYS],"work":empty}
         c0,_,d,s=augmented(local,b,False)
         if c0["workers"]<=0:return None
         c=housing(c0,c0["adults"]+c0["children"],fuel);w0=work(c)
@@ -368,7 +372,7 @@ def support_lp(scope,need):
         for i in range(5):
             w={k:list(x) for k,x in w0.items()}
             for q in range(4):
-                w["general"][q]-=need[q]+own
+                w["general"][q]-=need[q]+own+(margin_days[q] if margin_days else 0)
                 w["reap_window"][q]=min(w["reap_window"][q],max(0,w["general"][q]))
             if min(w["general"])<0:return None
             z=solve(d,w,cfg,{},1e3,force_work=1)
@@ -444,7 +448,7 @@ summary["detail"]="research/reconciliation/v120w_spatial_infrastructure_detail.j
 G["detail"]=summary["detail"];G["detail_sha256"]=summary["detail_sha256"]
 payload=gzip.compress(json.dumps(G,sort_keys=True,separators=(",",":"),allow_nan=False).encode(),mtime=0);summary["geometry_sha256"]=hashlib.sha256(payload).hexdigest()
 svg=v.svg().replace("V120u — conditional equal-area spatial arrangement (not a feasible world certificate)","V120w — retained small-sphere placement; climate and capacity held")
-for p,content in [(R/"v120w_spatial_infrastructure_geometry.json.gz",payload),(R/"v120w_spatial_infrastructure_detail.json.gz",detail_payload),(R/"v120w_spatial_infrastructure_candidate.json",(json.dumps(summary,sort_keys=True,indent=2,allow_nan=False)+"\n").encode()),(R/"v120w_spatial_infrastructure_candidate.svg",svg.encode())]:
+for p,content in ([] if R16 else [(R/"v120w_spatial_infrastructure_geometry.json.gz",payload),(R/"v120w_spatial_infrastructure_detail.json.gz",detail_payload),(R/"v120w_spatial_infrastructure_candidate.json",(json.dumps(summary,sort_keys=True,indent=2,allow_nan=False)+"\n").encode()),(R/"v120w_spatial_infrastructure_candidate.svg",svg.encode())]):
     if "--write" in sys.argv:p.write_bytes(content)
     else:assert p.read_bytes()==content,p
-print(json.dumps({k:summary[k] for k in ("version","best_thermal_branch","best_thermal_mismatch_km2","best_crop_calendar_gap_km2","prime_operating_gap_after_commute","prime_road_gap_after_commute","commute_service_days_y","support_conditional_population","support_conditional_area_km2","support_options","fish_transfer_conditional_remaining_kg_y","fish_transfer_handcart_days_y","capital_by_plane","geometry_sha256")},indent=2))
+if not R16:print(json.dumps({k:summary[k] for k in ("version","best_thermal_branch","best_thermal_mismatch_km2","best_crop_calendar_gap_km2","prime_operating_gap_after_commute","prime_road_gap_after_commute","commute_service_days_y","support_conditional_population","support_conditional_area_km2","support_options","fish_transfer_conditional_remaining_kg_y","fish_transfer_handcart_days_y","capital_by_plane","geometry_sha256")},indent=2))

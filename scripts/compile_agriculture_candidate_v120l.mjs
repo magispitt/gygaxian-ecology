@@ -144,6 +144,11 @@ export function run(id,t,s,hab,providers,parent,owner,extension=null){
    const dm=L.demand('task:'+name,worker,hab,R.labor,requisite);known.push(dm);
    for(const a of workAcc)L.allocate(a,dm,Math.min(L.stock(a),dm.unmet),route(R.labor));
   }
+  if(extension?.extraServiceDays){
+   const n=extension.extraServiceDays[q];assert(Number.isFinite(n)&&n>=0);
+   if(n){const dm=L.demand('R16:reserved_service_and_capital',worker,hab,R.labor,n);known.push(dm);
+    for(const a of workAcc)L.allocate(a,dm,Math.min(L.stock(a),dm.unmet),route(R.labor));}
+  }
   for(const a of workAcc)L.loss(a,L.stock(a),'unused seasonal worker-days');
   for(const dm of known)near(dm.required,dm.satisfied,'known local demand '+dm.id);
   if(q===3)for(const [a,value] of initial)near(L.stock(a),value,'annual periodic stock '+a);

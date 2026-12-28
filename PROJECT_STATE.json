@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R15 V120w conditional small-sphere thermal, moisture and infrastructure screens; targeted geometry/accounting PASS, climate/capital/spatial/resource feasibility FAIL or UNVERIFIED; no M4",
+  "phase": "M3-R16 V120x separate maritime physical/ordinary-resource candidate; scoped numerical accounting PASS, actual climate, freight, ordinary and global feasibility FAIL/UNVERIFIED; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -7233,6 +7233,34 @@
     "active_baseline_unchanged": true,
     "global_feasibility": false,
     "physical_accommodation_verified": false,
+    "minimum_proven": false,
+    "no_m4": true
+  },
+  "v120x_physical_feasibility": {
+    "manifest": "research/reconciliation/v120x_physical_candidate.json",
+    "geometry": "research/reconciliation/v120x_physical_geometry.json.gz",
+    "detail": "research/reconciliation/v120x_physical_detail.json.gz",
+    "map": "research/reconciliation/v120x_physical_candidate.svg",
+    "replay": "research/reconciliation/v120x_physical_replay.json",
+    "report": "docs/PHYSICAL_FEASIBILITY_V120X.md",
+    "verification": "bash scripts/verify_physical_feasibility_v120x.sh /authorized/MM.pdf",
+    "priority": "verisimilitude, good for gaming, compactness (R16 owner)",
+    "surface_km2": 26000000.0,
+    "radius_km": 1438.406847937898,
+    "planar_km2": 460916.7549770812,
+    "planar_material_area_conditional_km2": 448.4886,
+    "ordinary_conditional_remaining_kg_y": {
+      "RES:animal_edible": 9290437.68572604,
+      "RES:crop_dry": 379047.0935764157,
+      "RES:fish_edible": 670352.0529577483,
+      "RES:forage_dry": 3635562.31438821
+    },
+    "support_humans_conditional": 95521,
+    "support_cohorts_with_bounded_far_deployment": 2,
+    "opening_infrastructure_physically_funded": false,
+    "physical_accommodation_verified": false,
+    "global_feasibility": false,
+    "active_baseline_unchanged": true,
     "minimum_proven": false,
     "no_m4": true
   }

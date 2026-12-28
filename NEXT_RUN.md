@@ -1,3 +1,41 @@
+# Next run — V120x M3-R16 constructive physical and ordinary-resource candidate
+
+Read docs/PHYSICAL_FEASIBILITY_V120X.md, V120x manifest, geometry, detail,
+replay and schematic. Priority now verisimilitude, gameplay, compactness.
+V119w/V120h/Option A, approved conventions and exact stipulations preserved.
+26M km² radius 1438.4km maritime alternative, 19.886M new uncredited ocean.
+12° tilt conditional EBM: principal ecosystem masks pass, 54,959 km²
+other thermal mismatch, 9,552 inherited crop-calendar gap, two polar
+anchor failures; rainfall, soil, gravity/cosmology not physically verified.
+V120w and V120v retained. All 223 claims, 65 anchors, 361 herds and 240
+prides geometrically conserved. No demonstrated feasible upper bound.
+
+Prime pre-support recurring gap 1.369M days/y; seven conditional additional
+cohorts 95,521 humans, 73,460.79 cattle-equivalents, 9,817.77 km².
+Seven eight-quarter local seasonal replays PASS, two far-end service arithmetic
+passes; five physical crew deployment failures (1.650M required scope-days
+including stage and vent). Opening road/depot 37.440M Prime/26.428M Limbo
+days staged over 25y, timber/ore/charcoal and workshop bounds quantified;
+actual deposits, technology, opening stocks, routes remain held. Owner
+renewal time ring-fenced. 400km² connected freshwater extension balances
+28.467t/y numerical displaced quota, no duplicate quota; capture/delivery
+held. City spring and pipe, ordinary cave fan workforce and energy quantified;
+geology, natural/paid excavation, equipment and site access held.
+
+Conditional food witness only 470.968t/y wet animal + 400.042t/y dry forage
+in wetland; remaining 9,290.438t meat, 3,635.562t forage, 379.047t crop,
+670.352t fish plus specialized/unknown requirements. No authoritative
+ledger replacement, no physically certified closure. Prior residual
+identities and exceptions preserved. Next requires explicit direction:
+near-recipient physical catchments, cold climate/terrain, ordinary
+resources, bounded capital/geology, focused specialized/source/planar
+pass, then final M3 gate. No automatic R17 or M4/minimum optimization.
+Verify: bash scripts/verify_physical_feasibility_v120x.sh /authorized/MM.pdf
+
+---
+
+## Retained V120w handoff (historical)
+
 # Next run — V120w M3-R15 climate and spatial infrastructure delivered
 
 Read `docs/SPATIAL_INFRASTRUCTURE_V120W.md` and manifest/core geometry/detail/map.

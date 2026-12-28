@@ -1,6 +1,7 @@
 """Independent V120u geometric and freight checks; no compiler import."""
 from pathlib import Path
 import collections as C, gzip, hashlib, json, math, sys
+R16="--r16-layout" in sys.argv
 R15="--r15-layout" in sys.argv
 R14="--r14-layout" in sys.argv
 R=Path("research/reconciliation")
@@ -9,8 +10,8 @@ def read(n):
     with (gzip.open(p,"rt") if str(p).endswith(".gz") else p.open()) as f:return json.load(f)
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def eq(a,b,rel=2e-8):assert math.isclose(a,b,rel_tol=rel,abs_tol=1e-6),(a,b)
-m=read("v120w_spatial_infrastructure_candidate.json" if R15 else "v120v_geographic_freight_candidate.json" if R14 else "v120u_spatial_candidate.json");g=read("v120w_spatial_infrastructure_geometry.json.gz" if R15 else "v120v_geographic_freight_geometry.json.gz" if R14 else "v120u_spatial_geometry.json.gz");l=read("v120t_resource_closure_ledger.json.gz")
-assert digest(R/("v120w_spatial_infrastructure_geometry.json.gz" if R15 else "v120v_geographic_freight_geometry.json.gz" if R14 else "v120u_spatial_geometry.json.gz"))==m["geometry_sha256"]
+m=read("v120x_physical_candidate.json" if R16 else "v120w_spatial_infrastructure_candidate.json" if R15 else "v120v_geographic_freight_candidate.json" if R14 else "v120u_spatial_candidate.json");g=read("v120x_physical_geometry.json.gz" if R16 else "v120w_spatial_infrastructure_geometry.json.gz" if R15 else "v120v_geographic_freight_geometry.json.gz" if R14 else "v120u_spatial_geometry.json.gz");l=read("v120t_resource_closure_ledger.json.gz")
+assert digest(R/("v120x_physical_geometry.json.gz" if R16 else "v120w_spatial_infrastructure_geometry.json.gz" if R15 else "v120v_geographic_freight_geometry.json.gz" if R14 else "v120u_spatial_geometry.json.gz"))==m["geometry_sha256"]
 for name,h in g["source_hashes"].items():assert digest(R/name)==h,name
 total=g["surface_km2"];radius=g["radius_km"];eq(total,4*math.pi*radius**2)
 tiles={x["tile_id"]:x for x in g["tiles"]};assert len(tiles)==len(g["tiles"])
@@ -141,4 +142,4 @@ def finite_budget(uses,cap):assert sum(uses)<=cap
 reject(lambda:finite_budget([6,5],10))
 reject(lambda:finite_budget([4,4],7))
 assert workgap(12,4,5)==3
-print(("V120w reused geometry" if R15 else "V120v reused geometry" if R14 else "V120u independent")+" PASS: exclusive claims, spherical/planar geometry, herd/pride identity, adjacency, volume, cross flows and labour; six negative fixtures PASS. Physical feasibility NOT certified.")
+print(("V120x reused geometry" if R16 else "V120w reused geometry" if R15 else "V120v reused geometry" if R14 else "V120u independent")+" PASS: exclusive claims, spherical/planar geometry, herd/pride identity, adjacency, volume, cross flows and labour; six negative fixtures PASS. Physical feasibility NOT certified.")

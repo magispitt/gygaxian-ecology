@@ -60,3 +60,13 @@ are modelling conventions, not blanket approval of conditional parameter
 values or new populations, and do not waive physical accommodation or
 conservation. V119w, Option A and V120h remain unchanged. No minimum claim
 before a demonstrated feasible upper bound.
+
+## V120x R16 execution priority (owner confirmed 2026-12-28)
+
+Verisimilitude first, good for gaming second, compactness third. A larger
+credible playable candidate is preferable to a smaller one with implausible
+assumptions. Constructive feasibility comes before any optimization; the
+historical minimum-world objective remains conditional on those priorities.
+This is not approval of a particular planetary radius, heat transport, gravity,
+technology or conditional support cohort. V119w, Option A, V120s conventions
+and exceptions, and V120h active baseline remain unchanged.

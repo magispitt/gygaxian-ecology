@@ -4,7 +4,8 @@ import collections as C, gzip, hashlib, json, math, sys
 from pathlib import Path
 R=Path("research/reconciliation")
 R15="--r15-layout" in sys.argv # R14 topology, original surface (no slack ocean)
-R14="--r14-layout" in sys.argv or R15 # opt-in layout reuse; default V120u unchanged
+R16="--r16-layout" in sys.argv
+R14="--r14-layout" in sys.argv or R15 or R16 # opt-in layout reuse; default V120u unchanged
 def read(x):
     p=R/x
     return json.load(gzip.open(p,"rt") if str(p).endswith(".gz") else open(p))
@@ -48,6 +49,16 @@ def agitem(owner,cc,planar=False):
     return dict(id=owner,kind="farm",area=a+rd,medium="planar" if planar else "land",children=[item(c) for c in cc],road_area=rd)
 ags={s:agitem(s,c) for s,c in sorted(ag.items())}
 planes={s:agitem(s,c,True) for s,c in sorted(plane.items())}
+# R16 local annexes are distinct uncredited land, not original producer claims.
+# Pack the annex beside the original mosaic; same committed land and road area.
+annex_total=0.
+if R16:
+    from spatial_layout_v120x import annex_area
+    for s,a in ags.items():
+        n=annex_area(s,a["area"])
+        if n:
+            q=dict(id="R16:annex:"+s,face="R16:annex:"+s,habitat="R16:annex:"+s,owner="R16:annex:"+s,purpose="conditional reserve only",medium="land",area=n)
+            ags[s]=dict(id=s,kind="annex_district",area=a["area"]+n,medium="land",children=[a,q]);annex_total+=n
 # Surface groups; all boxes are area-proportional, x longitude turns,
 # y=(sin(latitude)+1)/2. Explicit groups, no overlapping geographies.
 bands=C.defaultdict(list);forest=next(c for c in parts if c["face_id"]=="gibberling_forest");parts.remove(forest)
@@ -78,6 +89,10 @@ if spring:
         if ags["R11:city"] in xs:
             i=xs.index(ags["R11:city"]);a=xs[i];q=item(spring)
             xs[i]=dict(id="city_spring_district",kind="ag_district",area=a["area"]+q["area"],medium="land",children=[a,q])
+            if R16:
+                n=300.
+                ann=dict(id="R16:annex:R11:city",face="R16:annex:R11:city",habitat="R16:annex:R11:city",owner="R16:annex:R11:city",purpose="conditional reserve only",medium="land",area=n)
+                xs[i]=dict(id="city_spring_district_with_annex",kind="annex_district",area=xs[i]["area"]+n,medium="land",children=[xs[i],ann]);annex_total+=n
 for (band,key),xs in clusters.items():
     add(band,dict(id="ag_district:"+key,kind="ag_district",area=sum(x["area"] for x in xs),medium="land",children=xs) if len(xs)>1 else xs[0])
 for c in parts:
@@ -101,10 +116,15 @@ for g in sorted(K["forest"]["groups"],key=lambda g:-g["area_km2"]):
     forests[band].append(dict(id=g["id"],kind="herd",area=n,group=g,claim=forest["id"],face=forest["face_id"],habitat=forest["habitat_id"],owner=forest["owner"],purpose=forest["purpose"],medium="land",offset=offset));offset+=n
 close(offset,forest["end"])
 for b,gg in forests.items():add(b,dict(id="forest:"+b,kind="herd_district",area=forest_areas[b],children=gg,medium="land"))
-total=sum(x["area"] for xs in bands.values() for x in xs);base=M["planetary_surface_km2"];rd=sum(x["road_area"] for x in ags.values());close(total,base+rd)
+if R16:
+    # Distinct main freshwater extension; no prior basin harvest credited.
+    add("tempN",dict(id="R16:main_lake_extension",face="R16:main_lake_extension",habitat="R16:main_lake_extension",owner="R16:fish",purpose="new separate freshwater productive column, conditional",medium="freshwater",area=400.))
+    annex_total+=400.
+total=sum(x["area"] for xs in bands.values() for x in xs);base=M["planetary_surface_km2"];rd=sum((x["children"][0] if x.get("kind")=="annex_district" else x)["road_area"] for x in ags.values());close(total,base+rd+annex_total)
 climate_design=None
 if R14 and not R15:
-    from spatial_layout_v120v import climate_envelope
+    if R16:from spatial_layout_v120x import climate_envelope
+    else:from spatial_layout_v120v import climate_envelope
     climate_design=climate_envelope({k:sum(x["area"] for x in v) for k,v in bands.items()},total)
     total=climate_design["conditional_surface_km2"]
     for k,row in climate_design["bands"].items():
@@ -191,7 +211,11 @@ def herd(i,b):
     territories.append(dict(id=g["id"],interval=g["interval"],n=g["n"],claim=i["claim"],offset=i["offset"],box=b,area=i["area"],rotate=rot,cell_counts=counts,loop=loop,centres=cent,max_leg_km=maxleg,night_limit_km=20,movement_screen=maxleg<=20,refuge_floor_m2=2*g["n"],refuge_volume_m3=4*g["n"],refuge_air_m3_s=.01*g["n"],refuge_status="conditional void at each cell centre; actual geology, air pressure and hunting search unverified"))
     plain(i,b)
 def dispatch(i,b):
-    if i.get("kind")=="farm":farm(i,b)
+    if i.get("kind")=="annex_district":
+        a,c=i["children"];axis=0 if size(b)[0]>=size(b)[1] else 1
+        left,right=cut(b,axis,a["area"]/i["area"])
+        dispatch(a,left);plain(c,right)
+    elif i.get("kind")=="farm":farm(i,b)
     elif i.get("kind")=="herd_district":pack(i["children"],b,herd)
     elif i.get("kind")=="ag_district":pack(i["children"],b,dispatch)
     elif i.get("kind")=="feed_district":
@@ -430,7 +454,7 @@ for k,t in enumerate(tiles):
     t["band"]=next(x["id"] for x in latbands if x["box"][1]-eps<=center(t["box"])[1]<=x["box"][3]+eps)
     t["terrain_authority"]="conditional design, inherited source-tagged habitat clauses not physical survey"
     if t["medium"] in ("freshwater","marine"):
-        h=H[t["habitat"]]
+        h=({"depth_m":30,"oxygenated_depth_m":15,"productive_depth_m":10} if R16 and t["habitat"]=="R16:main_lake_extension" else H[t["habitat"]])
         # R11 hippocampus explicit littoral/deep capacity stored separately.
         if t["owner"]=="R11:hippocampus":
             d=5 if t["purpose"]=="littoral" else 30

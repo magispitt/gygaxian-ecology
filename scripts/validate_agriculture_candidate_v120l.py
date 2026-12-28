@@ -61,7 +61,8 @@ def check_solution(s,demand,w,c,caps=None):
   feed=N*(300*a+100*y if q==1 else 260)*.022*days+milk+team*2*1.32
   fresh=land["pasture"]*c["forage_yield"]*[.1,.35,.35,.2][q]*[.55,.85,.85,.65][q]
   le(x["hay_feed"],p["hay"]*(1-c["hay_loss"]));le(x["hay_feed"],feed)
-  eq(x["hay"],p["hay"]*(1-c["hay_loss"])+x["hay_cut"]-x["hay_feed"])
+  external=d.get("other_forage",0)/(1-c["field_loss"]);dispatch+=external
+  eq(x["hay"],p["hay"]*(1-c["hay_loss"])+x["hay_cut"]-x["hay_feed"]-external)
   le(feed-x["hay_feed"]+x["hay_cut"],fresh);le(x["hay"],land["pasture"]*c["forage_yield"]*.30)
   rawwater=(d.get("human_water",0)+d.get("other_water",0)+N*c["water_l_head_day"]*days)/.9
   le(rawwater,land["water"]*c["capture"]*1e6*[.15,.35,.30,.20][q])

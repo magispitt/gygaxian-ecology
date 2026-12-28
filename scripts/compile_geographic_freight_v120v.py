@@ -5,7 +5,7 @@ capacity tests are conditional; unfunded capital and climate physics held.
 import sys, math, json, gzip, hashlib, collections as C
 from pathlib import Path
 import numpy as np
-R15="--r15-layout" in sys.argv
+R15="--r15-layout" in sys.argv or "--r16-layout" in sys.argv
 if not R15:sys.argv.append("--r14-layout")
 import compile_spatial_candidate_v120u as v
 R=v.R; L=v.L; A=v.A; P=v.P
