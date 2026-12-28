@@ -1,0 +1,848 @@
+{
+  "active": "V120h",
+  "active_changed": false,
+  "anchor_secondary_failures": [],
+  "anchor_thermal_analogue_failed": [
+    "subarctic_forest",
+    "arctic_marine",
+    "subarctic_plain"
+  ],
+  "anchors": 65,
+  "best_crop_calendar_gap_km2": 71689.09648521576,
+  "best_thermal_branch": "synchronous_warm_mild",
+  "best_thermal_mismatch_km2": 361229.3193583648,
+  "capital_by_plane": {
+    "False": {
+      "annual_cart_metal_kg": 19406.9,
+      "annual_cart_wood_kg": 194069.0,
+      "annual_existing_general_opening_spare_days": 35041943.08833176,
+      "annual_timber_km2_if_new": 3.88138,
+      "annual_wood_harvest_days": 1293.7933333333333,
+      "annual_workshop_replacement_days": 88008.5,
+      "metal_recycling_90pct_virgin_kg_y": 1940.69,
+      "opening_cart_metal_kg": 194069,
+      "opening_cart_wood_kg": 1940690,
+      "opening_cart_workshop_days": 880085,
+      "opening_road_depot_work_days": 37586653.0106149,
+      "timber_km2_10yr_staging": 7.76276,
+      "timber_km2_25yr_staging": 5.4339319999999995
+    },
+    "True": {
+      "annual_cart_metal_kg": 53391.5,
+      "annual_cart_wood_kg": 533915.0,
+      "annual_existing_general_opening_spare_days": 79414708.73769233,
+      "annual_timber_km2_if_new": 10.6783,
+      "annual_wood_harvest_days": 3559.4333333333334,
+      "annual_workshop_replacement_days": 240537.5,
+      "metal_recycling_90pct_virgin_kg_y": 5339.150000000001,
+      "opening_cart_metal_kg": 533915,
+      "opening_cart_wood_kg": 5339150,
+      "opening_cart_workshop_days": 2405375,
+      "opening_road_depot_work_days": 26427919.033014767,
+      "timber_km2_10yr_staging": 21.3566,
+      "timber_km2_25yr_staging": 14.949620000000001
+    }
+  },
+  "city_spring": [
+    {
+      "annual_raw_gap_l": 14939441.195581546,
+      "catchment_km2": 0.233679012345679,
+      "inherited_transfer_l_year": 18980000.0,
+      "lossless_min_storage_l_if_annual_pass": null,
+      "oneway_route_km": 88.71538378227366,
+      "physical_discharge_and_storage_held": true,
+      "raw_l_by_quarter": [
+        922417.153996101,
+        2152306.6926575713,
+        1844834.307992202,
+        1229889.5386614702
+      ],
+      "recipient_tile": "tile:0226",
+      "required_raw_l_by_quarter": [
+        5257777.777777778,
+        5257777.777777778,
+        5257777.777777778,
+        5315555.555555555
+      ],
+      "runoff_fraction": 0.05,
+      "source_tile": "tile:0227"
+    },
+    {
+      "annual_raw_gap_l": 470152.50544662494,
+      "catchment_km2": 0.233679012345679,
+      "inherited_transfer_l_year": 18980000.0,
+      "lossless_min_storage_l_if_annual_pass": null,
+      "oneway_route_km": 88.71538378227366,
+      "physical_discharge_and_storage_held": true,
+      "raw_l_by_quarter": [
+        3092810.4575163396,
+        7216557.734204791,
+        6185620.915032679,
+        4123747.2766884547
+      ],
+      "recipient_tile": "tile:0226",
+      "required_raw_l_by_quarter": [
+        5257777.777777778,
+        5257777.777777778,
+        5257777.777777778,
+        5315555.555555555
+      ],
+      "runoff_fraction": 0.15,
+      "source_tile": "tile:0227"
+    },
+    {
+      "annual_raw_gap_l": 0.0,
+      "catchment_km2": 0.233679012345679,
+      "inherited_transfer_l_year": 18980000.0,
+      "lossless_min_storage_l_if_annual_pass": 0.0,
+      "oneway_route_km": 88.71538378227366,
+      "physical_discharge_and_storage_held": true,
+      "raw_l_by_quarter": [
+        7511111.111111113,
+        17525925.92592593,
+        15022222.222222226,
+        10014814.814814815
+      ],
+      "recipient_tile": "tile:0226",
+      "required_raw_l_by_quarter": [
+        5257777.777777778,
+        5257777.777777778,
+        5257777.777777778,
+        5315555.555555555
+      ],
+      "runoff_fraction": 0.3,
+      "source_tile": "tile:0227"
+    }
+  ],
+  "climate_physically_verified": false,
+  "climate_scenarios": [
+    {
+      "annual_mean_temperature_C": 14.104755277909655,
+      "crop_calendar_gap_km2": 593550.172127084,
+      "global_radiative_residual_W_m2": -4.691464994266425e-10,
+      "mismatch_by_label_km2": {
+        "cold": 94470.73753953331,
+        "polar": 16347.769355747878,
+        "temperate": 3468402.2237920077,
+        "tropical": 5.5990767577895895e-12,
+        "warm": 0
+      },
+      "mismatch_km2": 3579220.730687291,
+      "parameters": {
+        "A": 210,
+        "D": 0.55,
+        "ecc": 0.0167,
+        "id": "earth_reference",
+        "tilt": 23.44
+      },
+      "peak_meridional_integrated_flux_W_m2": 26.009835008765148,
+      "source_driver_gaps_km2": {
+        "gibberling_forest": 1518159.9144264753,
+        "mold_wood": 0,
+        "wemic_range": 275008.4158181536
+      }
+    },
+    {
+      "annual_mean_temperature_C": 16.807206321019734,
+      "crop_calendar_gap_km2": 247907.69330011457,
+      "global_radiative_residual_W_m2": 4.5656634029001e-10,
+      "mismatch_by_label_km2": {
+        "cold": 94470.73753953331,
+        "polar": 1012.7176530916655,
+        "temperate": 1208701.5358534334,
+        "tropical": 5.5990767577895895e-12,
+        "warm": 0
+      },
+      "mismatch_km2": 1304184.9910460587,
+      "parameters": {
+        "A": 205,
+        "D": 1.1,
+        "ecc": 0.06,
+        "id": "low_tilt",
+        "tilt": 5
+      },
+      "peak_meridional_integrated_flux_W_m2": 26.992817329469787,
+      "source_driver_gaps_km2": {
+        "gibberling_forest": 366647.48955134396,
+        "mold_wood": 0,
+        "wemic_range": 28897.15011528728
+      }
+    },
+    {
+      "annual_mean_temperature_C": 16.817746038692505,
+      "crop_calendar_gap_km2": 165808.27947195523,
+      "global_radiative_residual_W_m2": 4.734772574011004e-10,
+      "mismatch_by_label_km2": {
+        "cold": 91824.73091089384,
+        "polar": 1012.7176530916655,
+        "temperate": 388042.36743227596,
+        "tropical": 795910.1337547277,
+        "warm": 0
+      },
+      "mismatch_km2": 1276789.9497509892,
+      "parameters": {
+        "A": 205,
+        "D": 1.5,
+        "ecc": 0.06,
+        "id": "synchronous_moderate_transport",
+        "tilt": 0
+      },
+      "peak_meridional_integrated_flux_W_m2": 24.895450650800797,
+      "source_driver_gaps_km2": {
+        "gibberling_forest": 128734.47137278416,
+        "mold_wood": 696901.9007721773,
+        "wemic_range": 9925.269954412935
+      }
+    },
+    {
+      "annual_mean_temperature_C": 18.317746038881815,
+      "crop_calendar_gap_km2": 97389.42240577,
+      "global_radiative_residual_W_m2": 9.485745522397337e-11,
+      "mismatch_by_label_km2": {
+        "cold": 90673.52068581304,
+        "polar": 1012.7176530916655,
+        "temperate": 44678.9788754413,
+        "tropical": 795910.1337547277,
+        "warm": 0
+      },
+      "mismatch_km2": 932275.3509690736,
+      "parameters": {
+        "A": 202,
+        "D": 2.2,
+        "ecc": 0.06,
+        "id": "synchronous_strong_transport",
+        "tilt": 0
+      },
+      "peak_meridional_integrated_flux_W_m2": 26.650992402074657,
+      "source_driver_gaps_km2": {
+        "gibberling_forest": 9.913492249324918e-11,
+        "mold_wood": 696901.9007721773,
+        "wemic_range": 7.275957614183426e-12
+      }
+    },
+    {
+      "annual_mean_temperature_C": 18.702798257346092,
+      "crop_calendar_gap_km2": 158883.12686312807,
+      "global_radiative_residual_W_m2": 5.558575821851264e-11,
+      "mismatch_by_label_km2": {
+        "cold": 81923.87705554186,
+        "polar": 16347.769355747878,
+        "temperate": 560597.556026901,
+        "tropical": 795910.1337547277,
+        "warm": 56286.77517972437
+      },
+      "mismatch_km2": 1511066.1113726427,
+      "parameters": {
+        "A": 202,
+        "D": 2.2,
+        "ecc": 0.1,
+        "id": "synchronous_strong_season",
+        "tilt": 0
+      },
+      "peak_meridional_integrated_flux_W_m2": 28.828269991800017,
+      "source_driver_gaps_km2": {
+        "gibberling_forest": 47753.70975530001,
+        "mold_wood": 696901.9007721773,
+        "wemic_range": 10999.379680433085
+      }
+    },
+    {
+      "annual_mean_temperature_C": 14.3177460389663,
+      "crop_calendar_gap_km2": 173334.1930166726,
+      "global_radiative_residual_W_m2": -7.411316005345725e-11,
+      "mismatch_by_label_km2": {
+        "cold": 90673.52068581304,
+        "polar": 0,
+        "temperate": 229069.76325135943,
+        "tropical": 795910.1337547277,
+        "warm": 0
+      },
+      "mismatch_km2": 1115653.4176919002,
+      "parameters": {
+        "A": 210,
+        "D": 2.2,
+        "ecc": 0.06,
+        "id": "synchronous_cooler",
+        "tilt": 0
+      },
+      "peak_meridional_integrated_flux_W_m2": 26.650992402072934,
+      "source_driver_gaps_km2": {
+        "gibberling_forest": 66784.6450421369,
+        "mold_wood": 696901.9007721773,
+        "wemic_range": 3601.30990078811
+      }
+    },
+    {
+      "annual_mean_temperature_C": 18.12660815716379,
+      "crop_calendar_gap_km2": 127493.07658463887,
+      "global_radiative_residual_W_m2": 1.433519969396002e-10,
+      "mismatch_by_label_km2": {
+        "cold": 90673.52068581304,
+        "polar": 0,
+        "temperate": 449521.31778744166,
+        "tropical": 5.5990767577895895e-12,
+        "warm": 0
+      },
+      "mismatch_km2": 540194.838473255,
+      "parameters": {
+        "A": 202,
+        "D": 2.2,
+        "ecc": 0.02,
+        "id": "synchronous_mild_season",
+        "tilt": 0
+      },
+      "peak_meridional_integrated_flux_W_m2": 24.683692263742003,
+      "source_driver_gaps_km2": {
+        "gibberling_forest": 22793.847080158877,
+        "mold_wood": 0,
+        "wemic_range": 439.32987397573015
+      }
+    },
+    {
+      "annual_mean_temperature_C": 19.17579799726098,
+      "crop_calendar_gap_km2": 71689.09648521576,
+      "global_radiative_residual_W_m2": 1.6630963273200905e-10,
+      "mismatch_by_label_km2": {
+        "cold": 90673.52068581304,
+        "polar": 1012.7176530916655,
+        "temperate": 269543.08101946,
+        "tropical": 5.5990767577895895e-12,
+        "warm": 0
+      },
+      "mismatch_km2": 361229.3193583648,
+      "parameters": {
+        "A": 200,
+        "D": 2.2,
+        "ecc": 0.035,
+        "id": "synchronous_warm_mild",
+        "tilt": 0
+      },
+      "peak_meridional_integrated_flux_W_m2": 25.398453232737317,
+      "source_driver_gaps_km2": {
+        "gibberling_forest": 9.913492249324918e-11,
+        "mold_wood": 0,
+        "wemic_range": 7.275957614183426e-12
+      }
+    }
+  ],
+  "commute_service_days_y": 30272.49417475179,
+  "commute_worker_days_y": 129196.76455340147,
+  "detail": "research/reconciliation/v120w_spatial_infrastructure_detail.json.gz",
+  "detail_sha256": "69ff5bc38a78f2946b86812730b0b39c05698921120885c91f000caf700f532c",
+  "fish_basin_access_gap_kg_year": 28467.188405360706,
+  "fish_transfer_conditional_remaining_kg_y": 1423.3594202680533,
+  "fish_transfer_handcart_days_y": 2067.0,
+  "fish_transfer_no_credit": true,
+  "fish_transfer_route_km": 123.35249477179795,
+  "geometry": "research/reconciliation/v120w_spatial_infrastructure_geometry.json.gz",
+  "geometry_sha256": "a90b2ec9db2e952033915060c8b9547fed00ec4c4ea7ec9b2eba565e820962c8",
+  "global_resource_feasibility": "FAIL unchanged",
+  "herd_movement_pass": 361,
+  "larger_R14_comparator_unchanged": 13806470.581841264,
+  "limbo_operating_gap": 0.0,
+  "limbo_road_gap": 0.0,
+  "marine_connected": [
+    31,
+    31
+  ],
+  "marine_density_pass": true,
+  "minimum_proven": false,
+  "moisture": [
+    {
+      "ET_case": "lower",
+      "catchment_raw_gap_l_y": 106288577378.99455,
+      "climate_hydrology_verified": false,
+      "coast_km": 14541.020757277553,
+      "land_ET_m3_by_quarter": [
+        495186262022.6614,
+        1155434611386.2102,
+        990372524045.3228,
+        660248349363.5485
+      ],
+      "land_runoff_m3_by_quarter": [
+        26062434843.29798,
+        60812347967.69533,
+        52124869686.59596,
+        34749913124.397316
+      ],
+      "mean_net_vapour_flux_kg_s_per_coast_km": 378.89792436925035,
+      "ocean_ASR_W_m2_by_quarter": [
+        241.56171304685355,
+        264.07674770348905,
+        264.07674770348905,
+        241.56171304685355
+      ],
+      "ocean_area_km2": 424391.36731228034,
+      "ocean_net_export_latent_W_m2_by_quarter": [
+        19.13636275223655,
+        44.65151308855197,
+        38.2727255044731,
+        25.237811745703276
+      ],
+      "ocean_net_export_required_mm_by_quarter": [
+        61.411321838034546,
+        143.29308428874737,
+        122.82264367606909,
+        81.88176245071274
+      ],
+      "ocean_net_export_required_mm_year": 409.4088122535638,
+      "runoff_fraction": 0.05
+    },
+    {
+      "ET_case": "lower",
+      "catchment_raw_gap_l_y": 0.0,
+      "climate_hydrology_verified": false,
+      "coast_km": 14541.020757277553,
+      "land_ET_m3_by_quarter": [
+        495186262022.6614,
+        1155434611386.2102,
+        990372524045.3228,
+        660248349363.5485
+      ],
+      "land_runoff_m3_by_quarter": [
+        87385810945.17546,
+        203900225538.7429,
+        174771621890.35092,
+        116514414593.56747
+      ],
+      "mean_net_vapour_flux_kg_s_per_coast_km": 1270.4224522968968,
+      "ocean_ASR_W_m2_by_quarter": [
+        241.56171304685355,
+        264.07674770348905,
+        264.07674770348905,
+        241.56171304685355
+      ],
+      "ocean_area_km2": 424391.36731228034,
+      "ocean_net_export_latent_W_m2_by_quarter": [
+        64.16309863985185,
+        149.7138968263211,
+        128.3261972797037,
+        84.62089820618158
+      ],
+      "ocean_net_export_required_mm_by_quarter": [
+        205.90854969223318,
+        480.4532826152111,
+        411.81709938446636,
+        274.544732922978
+      ],
+      "ocean_net_export_required_mm_year": 1372.7236646148888,
+      "runoff_fraction": 0.15
+    },
+    {
+      "ET_case": "lower",
+      "catchment_raw_gap_l_y": 0.0,
+      "climate_hydrology_verified": false,
+      "coast_km": 14541.020757277553,
+      "land_ET_m3_by_quarter": [
+        495186262022.6614,
+        1155434611386.2102,
+        990372524045.3228,
+        660248349363.5485
+      ],
+      "land_runoff_m3_by_quarter": [
+        212222683723.99802,
+        495186262022.6615,
+        424445367447.99603,
+        282963578298.6639
+      ],
+      "mean_net_vapour_flux_kg_s_per_coast_km": 3085.3116698638955,
+      "ocean_ASR_W_m2_by_quarter": [
+        241.56171304685355,
+        264.07674770348905,
+        264.07674770348905,
+        241.56171304685355
+      ],
+      "ocean_area_km2": 424391.36731228034,
+      "ocean_net_export_latent_W_m2_by_quarter": [
+        155.82466812535486,
+        363.5908922924943,
+        311.6493362507097,
+        205.50789564358385
+      ],
+      "ocean_net_export_required_mm_by_quarter": [
+        500.06362068113884,
+        1166.815114922656,
+        1000.1272413622777,
+        666.7514942415181
+      ],
+      "ocean_net_export_required_mm_year": 3333.7574712075907,
+      "runoff_fraction": 0.3
+    },
+    {
+      "ET_case": "upper",
+      "catchment_raw_gap_l_y": 106288577378.99455,
+      "climate_hydrology_verified": false,
+      "coast_km": 14541.020757277553,
+      "land_ET_m3_by_quarter": [
+        497131565625.3625,
+        1159973653125.8457,
+        994263131250.725,
+        662842087500.4832
+      ],
+      "land_runoff_m3_by_quarter": [
+        26164819243.440147,
+        61051244901.360374,
+        52329638486.880295,
+        34886425657.9202
+      ],
+      "mean_net_vapour_flux_kg_s_per_coast_km": 380.38639760419187,
+      "ocean_ASR_W_m2_by_quarter": [
+        241.56171304685355,
+        264.07674770348905,
+        264.07674770348905,
+        241.56171304685355
+      ],
+      "ocean_area_km2": 424391.36731228034,
+      "ocean_net_export_latent_W_m2_by_quarter": [
+        19.211538576485925,
+        44.82692334513385,
+        38.42307715297185,
+        25.33695667333651
+      ],
+      "ocean_net_export_required_mm_by_quarter": [
+        61.652571797454264,
+        143.85600086072668,
+        123.30514359490853,
+        82.20342906327234
+      ],
+      "ocean_net_export_required_mm_year": 411.0171453163618,
+      "runoff_fraction": 0.05
+    },
+    {
+      "ET_case": "upper",
+      "catchment_raw_gap_l_y": 0.0,
+      "climate_hydrology_verified": false,
+      "coast_km": 14541.020757277553,
+      "land_ET_m3_by_quarter": [
+        497131565625.3625,
+        1159973653125.8457,
+        994263131250.725,
+        662842087500.4832
+      ],
+      "land_runoff_m3_by_quarter": [
+        87729099816.24036,
+        204701232904.56094,
+        175458199632.4807,
+        116972133088.3206
+      ],
+      "mean_net_vapour_flux_kg_s_per_coast_km": 1275.413215496406,
+      "ocean_ASR_W_m2_by_quarter": [
+        241.56171304685355,
+        264.07674770348905,
+        264.07674770348905,
+        241.56171304685355
+      ],
+      "ocean_area_km2": 424391.36731228034,
+      "ocean_net_export_latent_W_m2_by_quarter": [
+        64.41515875645271,
+        150.30203709838975,
+        128.83031751290542,
+        84.9533253164812
+      ],
+      "ocean_net_export_required_mm_by_quarter": [
+        206.71744661499338,
+        482.3407087683181,
+        413.43489322998676,
+        275.6232621533248
+      ],
+      "ocean_net_export_required_mm_year": 1378.116310766623,
+      "runoff_fraction": 0.15
+    },
+    {
+      "ET_case": "upper",
+      "catchment_raw_gap_l_y": 0.0,
+      "climate_hydrology_verified": false,
+      "coast_km": 14541.020757277553,
+      "land_ET_m3_by_quarter": [
+        497131565625.3625,
+        1159973653125.8457,
+        994263131250.725,
+        662842087500.4832
+      ],
+      "land_runoff_m3_by_quarter": [
+        213056385268.0127,
+        497131565625.3626,
+        426112770536.0254,
+        284075180357.3501
+      ],
+      "mean_net_vapour_flux_kg_s_per_coast_km": 3097.43209477699,
+      "ocean_ASR_W_m2_by_quarter": [
+        241.56171304685355,
+        264.07674770348905,
+        264.07674770348905,
+        241.56171304685355
+      ],
+      "ocean_area_km2": 424391.36731228034,
+      "ocean_net_export_latent_W_m2_by_quarter": [
+        156.436814122814,
+        365.01923295323246,
+        312.873628245628,
+        206.31521862574013
+      ],
+      "ocean_net_export_required_mm_by_quarter": [
+        502.02808463641344,
+        1171.3988641516305,
+        1004.0561692728269,
+        669.3707795152176
+      ],
+      "ocean_net_export_required_mm_year": 3346.8538975760885,
+      "runoff_fraction": 0.3
+    }
+  ],
+  "ordinary_annual_deficits_t": {
+    "animal": 9761.405981824602,
+    "crops": 379.04709357641565,
+    "fish": 670.352052957731,
+    "forage": 4035.604656002057,
+    "managed_meat": 0.0
+  },
+  "original_claim_count": 223,
+  "parent": "V120v",
+  "passive_caves_months_failed": {
+    "cavemen": 6,
+    "city": 6
+  },
+  "physical_accommodation": "UNVERIFIED",
+  "planar_area_km2": 460916.7549770812,
+  "prides": 240,
+  "prime_operating_gap_after_commute": 291662.2546956668,
+  "prime_operating_gap_before_commute": 297566.7133313561,
+  "prime_road_gap_after_commute": 332137.89037906675,
+  "prime_road_gap_before_commute": 356505.92591812875,
+  "radius_km": 693.3932207696173,
+  "recurring_capital_service_gap_limbo": 0.0,
+  "recurring_capital_service_gap_prime": 36704.676931506845,
+  "reference_surface_km2": 6041837.586302988,
+  "refuge_volume_m3": 29226560,
+  "shallow_refuge_movement_pass": 361,
+  "source_climate_index_count": 168,
+  "source_driver_areas": [
+    {
+      "area_is_source_fact": false,
+      "conditional_production_area_km2": 2331716.2179040737,
+      "face": "gibberling_forest",
+      "kind": "temperate forest or underground",
+      "profile": "V6A001",
+      "source": {
+        "anchor": "temperate_mountains",
+        "expression": {
+          "args": [
+            {
+              "axis": "climate",
+              "op": "atom",
+              "value": "temperate"
+            },
+            {
+              "args": [
+                {
+                  "axis": "terrain",
+                  "op": "atom",
+                  "value": "forest"
+                },
+                {
+                  "axis": "terrain",
+                  "op": "atom",
+                  "value": "underground"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "habitat_id": "HAB-0220",
+        "page": 149,
+        "profile_id": "V6A001",
+        "result": "match",
+        "verification": "Printed-page image verified (V19)"
+      }
+    },
+    {
+      "area_is_source_fact": false,
+      "conditional_production_area_km2": 378594.8471414851,
+      "face": "wemic_range",
+      "kind": "temperate plain",
+      "profile": "S0470",
+      "source": {
+        "anchor": "wemic_nation",
+        "expression": {
+          "args": [
+            {
+              "axis": "climate",
+              "op": "atom",
+              "value": "temperate"
+            },
+            {
+              "axis": "terrain",
+              "op": "atom",
+              "value": "plain"
+            }
+          ],
+          "op": "all"
+        },
+        "habitat_id": "HAB-0198",
+        "page": 357,
+        "profile_id": "S0470",
+        "result": "match",
+        "verification": "Printed-page image verified (V26)"
+      }
+    },
+    {
+      "area_is_source_fact": false,
+      "conditional_production_area_km2": 696901.9007721773,
+      "face": "mold_wood",
+      "kind": "tropical or subtropical moist forest/cave",
+      "profile": "S0324",
+      "source": {
+        "anchor": "tropical_forest",
+        "expression": {
+          "args": [
+            {
+              "args": [
+                {
+                  "axis": "climate",
+                  "op": "atom",
+                  "value": "tropical"
+                },
+                {
+                  "axis": "climate",
+                  "op": "atom",
+                  "value": "subtropical"
+                }
+              ],
+              "op": "any"
+            },
+            {
+              "axis": "condition",
+              "op": "atom",
+              "value": "moist"
+            },
+            {
+              "args": [
+                {
+                  "axis": "terrain",
+                  "op": "atom",
+                  "value": "forest"
+                },
+                {
+                  "axis": "terrain",
+                  "op": "atom",
+                  "value": "cave"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "habitat_id": "HAB-0248",
+        "page": 256,
+        "profile_id": "S0324",
+        "result": "match",
+        "verification": "Printed-page image verified (V26)"
+      }
+    }
+  ],
+  "support_area_not_placed": true,
+  "support_conditional_area_km2": 1898.7793653895208,
+  "support_conditional_population": 26763,
+  "support_options": [
+    {
+      "adults": 5721,
+      "annual_export_service_days": 356950.4293073694,
+      "area_km2": 796.6156524703966,
+      "births": 317,
+      "children": 4823,
+      "herd": 4900.242810889818,
+      "scope": "R6:mountain_settlements",
+      "season_export_days": [
+        79067.34516839263,
+        86398.85479420259,
+        129775.92098369892,
+        61708.30836107529
+      ],
+      "status": "conditional_local_LP_not_spatially_funded"
+    },
+    {
+      "adults": 4275,
+      "annual_export_service_days": 104776.89484880783,
+      "area_km2": 527.3561881318175,
+      "births": 237,
+      "children": 3604,
+      "herd": 3661.749922902632,
+      "scope": "R11:orc_city",
+      "season_export_days": [
+        0.0,
+        0.0,
+        104776.89484880783,
+        0.0
+      ],
+      "status": "conditional_local_LP_not_spatially_funded"
+    },
+    {
+      "adults": 3150,
+      "annual_export_service_days": 77054.08001432732,
+      "area_km2": 388.7361997686191,
+      "births": 175,
+      "children": 2659,
+      "herd": 2699.0808200515517,
+      "scope": "R6:orc_city",
+      "season_export_days": [
+        0.0,
+        0.0,
+        77054.08001432732,
+        0.0
+      ],
+      "status": "conditional_local_LP_not_spatially_funded"
+    },
+    {
+      "adults": 35,
+      "annual_export_service_days": 314.23346541904795,
+      "area_km2": 4.663526927314926,
+      "births": 3,
+      "children": 37,
+      "herd": 32.05860724670951,
+      "scope": "R12:wetland",
+      "season_export_days": [
+        0.0,
+        0.0,
+        314.23346541904795,
+        0.0
+      ],
+      "status": "conditional_local_LP_not_spatially_funded"
+    },
+    {
+      "adults": 257,
+      "annual_export_service_days": 10099.031325962123,
+      "area_km2": 31.897743779329478,
+      "births": 15,
+      "children": 221,
+      "herd": 221.28641032865414,
+      "scope": "R11:wetland_settlements",
+      "season_export_days": [
+        0.0,
+        8832.57913466735,
+        1266.4521912947725,
+        0.0
+      ],
+      "status": "conditional_local_LP_not_spatially_funded"
+    },
+    {
+      "adults": 1071,
+      "annual_export_service_days": 96971.57660599868,
+      "area_km2": 149.51005431204305,
+      "births": 60,
+      "children": 910,
+      "herd": 919.2681095299916,
+      "scope": "R6:cold_settlements",
+      "season_export_days": [
+        24242.736946020217,
+        24242.736946020217,
+        24242.736946020217,
+        24243.365767938023
+      ],
+      "status": "conditional_local_LP_not_spatially_funded"
+    }
+  ],
+  "version": "V120w"
+}

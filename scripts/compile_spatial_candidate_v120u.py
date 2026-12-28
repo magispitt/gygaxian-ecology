@@ -3,7 +3,8 @@ All identities/flows remain in V120t. No changes to active ledger."""
 import collections as C, gzip, hashlib, json, math, sys
 from pathlib import Path
 R=Path("research/reconciliation")
-R14="--r14-layout" in sys.argv # opt-in layout reuse; default V120u unchanged
+R15="--r15-layout" in sys.argv # R14 topology, original surface (no slack ocean)
+R14="--r14-layout" in sys.argv or R15 # opt-in layout reuse; default V120u unchanged
 def read(x):
     p=R/x
     return json.load(gzip.open(p,"rt") if str(p).endswith(".gz") else open(p))
@@ -102,7 +103,7 @@ close(offset,forest["end"])
 for b,gg in forests.items():add(b,dict(id="forest:"+b,kind="herd_district",area=forest_areas[b],children=gg,medium="land"))
 total=sum(x["area"] for xs in bands.values() for x in xs);base=M["planetary_surface_km2"];rd=sum(x["road_area"] for x in ags.values());close(total,base+rd)
 climate_design=None
-if R14:
+if R14 and not R15:
     from spatial_layout_v120v import climate_envelope
     climate_design=climate_envelope({k:sum(x["area"] for x in v) for k,v in bands.items()},total)
     total=climate_design["conditional_surface_km2"]
@@ -289,7 +290,7 @@ def marine(xs,b):
 order=["polarS","coldS","tempS","warmS","tropic","warmN","tempN","coldN","polarN"];latbands=[];y=0
 for name in order:
     xs=bands[name];a=sum(x["area"] for x in xs);Y=y+a/total;b=[0,y,1,Y]
-    if R14:
+    if R14 and not R15:
         Y=(math.sin(math.radians(climate_design["bands"][name]["latitude_deg"][1]))+1)/2
         b=[0,y,1,Y];close(a,ba(b))
     latbands.append(dict(id=name,box=b,area=a,latitude_deg=[math.degrees(lat(y)),math.degrees(lat(Y))],climate=name.rstrip("NS"),conditional_climate=True))

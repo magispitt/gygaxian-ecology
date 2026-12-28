@@ -5,7 +5,8 @@ capacity tests are conditional; unfunded capital and climate physics held.
 import sys, math, json, gzip, hashlib, collections as C
 from pathlib import Path
 import numpy as np
-sys.argv.append("--r14-layout")
+R15="--r15-layout" in sys.argv
+if not R15:sys.argv.append("--r14-layout")
 import compile_spatial_candidate_v120u as v
 R=v.R; L=v.L; A=v.A; P=v.P
 def close(a,b):assert math.isclose(a,b,rel_tol=1e-8,abs_tol=1e-6),(a,b)
@@ -395,18 +396,19 @@ for row in v.crossrows:
 geo=v.geometry
 geo.update(version="V120v",parent="V120u",climate_design=v.climate_design,source_hashes={**geo["source_hashes"],"v120u_spatial_geometry.json.gz":v.sha(R/"v120u_spatial_geometry.json.gz"),"v120u_spatial_candidate.json":v.sha(R/"v120u_spatial_candidate.json")},limbo_inner_crop_lanes=segments,limbo_cell_subintervals=cell_allocation,limbo_city_water=city_water,limbo_city_water_area_km2=city_water_area,fixed_water_routes=water_routes,limbo_crop_cell_order="sort cells by Manhattan distance to central city then x,y; per cell use 1-road fraction; allocate city catchment first, adjacent crops, paired pasture and water, then remaining claims; explicit nonoverlapping area subintervals; no production on cross",freight_reconciliation=freight,forage_reconciliation=forage,connected_freshwater_basins=basins,basin_allocations=fish_rows,cross_reconciliation=routes)
 def annual(x):return sum(x)/2
-summary=dict(version="V120v",parent="V120u",active="V120h",geometry="research/reconciliation/v120v_geographic_freight_geometry.json.gz",reference_surface_km2=v.climate_design["reference_surface_km2"],conditional_climate_surface_km2=v.total,radius_km=v.rad,uncredited_latitude_ocean_km2=v.climate_design["uncredited_ocean_km2"],area_components={**{m:sum(t["area"] for t in v.tiles if t["medium"]==m and not t.get("conditional_latitude_slack")) for m in v.surface_med},"uncredited_latitude_ocean":v.climate_design["uncredited_ocean_km2"]},planar_area_km2=geo["planar_area_km2"],climate=v.climate_design,climate_geometric_pass=v.temp_out<1e-4,actual_climate_certified=False,anchor_secondary_failures=v.summary["anchor_secondary_failures"],herd_movement_pass=v.summary["herd_movement_pass"],longest_leg_km=v.summary["longest_herd_leg_km"],prides=len(v.prides),marine_connected=[len(v.ocean_comp),len(v.ocean_ids)],marine_density_pass=all(all(c["volume_screen"] for c in r["density_screens"]) for r in v.marine_check),sahuagin=v.sahuagin,seal_haulout=v.seal,track_width_failures=[r["owner"] for r in freight if not r["track_width_pass"]],prime_annual_operating_gap=annual(y["operating_gap_days"] for r in freight if not r["plane"] for y in r["years"]),prime_annual_road_gap=annual(y["road_unfunded_days"] for r in freight if not r["plane"] for y in r["years"]),limbo_annual_operating_gap=annual(y["operating_gap_days"] for r in freight if r["plane"] for y in r["years"]),limbo_annual_road_gap=annual(y["road_unfunded_days"] for r in freight if r["plane"] for y in r["years"]),freight_by_scope={r["owner"]:dict(operating_gap_days=annual(y["operating_gap_days"] for y in r["years"]),road_gap_days=annual(y["road_unfunded_days"] for y in r["years"]),draft_days=annual(q["draft_days"] for q in r["quarters"]),added_feed_kg=annual(q["extra_draft_feed_kg"] for q in r["quarters"]),additional_raw_water_l=annual(q["extra_draft_raw_water_l"] for q in r["quarters"]),opening_cart_wood_kg=r["opening_cart_wood_kg"],opening_cart_metal_kg=r["opening_cart_metal_kg"],capital_held=True) for r in freight},freshwater_basin_gap_kg_year=annual(r["local_gap_kg"] for r in fish_rows),cross_routes=len(routes),forward_forage_unpicked_kg_year=annual(r["unpicked_kg"] for r in forage),global_resource_feasibility="FAIL unchanged; geographic access holds reopened",physical_accommodation="UNVERIFIED",minimum_proven=False,source_residual_index=v.M["residual_index"],ordinary_annual_deficits_t=v.summary["ordinary_annual_deficits_t"])
-def map_svg():
-    # Reuse actual chart, distinguish uncredited ocean from existing marine
-    # reserve, show original candidate parcel boundaries.
-    s=v.svg().replace("V120u — conditional equal-area spatial arrangement (not a feasible world certificate)","V120v — latitude-compatible conditional comparator (not a feasible world)")
-    # Distinguish the uncredited latitude slack visually.
-    s=s.replace("Dark blue: marine reserve","Dark blue: reserve • Pale blue: uncredited latitude ocean")
-    return s
-payload=gzip.compress(json.dumps(geo,sort_keys=True,separators=(",",":"),allow_nan=False).encode(),mtime=0)
-summary["geometry_sha256"]=hashlib.sha256(payload).hexdigest()
-data=json.dumps(summary,sort_keys=True,indent=2,allow_nan=False)+"\n"
-for path,contents in [(R/"v120v_geographic_freight_geometry.json.gz",payload),(R/"v120v_geographic_freight_candidate.json",data.encode()),(R/"v120v_geographic_freight_candidate.svg",map_svg().encode())]:
-    if "--write" in sys.argv:path.write_bytes(contents)
-    else:assert path.read_bytes()==contents,path
-print(json.dumps({k:x for k,x in summary.items() if k not in ("climate","sahuagin","seal_haulout","freight_by_scope")},indent=2))
+if not R15:
+    summary=dict(version="V120v",parent="V120u",active="V120h",geometry="research/reconciliation/v120v_geographic_freight_geometry.json.gz",reference_surface_km2=v.climate_design["reference_surface_km2"],conditional_climate_surface_km2=v.total,radius_km=v.rad,uncredited_latitude_ocean_km2=v.climate_design["uncredited_ocean_km2"],area_components={**{m:sum(t["area"] for t in v.tiles if t["medium"]==m and not t.get("conditional_latitude_slack")) for m in v.surface_med},"uncredited_latitude_ocean":v.climate_design["uncredited_ocean_km2"]},planar_area_km2=geo["planar_area_km2"],climate=v.climate_design,climate_geometric_pass=v.temp_out<1e-4,actual_climate_certified=False,anchor_secondary_failures=v.summary["anchor_secondary_failures"],herd_movement_pass=v.summary["herd_movement_pass"],longest_leg_km=v.summary["longest_herd_leg_km"],prides=len(v.prides),marine_connected=[len(v.ocean_comp),len(v.ocean_ids)],marine_density_pass=all(all(c["volume_screen"] for c in r["density_screens"]) for r in v.marine_check),sahuagin=v.sahuagin,seal_haulout=v.seal,track_width_failures=[r["owner"] for r in freight if not r["track_width_pass"]],prime_annual_operating_gap=annual(y["operating_gap_days"] for r in freight if not r["plane"] for y in r["years"]),prime_annual_road_gap=annual(y["road_unfunded_days"] for r in freight if not r["plane"] for y in r["years"]),limbo_annual_operating_gap=annual(y["operating_gap_days"] for r in freight if r["plane"] for y in r["years"]),limbo_annual_road_gap=annual(y["road_unfunded_days"] for r in freight if r["plane"] for y in r["years"]),freight_by_scope={r["owner"]:dict(operating_gap_days=annual(y["operating_gap_days"] for y in r["years"]),road_gap_days=annual(y["road_unfunded_days"] for y in r["years"]),draft_days=annual(q["draft_days"] for q in r["quarters"]),added_feed_kg=annual(q["extra_draft_feed_kg"] for q in r["quarters"]),additional_raw_water_l=annual(q["extra_draft_raw_water_l"] for q in r["quarters"]),opening_cart_wood_kg=r["opening_cart_wood_kg"],opening_cart_metal_kg=r["opening_cart_metal_kg"],capital_held=True) for r in freight},freshwater_basin_gap_kg_year=annual(r["local_gap_kg"] for r in fish_rows),cross_routes=len(routes),forward_forage_unpicked_kg_year=annual(r["unpicked_kg"] for r in forage),global_resource_feasibility="FAIL unchanged; geographic access holds reopened",physical_accommodation="UNVERIFIED",minimum_proven=False,source_residual_index=v.M["residual_index"],ordinary_annual_deficits_t=v.summary["ordinary_annual_deficits_t"])
+    def map_svg():
+        # Reuse actual chart, distinguish uncredited ocean from existing marine
+        # reserve, show original candidate parcel boundaries.
+        s=v.svg().replace("V120u — conditional equal-area spatial arrangement (not a feasible world certificate)","V120v — latitude-compatible conditional comparator (not a feasible world)")
+        # Distinguish the uncredited latitude slack visually.
+        s=s.replace("Dark blue: marine reserve","Dark blue: reserve • Pale blue: uncredited latitude ocean")
+        return s
+    payload=gzip.compress(json.dumps(geo,sort_keys=True,separators=(",",":"),allow_nan=False).encode(),mtime=0)
+    summary["geometry_sha256"]=hashlib.sha256(payload).hexdigest()
+    data=json.dumps(summary,sort_keys=True,indent=2,allow_nan=False)+"\n"
+    for path,contents in [(R/"v120v_geographic_freight_geometry.json.gz",payload),(R/"v120v_geographic_freight_candidate.json",data.encode()),(R/"v120v_geographic_freight_candidate.svg",map_svg().encode())]:
+        if "--write" in sys.argv:path.write_bytes(contents)
+        else:assert path.read_bytes()==contents,path
+    print(json.dumps({k:x for k,x in summary.items() if k not in ("climate","sahuagin","seal_haulout","freight_by_scope")},indent=2))

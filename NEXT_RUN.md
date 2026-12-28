@@ -1,3 +1,37 @@
+# Next run — V120w M3-R15 climate and spatial infrastructure delivered
+
+Read `docs/SPATIAL_INFRASTRUCTURE_V120W.md` and manifest/core geometry/detail/map.
+V120h active, V119w/Option A/owner stipulations unchanged. 6.042M km²
+retained geometry with R14 topology; V120v 13.806M strict latitude
+comparator retained. Finite monthly zonal EBM best zero tilt/e=.035,
+D=2.2/A=200: main source-driver thermal masks pass, 361,229 km² other
+thermal mismatch, 71,689 crop-calendar overlap, three cold anchor
+failures. 15% runoff requires ~1.373m/y net sea evaporation export,
+actual hydrology/seasonal production unverified. Owner climate choice
+or bounded further physical justification required, no automatic
+adoption or area expansion.
+
+Prime recurring operating/road gap 291,662 + 332,138 worker-days/y;
+adjacent crews debit unique same-season unused time. Limbo numeric
+recurring gap zero, capital and actual routes held. Six conditional
+self-support LPs 26,763 humans, 12,434 cattle-equivalents, 1,898.779 km²
+unplaced; capital ring-fenced owner seasonal 14,339 days not shared.
+Opening carts/routes/timber/metal/skill remain unfunded. Isolated lake
+route conditional 123.352 km with 5% loss leaves 1.423t/y; no access
+credit. Spring route/catchment/storage and ordinary caves' six-month
+passive stack deficits quantified; all movement/refuge screens geometry
+only. Preserve V120t ordinary/specialized residuals, historical failures,
+approved literal biology exception. Next scope requires explicit owner
+direction: climate hypothesis/alternative, physical/capital witnesses,
+remaining resource reconciliation and final M3 gate. No automatic R16
+or M4, no minimum optimization before a demonstrated feasible upper bound.
+
+Targeted `bash scripts/verify_spatial_infrastructure_v120w.sh /authorized/MM.pdf`.
+
+---
+
+## Retained V120v handoff (historical)
+
 # Next run — V120v M3-R14 geographic and freight reconciliation delivered
 
 Read `docs/GEOGRAPHIC_FREIGHT_V120V.md`, V120v manifest, geometry and map.

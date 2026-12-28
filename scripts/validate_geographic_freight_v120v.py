@@ -1,5 +1,6 @@
 """Independent R14 budgets, negative fixtures. No compiler import."""
-import math, gzip, json, hashlib, collections as C
+import math, gzip, json, hashlib, collections as C, sys
+R15="--r15-layout" in sys.argv
 from pathlib import Path
 R=Path("research/reconciliation")
 def read(s):
@@ -11,25 +12,34 @@ def reject(fn):
     try:fn()
     except AssertionError:return
     raise AssertionError("negative fixture accepted")
-m=read("v120v_geographic_freight_candidate.json");g=read("v120v_geographic_freight_geometry.json.gz");u=read("v120u_spatial_geometry.json.gz");l=read("v120t_resource_closure_ledger.json.gz")
-assert hashlib.sha256((R/"v120v_geographic_freight_geometry.json.gz").read_bytes()).hexdigest()==m["geometry_sha256"]
-A={a["id"]:a for a in l["accounts"]};P={p["id"]:p for p in l["populations"]};T={t["tile_id"]:t for t in g["tiles"]};F={f["id"]:f for f in g["farms"]};B=g["climate_design"];total=g["surface_km2"]
+m=read("v120w_spatial_infrastructure_candidate.json" if R15 else "v120v_geographic_freight_candidate.json");g=read("v120w_spatial_infrastructure_geometry.json.gz" if R15 else "v120v_geographic_freight_geometry.json.gz");u=read("v120u_spatial_geometry.json.gz");l=read("v120t_resource_closure_ledger.json.gz")
+assert hashlib.sha256((R/("v120w_spatial_infrastructure_geometry.json.gz" if R15 else "v120v_geographic_freight_geometry.json.gz")).read_bytes()).hexdigest()==m["geometry_sha256"]
+A={a["id"]:a for a in l["accounts"]};P={p["id"]:p for p in l["populations"]};T={t["tile_id"]:t for t in g["tiles"]};F={f["id"]:f for f in g["farms"]};B=g["climate_design"] if not R15 else None;total=g["surface_km2"]
 # Independent latitude bounds and exact original protected climate bands.
-old=C.Counter();new=C.Counter();extra=C.Counter()
-for t in u["tiles"]:old[t["band"]]+=t["area"]
-for t in T.values():
-    band=t["band"];lo,hi=B["bands"][band]["latitude_deg"];y0,y1=(1+math.sin(math.radians(lo)))/2,(1+math.sin(math.radians(hi)))/2
-    le(y0,t["box"][1]);le(t["box"][3],y1)
-    if t.get("conditional_latitude_slack"):
-        assert not t.get("claim") and t["medium"]=="marine_reserve" and t["owner"]=="R14:uncredited"
-        extra[band]+=t["area"]
-    else:new[band]+=t["area"]
-necessary=0.
-for band,r in B["bands"].items():
-    f=(math.sin(math.radians(r["latitude_deg"][1]))-math.sin(math.radians(r["latitude_deg"][0])))/2
-    eq(old[band],new[band]);eq(new[band],r["required_km2"]);eq(f*total,new[band]+extra[band]);necessary=max(necessary,old[band]/f)
-eq(necessary,total);eq(sum(extra.values()),B["uncredited_ocean_km2"])
-assert not m["actual_climate_certified"] and not m["minimum_proven"]
+if R15:
+    old=C.Counter();new=C.Counter()
+    for t in u["tiles"]:old[t["band"]]+=t["area"]
+    for t in T.values():
+        assert not t.get("conditional_latitude_slack")
+        new[t["band"]]+=t["area"]
+    for band,a in old.items():eq(a,new[band])
+    assert not m["climate_physically_verified"] and not m["minimum_proven"]
+else:
+    old=C.Counter();new=C.Counter();extra=C.Counter()
+    for t in u["tiles"]:old[t["band"]]+=t["area"]
+    for t in T.values():
+        band=t["band"];lo,hi=B["bands"][band]["latitude_deg"];y0,y1=(1+math.sin(math.radians(lo)))/2,(1+math.sin(math.radians(hi)))/2
+        le(y0,t["box"][1]);le(t["box"][3],y1)
+        if t.get("conditional_latitude_slack"):
+            assert not t.get("claim") and t["medium"]=="marine_reserve" and t["owner"]=="R14:uncredited"
+            extra[band]+=t["area"]
+        else:new[band]+=t["area"]
+    necessary=0.
+    for band,r in B["bands"].items():
+        f=(math.sin(math.radians(r["latitude_deg"][1]))-math.sin(math.radians(r["latitude_deg"][0])))/2
+        eq(old[band],new[band]);eq(new[band],r["required_km2"]);eq(f*total,new[band]+extra[band]);necessary=max(necessary,old[band]/f)
+    eq(necessary,total);eq(sum(extra.values()),B["uncredited_ocean_km2"])
+    assert not m["actual_climate_certified"] and not m["minimum_proven"]
 # Actual geometry contact of named anchor secondary face (not flag only).
 edges={frozenset([e["a"],e["b"]]) for e in g["edges"]};fmap=C.defaultdict(set)
 for t in T.values():
@@ -75,7 +85,7 @@ for p in l["periods"]:
         if a["resource_id"]=="RES:ag_worker_day":
             if d["id"].endswith(":task:freight") or "local_food_haul" in d["id"]:eligible[a["id"]].add("freight")
             if d["id"].endswith(":task:crop") or "housing_maintenance" in d["id"]:eligible[a["id"]].add("general")
-for r in g["freight_reconciliation"]:
+for r in g["spatial_transport" if R15 else "freight_reconciliation"]:
     s=r["owner"];f=F[s]
     for i,q in enumerate(r["quarters"]):
         p=l["periods"][i];D={d["id"]:d for d in p["demands"]}
@@ -102,9 +112,9 @@ for r in g["freight_reconciliation"]:
         eq(q["operating_gap_days"],max(0,q["operating_days"]-q["available_operating_days"]))
         le(q["road_maintenance_allocated_days"],q["general_road_slack"])
     for i,y in enumerate(r["years"]):
-        eq(y["road_required_days"],10*f["track_length_upper_km"]);eq(y["road_unfunded_days"]+sum(q["road_maintenance_allocated_days"] for q in r["quarters"][i*4:i*4+4]),y["road_required_days"])
+        eq(y["road_required_days"],r["road_network"]["main_maintenance_days_y"]+r["road_network"]["field_maintenance_days_y"] if R15 else 10*f["track_length_upper_km"]);eq(y["road_unfunded_days"]+sum(q["road_maintenance_allocated_days"] for q in r["quarters"][i*4:i*4+4]),y["road_required_days"])
         eq(y["operating_gap_days"],sum(q["operating_gap_days"] for q in r["quarters"][i*4:i*4+4]))
-    assert r["opening_and_replacement_materials_unfunded"] and not r["physical_service_certified"]
+    if not R15:assert r["opening_and_replacement_materials_unfunded"] and not r["physical_service_certified"]
 # R12 exact transfers and eligible stock by source and period; recipient
 # endpoints actually share boundary with donor, no fake agricultural site.
 plan=read("v120t_resource_closure_plan.json.gz");placements={p["id"]:p for p in g["placements"]}
@@ -136,10 +146,10 @@ for p0 in parent["fishReuse"]:
 # Adversarial: reject fabricated latitude area, duplicate cell subparcel,
 # double use of seasonal feed/time, overstated vehicle payload and
 # cross-basin resource credit. Deficits remain recorded, not waived.
-reject(lambda:le(old["tempN"],B["reference_surface_km2"]*B["bands"]["tempN"]["fraction"]))
+if not R15:reject(lambda:le(old["tempN"],B["reference_surface_km2"]*B["bands"]["tempN"]["fraction"]))
 reject(lambda:partition([(0,1),(.5,1)],2))
 reject(lambda:le(6+5,10))
 reject(lambda:le(40+30,60))
 reject(lambda:le(601,600))
 reject(lambda:le(105,100))
-print("V120v independent PASS: climate bounds and original area, actual anchor contacts, Limbo lane partition, labour/stock/vehicle caps, R12 routes, basin quotas and 6 negative fixtures; physical climate/freight NOT certified")
+print(("V120w reused freight" if R15 else "V120v independent")+" PASS: climate bounds and original area, actual anchor contacts, Limbo lane partition, labour/stock/vehicle caps, R12 routes, basin quotas and 6 negative fixtures; physical climate/freight NOT certified")

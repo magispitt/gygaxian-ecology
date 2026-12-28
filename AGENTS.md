@@ -559,3 +559,22 @@ Basin quota exposes 28.467 t/y additional fish access hold; all V120t
 resource residuals, original census/identities, conventions and failures
 preserved. Verify `bash scripts/verify_geographic_freight_v120v.sh /authorized/MM.pdf`.
 No complete gate or M4 until global acceptance conditions pass.
+
+### V120w M3-R15 climate and spatial infrastructure (active V120h unchanged)
+
+Read `docs/SPATIAL_INFRASTRUCTURE_V120W.md` and its manifest/core geometry/
+detail/map. Smaller 6.042M km² conditional geometry retains R14 topology;
+strict V120v latitude comparator unchanged. Bounded monthly EBM best
+thermal mismatch 361,229 km² (crop calendar 71,689 km² overlapping);
+three cold anchor thermal holds; moisture/circulation unverified.
+Prime operation 291,662, road 332,138 worker-days/y after finite adjacent
+crew accounting; Limbo recurring budget still closes conditionally.
+Six self-support cohort LPs 26,763 humans/1,898.779 km² unplaced separate
+conditional footprint, not a census or area change. Owner-region capital
+service gap remains ring-fenced. Opening material/route/skill holds;
+fish land route 123.352 km only conditional (loss leaves 1.423 t/y if
+entire quota sent), spring annual raw deficit at 15% runoff, both cave
+stack shipments fail six months, refuges geometric only. Preserve all
+V120t residuals and literal renewal exceptions. Targeted test
+`bash scripts/verify_spatial_infrastructure_v120w.sh /authorized/MM.pdf`.
+No globally feasible upper bound, adoption, full gate or M4.
