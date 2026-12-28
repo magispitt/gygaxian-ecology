@@ -1,3 +1,34 @@
+# Next run — V120u M3-R13 spatial candidate delivered
+
+Read `docs/SPATIAL_CANDIDATE_V120U.md`, the V120u manifest, compressed
+geometry and generated map. All V120t claim intervals, V119w mandatory
+identities, owner stipulations, Option A, V120h and historical artifacts
+are retained. No ledger replacement, population/resource credit or M4.
+
+Conditional spatial footprint 6,041,837.586 km² (693.393 km radius);
+2,542.562 km² extra provisional road footprints only, costs held.
+Separate Limbo 460,916.755 km², including track margin; cave, shaft and
+aerial/planar capacities separate. All 361 forest centre loops pass
+20 km/night comparator, 240 pride parcels disjoint, 31/31 saltwater
+tiles connected, R2 volume/density screen passes, 65 historical anchor
+points projected; actual settlement, access and resource capacity held.
+
+The candidate is **not globally physically feasible**. Climate analogue
+fails for 1.914M km² temperate-labelled terrain; two historic coast
+interfaces absent. Nine scopes fail finite cart/labour comparison,
+especially Limbo capital and R6 mountain catchments; opening road/cart
+capital unfunded, one track too narrow. Reorganize producer/city
+catchments and climate, then bounded route alternatives and local basin
+allocation; no generic area or labour expansion. Preserve V120t residual
+ordinary and specialized requirements; approved nonreplacement exception
+unchanged. Final M3 gate only if acceptance conditions pass. No M4.
+
+Targeted test: `bash scripts/verify_spatial_candidate_v120u.sh /authorized/MM.pdf`.
+
+---
+
+## Retained V120t handoff (historical)
+
 # Next run — V120t M3-R12 resource closure delivered
 
 Read `docs/RESOURCE_CLOSURE_V120T.md`, V120t manifest/plan/ledger/delta/

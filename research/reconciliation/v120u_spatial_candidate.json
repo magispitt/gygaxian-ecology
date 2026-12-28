@@ -1,0 +1,131 @@
+{
+  "additional_road_km2": 2542.561894714506,
+  "anchor_count": 65,
+  "anchor_points": 65,
+  "anchor_secondary_failures": [
+    "temperate_coast",
+    "wild_temperate_shore"
+  ],
+  "annualized_cart_labour_gap_by_scope": {
+    "R11:capital": 63055067.9618898,
+    "R11:city": 1101.8525761545488,
+    "R11:cold_settlements": 0.0,
+    "R11:fortress": 0.0,
+    "R11:free_farm": 0.0,
+    "R11:free_urban": 0.0,
+    "R11:mountain_settlements": 367943.1970470444,
+    "R11:orc_city": 109899.74796263693,
+    "R11:wetland_settlements": 5861.261962273971,
+    "R12:cold_land": 0.0,
+    "R12:desert": 0.0,
+    "R12:mountain": 0.0,
+    "R12:other_forest": 0.0,
+    "R12:wetland": 3534.9549350939633,
+    "R4:farm": 0.0,
+    "R4:owner": 0.0,
+    "R6:ag_unassigned": 0.0,
+    "R6:cold_settlements": 170879.0410153007,
+    "R6:free_urban": 0.0,
+    "R6:free_wild": 0.0,
+    "R6:mountain_settlements": 6195090.100874328,
+    "R6:orc_city": 433082.4327683998
+  },
+  "base_surface_km2": 6039295.0244082725,
+  "blocked_fixed_recipients": [],
+  "cart_labour_gap_scopes": [
+    "R6:mountain_settlements",
+    "R11:mountain_settlements",
+    "R11:city",
+    "R11:orc_city",
+    "R6:orc_city",
+    "R12:wetland",
+    "R11:wetland_settlements",
+    "R6:cold_settlements",
+    "R11:capital"
+  ],
+  "collection_distance_failures": [],
+  "connected_ocean_tiles": 31,
+  "cross_habitat_routes": 12,
+  "edge_count": 1444,
+  "farm_cells": 122281,
+  "farm_mosaics": 22,
+  "geometry": "research/reconciliation/v120u_spatial_geometry.json.gz",
+  "geometry_sha256": "5550594af8dd88f0c012d9a920969f211878fddb85e8a2aba846e06f09cdaa9b",
+  "global_resource_feasibility": "FAIL unchanged",
+  "herd_movement_pass": 361,
+  "herds": 361,
+  "longest_herd_leg_km": 19.691209302881017,
+  "minimum_proven": false,
+  "ocean_tiles": 31,
+  "ordinary_annual_deficits_t": {
+    "animal": 9761.405981824602,
+    "crops": 379.04709357641565,
+    "fish": 670.352052957731,
+    "forage": 4035.604656002057,
+    "managed_meat": 0.0
+  },
+  "original_claim_count": 223,
+  "parent": "V120t",
+  "physical_accommodation": "UNVERIFIED: conditional geometry only, infrastructure/route labour/source capacities and global resource deficits remain",
+  "planar_area_km2": 460916.7549770812,
+  "planar_road_km2": 1149.4183415887312,
+  "population_points": 1923,
+  "population_records": 1987,
+  "prides": 240,
+  "radius_km": 693.3932207696173,
+  "refuges": 33212,
+  "sahuagin": {
+    "candidate_base_depth_m": 100,
+    "canyon_area_km2": 1,
+    "canyon_candidate_depth_m": 200,
+    "canyon_extra_volume_m3": 100000000.0,
+    "canyon_status": "conditional local depression, no extra producer area or population capacity; source p306-307; real relief/oxygen/structure held",
+    "inside": true,
+    "latitude_deg": 30.000000000000004,
+    "offshore_km": 50,
+    "point": [
+      0.934685077410883,
+      0.75
+    ],
+    "section_width_km": 231.75002903694514,
+    "source_depth_m": [
+      30.48,
+      457.2
+    ],
+    "source_warm_temperate_latitude_screen": true,
+    "tile": "tile:0468"
+  },
+  "seal_haulout": {
+    "area": 1.253746240287097,
+    "box": [
+      0.9647364573239569,
+      0.1771882751433861,
+      0.9647883350111,
+      0.1811882751433861
+    ],
+    "claim": "R6:parcel:035",
+    "peak_heads": 62687.312014354844,
+    "space_m2_per_head": 20,
+    "status": "conditional reserved haul-out subset, no productive area credit; slope, disturbance and pupping conditions held",
+    "tile": "tile:0174",
+    "water_tile": "tile:0183"
+  },
+  "shelf_deep_interface_km": 1960.09705885306,
+  "source_residual_index": {
+    "path": "research/reconciliation/v120t_resource_closure_residual.json.gz",
+    "sha256": "b8cff7f4f6ba9a6ca3b00ed58fc4d482641ce99135ae96118cb5e577d9e098e9"
+  },
+  "surface_components": {
+    "freshwater": 42669.13490079168,
+    "land": 5574777.084089915,
+    "marine": 420788.6398013007,
+    "marine_reserve": 3602.727510979587
+  },
+  "surface_km2": 6041837.586302988,
+  "temperate_area_outside_earth_analogue_km2": 1913626.918699282,
+  "tile_count": 486,
+  "track_width_failures": [
+    "R6:ag_unassigned"
+  ],
+  "version": "V120u"
+}

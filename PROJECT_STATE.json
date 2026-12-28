@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R12 V120t conditional resource closure; scoped accounting and local periodic replay PASS, global resource balance FAIL, actual opening accommodation UNVERIFIED; no M4",
+  "phase": "M3-R13 V120u conditional spherical spatial candidate; exclusive geometry and targeted accounting PASS, selected climate/freight screens FAIL, actual physical accommodation UNVERIFIED, global resource feasibility FAIL; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -7167,5 +7167,22 @@
     "full_historical_suite_rerun": false,
     "test_command": "bash scripts/verify_resource_closure_v120t.sh /authorized/MM.pdf",
     "m4_started": false
+  },
+  "v120u_spatial_candidate": {
+    "manifest": "research/reconciliation/v120u_spatial_candidate.json",
+    "geometry": "research/reconciliation/v120u_spatial_geometry.json.gz",
+    "map": "research/reconciliation/v120u_spatial_candidate.svg",
+    "report": "docs/SPATIAL_CANDIDATE_V120U.md",
+    "verification": "bash scripts/verify_spatial_candidate_v120u.sh /authorized/MM.pdf",
+    "surface_km2": 6041837.586302988,
+    "radius_km": 693.3932207696173,
+    "planar_km2": 460916.7549770812,
+    "surface_claims_conserved": 223,
+    "herd_movement_screen": "361/361 conditional distances",
+    "active_baseline_unchanged": true,
+    "global_feasibility": false,
+    "physical_accommodation_verified": false,
+    "minimum_proven": false,
+    "no_m4": true
   }
 }

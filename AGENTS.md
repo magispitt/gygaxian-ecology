@@ -530,3 +530,17 @@ Do not start M4/optimization; geographic placement and freight of known
 conditional witnesses are the next distinct work, with unresolved
 source/resource mechanisms explicit. Final historical gate only after
 complete M3 acceptance conditions.
+
+### V120u M3-R13 spatial candidate (active V120h unchanged)
+
+Read `docs/SPATIAL_CANDIDATE_V120U.md` and the V120u manifest,
+compressed geometry and chart. This explicitly partitions original
+V120t claims on a spherical equal-area chart with separate Limbo and
+subsurface geometry, 361 herd loops, 240 pride areas, 22 producer
+mosaics and historical anchor/identity projections. Additional track
+footprints conditional; opening capital, terrain, climate, city
+freight, nursery and cave capacity are not certified. The spatial and
+resource failures remain binding; no active world-area or supply credit,
+no change to V119w or owner conventions. Use
+`bash scripts/verify_spatial_candidate_v120u.sh /authorized/MM.pdf`.
+No full gate or M4 until acceptance conditions pass.
