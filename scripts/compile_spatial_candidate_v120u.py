@@ -3,6 +3,7 @@ All identities/flows remain in V120t. No changes to active ledger."""
 import collections as C, gzip, hashlib, json, math, sys
 from pathlib import Path
 R=Path("research/reconciliation")
+R14="--r14-layout" in sys.argv # opt-in layout reuse; default V120u unchanged
 def read(x):
     p=R/x
     return json.load(gzip.open(p,"rt") if str(p).endswith(".gz") else open(p))
@@ -99,7 +100,17 @@ for g in sorted(K["forest"]["groups"],key=lambda g:-g["area_km2"]):
     forests[band].append(dict(id=g["id"],kind="herd",area=n,group=g,claim=forest["id"],face=forest["face_id"],habitat=forest["habitat_id"],owner=forest["owner"],purpose=forest["purpose"],medium="land",offset=offset));offset+=n
 close(offset,forest["end"])
 for b,gg in forests.items():add(b,dict(id="forest:"+b,kind="herd_district",area=forest_areas[b],children=gg,medium="land"))
-total=sum(x["area"] for xs in bands.values() for x in xs);rad=math.sqrt(total/(4*math.pi));base=M["planetary_surface_km2"];rd=sum(x["road_area"] for x in ags.values());close(total,base+rd)
+total=sum(x["area"] for xs in bands.values() for x in xs);base=M["planetary_surface_km2"];rd=sum(x["road_area"] for x in ags.values());close(total,base+rd)
+climate_design=None
+if R14:
+    from spatial_layout_v120v import climate_envelope
+    climate_design=climate_envelope({k:sum(x["area"] for x in v) for k,v in bands.items()},total)
+    total=climate_design["conditional_surface_km2"]
+    for k,row in climate_design["bands"].items():
+        extra=row["slack_km2"]
+        if extra>1e-7:
+            add(k,dict(id="R14:latitude_slack:"+k,face="R14:latitude_slack:"+k,habitat="R14:uncredited_ocean",owner="R14:uncredited",purpose="no production or population credit",medium="marine_reserve",area=extra,conditional_latitude_slack=True))
+rad=math.sqrt(total/(4*math.pi))
 def lat(y):return math.asin(max(-1,min(1,2*y-1)))
 def size(b,planar=False):
     x,y,X,Y=b
@@ -182,6 +193,11 @@ def dispatch(i,b):
     if i.get("kind")=="farm":farm(i,b)
     elif i.get("kind")=="herd_district":pack(i["children"],b,herd)
     elif i.get("kind")=="ag_district":pack(i["children"],b,dispatch)
+    elif i.get("kind")=="feed_district":
+        wet,wn=i["children"];axis=0 if size(b)[0]>=size(b)[1] else 1
+        wprod,wr=cut(b,axis,wet["area"]/i["area"]);dispatch(wn,wr)
+        donor=next(z for z in wet["children"] if z["id"]=="R11:wetland_settlements");other=next(z for z in wet["children"] if z is not donor)
+        a0,a1=cut(wprod,axis,other["area"]/wet["area"]);dispatch(other,a0);dispatch(donor,a1)
     elif i.get("kind")=="water_pair":pack(i["children"],b,dispatch)
     elif i.get("kind")=="lake_district":lakeframe(i["children"],b)
     elif i.get("face")=="wemic_range":
@@ -239,7 +255,7 @@ def islandframe(xs,b):
     x,y,X,Y=b;g=math.sqrt(island["area"]/ba(b));lx=x+(X-x)*(1-g)/2;LX=X-(X-x)*(1-g)/2;ly=y+(Y-y)*(1-g)/2;LY=Y-(Y-y)*(1-g)/2
     dispatch(island,[lx,ly,LX,LY]);stream(o,[[x,y,lx,Y],[lx,y,LX,ly],[lx,LY,LX,Y],[LX,y,X,Y]])
 def marine(xs,b):
-    near=[x for x in xs if x.get("habitat") not in ("marine_deep","marine_reserve")]
+    near=[x for x in xs if x.get("habitat") not in ("marine_deep","marine_reserve") and not (R14 and x.get("conditional_latitude_slack"))]
     deep=[x for x in xs if x not in near]
     # place coastal/shelf to west, deep to east; connected meridian corridor.
     if near and deep:
@@ -260,12 +276,22 @@ def marine(xs,b):
         # island plus one shelf block in slice, actual island enclosed
         z=isl["area"]+host["area"];f=z/sum(x["area"] for x in near)
         ib,rem=cut(a,1,f);islandframe([isl,host],ib);strips(rest,rem)
-    else:strips(near,a)
+    else:
+        # Named temperate shelf spanning the entire coast, so every
+        # coastal land/river segment has a real named sea interface.
+        coast=next((z for z in near if R14 and z.get("face")=="temperate_sea"),None)
+        if coast and len(near)>1:
+            cb,rem=cut(a,0,coast["area"]/sum(z["area"] for z in near))
+            dispatch(coast,cb);strips([z for z in near if z is not coast],rem)
+        else:strips(near,a)
     if deep:strips(deep,c or b)
     districts.append(dict(id="marine:"+str(len(districts)),box=b,shore_x=b[0],shelf_boundary_x=a[2],kind="ocean"))
 order=["polarS","coldS","tempS","warmS","tropic","warmN","tempN","coldN","polarN"];latbands=[];y=0
 for name in order:
     xs=bands[name];a=sum(x["area"] for x in xs);Y=y+a/total;b=[0,y,1,Y]
+    if R14:
+        Y=(math.sin(math.radians(climate_design["bands"][name]["latitude_deg"][1]))+1)/2
+        b=[0,y,1,Y];close(a,ba(b))
     latbands.append(dict(id=name,box=b,area=a,latitude_deg=[math.degrees(lat(y)),math.degrees(lat(Y))],climate=name.rstrip("NS"),conditional_climate=True))
     o=[x for x in xs if x["medium"] in ("marine","marine_reserve") or x.get("face")=="tropical_island"];land=[x for x in xs if x not in o]
     lb,ob=cut(b,0,sum(x["area"] for x in land)/a)
@@ -277,7 +303,50 @@ for name in order:
         land=[x for x in land if x not in mountain]+[dict(id="separate_mountain_lake",kind="lake_district",children=mountain,area=sum(x["area"] for x in mountain),medium="land")]
     fresh=[x for x in land if x["medium"]=="freshwater"]
     around=[x for x in land if "claim" in x and x["medium"]=="land" and (("wetland" in x["face"] or x["face"] in ("mountain_north","mountain_south")) if name=="tempN" else (("subarctic" in x["face"]) if name=="coldN" else ("tropical_shore" in x["face"] or x["face"]=="tropical_plain")))]
-    if fresh and around:
+    if R14 and name=="tempN":
+        mn=next(z for z in land if z.get("face")=="mountain_north")
+        ma=next(z for z in land if z["id"]=="ag_district:mountain")
+        oc=next(z for z in land if z["id"]=="ag_district:orc")
+        wet=next(z for z in land if z["id"]=="ag_district:wet")
+        wn=next(z for z in land if z.get("face")=="temperate_wetland_north")
+        # Separate catchments adjacent to actual reserved recipient land.
+        mountain=[mn,ma,oc]
+        feed=[wet,wn];group=fresh+[z for z in around if z is not wn and z is not mn]
+        rest=[z for z in land if z not in mountain+feed+group]
+        wanted=sum(z["area"] for z in mountain+group)
+        west,coast=cut(lb,0,1-wanted/ba(lb))
+        # The coast districts span the named shelf, including the river mouth.
+        mb,wb=cut(coast,1,sum(z["area"] for z in mountain)/wanted)
+        # Contiguous mountain frame around a compact producer block,
+        # preserving intervals and the real outer coastline.
+        producers=ma["children"]+oc["children"];x0,y0,x1,y1=mb
+        scale=math.sqrt(sum(z["area"] for z in producers)/ba(mb))
+        u=x0+(x1-x0)*(1-scale)/2;U=x1-(x1-x0)*(1-scale)/2
+        v=y0+(y1-y0)*(1-scale)/2;V=y1-(y1-y0)*(1-scale)/2
+        pack(producers,[u,v,U,V],dispatch)
+        offset=mn["offset"]
+        frame=[[x0,y0,u,y1],[U,y0,x1,y1],[u,y0,U,v],[u,V,U,y1]]
+        for j,b0 in enumerate(frame):
+            n=ba(b0);dispatch({**mn,"area":n,"offset":offset},b0);offset+=n
+        close(offset,mn["offset"]+mn["area"])
+        lakeframe(group,wb)
+        # Use compact recursive packing instead of a longitude-thin
+        # full-height strip for the wetland producer/recipient district.
+        f0=dict(id="wetland_feed_district",kind="feed_district",area=wet["area"]+wn["area"],medium="land",children=[wet,wn])
+        pack(rest+[f0],west,dispatch)
+    elif R14 and name=="coldN":
+        cold=next(z for z in land if z["id"]=="ag_district:cold")
+        wood=next(z for z in land if z.get("face")=="subarctic_wood")
+        group=fresh+[z for z in around if z is not wood]
+        rest=[z for z in land if z not in group+[cold,wood]]
+        rem,cb=cut(lb,0,sum(z["area"] for z in rest+group)/ba(lb))
+        if rest:
+            a0,a1=cut(rem,0,sum(z["area"] for z in rest)/ba(rem));pack(rest,a0,dispatch);lakeframe(group,a1)
+        else:lakeframe(group,rem)
+        a0,a1=cut(cb,0,cold["area"]/ba(cb));dispatch(wood,a1)
+        donor=next(z for z in cold["children"] if z["id"]=="R11:cold_settlements")
+        prod,db=cut(a0,0,1-donor["area"]/ba(a0));pack([z for z in cold["children"] if z is not donor],prod,dispatch);dispatch(donor,db)
+    elif fresh and around:
         group=fresh+around;rest=[x for x in land if x not in group]
         if rest:
             left,right=cut(lb,0,sum(x["area"] for x in rest)/sum(x["area"] for x in land));pack(rest,left,dispatch)
@@ -287,15 +356,47 @@ for name in order:
     if o:marine(o,ob)
     y=Y
 close(y,1)
+if R14:
+    # Exchange the very thin unassigned producer rectangle for an equal
+    # compact subrectangle of a generic same-band legacy reservation.
+    # Move the exact displaced claim fragment into the old footprint;
+    # no added productive area, no occupation of ring-fenced human land.
+    small=next(t for t in tiles if t.get("owner")=="R6:ag_unassigned")
+    donor=next(t for t in tiles if t.get("face")=="legacy_other" and t["area"]>small["area"])
+    b=donor["box"];x0,y0,x1,y1=b;n=small["area"]
+    half=math.sqrt(n)/rad
+    Y=(math.sin(lat(y0)+half)+1)/2;X=x0+n/(total*(Y-y0))
+    assert X<x1 and Y<y1
+    tiles.remove(small);tiles.remove(donor)
+    farms.remove(next(f for f in farms if f["id"]=="R6:ag_unassigned"))
+    farm(ags["R6:ag_unassigned"],[x0,y0,X,Y])
+    raw={k:w for k,w in donor.items() if k!="box"};offset=raw["offset"]
+    for b0 in [small["box"],[X,y0,x1,Y],[x0,Y,x1,y1]]:
+        ar=ba(b0);plain({**raw,"area":ar,"offset":offset},b0);offset+=ar
+    close(offset,raw["offset"]+raw["area"])
 # Separate Limbo local metric geometry. No Prime area. Distinct capital/fortress.
 off=0;planar_city_sites=[]
 for owner,i in planes.items():
     housing=next(x for x in i["children"] if x["purpose"]=="housing")
     prod={**i,"area":i["area"]-housing["area"],"children":[x for x in i["children"] if x is not housing]}
-    w=math.sqrt(prod["area"]);farm(prod,[off,0,off+w,w],True)
-    side=math.sqrt(housing["area"]);site=[off+w,(w-side)/2,off+w+side,(w+side)/2]
+    if R14 and owner=="R11:capital":
+        w=math.sqrt(i["area"]);side=math.sqrt(housing["area"]);lo=(w-side)/2;hi=(w+side)/2
+        site=[off+lo,lo,off+hi,hi]
+        boxes=[[off,0,off+w,lo],[off,hi,off+w,w],[off,lo,off+lo,hi],[off+hi,lo,off+w,hi]]
+        segments=[]
+        for b0 in boxes:
+            n=ba(b0,True);sub={**prod,"area":n,"road_area":prod["road_area"]*n/prod["area"],"children":[]}
+            farm(sub,b0,True);segments.append(farms.pop())
+        f={**segments[0],"box":[off,0,off+w,w],"area":prod["area"],"road_area":prod["road_area"],"children":[{**c,"fraction_of_parent":c["area"]/prod["area"]} for c in prod["children"]],"segments":segments}
+        for k in ("cells","track_length_upper_km"):f[k]=sum(x[k] for x in segments)
+        for k in ("cell_max_width_km","cell_max_height_km","max_collection_km"):f[k]=max(x[k] for x in segments)
+        f["min_track_width_m"]=min(x["min_track_width_m"] for x in segments)
+        f["rows"]=[];farms.append(f)
+        off+=w+5
+    else:
+        w=math.sqrt(prod["area"]);farm(prod,[off,0,off+w,w],True)
+        side=math.sqrt(housing["area"]);site=[off+w,(w-side)/2,off+w+side,(w+side)/2];off+=w+side+5
     planar_city_sites.append(dict(owner=owner,claim=housing["claim"],area=housing["area"],box=site,point=center(site),native_terrain_unverified=True))
-    off+=w+side+5
 # Flatten original claim allocation: geometry fragments and mosaic child parts.
 assert len(tiles)>0
 # Surface interfaces: exact positive length, including the longitude seam.
@@ -398,7 +499,9 @@ for e in edges:
 # rectangle at source distance. Capital capacity and water flow held.
 sah=next(t for t in tiles if t.get("habitat")=="R6:sahuagin:analytical_reserve")
 sx,sy,SX,SY=sah["box"];yy=min(SY-eps,max(sy+eps,(math.sin(math.radians(30))+1)/2))
-dx=50/(2*math.pi*rad*math.cos(lat(yy)));sp=[sx+dx,yy];width_at_lat=(SX-sx)*2*math.pi*rad*math.cos(lat(yy))
+dx=50/(2*math.pi*rad*math.cos(lat(yy)));shore=sx
+if R14:shore=next(d["shore_x"] for d in districts if d["box"][0]<=sx+eps and d["box"][1]<=yy<=d["box"][3])
+sp=[shore+dx,yy];width_at_lat=(SX-sx)*2*math.pi*rad*math.cos(lat(yy))
 sahuagin=dict(tile=sah["tile_id"],point=sp,latitude_deg=math.degrees(lat(yy)),offshore_km=50,inside=sx<sp[0]<SX,section_width_km=width_at_lat,source_depth_m=[30.48,457.2],candidate_base_depth_m=100,canyon_candidate_depth_m=200,canyon_area_km2=1,canyon_extra_volume_m3=1e8,canyon_status="conditional local depression, no extra producer area or population capacity; source p306-307; real relief/oxygen/structure held",source_warm_temperate_latitude_screen=20<=math.degrees(lat(yy))<=45)
 # Test conservative conventional latitudinal analogue rather than present
 # chosen broad bands as physics. Exact area outside ±23.44–66.56.
@@ -418,8 +521,24 @@ for a in G["historical_anchors"]:
         if es:
             e=es[0];host=e["a"] if e["a"] in fmap[face] else e["b"];point=e["mid_a"] if host==e["a"] else e["mid_b"]
     if a["id"]=="sahuagin_capital":host=sahuagin["tile"];point=sp
-    if a["id"]=="orc_city":host=farmmap["R11:orc_city"]["tile_id"];point=at(host)
+    if a["id"]=="orc_city":
+        host=farmmap["R11:orc_city"]["tile_id"];point=at(host)
+        if R14:
+            de=direct(host,farmmap["R6:orc_city"]["tile_id"])
+            if de:point=de["mid_a"] if de["a"]==host else de["mid_b"]
     if a["id"]=="illithid_city":host=farmmap["R11:city"]["tile_id"];point=at(host)
+    if R14 and a["id"] in ("mount_nevermind","svirfneblin_city","orc_mine"):
+        owner="R6:mountain_settlements" if a["id"]!="orc_mine" else "R6:orc_city"
+        z=farmmap[owner]["tile_id"];hits=[t for t in fmap[face] if direct(t,z)]
+        if hits:
+            other=farmmap["R11:mountain_settlements" if a["id"]!="orc_mine" else "R11:orc_city"]["tile_id"]
+            host=max(hits,key=lambda t:(direct(t,other) is not None,direct(t,z)["length_km"]))
+        e=direct(host,z)
+        if e:
+            point=e["mid_a"] if e["a"]==host else e["mid_b"]
+            if a["id"]=="svirfneblin_city":point=[point[0],(point[1]+e["lo"])/2] if e["axis"]=="meridian" else [(point[0]+e["lo"])/2,point[1]]
+    if R14 and a["id"]=="orc_fort":
+        host=farmmap["R6:orc_city"]["tile_id"];point=at(host)
     r=dict(id=a["id"],historical_host=face,layer=a["layer"],historical_climate=a["climate"],tile=host,point=point,secondary_face=secondary,positive_shared_interface=secondary_hit,placement_status="candidate horizontal projection; capacity held" if a["layer"]!="surface" else "candidate surface point; occupancy held",source=a["source"])
     anchors.append(r);anchor_by[r["id"]]=r
 # Site projections and exact identity references. Never assign an unbounded
@@ -435,6 +554,7 @@ for per in L["periods"]:
             fish_recipients[d["population_id"]].add(acc["habitat_id"])
 def getanchor(p):
     v=p["id"].lower()
+    if R14 and "orc_distinct_sites/fort" in v:return "orc_fort"
     names=[("tinker_gnome_nested/named","mount_nevermind"),("orc_distinct_sites/city","orc_city"),("orc_distinct_sites/mine","orc_mine"),("owner/illithid","illithid_city"),("owner/human/city_captives","illithid_city"),("svirfneblin","svirfneblin_city")]
     explicit=next((a for k,a in names if k in v),None)
     if explicit:return explicit
@@ -445,6 +565,13 @@ def getanchor(p):
     return None
 T={x["id"]:x for x in territories};W={x["id"]:x for x in prides}
 fixed_sites={x["owner"]:x for x in planar_city_sites}
+recovered_forage_ids=set()
+if R14:
+    for p0 in L["periods"]:
+        ds0={d["id"]:d for d in p0["demands"]}
+        for tr in p0["allocations"]:
+            d=ds0[tr["demand_id"]];a=A[tr["account_id"]]
+            if d["resource_id"]=="RES:forage_dry" and d["habitat_id"]!=a["habitat_id"]:recovered_forage_ids.add(d["population_id"])
 placements=[]
 for p in P.values():
     pid=p["id"];h=p["habitat_id"];anc=getanchor(p);tile=None;point=None;layer="surface";status="unplaced source or capacity hold";mode=None
@@ -455,7 +582,7 @@ for p in P.values():
     elif h=="uncredited:plane:Limbo":
         owner="R11:fortress" if "fortress" in pid else "R11:capital"
         if p.get("role","").startswith("conditional_additional"):
-            point=center(farmmap[owner]["box"]);mode="producer_grid"
+            point=center(farmmap[owner]["segments"][0]["box"] if R14 and farmmap[owner].get("segments") else farmmap[owner]["box"]);mode="producer_grid"
         else:point=fixed_sites[owner]["point"];mode="planar_city"
         layer="Limbo";status="conditional planar local metric site; native ground/renewal held"
     elif h.startswith("uncredited:plane:") or h=="uncredited:wildspace":
@@ -473,6 +600,16 @@ for p in P.values():
             e,t,v,rev=max(es,key=lambda x:x[0]["length_km"]);tile=t;point=e["mid_b"] if rev else e["mid_a"]
         else:tile=ts[0];point=at(tile)
         layer="water_or_shore";status="candidate local natural forager; seasonal accessible quota/site compatibility held";mode="water_access"
+    elif R14 and h in ("uncredited:wetland","uncredited:cold_land") and pid in recovered_forage_ids:
+        owner,face=("R11:wetland_settlements","temperate_wetland_north") if h=="uncredited:wetland" else ("R11:cold_settlements","subarctic_wood")
+        fr=farmmap[owner]["tile_id"]
+        ts=[t for t in fmap[face] if direct(fr,t)]
+        if ts:
+            tile=ts[0];e=direct(fr,tile);others=sorted(x for x in recovered_forage_ids if P[x]["habitat_id"]==h)
+            v=e["lo"]+(e["hi"]-e["lo"])*(others.index(pid)+.5)/len(others)
+            fixed=e["fixed"] if e["a"]==tile else e["other_fixed"]
+            point=[fixed,v] if e["axis"]=="meridian" else [v,fixed]
+            status="conditional distinct boundary delivery point on reserved habitat; full territory and access held";mode="local_forage_recipient"
     elif anc and anchor_by[anc]["tile"] is not None:
         ar=anchor_by[anc];tile=ar["tile"];point=ar["point"];layer=ar["layer"];status=ar["placement_status"];mode="source_anchor"
     else:
@@ -525,6 +662,9 @@ def landpath(start,end):
         u,aa,bb=parents[seq[-1]];seq.append(u);points.append([aa,bb])
     return seq[::-1],dist[end],points[::-1]
 def cell_iter(f):
+    if R14 and f.get("segments"):
+        for s in f["segments"]:yield from cell_iter(s)
+        return
     x,y,X,Y=f["box"]
     for r in f["rows"]:
         ny=(r["y0"]+r["y1"])/2;nx=r["nx"]
@@ -544,7 +684,7 @@ def cart_days(kg,d):
 fixed_ids={}
 for p in P.values():
     a=getanchor(p);pid=p["id"]
-    if a in ("orc_city","mount_nevermind","illithid_city","svirfneblin_city","orc_mine") or p["habitat_id"]=="uncredited:plane:Limbo" and ("capital" in pid or "fortress" in pid) and p.get("census_interval"):
+    if a in ("orc_city","mount_nevermind","illithid_city","svirfneblin_city","orc_mine") or R14 and a=="orc_fort" or p["habitat_id"]=="uncredited:plane:Limbo" and ("capital" in pid or "fortress" in pid) and p.get("census_interval"):
         fixed_ids[pid]=a or ("fortress" if "fortress" in pid else "capital")
 # Place known city recipients at explicit single sites, overriding a
 # general source-anchor map only for their logistics calculation. All
@@ -592,6 +732,14 @@ for f in farms:
                     if target["plane"]!=f["plane"]:route_cache[cache]=None
                     elif f["plane"]:route_cache[cache]=(*mean_hub(f,target["point"]),[owner,pid],0)
                     elif target["tile"]==f["tile_id"]:route_cache[cache]=(*mean_hub(f,target["point"]),[target["tile"]],1 if target.get("underground") else 0)
+                    elif R14 and direct(f["tile_id"],target["tile"]):
+                        e=direct(f["tile_id"],target["tile"]);pt=target["point"];v=max(e["lo"],min(e["hi"],pt[1] if e["axis"]=="meridian" else pt[0]))
+                        fixed=e["fixed"] if e["a"]==f["tile_id"] else e["other_fixed"]
+                        fixed2=e["other_fixed"] if e["a"]==f["tile_id"] else e["fixed"]
+                        a0=[fixed,v] if e["axis"]=="meridian" else [v,fixed]
+                        a1=[fixed2,v] if e["axis"]=="meridian" else [v,fixed2]
+                        d0=path(a1,pt)+(1 if target.get("underground") else 0)
+                        avg,mx=mean_hub(f,a0);route_cache[cache]=(avg+d0,mx+d0,[f["tile_id"],target["tile"]],d0)
                     else:
                         pp=landpath(f["tile_id"],target["tile"])
                         if pp is None:route_cache[cache]=None
@@ -734,7 +882,7 @@ def svg():
     z=['<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">','<rect width="1200" height="640" fill="#f8faf8"/>','<text x="18" y="28" font-family="sans-serif" font-size="20">V120u — conditional equal-area spatial arrangement (not a feasible world certificate)</text>']
     for t in tiles:
         color="#6d9c59" if t.get("kind")=="herd" else "#d5ac59" if t.get("kind")=="mosaic" else "#d1bc87" if t.get("face")=="wemic_range" else colors[t["medium"]]
-        z.append(rect(t["box"],color))
+        z.append(rect(t["box"],"#ccdbe6" if R14 and t.get("conditional_latitude_slack") else color))
     for a in latbands:
         x,y,X,Y=a["box"];z.append(f'<text x="4" y="{(1-(y+Y)/2)*ys+50:.2f}" font-family="sans-serif" font-size="9" fill="#142735">{html.escape(a["id"])}</text>')
     for name in ["orc_city","illithid_city","mount_nevermind","sahuagin_capital"]:

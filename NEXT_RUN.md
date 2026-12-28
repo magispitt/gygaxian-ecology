@@ -1,3 +1,31 @@
+# Next run — V120v M3-R14 geographic and freight reconciliation delivered
+
+Read `docs/GEOGRAPHIC_FREIGHT_V120V.md`, V120v manifest, geometry and map.
+V120h stays active and V120u retained. No new population/resource credit or
+permanent assumption. Broad Earth latitude bound 9.724M km² versus
+reference 6.042M; strict 13.806M km² comparator has 7.765M uncredited
+ocean and no physical climate certificate. Limbo 460,916.755 km² separate.
+All inherited claims, identities, owner stipulations and V120t residuals
+preserved. Geometry/climate-band allocation/anchor contact and inherited
+marine/forest/wemic screen pass; actual terrain and capacity held.
+
+Limbo recurring freight and road upkeep numerical budget closes, opening
+capital, material renewal and actual routes/water held. Prime annual
+operating deficit 518,275 days, road upkeep 445,964; focus R6 mountain/cold
+and orc cities before any labour expansion. R12 forage pickup mass
+reconciled, actual territory and transport held. Isolated freshwater basin
+quota creates 28.467 t/year spatial fish access hold; no duplicate credit.
+See report for full residuals and alternatives. Do not solve climate by
+relabeling or assume unbounded native planar travel. Next work requires
+explicit scope: climate choice/justification, remaining local freight and
+infrastructure, physical basin/refuge/shaft access, then ordinary and
+specialized resource gaps and final M3 gate. No automatic R15/M4 or sizing
+optimization. Verify `bash scripts/verify_geographic_freight_v120v.sh /authorized/MM.pdf`.
+
+---
+
+## Retained V120u handoff (historical)
+
 # Next run — V120u M3-R13 spatial candidate delivered
 
 Read `docs/SPATIAL_CANDIDATE_V120U.md`, the V120u manifest, compressed

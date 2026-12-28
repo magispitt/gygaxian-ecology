@@ -1,14 +1,15 @@
 """Independent V120u geometric and freight checks; no compiler import."""
 from pathlib import Path
-import collections as C, gzip, hashlib, json, math
+import collections as C, gzip, hashlib, json, math, sys
+R14="--r14-layout" in sys.argv
 R=Path("research/reconciliation")
 def read(n):
     p=R/n
     with (gzip.open(p,"rt") if str(p).endswith(".gz") else p.open()) as f:return json.load(f)
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def eq(a,b,rel=2e-8):assert math.isclose(a,b,rel_tol=rel,abs_tol=1e-6),(a,b)
-m=read("v120u_spatial_candidate.json");g=read("v120u_spatial_geometry.json.gz");l=read("v120t_resource_closure_ledger.json.gz")
-assert digest(R/"v120u_spatial_geometry.json.gz")==m["geometry_sha256"]
+m=read("v120v_geographic_freight_candidate.json" if R14 else "v120u_spatial_candidate.json");g=read("v120v_geographic_freight_geometry.json.gz" if R14 else "v120u_spatial_geometry.json.gz");l=read("v120t_resource_closure_ledger.json.gz")
+assert digest(R/("v120v_geographic_freight_geometry.json.gz" if R14 else "v120u_spatial_geometry.json.gz"))==m["geometry_sha256"]
 for name,h in g["source_hashes"].items():assert digest(R/name)==h,name
 total=g["surface_km2"];radius=g["radius_km"];eq(total,4*math.pi*radius**2)
 tiles={x["tile_id"]:x for x in g["tiles"]};assert len(tiles)==len(g["tiles"])
@@ -42,17 +43,18 @@ for t in tiles.values():
     if "claim" in t:fragment(t)
 farm={f["id"]:f for f in g["farms"]}
 for f in farm.values():
-    eq(f["area"],area(f["box"],not f["plane"]))
+    sub=f.get("segments",[f])
+    eq(f["area"],sum(area(x["box"],not f["plane"]) for x in sub))
     eq(sum(c["area"] for c in f["children"])+f["road_area"],f["area"])
     eq(1-(1-f["track_fraction"])**2,f["road_area"]/f["area"])
-    assert sum(r["nx"] for r in f["rows"])==f["cells"]
-    eq(sum(r["nx"]*r["cell_area"] for r in f["rows"]),f["area"])
+    assert sum(r["nx"] for x in sub for r in x["rows"])==f["cells"]
+    eq(sum(r["nx"]*r["cell_area"] for x in sub for r in x["rows"]),f["area"])
     for c in f["children"]:fragment(c)
     if not f["plane"]:eq(tiles[f["tile_id"]]["area"],f["area"])
 for p in g["planar_city_sites"]:
     orig=next(c for c in l["ownership"]["claims"] if c["id"]==p["claim"])
     fragment(dict(claim=p["claim"],offset=orig["start"],area=p["area"]));eq(area(p["box"],False),p["area"])
-nonoverlap([f["box"] for f in farm.values() if f["plane"]]+[x["box"] for x in g["planar_city_sites"]])
+nonoverlap([sub["box"] for f in farm.values() if f["plane"] for sub in f.get("segments",[f])]+[x["box"] for x in g["planar_city_sites"]])
 for c in g["shaft_claims"]:parts[c["id"]].append((c["start"],c["end"]))
 assert set(parts)=={x["id"] for x in l["ownership"]["claims"]}
 for c in l["ownership"]["claims"]:intervals(parts[c["id"]],c["start"],c["end"])
@@ -138,4 +140,4 @@ def finite_budget(uses,cap):assert sum(uses)<=cap
 reject(lambda:finite_budget([6,5],10))
 reject(lambda:finite_budget([4,4],7))
 assert workgap(12,4,5)==3
-print("V120u independent PASS: exclusive claims, spherical/planar geometry, herd/pride identity, adjacency, volume, cross flows and labour; six negative fixtures PASS. Physical feasibility NOT certified.")
+print(("V120v reused geometry" if R14 else "V120u independent")+" PASS: exclusive claims, spherical/planar geometry, herd/pride identity, adjacency, volume, cross flows and labour; six negative fixtures PASS. Physical feasibility NOT certified.")

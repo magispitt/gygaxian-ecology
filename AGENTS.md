@@ -544,3 +544,18 @@ resource failures remain binding; no active world-area or supply credit,
 no change to V119w or owner conventions. Use
 `bash scripts/verify_spatial_candidate_v120u.sh /authorized/MM.pdf`.
 No full gate or M4 until acceptance conditions pass.
+
+### V120v M3-R14 geographic and freight reconciliation (active V120h unchanged)
+
+Read `docs/GEOGRAPHIC_FREIGHT_V120V.md` and the V120v manifest/geometry/map.
+Reference 6.042M km² cannot meet broad Earth-like temperate band capacity
+(conditional bound 9.724M km²); separate strict 13.806M km² comparator
+includes 7.765M km² uncredited ocean, no active footprint change.
+Climate geometry and adjacency pass, actual climate and occupancy held.
+Limbo recurring freight/road budget numerically closes under conditional
+technology, but capital and route physical feasibility held. Prime recurring
+operating and road deficits 518,275 and 445,964 worker-days/y respectively.
+Basin quota exposes 28.467 t/y additional fish access hold; all V120t
+resource residuals, original census/identities, conventions and failures
+preserved. Verify `bash scripts/verify_geographic_freight_v120v.sh /authorized/MM.pdf`.
+No complete gate or M4 until global acceptance conditions pass.
