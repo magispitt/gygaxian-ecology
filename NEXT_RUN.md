@@ -1,3 +1,31 @@
+# Next run — V121c M3-R21 subterranean closure (conditional)
+
+Read docs/SUBTERRANEAN_CLOSURE_V121C.md, manifest, detail and replay.
+Retain V119w/V120h, V121b and all prior witnesses/failures, Option A,
+approved conventions and exceptions, exact owner populations, 26M km²
+and 1 g. Active baseline not changed. All 2,554 residual IDs preserved.
+Reference annual conditional credits 104.500t animal-equivalent, 44.634t
+forage, 0.939437 TJ; 1.825% of incoming residual energy. Energy-neutral
+diet proxy retyping: 16.433t forage + 6.844t crops → 35.140t animal.
+Remaining global animal 5702.369t, forage 1403.900t, crops 253.906t,
+fish 585.830t. Kuo-toa 321.798t, quaggoth and osquip each 192.289t,
+myconid 96.723t, purple worm 166.493t, piercer 138.529t still held.
+18,000km² previously unallocated existing reserve, no added planet area
+or humans; 4.204M provisional wild head equivalents. Independent finite
+energy, nutrient, oxygen, water, waste, seasonal renewal/identity checks.
+North 25m³/s and ~1.414M m³ cavern comparator; west 11.681m³/s
+and ~83,384m³. Actual gradient, caverns, routes, infrastructure held;
+no reuse of previous city services. Headwater comparator fails labour;
+owner-region separate 104,285.714 brain equiv and 30,279.792t annual
+humanoid flesh, zero eligible events; literal nonreplacement exception,
+exact opening counts and unknown tadpoles preserved.
+Ordinary food and global physical feasibility NOT established. Astral
+production and terrestrial residuals deferred. Next only by owner direction;
+no M4, optimization or full gate unless feasibility passes.
+Verify: bash scripts/verify_subterranean_closure_v121c.sh /authorized/MM.pdf
+
+## Retained V121b handoff (historical)
+
 # Next run — V121b M3-R20 wetland and terrestrial prey (conditional)
 
 Read docs/PREY_CLOSURE_V121B.md, manifest, compressed detail and two-year

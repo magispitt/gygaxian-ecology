@@ -1,0 +1,78 @@
+{
+  "version": "V121c",
+  "physical_verified": false,
+  "ordinary_feasible": false,
+  "owner_eligible_events": 0,
+  "scoped_new_transactions_reconciled": true,
+  "validation": {
+    "periods": [
+      {
+        "period": "Y1Q1",
+        "stock_rows": 53,
+        "demands": 31,
+        "unmet_demands": 4,
+        "unknown_demands": 2,
+        "max_residual": 0.00000762939453125
+      },
+      {
+        "period": "Y1Q2",
+        "stock_rows": 53,
+        "demands": 31,
+        "unmet_demands": 4,
+        "unknown_demands": 2,
+        "max_residual": 0.00000762939453125
+      },
+      {
+        "period": "Y1Q3",
+        "stock_rows": 53,
+        "demands": 34,
+        "unmet_demands": 4,
+        "unknown_demands": 2,
+        "max_residual": 0.0000152587890625
+      },
+      {
+        "period": "Y1Q4",
+        "stock_rows": 53,
+        "demands": 34,
+        "unmet_demands": 4,
+        "unknown_demands": 2,
+        "max_residual": 0.0000152587890625
+      },
+      {
+        "period": "Y2Q1",
+        "stock_rows": 53,
+        "demands": 31,
+        "unmet_demands": 4,
+        "unknown_demands": 2,
+        "max_residual": 0.00000762939453125
+      },
+      {
+        "period": "Y2Q2",
+        "stock_rows": 53,
+        "demands": 31,
+        "unmet_demands": 4,
+        "unknown_demands": 2,
+        "max_residual": 0.00000762939453125
+      },
+      {
+        "period": "Y2Q3",
+        "stock_rows": 53,
+        "demands": 34,
+        "unmet_demands": 4,
+        "unknown_demands": 2,
+        "max_residual": 0.0000152587890625
+      },
+      {
+        "period": "Y2Q4",
+        "stock_rows": 53,
+        "demands": 34,
+        "unmet_demands": 4,
+        "unknown_demands": 2,
+        "max_residual": 0.0000152587890625
+      }
+    ],
+    "unresolved_holds": 6,
+    "all_finite_demands_met": false
+  },
+  "total_annual_new_food_energy_MJ": 939436.871643317
+}

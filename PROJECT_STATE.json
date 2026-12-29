@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R20 V121b separate scoped wetland and terrestrial prey candidate; scope accounting PASS; ordinary resource feasibility FAIL; physical/global accommodation UNVERIFIED; no M4",
+  "phase": "M3-R21 V121c separate conditional subterranean candidate; scope accounting PASS; ordinary resource feasibility FAIL; physical/global accommodation UNVERIFIED; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -7434,5 +7434,74 @@
       "other mandatory resource/physical obligations"
     ],
     "no_m4": true
+  },
+  "v121c_subterranean_closure": {
+    "surface_km2": 26000000.0,
+    "radius_km": 1438.406847937898,
+    "gravity_g": 1,
+    "before_kg": {
+      "RES:animal_edible": 5771728.765178998,
+      "RES:crop_dry": 260750.15451730444,
+      "RES:fish_edible": 585829.9332122047,
+      "RES:forage_dry": 1464965.9667073914
+    },
+    "corrected_required_kg": {
+      "RES:animal_edible": 5806868.99305482,
+      "RES:crop_dry": 253906.40451730444,
+      "RES:fish_edible": 585829.9332122047,
+      "RES:forage_dry": 1448533.271385258
+    },
+    "conditional_credit_kg": {
+      "RES:animal_edible": 104500.25714931249,
+      "RES:crop_dry": 0.0,
+      "RES:fish_edible": 0.0,
+      "RES:forage_dry": 44633.61839249147
+    },
+    "remaining_kg": {
+      "RES:animal_edible": 5702368.735905509,
+      "RES:crop_dry": 253906.40451730444,
+      "RES:fish_edible": 585829.9332122047,
+      "RES:forage_dry": 1403899.6529927657
+    },
+    "credits_energy_MJ": 939436.8716433153,
+    "new_existing_reserved_surface_km2": 18000.00000000004,
+    "annual_conditional_preys": {
+      "north-fish": 14001.76081403094,
+      "north-invert": 1163078.0487804909,
+      "west-game": 455000.0000000006,
+      "west-invert": 2571428.571428588
+    },
+    "new_supported_rows": 76,
+    "additional_humans": 0,
+    "additional_managed_livestock": 0,
+    "additional_surface_km2": 0,
+    "physical_verified": false,
+    "global_feasible": false,
+    "baseline_changed": false,
+    "owner": {
+      "annual_brain_equivalent": 104285.71428571429,
+      "annual_humanoid_flesh_kg": 30279791.666666664,
+      "eligible_events": 0
+    },
+    "holds": [
+      "Source-specific dietary energy, nutrient assimilation, actual fungal growth and food chemistry unverified; dark kelp has no photosynthetic energy credit.",
+      "Proposed karst, runoff, cavities, local shafts, oxygen, food delivery routes and settling/disposal not surveyed. Existing city/cavemen spring/ventilator and R18 fish allocations all reserved; no spare access granted.",
+      "Wet basin fingerling pools, associated captives, separate territories and settlement identity need physical accommodation. Predator renewal/size-specific demand unknown.",
+      "Large purple worms, piercers, umber hulks, specialized fungi/hosts and other cave ambush diets remain unclosed. Optional habitats not forced underground.",
+      "No eligible independent illithid/grimlock food event verified; literal nonreplacement exception separate; no demographic losses, compulsory individuals or source-free magic credited.",
+      "Astral crop & animal proxy, remaining R20 terrestrial deficits and all unrelated specialized obligations deferred. No M4."
+    ],
+    "manifest": "research/reconciliation/v121c_subterranean_candidate.json",
+    "detail": "research/reconciliation/v121c_subterranean_detail.json.gz",
+    "replay": "research/reconciliation/v121c_subterranean_replay.json",
+    "report": "docs/SUBTERRANEAN_CLOSURE_V121C.md",
+    "verification": "bash scripts/verify_subterranean_closure_v121c.sh /authorized/MM.pdf",
+    "no_m4": true,
+    "deferred": [
+      "Astral production",
+      "remaining terrestrial deficits",
+      "physical underground infrastructure",
+      "specialized dependency holds"
+    ]
   }
 }
