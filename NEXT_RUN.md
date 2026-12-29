@@ -1,3 +1,32 @@
+# Next run — V121b M3-R20 wetland and terrestrial prey (conditional)
+
+Read docs/PREY_CLOSURE_V121B.md, manifest, compressed detail and two-year
+replay. Preserve V119w/V120h, Option A, owner decisions/biological
+exceptions, 26M km², 1 g, V121a and every earlier witness/failure.
+No active baseline change. Source and 2,554 original residual IDs retained.
+V121b reference provides conditional 1,040.524t animal-equivalent and
+45.925t forage/year, no crop/fish proxy credit. Remaining global
+5,771.729t animal, 1,464.966t forage, 260.750t crops, 585.830t fish.
+Scoped animal deficits: bullywug 975.354t, death dog 352.648t, thri-kreen
+73.060t, giant troll 0t conditional, main-island tasloi 40.846t plus
+4.403t animal and 11.323t forage unplaced. Lower/reference/favourable
+branches exclusive; reference only, not owner adoption. All 243 groups
+explicit; death dog 585 original/680 conditional remote desert, prior
+R19 food remains local; thri-kreen same 299 moved conditionally from held
+mountain site to already reserved desert. No new planet area, no added
+human or managed livestock. Model 63,334km² existing land and 22,664km²
+separate existing freshwater slices, 9.468M opening wild prey equivalents
+(not census/necessary support). Preserve R19 parent shared feed/water,
+fish catch and expiry; actual co-location, nutrition and competition held.
+Bullywug five shore districts, one season per patch, protected breeding
+refugia uncertain, not voluntary harvest limits. Q1/Q4 production and
+labour deficits; Q2/Q3 existing labour binds. See report quantified
+alternatives. Underground systems and Astral production explicitly
+deferred, not a global M3 pass. Stop before M4; next only by owner direction.
+Verify: bash scripts/verify_prey_closure_v121b.sh /authorized/MM.pdf
+
+## Retained V121a handoff (historical)
+
 # Next run — V121a M3-R19 creature-specific closure (conditional)
 
 Read docs/CREATURE_CLOSURE_V121A.md, manifest, ranked detail and two-year

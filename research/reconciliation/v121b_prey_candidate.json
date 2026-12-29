@@ -1,0 +1,1418 @@
+{
+  "active": false,
+  "additional_existing_fishery_slice_km2": 22663.669016085445,
+  "additional_humans": 0,
+  "additional_managed_livestock": 0,
+  "additional_surface_km2": 0,
+  "baseline_changed": false,
+  "before_kg": {
+    "RES:animal_edible": 6812253.139340873,
+    "RES:crop_dry": 260750.15451730444,
+    "RES:fish_edible": 585829.9332122047,
+    "RES:forage_dry": 1510890.8652578897
+  },
+  "conditional_credit_kg": {
+    "RES:animal_edible": 1040524.3741619341,
+    "RES:crop_dry": 0.0,
+    "RES:fish_edible": 0.0,
+    "RES:forage_dry": 45924.89855049493
+  },
+  "conditional_new_wild_support_opening_head": 9468185.868918534,
+  "credited_rows": 426,
+  "deferred": [
+    "underground systems",
+    "Astral production",
+    "unplaced tasloi",
+    "other mandatory resource/physical obligations"
+  ],
+  "detail": "research/reconciliation/v121b_prey_detail.json.gz",
+  "detail_sha256": "9788cd94c56c300399c49085cb4172dc4a46c1934155579ec6ea0249d9a00aca",
+  "global_feasible": false,
+  "gravity_g": 1,
+  "holds": [
+    "No source evidence of voluntary sustainable bullywug quotas; physically inaccessible breeding refuges and catch-limited rotation are conditional. Full breeding-stock depletion fails replacement.",
+    "Water/food access, precise group occupancy and local competition remain unverified; no actual territory claimed.",
+    "Conditional source-compatible thri-kreen and remote dog group placement overlays, active geometry unchanged.",
+    "Existing R19 terminal and all unrelated obligations preserved; no magical or mandatory identity prey."
+  ],
+  "inputs": {
+    "v119w_groups_1.json": "e9f985606d82adee2fa6e1f145dada704fdc59e7508d390adfb7dd1d2c135250",
+    "v119w_groups_8.json": "3f665aab063321ef9f88668987809482cf294abaaff3d6c707f47c6c41794e0b",
+    "v119w_mandatory_census.json": "cec1601ad9ee136b39a754bee3e0e33b06bc98a5e1187355e89eda77e838923b",
+    "v120t_resource_closure_ledger.json.gz": "3706d1d60f0cb3a2eeab3c9197b1ec6afd2cd64e239ff5d890adc3b55d1e1d0e",
+    "v120y_physical_geometry.json.gz": "f84d7170fa7035a26f6dd203c5051faf9fac7c832fcaff6bd85a921c6239a32e",
+    "v120z_ordinary_detail.json.gz": "cfb1481d1dca7ad84fd7e5497b2858a8ed45dd4737a71830b65314ff2b8adec1",
+    "v121a_creature_detail.json.gz": "7a7abd83b0e8e81448fe639093c97d6d40263ee62e18eae7dcb0572ca6e28603"
+  },
+  "new_native_land_km2": 63333.74966865983,
+  "parent": "V121a",
+  "physical_verified": false,
+  "radius_km": 1438.406847937898,
+  "remaining_kg": {
+    "RES:animal_edible": 5771728.765178998,
+    "RES:crop_dry": 260750.15451730444,
+    "RES:fish_edible": 585829.9332122047,
+    "RES:forage_dry": 1464965.9667073914
+  },
+  "replay": "research/reconciliation/v121b_prey_replay.json",
+  "scenarios": [
+    {
+      "remaining_by_region_kg": {
+        "bully-0": {
+          "RES:animal_edible": 187413.56995524192,
+          "RES:forage_dry": 0
+        },
+        "bully-1": {
+          "RES:animal_edible": 207944.0764892684,
+          "RES:forage_dry": 0
+        },
+        "bully-2": {
+          "RES:animal_edible": 192681.0271208886,
+          "RES:forage_dry": 0
+        },
+        "bully-3": {
+          "RES:animal_edible": 210552.4863274335,
+          "RES:forage_dry": 0
+        },
+        "bully-4": {
+          "RES:animal_edible": 213048.57743142813,
+          "RES:forage_dry": 0
+        },
+        "dog-local": {
+          "RES:animal_edible": 232859.3523220235,
+          "RES:forage_dry": 0
+        },
+        "dog-remote": {
+          "RES:animal_edible": 269520.8515666572,
+          "RES:forage_dry": 0
+        },
+        "kreen": {
+          "RES:animal_edible": 149891.1948702678,
+          "RES:forage_dry": 0
+        },
+        "tasloi": {
+          "RES:animal_edible": 79258.79298283183,
+          "RES:forage_dry": 1811.388559073439
+        },
+        "troll": {
+          "RES:animal_edible": 2536.562891528287,
+          "RES:forage_dry": 0
+        }
+      },
+      "scenario": "lower"
+    },
+    {
+      "remaining_by_region_kg": {
+        "bully-0": {
+          "RES:animal_edible": 177429.470473561,
+          "RES:forage_dry": 0
+        },
+        "bully-1": {
+          "RES:animal_edible": 202497.25268874288,
+          "RES:forage_dry": 0
+        },
+        "bully-2": {
+          "RES:animal_edible": 188862.92973909853,
+          "RES:forage_dry": 0
+        },
+        "bully-3": {
+          "RES:animal_edible": 203542.3528849234,
+          "RES:forage_dry": 0
+        },
+        "bully-4": {
+          "RES:animal_edible": 203022.05958496302,
+          "RES:forage_dry": 0
+        },
+        "dog-local": {
+          "RES:animal_edible": 177931.6908911478,
+          "RES:forage_dry": 0
+        },
+        "dog-remote": {
+          "RES:animal_edible": 174715.82644324706,
+          "RES:forage_dry": 0
+        },
+        "kreen": {
+          "RES:animal_edible": 73060.37079719937,
+          "RES:forage_dry": 0
+        },
+        "tasloi": {
+          "RES:animal_edible": 40845.91268195803,
+          "RES:forage_dry": 0.0
+        },
+        "troll": {
+          "RES:animal_edible": 0.0,
+          "RES:forage_dry": 0
+        }
+      },
+      "scenario": "reference"
+    },
+    {
+      "remaining_by_region_kg": {
+        "bully-0": {
+          "RES:animal_edible": 177429.470473561,
+          "RES:forage_dry": 0
+        },
+        "bully-1": {
+          "RES:animal_edible": 196249.69923549055,
+          "RES:forage_dry": 0
+        },
+        "bully-2": {
+          "RES:animal_edible": 184483.53940887435,
+          "RES:forage_dry": 0
+        },
+        "bully-3": {
+          "RES:animal_edible": 195501.66991069395,
+          "RES:forage_dry": 0
+        },
+        "bully-4": {
+          "RES:animal_edible": 191521.5579183338,
+          "RES:forage_dry": 0
+        },
+        "dog-local": {
+          "RES:animal_edible": 132970.55290554764,
+          "RES:forage_dry": 0
+        },
+        "dog-remote": {
+          "RES:animal_edible": 65973.65232733541,
+          "RES:forage_dry": 0
+        },
+        "kreen": {
+          "RES:animal_edible": 13937.10270062415,
+          "RES:forage_dry": 0
+        },
+        "tasloi": {
+          "RES:animal_edible": 6315.660765393539,
+          "RES:forage_dry": 0.0
+        },
+        "troll": {
+          "RES:animal_edible": 0.0,
+          "RES:forage_dry": 0
+        }
+      },
+      "scenario": "favourable"
+    }
+  ],
+  "scope_work": [
+    {
+      "additional_work_water_l": 23967.762296292865,
+      "available_days": 15737.656471945122,
+      "collection_bound_km": 129.48713984013634,
+      "credit_kg": {
+        "RES:animal_edible": 30515.367461597627,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 75447.45851385234,
+        "RES:forage_dry": 0
+      },
+      "eligible": 438.75,
+      "live_capture_work_lower_days_if_full_demand": 17696.823732725334,
+      "movement_days": 11,
+      "necessary_capture_productivity_multiplier": 1.124489136249272,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 2.4724414218114843,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 7157.631148146433,
+      "prior_days": 7384.468528054875,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 30515.367461597627,
+        "RES:forage_dry": 0
+      },
+      "quarter": 0,
+      "region": "dog-local",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 23967.762296292865,
+      "available_days": 15103.168273924543,
+      "collection_bound_km": 129.48713984013634,
+      "credit_kg": {
+        "RES:animal_edible": 30515.367461597627,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 72742.4238296246,
+        "RES:forage_dry": 0
+      },
+      "eligible": 438.75,
+      "live_capture_work_lower_days_if_full_demand": 17062.335534704755,
+      "movement_days": 11,
+      "necessary_capture_productivity_multiplier": 1.12971895864808,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 2.3837964239220795,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 7157.631148146433,
+      "prior_days": 8018.956726075454,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 30515.367461597627,
+        "RES:forage_dry": 0
+      },
+      "quarter": 1,
+      "region": "dog-local",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 23967.762296292865,
+      "available_days": 15949.15253795198,
+      "collection_bound_km": 129.48713984013634,
+      "credit_kg": {
+        "RES:animal_edible": 30515.367461597627,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 76349.13674192825,
+        "RES:forage_dry": 0
+      },
+      "eligible": 438.75,
+      "live_capture_work_lower_days_if_full_demand": 17908.31979873219,
+      "movement_days": 11,
+      "necessary_capture_productivity_multiplier": 1.122838329881055,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 2.501989754441286,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 7157.631148146433,
+      "prior_days": 7172.972462048016,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 30515.367461597627,
+        "RES:forage_dry": 0
+      },
+      "quarter": 2,
+      "region": "dog-local",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 23967.762296292865,
+      "available_days": 15833.285405938263,
+      "collection_bound_km": 129.48713984013634,
+      "credit_kg": {
+        "RES:animal_edible": 30515.367461597627,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 75454.14165213311,
+        "RES:forage_dry": 0
+      },
+      "eligible": 438.75,
+      "live_capture_work_lower_days_if_full_demand": 17698.391317935835,
+      "movement_days": 11,
+      "necessary_capture_productivity_multiplier": 1.1177965194322883,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 2.472660430751461,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 7157.631148146433,
+      "prior_days": 7595.964594061735,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 30515.367461597627,
+        "RES:forage_dry": 0
+      },
+      "quarter": 3,
+      "region": "dog-local",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 399048.1118382617,
+      "available_days": 30956.999999999996,
+      "collection_bound_km": 37.24594130077401,
+      "credit_kg": {
+        "RES:animal_edible": 52669.45840189452,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 96084.4467523975,
+        "RES:forage_dry": 0
+      },
+      "eligible": 510.0,
+      "live_capture_work_lower_days_if_full_demand": 22537.399550992377,
+      "movement_days": 3,
+      "necessary_capture_productivity_multiplier": 0.728022726717459,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 1.8242915281039107,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 12354.055919130848,
+      "prior_days": 0.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 52669.45840189452,
+        "RES:forage_dry": 0
+      },
+      "quarter": 0,
+      "region": "dog-remote",
+      "relocated_opening_water_l": 371280
+    },
+    {
+      "additional_work_water_l": 399048.1118382617,
+      "available_days": 30956.999999999996,
+      "collection_bound_km": 37.24594130077401,
+      "credit_kg": {
+        "RES:animal_edible": 52669.45840189452,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 96084.4467523975,
+        "RES:forage_dry": 0
+      },
+      "eligible": 510.0,
+      "live_capture_work_lower_days_if_full_demand": 22537.399550992377,
+      "movement_days": 3,
+      "necessary_capture_productivity_multiplier": 0.728022726717459,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 1.8242915281039107,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 12354.055919130848,
+      "prior_days": 0.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 52669.45840189452,
+        "RES:forage_dry": 0
+      },
+      "quarter": 1,
+      "region": "dog-remote",
+      "relocated_opening_water_l": 371280
+    },
+    {
+      "additional_work_water_l": 399048.1118382617,
+      "available_days": 30956.999999999996,
+      "collection_bound_km": 37.24594130077401,
+      "credit_kg": {
+        "RES:animal_edible": 52669.45840189452,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 96084.4467523975,
+        "RES:forage_dry": 0
+      },
+      "eligible": 510.0,
+      "live_capture_work_lower_days_if_full_demand": 22537.399550992377,
+      "movement_days": 3,
+      "necessary_capture_productivity_multiplier": 0.728022726717459,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 1.8242915281039107,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 12354.055919130848,
+      "prior_days": 0.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 52669.45840189452,
+        "RES:forage_dry": 0
+      },
+      "quarter": 2,
+      "region": "dog-remote",
+      "relocated_opening_water_l": 371280
+    },
+    {
+      "additional_work_water_l": 403128.1118382617,
+      "available_days": 31313.999999999996,
+      "collection_bound_km": 37.24594130077401,
+      "credit_kg": {
+        "RES:animal_edible": 52669.45840189452,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 97140.31979363262,
+        "RES:forage_dry": 0
+      },
+      "eligible": 510.0,
+      "live_capture_work_lower_days_if_full_demand": 22785.063282321957,
+      "movement_days": 3,
+      "necessary_capture_productivity_multiplier": 0.7276318350361487,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 1.8443386877534038,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 12354.055919130848,
+      "prior_days": 0.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 52669.45840189452,
+        "RES:forage_dry": 0
+      },
+      "quarter": 3,
+      "region": "dog-remote",
+      "relocated_opening_water_l": 375360
+    },
+    {
+      "additional_work_water_l": 144864.8207477461,
+      "available_days": 12495.209999999997,
+      "collection_bound_km": 45.62638017211135,
+      "credit_kg": {
+        "RES:animal_edible": 43372.239396087054,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 61468.46269238584,
+        "RES:forage_dry": 0
+      },
+      "eligible": 209.29999999999998,
+      "live_capture_work_lower_days_if_full_demand": 11313.213992463649,
+      "movement_days": 4,
+      "necessary_capture_productivity_multiplier": 0.9054040702368068,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 1.417230549961674,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 7982.620747746082,
+      "prior_days": 0.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 43372.239396087054,
+        "RES:forage_dry": 0
+      },
+      "quarter": 0,
+      "region": "kreen",
+      "relocated_opening_water_l": 136045
+    },
+    {
+      "additional_work_water_l": 144864.8207477461,
+      "available_days": 12495.209999999997,
+      "collection_bound_km": 45.62638017211135,
+      "credit_kg": {
+        "RES:animal_edible": 43372.239396087054,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 61468.46269238584,
+        "RES:forage_dry": 0
+      },
+      "eligible": 209.29999999999998,
+      "live_capture_work_lower_days_if_full_demand": 11313.213992463649,
+      "movement_days": 4,
+      "necessary_capture_productivity_multiplier": 0.9054040702368068,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 1.417230549961674,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 7982.620747746082,
+      "prior_days": 0.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 43372.239396087054,
+        "RES:forage_dry": 0
+      },
+      "quarter": 1,
+      "region": "kreen",
+      "relocated_opening_water_l": 136045
+    },
+    {
+      "additional_work_water_l": 144864.8207477461,
+      "available_days": 12495.209999999997,
+      "collection_bound_km": 45.62638017211135,
+      "credit_kg": {
+        "RES:animal_edible": 43372.239396087054,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 61468.46269238584,
+        "RES:forage_dry": 0
+      },
+      "eligible": 209.29999999999998,
+      "live_capture_work_lower_days_if_full_demand": 11313.213992463649,
+      "movement_days": 4,
+      "necessary_capture_productivity_multiplier": 0.9054040702368068,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 1.417230549961674,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 7982.620747746082,
+      "prior_days": 0.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 43372.239396087054,
+        "RES:forage_dry": 0
+      },
+      "quarter": 2,
+      "region": "kreen",
+      "relocated_opening_water_l": 136045
+    },
+    {
+      "additional_work_water_l": 146359.8207477461,
+      "available_days": 12641.719999999998,
+      "collection_bound_km": 45.62638017211135,
+      "credit_kg": {
+        "RES:animal_edible": 43372.239396087054,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 62143.940304390075,
+        "RES:forage_dry": 0
+      },
+      "eligible": 209.29999999999998,
+      "live_capture_work_lower_days_if_full_demand": 11437.535025347865,
+      "movement_days": 4,
+      "necessary_capture_productivity_multiplier": 0.9047451632647984,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 1.4328045120491648,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 7982.620747746082,
+      "prior_days": 0.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 43372.239396087054,
+        "RES:forage_dry": 0
+      },
+      "quarter": 3,
+      "region": "kreen",
+      "relocated_opening_water_l": 137540
+    },
+    {
+      "additional_work_water_l": 15154.570359599984,
+      "available_days": 2671.89,
+      "collection_bound_km": 100.30787418464097,
+      "credit_kg": {
+        "RES:animal_edible": 59736.36388377433,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 59736.36388377433,
+        "RES:forage_dry": 0
+      },
+      "eligible": 50.7,
+      "live_capture_work_lower_days_if_full_demand": 2473.2140719199965,
+      "movement_days": 11,
+      "necessary_capture_productivity_multiplier": 0.9256421753590143,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 0.3984097483222763,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 2473.2140719199965,
+      "prior_days": 0.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 149937.0036384079,
+        "RES:forage_dry": 0
+      },
+      "quarter": 0,
+      "region": "troll",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 15154.570359599984,
+      "available_days": 2671.89,
+      "collection_bound_km": 100.30787418464097,
+      "credit_kg": {
+        "RES:animal_edible": 59736.36388377433,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 59736.36388377433,
+        "RES:forage_dry": 0
+      },
+      "eligible": 50.7,
+      "live_capture_work_lower_days_if_full_demand": 2473.2140719199965,
+      "movement_days": 11,
+      "necessary_capture_productivity_multiplier": 0.9256421753590143,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 0.5735643389686768,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 2473.2140719199965,
+      "prior_days": 0.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 104149.36882440423,
+        "RES:forage_dry": 0
+      },
+      "quarter": 1,
+      "region": "troll",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 15154.570359599984,
+      "available_days": 2671.89,
+      "collection_bound_km": 100.30787418464097,
+      "credit_kg": {
+        "RES:animal_edible": 59736.36388377433,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 59736.36388377433,
+        "RES:forage_dry": 0
+      },
+      "eligible": 50.7,
+      "live_capture_work_lower_days_if_full_demand": 2473.2140719199965,
+      "movement_days": 11,
+      "necessary_capture_productivity_multiplier": 0.9256421753590143,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 0.5206494420658024,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 2473.2140719199965,
+      "prior_days": 0.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 114734.32804759355,
+        "RES:forage_dry": 0
+      },
+      "quarter": 2,
+      "region": "troll",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 15290.461242672509,
+      "available_days": 2707.3799999999997,
+      "collection_bound_km": 100.30787418464097,
+      "credit_kg": {
+        "RES:animal_edible": 60392.80744293669,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 60392.80744293669,
+        "RES:forage_dry": 0
+      },
+      "eligible": 50.7,
+      "live_capture_work_lower_days_if_full_demand": 2500.392248534502,
+      "movement_days": 11,
+      "necessary_capture_productivity_multiplier": 0.9235468417933582,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 0.3225853955096183,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 2500.392248534502,
+      "prior_days": 0.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 187214.94613086415,
+        "RES:forage_dry": 0
+      },
+      "quarter": 3,
+      "region": "troll",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 42027.31677500434,
+      "available_days": 88925.23443167511,
+      "collection_bound_km": 73.21573919216303,
+      "credit_kg": {
+        "RES:animal_edible": 26162.195099174794,
+        "RES:forage_dry": 17774.765345766053
+      },
+      "demand_kg": {
+        "RES:animal_edible": 36313.77391382456,
+        "RES:forage_dry": 17774.765345766053
+      },
+      "eligible": 3253.25,
+      "live_capture_work_lower_days_if_full_demand": 13055.854304039112,
+      "movement_days": 9,
+      "necessary_capture_productivity_multiplier": 0.14681832876212947,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 1.388024734781141,
+        "RES:forage_dry": 0.5036655819618155
+      },
+      "new_work_days": 12748.066775004345,
+      "prior_days": 74225.25306832488,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 26162.195099174794,
+        "RES:forage_dry": 35290.80799313703
+      },
+      "quarter": 0,
+      "region": "tasloi",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 36571.361524650994,
+      "available_days": 83760.65284373457,
+      "collection_bound_km": 73.21573919216303,
+      "credit_kg": {
+        "RES:animal_edible": 22556.931649587088,
+        "RES:forage_dry": 0.0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 32587.10477156485,
+        "RES:forage_dry": 0
+      },
+      "eligible": 3253.25,
+      "live_capture_work_lower_days_if_full_demand": 7865.852875894963,
+      "movement_days": 9,
+      "necessary_capture_productivity_multiplier": 0.0939086863442868,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 1.4446603499887525,
+        "RES:forage_dry": 0.0
+      },
+      "new_work_days": 7292.111524650997,
+      "prior_days": 79389.83465626542,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 22556.931649587088,
+        "RES:forage_dry": 45134.93585939104
+      },
+      "quarter": 1,
+      "region": "tasloi",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 35988.614199825395,
+      "available_days": 83323.59235011536,
+      "collection_bound_km": 73.21573919216303,
+      "credit_kg": {
+        "RES:animal_edible": 20754.299924793235,
+        "RES:forage_dry": 0.0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 30723.770200434996,
+        "RES:forage_dry": 0
+      },
+      "eligible": 3253.25,
+      "live_capture_work_lower_days_if_full_demand": 7416.082462173964,
+      "movement_days": 9,
+      "necessary_capture_productivity_multiplier": 0.0890033933128148,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 1.4803568567365726,
+        "RES:forage_dry": 0.0
+      },
+      "new_work_days": 6709.364199825398,
+      "prior_days": 79826.89514988463,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 20754.299924793235,
+        "RES:forage_dry": 45134.93585939104
+      },
+      "quarter": 2,
+      "region": "tasloi",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 43948.96858854906,
+      "available_days": 92732.4041617797,
+      "collection_bound_km": 73.21573919216303,
+      "credit_kg": {
+        "RES:animal_edible": 24359.56337438094,
+        "RES:forage_dry": 28150.133204728772
+      },
+      "demand_kg": {
+        "RES:animal_edible": 35054.25384406968,
+        "RES:forage_dry": 28150.133204728772
+      },
+      "eligible": 3253.25,
+      "live_capture_work_lower_days_if_full_demand": 15256.231356606522,
+      "movement_days": 9,
+      "necessary_capture_productivity_multiplier": 0.16451888090802333,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 1.43903457156939,
+        "RES:forage_dry": 0.6381295256306552
+      },
+      "new_work_days": 14669.718588549058,
+      "prior_days": 72532.6958382203,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 24359.56337438094,
+        "RES:forage_dry": 44113.50999142119
+      },
+      "quarter": 3,
+      "region": "tasloi",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 33124.84873124298,
+      "available_days": 9420.92436562149,
+      "collection_bound_km": 198.2752203261809,
+      "credit_kg": {
+        "RES:animal_edible": 51187.02238654344,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 122579.34829688263,
+        "RES:forage_dry": 0
+      },
+      "eligible": 310.5,
+      "live_capture_work_lower_days_if_full_demand": 22560.61625095999,
+      "movement_days": 23,
+      "necessary_capture_productivity_multiplier": 2.3947348875114005,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 1.8811145602811818,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 9420.92436562149,
+      "prior_days": 8867.525634378511,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 65163.14895705232,
+        "RES:forage_dry": 0
+      },
+      "quarter": 0,
+      "region": "bully-0",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 23598.0,
+      "available_days": 0,
+      "collection_bound_km": 341.7618651462641,
+      "credit_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 9469.44163387686,
+        "RES:forage_dry": 0
+      },
+      "eligible": 310.5,
+      "live_capture_work_lower_days_if_full_demand": 1742.8420185049433,
+      "movement_days": 38,
+      "necessary_capture_productivity_multiplier": null,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 2.764850284192101,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 0.0,
+      "prior_days": 22729.96673748548,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 3424.9383006443204,
+        "RES:forage_dry": 0
+      },
+      "quarter": 1,
+      "region": "bully-0",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 14283.0,
+      "available_days": 0,
+      "collection_bound_km": 199.4542045240443,
+      "credit_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 499.4754696235569,
+        "RES:forage_dry": 0
+      },
+      "eligible": 310.5,
+      "live_capture_work_lower_days_if_full_demand": 91.9280005442129,
+      "movement_days": 23,
+      "necessary_capture_productivity_multiplier": null,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 0.13029367711338996,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 0.0,
+      "prior_days": 24454.960230611116,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 3833.459003454796,
+        "RES:forage_dry": 0
+      },
+      "quarter": 2,
+      "region": "bully-0",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 24219.0,
+      "available_days": 0,
+      "collection_bound_km": 345.9793549977537,
+      "credit_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 96068.22745972138,
+        "RES:forage_dry": 0
+      },
+      "eligible": 310.5,
+      "live_capture_work_lower_days_if_full_demand": 17681.26885761743,
+      "movement_days": 39,
+      "necessary_capture_productivity_multiplier": null,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 0.9655771240746415,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 0.0,
+      "prior_days": 14283.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 99493.06488778733,
+        "RES:forage_dry": 0
+      },
+      "quarter": 3,
+      "region": "bully-0",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 26251.43473397919,
+      "available_days": 10342.576620467285,
+      "collection_bound_km": 196.32167455487183,
+      "credit_kg": {
+        "RES:animal_edible": 31870.397693976804,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 130277.56823823276,
+        "RES:forage_dry": 0
+      },
+      "eligible": 330.0,
+      "live_capture_work_lower_days_if_full_demand": 23977.466546914,
+      "movement_days": 22,
+      "necessary_capture_productivity_multiplier": 2.318326218581176,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 4.08772960692781,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 5865.717366989595,
+      "prior_days": 9424.423379532718,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 31870.397693976804,
+        "RES:forage_dry": 0
+      },
+      "quarter": 0,
+      "region": "bully-1",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 20460.0,
+      "available_days": 0,
+      "collection_bound_km": 274.8601087776158,
+      "credit_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 10064.140866922267,
+        "RES:forage_dry": 0
+      },
+      "eligible": 330.0,
+      "live_capture_work_lower_days_if_full_demand": 1852.2958650777175,
+      "movement_days": 31,
+      "necessary_capture_productivity_multiplier": null,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 2.893512478633043,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 0.0,
+      "prior_days": 24157.45257124061,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 3478.1743438952726,
+        "RES:forage_dry": 0
+      },
+      "quarter": 1,
+      "region": "bully-1",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 14520.0,
+      "available_days": 0,
+      "collection_bound_km": 197.5006587527352,
+      "credit_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 530.8434942859059,
+        "RES:forage_dry": 0
+      },
+      "eligible": 330.0,
+      "live_capture_work_lower_days_if_full_demand": 97.70125661703787,
+      "movement_days": 22,
+      "necessary_capture_productivity_multiplier": null,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 0.29540119390743247,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 0.0,
+      "prior_days": 25990.778989055296,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 1797.0255545150305,
+        "RES:forage_dry": 0
+      },
+      "quarter": 2,
+      "region": "bully-1",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 24288.0,
+      "available_days": 1584.0,
+      "collection_bound_km": 279.07759862910535,
+      "credit_kg": {
+        "RES:animal_edible": 8606.400000000001,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 102101.49778327877,
+        "RES:forage_dry": 0
+      },
+      "eligible": 330.0,
+      "live_capture_work_lower_days_if_full_demand": 18791.68670857891,
+      "movement_days": 32,
+      "necessary_capture_productivity_multiplier": 11.863438578648301,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 2.702576623337464,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 1584.0,
+      "prior_days": 15180.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 37779.31656094607,
+        "RES:forage_dry": 0
+      },
+      "quarter": 3,
+      "region": "bully-1",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 23722.688880178594,
+      "available_days": 9825.447789443919,
+      "collection_bound_km": 194.60250593375315,
+      "credit_kg": {
+        "RES:animal_edible": 26972.938124485187,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 123763.68982632112,
+        "RES:forage_dry": 0
+      },
+      "eligible": 313.5,
+      "live_capture_work_lower_days_if_full_demand": 22778.593219568298,
+      "movement_days": 22,
+      "necessary_capture_productivity_multiplier": 2.318326218581176,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 4.588439318517263,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 4964.344440089297,
+      "prior_days": 8953.202210556083,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 26972.938124485187,
+        "RES:forage_dry": 0
+      },
+      "quarter": 0,
+      "region": "bully-2",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 16929.0,
+      "available_days": 0,
+      "collection_bound_km": 240.2296636632268,
+      "credit_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 9560.933823576153,
+        "RES:forage_dry": 0
+      },
+      "eligible": 313.5,
+      "live_capture_work_lower_days_if_full_demand": 1759.6810718238316,
+      "movement_days": 27,
+      "necessary_capture_productivity_multiplier": null,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 3.014827375899834,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 0.0,
+      "prior_days": 22949.57994267858,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 3171.303902838718,
+        "RES:forage_dry": 0
+      },
+      "quarter": 1,
+      "region": "bully-2",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 13794.0,
+      "available_days": 0,
+      "collection_bound_km": 195.78149013161655,
+      "credit_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 504.30131957161063,
+        "RES:forage_dry": 0
+      },
+      "eligible": 313.5,
+      "live_capture_work_lower_days_if_full_demand": 92.81619378618599,
+      "movement_days": 22,
+      "necessary_capture_productivity_multiplier": null,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 0.3337421447727516,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 0.0,
+      "prior_days": 24691.24003960253,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 1511.05075421324,
+        "RES:forage_dry": 0
+      },
+      "quarter": 2,
+      "region": "bully-2",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 23073.6,
+      "available_days": 2758.7999999999993,
+      "collection_bound_km": 244.4471535147164,
+      "credit_kg": {
+        "RES:animal_edible": 14989.48,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 96996.42289411483,
+        "RES:forage_dry": 0
+      },
+      "eligible": 313.5,
+      "live_capture_work_lower_days_if_full_demand": 17852.102373149966,
+      "movement_days": 28,
+      "necessary_capture_productivity_multiplier": 6.470966497444531,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 3.169794102192238,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 2758.7999999999993,
+      "prior_days": 14421.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 30600.22820631531,
+        "RES:forage_dry": 0
+      },
+      "quarter": 3,
+      "region": "bully-2",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 30182.423928770964,
+      "available_days": 10577.63518002336,
+      "collection_bound_km": 193.93728460380044,
+      "credit_kg": {
+        "RES:animal_edible": 41653.08500649447,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 133238.42206182895,
+        "RES:forage_dry": 0
+      },
+      "eligible": 337.5,
+      "live_capture_work_lower_days_if_full_demand": 24522.40896843477,
+      "movement_days": 22,
+      "necessary_capture_productivity_multiplier": 2.3183262185811757,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 3.1987647983589853,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 7666.211964385483,
+      "prior_days": 9638.614819976643,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 41653.08500649447,
+        "RES:forage_dry": 0
+      },
+      "quarter": 0,
+      "region": "bully-3",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 22950.0,
+      "available_days": 0,
+      "collection_bound_km": 303.2869321852834,
+      "credit_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 10292.8713411705,
+        "RES:forage_dry": 0
+      },
+      "eligible": 337.5,
+      "live_capture_work_lower_days_if_full_demand": 1894.3934983749382,
+      "movement_days": 34,
+      "necessary_capture_productivity_multiplier": null,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 2.248809947189609,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 0.0,
+      "prior_days": 24706.485584223352,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 4577.030332880618,
+        "RES:forage_dry": 0
+      },
+      "quarter": 1,
+      "region": "bully-3",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 14850.0,
+      "available_days": 0,
+      "collection_bound_km": 195.1162688016638,
+      "credit_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 542.9081191560401,
+        "RES:forage_dry": 0
+      },
+      "eligible": 337.5,
+      "live_capture_work_lower_days_if_full_demand": 99.92173972197055,
+      "movement_days": 22,
+      "necessary_capture_productivity_multiplier": null,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 0.23129263128493438,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 0.0,
+      "prior_days": 26581.478511533824,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 2347.278061302437,
+        "RES:forage_dry": 0
+      },
+      "quarter": 2,
+      "region": "bully-3",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 24839.999999999996,
+      "available_days": 607.4999999999982,
+      "collection_bound_km": 307.50442203677295,
+      "credit_kg": {
+        "RES:animal_edible": 3300.749999999991,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 104421.98636926238,
+        "RES:forage_dry": 0
+      },
+      "eligible": 337.5,
+      "live_capture_work_lower_days_if_full_demand": 19218.77049741025,
+      "movement_days": 35,
+      "necessary_capture_productivity_multiplier": 31.6358362097289,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 2.1229446493996575,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 607.4999999999982,
+      "prior_days": 15525.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 49187.33345157709,
+        "RES:forage_dry": 0
+      },
+      "quarter": 3,
+      "region": "bully-3",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 25337.650590155517,
+      "available_days": 7754.389229887845,
+      "collection_bound_km": 244.04644822043107,
+      "credit_kg": {
+        "RES:animal_edible": 22281.150769922497,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 120802.83600272491,
+        "RES:forage_dry": 0
+      },
+      "eligible": 306.0,
+      "live_capture_work_lower_days_if_full_demand": 22233.650798047525,
+      "movement_days": 28,
+      "necessary_capture_productivity_multiplier": 2.867234302909644,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 5.421750305904201,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 4100.825295077759,
+      "prior_days": 8739.010770112156,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 22281.150769922497,
+        "RES:forage_dry": 0
+      },
+      "quarter": 0,
+      "region": "bully-4",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 30600.0,
+      "available_days": 0,
+      "collection_bound_km": 442.3253206781726,
+      "credit_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 9332.20334932792,
+        "RES:forage_dry": 0
+      },
+      "eligible": 306.0,
+      "live_capture_work_lower_days_if_full_demand": 1717.5834385266105,
+      "movement_days": 50,
+      "necessary_capture_productivity_multiplier": null,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 14.493805920755038,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 0.0,
+      "prior_days": 22400.546929695836,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 643.8752802646725,
+        "RES:forage_dry": 0
+      },
+      "quarter": 1,
+      "region": "bully-4",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 17136.0,
+      "available_days": 0,
+      "collection_bound_km": 245.22543241829445,
+      "credit_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 492.2366947014763,
+        "RES:forage_dry": 0
+      },
+      "eligible": 306.0,
+      "live_capture_work_lower_days_if_full_demand": 90.5957106812533,
+      "movement_days": 28,
+      "necessary_capture_productivity_multiplier": null,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 0.3691210693682171,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 0.0,
+      "prior_days": 24100.540517123998,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 1333.5372471259427,
+        "RES:forage_dry": 0
+      },
+      "quarter": 2,
+      "region": "bully-4",
+      "relocated_opening_water_l": 0
+    },
+    {
+      "additional_work_water_l": 30600.0,
+      "available_days": 0,
+      "collection_bound_km": 446.54281052966223,
+      "credit_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0
+      },
+      "demand_kg": {
+        "RES:animal_edible": 94675.93430813121,
+        "RES:forage_dry": 0
+      },
+      "eligible": 306.0,
+      "live_capture_work_lower_days_if_full_demand": 17425.018584318623,
+      "movement_days": 50,
+      "necessary_capture_productivity_multiplier": null,
+      "necessary_production_multiplier": {
+        "RES:animal_edible": 2.544971827660533,
+        "RES:forage_dry": null
+      },
+      "new_work_days": 0.0,
+      "prior_days": 14076.0,
+      "production_only_cap_kg": {
+        "RES:animal_edible": 37201.17184761221,
+        "RES:forage_dry": 0
+      },
+      "quarter": 3,
+      "region": "bully-4",
+      "relocated_opening_water_l": 0
+    }
+  ],
+  "scoped_remaining_kg": {
+    "S0042": {
+      "RES:animal_edible": 975354.0653712888
+    },
+    "S0089": {
+      "RES:animal_edible": 352647.5173343949
+    },
+    "S0448": {
+      "RES:animal_edible": 45249.35509957779,
+      "RES:forage_dry": 11323.137645307874
+    },
+    "S0464": {
+      "RES:animal_edible": 0
+    },
+    "V7A019": {
+      "RES:animal_edible": 73060.37079719937
+    }
+  },
+  "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "surface_km2": 26000000.0,
+  "version": "V121b"
+}

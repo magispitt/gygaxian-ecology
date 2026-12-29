@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R19 V121a separate creature-specific candidate; scope accounting PASS, ordinary resource feasibility FAIL; physical/global feasibility UNVERIFIED; no M4",
+  "phase": "M3-R20 V121b separate scoped wetland and terrestrial prey candidate; scope accounting PASS; ordinary resource feasibility FAIL; physical/global accommodation UNVERIFIED; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -7370,6 +7370,69 @@
     "physical_verified": false,
     "global_feasible": false,
     "baseline_changed": false,
+    "no_m4": true
+  },
+  "v121b_prey_closure": {
+    "manifest": "research/reconciliation/v121b_prey_candidate.json",
+    "detail": "research/reconciliation/v121b_prey_detail.json.gz",
+    "replay": "research/reconciliation/v121b_prey_replay.json",
+    "report": "docs/PREY_CLOSURE_V121B.md",
+    "verification": "bash scripts/verify_prey_closure_v121b.sh /authorized/MM.pdf",
+    "surface_km2": 26000000.0,
+    "radius_km": 1438.406847937898,
+    "gravity_g": 1,
+    "before_kg": {
+      "RES:animal_edible": 6812253.139340873,
+      "RES:crop_dry": 260750.15451730444,
+      "RES:fish_edible": 585829.9332122047,
+      "RES:forage_dry": 1510890.8652578897
+    },
+    "conditional_credit_kg": {
+      "RES:animal_edible": 1040524.3741619341,
+      "RES:crop_dry": 0.0,
+      "RES:fish_edible": 0.0,
+      "RES:forage_dry": 45924.89855049493
+    },
+    "remaining_kg": {
+      "RES:animal_edible": 5771728.765178998,
+      "RES:crop_dry": 260750.15451730444,
+      "RES:fish_edible": 585829.9332122047,
+      "RES:forage_dry": 1464965.9667073914
+    },
+    "scoped_remaining_kg": {
+      "S0042": {
+        "RES:animal_edible": 975354.0653712888
+      },
+      "S0089": {
+        "RES:animal_edible": 352647.5173343949
+      },
+      "S0448": {
+        "RES:animal_edible": 45249.35509957779,
+        "RES:forage_dry": 11323.137645307874
+      },
+      "S0464": {
+        "RES:animal_edible": 0
+      },
+      "V7A019": {
+        "RES:animal_edible": 73060.37079719937
+      }
+    },
+    "conditional_new_wild_support_opening_head": 9468185.868918534,
+    "new_native_land_km2": 63333.74966865983,
+    "additional_existing_fishery_slice_km2": 22663.669016085445,
+    "credited_rows": 426,
+    "additional_humans": 0,
+    "additional_managed_livestock": 0,
+    "additional_surface_km2": 0,
+    "physical_verified": false,
+    "global_feasible": false,
+    "baseline_changed": false,
+    "deferred": [
+      "underground systems",
+      "Astral production",
+      "unplaced tasloi",
+      "other mandatory resource/physical obligations"
+    ],
     "no_m4": true
   }
 }
