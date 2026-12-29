@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R18 V120z separate ordinary food/access candidate; six local cohort and conditional fish-access accounting PASS; ordinary food and physical/global feasibility FAIL/UNVERIFIED; no M4",
+  "phase": "M3-R19 V121a separate creature-specific candidate; scope accounting PASS, ordinary resource feasibility FAIL; physical/global feasibility UNVERIFIED; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -7324,6 +7324,52 @@
     "global_feasibility": false,
     "active_baseline_unchanged": true,
     "minimum_proven": false,
+    "no_m4": true
+  },
+  "v121a_creature_closure": {
+    "manifest": "research/reconciliation/v121a_creature_candidate.json",
+    "detail": "research/reconciliation/v121a_creature_detail.json.gz",
+    "replay": "research/reconciliation/v121a_creature_replay.json",
+    "report": "docs/CREATURE_CLOSURE_V121A.md",
+    "verification": "bash scripts/verify_creature_closure_v121a.sh /authorized/MM.pdf",
+    "surface_km2": 26000000.0,
+    "radius_km": 1438.406847937898,
+    "gravity_g": 1,
+    "before_kg": {
+      "RES:animal_edible": 6547504.420897747,
+      "RES:crop_dry": 334641.51137283666,
+      "RES:fish_edible": 626941.4381340266,
+      "RES:forage_dry": 2492582.5793507122
+    },
+    "corrected_required_kg": {
+      "RES:animal_edible": 7085213.589976006,
+      "RES:crop_dry": 334641.51137283666,
+      "RES:fish_edible": 626941.4381340266,
+      "RES:forage_dry": 2031689.0058550297
+    },
+    "conditional_credit_kg": {
+      "RES:animal_edible": 272960.4506351407,
+      "RES:crop_dry": 73891.35685553221,
+      "RES:fish_edible": 41111.5049218215,
+      "RES:forage_dry": 520798.14059716434
+    },
+    "remaining_kg": {
+      "RES:animal_edible": 6812253.139340873,
+      "RES:crop_dry": 260750.15451730444,
+      "RES:fish_edible": 585829.9332122047,
+      "RES:forage_dry": 1510890.8652578897
+    },
+    "conditional_new_wild_support_equivalent_opening_head": 1528356.9540052388,
+    "conditional_used_native_land_km2": 20496.66141505246,
+    "conditional_reused_freshwater_km2": 2897.7999668546818,
+    "credited_rows": 560,
+    "conditionally_closed_rows": 102,
+    "additional_humans": 0,
+    "additional_managed_livestock": 0,
+    "additional_surface_km2": 0,
+    "physical_verified": false,
+    "global_feasible": false,
+    "baseline_changed": false,
     "no_m4": true
   }
 }

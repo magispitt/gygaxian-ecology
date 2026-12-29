@@ -1,0 +1,77 @@
+{
+  "version": "V121a",
+  "physical_verified": false,
+  "all_scope_allocations_pass": true,
+  "validation": {
+    "periods": [
+      {
+        "period": "Y0Q1",
+        "stock_rows": 28,
+        "demands": 110,
+        "unmet_demands": 0,
+        "unknown_demands": 0,
+        "max_residual": 4.656612873077393e-10
+      },
+      {
+        "period": "Y0Q2",
+        "stock_rows": 28,
+        "demands": 116,
+        "unmet_demands": 0,
+        "unknown_demands": 0,
+        "max_residual": 3.725290298461914e-9
+      },
+      {
+        "period": "Y0Q3",
+        "stock_rows": 28,
+        "demands": 116,
+        "unmet_demands": 0,
+        "unknown_demands": 0,
+        "max_residual": 3.725290298461914e-9
+      },
+      {
+        "period": "Y0Q4",
+        "stock_rows": 28,
+        "demands": 220,
+        "unmet_demands": 0,
+        "unknown_demands": 0,
+        "max_residual": 3.725290298461914e-9
+      },
+      {
+        "period": "Y1Q1",
+        "stock_rows": 28,
+        "demands": 110,
+        "unmet_demands": 0,
+        "unknown_demands": 0,
+        "max_residual": 4.656612873077393e-10
+      },
+      {
+        "period": "Y1Q2",
+        "stock_rows": 28,
+        "demands": 116,
+        "unmet_demands": 0,
+        "unknown_demands": 0,
+        "max_residual": 3.725290298461914e-9
+      },
+      {
+        "period": "Y1Q3",
+        "stock_rows": 28,
+        "demands": 116,
+        "unmet_demands": 0,
+        "unknown_demands": 0,
+        "max_residual": 3.725290298461914e-9
+      },
+      {
+        "period": "Y1Q4",
+        "stock_rows": 28,
+        "demands": 220,
+        "unmet_demands": 0,
+        "unknown_demands": 0,
+        "max_residual": 3.725290298461914e-9
+      }
+    ],
+    "unresolved_holds": 2,
+    "all_finite_demands_met": true
+  },
+  "annual_actual_kg": 984037.599004004,
+  "global_food_feasibility": false
+}

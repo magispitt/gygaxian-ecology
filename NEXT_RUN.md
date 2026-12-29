@@ -1,3 +1,31 @@
+# Next run — V121a M3-R19 creature-specific closure (conditional)
+
+Read docs/CREATURE_CLOSURE_V121A.md, manifest, ranked detail and two-year
+replay. Preserve Option A, V119w/V120h, 26M km², 1 g, owner populations,
+V120s conventions/exceptions, historical artifacts and V120z fish witness.
+No active baseline change. All 2,554 residual IDs reconciled using
+R18_remaining_kg (NOT the pre-R18 remaining_kg). Death dog 460.894t dry
+forage proxy retyped to 537.709t animal on equal gross-energy basis.
+New conditional annual credits 272.960t animal, 520.798t forage, 73.891t
+crop, 41.112t fish equivalent; 560 rows receive credits, 102 close numerically.
+Remaining 6,812.253t animal, 1,510.891t forage, 260.750t crops, 585.830t fish.
+Nine nonoverlapping scoped producer lanes: 20,496.661km² existing reserved
+land and 2,897.800km² separate existing freshwater slice. 1,528,357
+conditional wild prey head equivalents opening, no new managed livestock
+or human support, no new planetary area. Existing fish harvest retained;
+R18 28.467t access comparator unchanged. Two annual cycles of scoped
+accounting pass, not demonstrated actual dietary/access/physical feasibility.
+Material unresolved: bullywug 1,176.215t, death dog 685.387t, kuo-toa 402.717t
+animal, cave edge and giant seasonal deficits. Astral 211.374t crop proxy
+native chamber mechanism confirmed but finite carbon/energy, water and
+nutrient inputs held; separately Prime fortress 35.804t gith crop, no
+duplicate Limbo demand. Source-compatible prey and regional support
+constraints, cave water/ventilation and actual receipt still held.
+No new decisions or R20/M4 begun. Next only by owner direction.
+Verify: bash scripts/verify_creature_closure_v121a.sh /authorized/MM.pdf
+
+## Retained V120z handoff (historical)
+
 # Next run — V120z M3-R18 ordinary closure (conditional)
 
 Read docs/ORDINARY_CLOSURE_V120Z.md and the V120z manifest/detail/two

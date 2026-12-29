@@ -1,0 +1,165 @@
+{
+  "active": false,
+  "additional_humans": 0,
+  "additional_managed_livestock": 0,
+  "additional_surface_km2": 0,
+  "analytical_bounds": {
+    "astral": {
+      "chamber_floor_m2_at_5kg_m2_y": 59184.749999999985,
+      "credit_kg": 0,
+      "crop_proxy_kg_y": 211374.10714285713,
+      "dry_substrate_kg_y_at_yield_0_1": 2959237.5,
+      "dry_substrate_kg_y_at_yield_0_2": 1479618.75,
+      "edible_dry_kg_y": 295923.74999999994,
+      "fungal_dry_energy_MJ_kg_assumed": 10,
+      "hold": "p153\u2013154 native cultivation established; finite carbon/energy, water, crop quality and associated animal supply unknown. No transfer from Prime or Limbo.",
+      "water_l_y_at_10L_kg": 2959237.5
+    },
+    "kuo_toa": {
+      "animal_kg_y": 402716.6666666667,
+      "conditional_area_km2_at_50kg_edible_km2_y": 9665.2,
+      "credit_kg": 0,
+      "fish_energy_equiv_kg_y": 483260.0,
+      "organic_input_and_oxygen": "unfunded; no cave water-column or throughflow certificate, no fish credit",
+      "oxygenated_volume_m3_at_15m": 144978000000.0,
+      "productive_volume_m3_at_10m": 96652000000.0
+    },
+    "prime_gith": {
+      "credit_kg": 73891.3568555322,
+      "crop_proxy_kg_y": 35804.17885875351,
+      "hold": "Prime fortress populations not extraplanar; local producer and access held. Limbo not charged twice."
+    }
+  },
+  "baseline_changed": false,
+  "before_kg": {
+    "RES:animal_edible": 6547504.420897747,
+    "RES:crop_dry": 334641.51137283666,
+    "RES:fish_edible": 626941.4381340266,
+    "RES:forage_dry": 2492582.5793507122
+  },
+  "conditional_credit_kg": {
+    "RES:animal_edible": 272960.4506351407,
+    "RES:crop_dry": 73891.35685553221,
+    "RES:fish_edible": 41111.5049218215,
+    "RES:forage_dry": 520798.14059716434
+  },
+  "conditional_new_wild_support_equivalent_opening_head": 1528356.9540052388,
+  "conditional_reused_freshwater_km2": 2897.7999668546818,
+  "conditional_used_native_land_km2": 20496.66141505246,
+  "conditionally_closed_rows": 102,
+  "corrected_required_kg": {
+    "RES:animal_edible": 7085213.589976006,
+    "RES:crop_dry": 334641.51137283666,
+    "RES:fish_edible": 626941.4381340266,
+    "RES:forage_dry": 2031689.0058550297
+  },
+  "credited_rows": 560,
+  "detail": "research/reconciliation/v121a_creature_detail.json.gz",
+  "detail_sha256": "7a7abd83b0e8e81448fe639093c97d6d40263ee62e18eae7dcb0572ca6e28603",
+  "domains": [
+    {
+      "area_km2": 2897.7999668546818,
+      "capture_sensitivity_20pct_lower_access_upper_kg_y": 39536.1918037812,
+      "conditional_supply_kg_y": 49420.2397547265,
+      "id": "R19:western-fish",
+      "max_season_support_prey_equivalent_head": null,
+      "opening_support_prey_equivalent_head": null,
+      "tile": "tile:0253"
+    },
+    {
+      "area_km2": 1386.3671685417942,
+      "capture_sensitivity_20pct_lower_access_upper_kg_y": 19059.5215398092,
+      "conditional_supply_kg_y": 19932.250503399762,
+      "id": "R19:wetland-game",
+      "max_season_support_prey_equivalent_head": 542762.7464841125,
+      "opening_support_prey_equivalent_head": 259943.8441015864,
+      "tile": "tile:0261"
+    },
+    {
+      "area_km2": 4699.912577930206,
+      "capture_sensitivity_20pct_lower_access_upper_kg_y": 25246.9903861255,
+      "conditional_supply_kg_y": 31558.73798265687,
+      "id": "R19:desert-game",
+      "max_season_support_prey_equivalent_head": 211496.0660068593,
+      "opening_support_prey_equivalent_head": 169196.8528054874,
+      "tile": "tile:0201"
+    },
+    {
+      "area_km2": 1424.4934606848008,
+      "capture_sensitivity_20pct_lower_access_upper_kg_y": 447426.07003472676,
+      "conditional_supply_kg_y": 520798.14059716393,
+      "id": "R19:island-edible-plants",
+      "max_season_support_prey_equivalent_head": null,
+      "opening_support_prey_equivalent_head": null,
+      "tile": "tile:0220"
+    },
+    {
+      "area_km2": 1165.4946496511977,
+      "capture_sensitivity_20pct_lower_access_upper_kg_y": 68570.71221757862,
+      "conditional_supply_kg_y": 85713.39027197321,
+      "id": "R19:island-game",
+      "max_season_support_prey_equivalent_head": 437060.49361919914,
+      "opening_support_prey_equivalent_head": 349648.3948953593,
+      "tile": "tile:0220"
+    },
+    {
+      "area_km2": 5492.605829436624,
+      "capture_sensitivity_20pct_lower_access_upper_kg_y": 75053.80161118146,
+      "conditional_supply_kg_y": 93526.19656814111,
+      "id": "R19:cave-edge-game",
+      "max_season_support_prey_equivalent_head": 1290213.1093346628,
+      "opening_support_prey_equivalent_head": 617918.1558116202,
+      "tile": "tile:0249"
+    },
+    {
+      "area_km2": 1119.4133152519091,
+      "capture_sensitivity_20pct_lower_access_upper_kg_y": 139988.8971967608,
+      "conditional_supply_kg_y": 147782.7137110644,
+      "id": "R19:prime-fortress-plants",
+      "max_season_support_prey_equivalent_head": null,
+      "opening_support_prey_equivalent_head": null,
+      "tile": "tile:0522"
+    },
+    {
+      "area_km2": 4292.490791986201,
+      "capture_sensitivity_20pct_lower_access_upper_kg_y": 34259.587434851266,
+      "conditional_supply_kg_y": 34259.587434851266,
+      "id": "R19:giant-mountain-ungulates",
+      "max_season_support_prey_equivalent_head": 68679.8526717792,
+      "opening_support_prey_equivalent_head": 51509.889503834405,
+      "tile": "tile:0481"
+    },
+    {
+      "area_km2": 915.8836215697273,
+      "capture_sensitivity_20pct_lower_access_upper_kg_y": 837.073744024532,
+      "conditional_supply_kg_y": 1046.3421800306648,
+      "id": "R19:prime-fortress-game",
+      "max_season_support_prey_equivalent_head": 167331.93766078918,
+      "opening_support_prey_equivalent_head": 80139.81688735115,
+      "tile": "tile:0522"
+    }
+  ],
+  "existing_access_witness_kg_y": 28467.188405360706,
+  "global_feasible": false,
+  "gravity_g": 1,
+  "indexed_rows": 2554,
+  "input_sha256": {
+    "v120t_resource_closure_ledger.json.gz": "3706d1d60f0cb3a2eeab3c9197b1ec6afd2cd64e239ff5d890adc3b55d1e1d0e",
+    "v120y_physical_geometry.json.gz": "f84d7170fa7035a26f6dd203c5051faf9fac7c832fcaff6bd85a921c6239a32e",
+    "v120z_fish_replay.json": "be78095eef76e0411a325feb1e479c07cf0521a173841d08087564f7fa86d2ac",
+    "v120z_ordinary_detail.json.gz": "cfb1481d1dca7ad84fd7e5497b2858a8ed45dd4737a71830b65314ff2b8adec1"
+  },
+  "parent": "V120z",
+  "physical_verified": false,
+  "radius_km": 1438.406847937898,
+  "remaining_kg": {
+    "RES:animal_edible": 6812253.139340873,
+    "RES:crop_dry": 260750.15451730444,
+    "RES:fish_edible": 585829.9332122047,
+    "RES:forage_dry": 1510890.8652578897
+  },
+  "replay": "research/reconciliation/v121a_creature_replay.json",
+  "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "surface_km2": 26000000.0,
+  "version": "V121a"
+}
