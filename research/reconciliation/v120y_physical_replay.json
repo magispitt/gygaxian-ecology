@@ -1,0 +1,2866 @@
+{
+  "version": "V120y",
+  "physical_verified": false,
+  "results": [
+    {
+      "scope": "R12:desert",
+      "validation": {
+        "periods": [
+          {
+            "period": "Y0Q1",
+            "stock_rows": 19,
+            "demands": 29,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.9802322387695312e-8
+          },
+          {
+            "period": "Y0Q2",
+            "stock_rows": 19,
+            "demands": 29,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.4551915228366852e-11
+          },
+          {
+            "period": "Y0Q3",
+            "stock_rows": 19,
+            "demands": 29,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 3.725290298461914e-9
+          },
+          {
+            "period": "Y0Q4",
+            "stock_rows": 19,
+            "demands": 29,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 3.725290298461914e-9
+          },
+          {
+            "period": "Y1Q1",
+            "stock_rows": 19,
+            "demands": 29,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.9802322387695312e-8
+          },
+          {
+            "period": "Y1Q2",
+            "stock_rows": 19,
+            "demands": 29,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.4551915228366852e-11
+          },
+          {
+            "period": "Y1Q3",
+            "stock_rows": 19,
+            "demands": 29,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 3.725290298461914e-9
+          },
+          {
+            "period": "Y1Q4",
+            "stock_rows": 19,
+            "demands": 29,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 3.725290298461914e-9
+          }
+        ],
+        "unresolved_holds": 3,
+        "all_finite_demands_met": false
+      },
+      "quarters": [
+        {
+          "period": "Y0Q1",
+          "scope_rows": 28,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 31466.384462534264,
+          "herd_young": 7866.596115633566,
+          "forage_kg": 20473603.050547916,
+          "water_l": 153233327.8045309,
+          "work_days": 78836.48351729117,
+          "crop_kg": 425277.3675595239,
+          "human_animal_MJ": 341849.75,
+          "nonhuman_meat_kg": 153810.2354134072,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 11066.40474404464,
+            "husbandry_water": 66023.67204718408,
+            "freight": 1746.4067260624463
+          },
+          "peak_stock_kg": 10226574.950323636
+        },
+        {
+          "period": "Y0Q2",
+          "scope_rows": 28,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 31466.384462534264,
+          "herd_young": 7866.596115633566,
+          "forage_kg": 26498021.074175343,
+          "water_l": 153233327.8045309,
+          "work_days": 142437.2660650165,
+          "crop_kg": 431335.8794642857,
+          "human_animal_MJ": 346719.75,
+          "nonhuman_meat_kg": 153810.2354134072,
+          "live_harvest_kg": 1754250.9337862832,
+          "net_milk_l": 2477977.776424573,
+          "task": {
+            "crop": 21806.851777495303,
+            "husbandry_water": 118865.53518000277,
+            "freight": 1764.8791075184502
+          },
+          "peak_stock_kg": 11980825.884109922
+        },
+        {
+          "period": "Y0Q3",
+          "scope_rows": 28,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 31466.384462534264,
+          "herd_young": 7866.596115633566,
+          "forage_kg": 22951580.82697249,
+          "water_l": 153233327.8045309,
+          "work_days": 129666.90058068096,
+          "crop_kg": 422248.11160714284,
+          "human_animal_MJ": 339414.75,
+          "nonhuman_meat_kg": 153810.2354134072,
+          "live_harvest_kg": 0,
+          "net_milk_l": 2477977.776424573,
+          "task": {
+            "crop": 30931.335792855265,
+            "husbandry_water": 96998.39425249124,
+            "freight": 1737.1705353344441
+          },
+          "peak_stock_kg": 10226574.950323636
+        },
+        {
+          "period": "Y0Q4",
+          "scope_rows": 28,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 31466.384462534264,
+          "herd_young": 7866.596115633566,
+          "forage_kg": 20736806.849385615,
+          "water_l": 154917210.52765763,
+          "work_days": 104132.88862848941,
+          "crop_kg": 429584.5714285715,
+          "human_animal_MJ": 345312,
+          "nonhuman_meat_kg": 155500.45778058752,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 31389.23014261399,
+            "husbandry_water": 70979.17693972446,
+            "freight": 1764.4815461509563
+          },
+          "peak_stock_kg": 10226574.950323636
+        },
+        {
+          "period": "Y1Q1",
+          "scope_rows": 28,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 31466.384462534264,
+          "herd_young": 7866.596115633566,
+          "forage_kg": 20473603.050547916,
+          "water_l": 153233327.8045309,
+          "work_days": 78836.48351729117,
+          "crop_kg": 425277.3675595239,
+          "human_animal_MJ": 341849.75,
+          "nonhuman_meat_kg": 153810.2354134072,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 11066.40474404464,
+            "husbandry_water": 66023.67204718408,
+            "freight": 1746.4067260624463
+          },
+          "peak_stock_kg": 10226574.950323636
+        },
+        {
+          "period": "Y1Q2",
+          "scope_rows": 28,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 31466.384462534264,
+          "herd_young": 7866.596115633566,
+          "forage_kg": 26498021.074175343,
+          "water_l": 153233327.8045309,
+          "work_days": 142437.2660650165,
+          "crop_kg": 431335.8794642857,
+          "human_animal_MJ": 346719.75,
+          "nonhuman_meat_kg": 153810.2354134072,
+          "live_harvest_kg": 1754250.9337862832,
+          "net_milk_l": 2477977.776424573,
+          "task": {
+            "crop": 21806.851777495303,
+            "husbandry_water": 118865.53518000277,
+            "freight": 1764.8791075184502
+          },
+          "peak_stock_kg": 11980825.884109922
+        },
+        {
+          "period": "Y1Q3",
+          "scope_rows": 28,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 31466.384462534264,
+          "herd_young": 7866.596115633566,
+          "forage_kg": 22951580.82697249,
+          "water_l": 153233327.8045309,
+          "work_days": 129666.90058068096,
+          "crop_kg": 422248.11160714284,
+          "human_animal_MJ": 339414.75,
+          "nonhuman_meat_kg": 153810.2354134072,
+          "live_harvest_kg": 0,
+          "net_milk_l": 2477977.776424573,
+          "task": {
+            "crop": 30931.335792855265,
+            "husbandry_water": 96998.39425249124,
+            "freight": 1737.1705353344441
+          },
+          "peak_stock_kg": 10226574.950323636
+        },
+        {
+          "period": "Y1Q4",
+          "scope_rows": 28,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 31466.384462534264,
+          "herd_young": 7866.596115633566,
+          "forage_kg": 20736806.849385615,
+          "water_l": 154917210.52765763,
+          "work_days": 104132.88862848941,
+          "crop_kg": 429584.5714285715,
+          "human_animal_MJ": 345312,
+          "nonhuman_meat_kg": 155500.45778058752,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 31389.23014261399,
+            "husbandry_water": 70979.17693972446,
+            "freight": 1764.4815461509563
+          },
+          "peak_stock_kg": 10226574.950323636
+        }
+      ],
+      "ledger_sha256": "3b714b9a2d9fa598f1c894ddb47f168a4b51d96b7f26bf69ca4f2f5e0d2e6471"
+    },
+    {
+      "scope": "R12:mountain",
+      "validation": {
+        "periods": [
+          {
+            "period": "Y0Q1",
+            "stock_rows": 19,
+            "demands": 24,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 4.092726157978177e-12
+          },
+          {
+            "period": "Y0Q2",
+            "stock_rows": 19,
+            "demands": 24,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.3283064365386963e-10
+          },
+          {
+            "period": "Y0Q3",
+            "stock_rows": 19,
+            "demands": 24,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.3283064365386963e-10
+          },
+          {
+            "period": "Y0Q4",
+            "stock_rows": 19,
+            "demands": 24,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.1641532182693481e-10
+          },
+          {
+            "period": "Y1Q1",
+            "stock_rows": 19,
+            "demands": 24,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 4.547473508864641e-13
+          },
+          {
+            "period": "Y1Q2",
+            "stock_rows": 19,
+            "demands": 24,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.3283064365386963e-10
+          },
+          {
+            "period": "Y1Q3",
+            "stock_rows": 19,
+            "demands": 24,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.3283064365386963e-10
+          },
+          {
+            "period": "Y1Q4",
+            "stock_rows": 19,
+            "demands": 24,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.1641532182693481e-10
+          }
+        ],
+        "unresolved_holds": 3,
+        "all_finite_demands_met": false
+      },
+      "quarters": [
+        {
+          "period": "Y0Q1",
+          "scope_rows": 23,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 1957.315004148318,
+          "herd_young": 489.3287510370795,
+          "forage_kg": 1273527.0074491028,
+          "water_l": 10111260.268874846,
+          "work_days": 6100.380206492184,
+          "crop_kg": 63203.008641657885,
+          "human_animal_MJ": 40916.375,
+          "nonhuman_meat_kg": 9567.514244437612,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 1693.8381730296644,
+            "husbandry_water": 4187.398975533784,
+            "freight": 219.14305792873512
+          },
+          "peak_stock_kg": 636127.3763482033
+        },
+        {
+          "period": "Y0Q2",
+          "scope_rows": 23,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 1957.315004148318,
+          "herd_young": 489.3287510370795,
+          "forage_kg": 1650245.3587402396,
+          "water_l": 10111260.268874846,
+          "work_days": 10396.793271136852,
+          "crop_kg": 63926.11132022932,
+          "human_animal_MJ": 41497.625,
+          "nonhuman_meat_kg": 9567.514244437612,
+          "live_harvest_kg": 109120.31148126863,
+          "net_milk_l": 154138.55657668,
+          "task": {
+            "crop": 2696.3849057609914,
+            "husbandry_water": 7479.06056992735,
+            "freight": 221.3477954485098
+          },
+          "peak_stock_kg": 745247.6878294721
+        },
+        {
+          "period": "Y0Q3",
+          "scope_rows": 23,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 1957.315004148318,
+          "herd_young": 489.3287510370795,
+          "forage_kg": 1427665.5640257827,
+          "water_l": 10111260.268874846,
+          "work_days": 10673.932951024752,
+          "crop_kg": 62841.457302372175,
+          "human_animal_MJ": 40625.75,
+          "nonhuman_meat_kg": 9567.514244437612,
+          "live_harvest_kg": 0,
+          "net_milk_l": 154138.55657668,
+          "task": {
+            "crop": 4341.76132911362,
+            "husbandry_water": 6114.130932742285,
+            "freight": 218.04068916884785
+          },
+          "peak_stock_kg": 636127.3763482033
+        },
+        {
+          "period": "Y0Q4",
+          "scope_rows": 23,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 1957.315004148318,
+          "herd_young": 489.3287510370795,
+          "forage_kg": 1293652.610227947,
+          "water_l": 10222373.019082263,
+          "work_days": 9406.956230742657,
+          "crop_kg": 63853.84319011409,
+          "human_animal_MJ": 41330.875,
+          "nonhuman_meat_kg": 9672.651763607257,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 4693.176030697747,
+            "husbandry_water": 4492.362230011011,
+            "freight": 221.41797003389968
+          },
+          "peak_stock_kg": 636127.3763482033
+        },
+        {
+          "period": "Y1Q1",
+          "scope_rows": 23,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 1957.315004148318,
+          "herd_young": 489.3287510370795,
+          "forage_kg": 1273527.0074491028,
+          "water_l": 10111260.268874846,
+          "work_days": 6100.380206492184,
+          "crop_kg": 63203.008641657885,
+          "human_animal_MJ": 40916.375,
+          "nonhuman_meat_kg": 9567.514244437612,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 1693.8381730296644,
+            "husbandry_water": 4187.398975533784,
+            "freight": 219.14305792873512
+          },
+          "peak_stock_kg": 636127.3763482033
+        },
+        {
+          "period": "Y1Q2",
+          "scope_rows": 23,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 1957.315004148318,
+          "herd_young": 489.3287510370795,
+          "forage_kg": 1650245.3587402396,
+          "water_l": 10111260.268874846,
+          "work_days": 10396.793271136852,
+          "crop_kg": 63926.11132022932,
+          "human_animal_MJ": 41497.625,
+          "nonhuman_meat_kg": 9567.514244437612,
+          "live_harvest_kg": 109120.31148126863,
+          "net_milk_l": 154138.55657668,
+          "task": {
+            "crop": 2696.3849057609914,
+            "husbandry_water": 7479.06056992735,
+            "freight": 221.3477954485098
+          },
+          "peak_stock_kg": 745247.6878294721
+        },
+        {
+          "period": "Y1Q3",
+          "scope_rows": 23,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 1957.315004148318,
+          "herd_young": 489.3287510370795,
+          "forage_kg": 1427665.5640257827,
+          "water_l": 10111260.268874846,
+          "work_days": 10673.932951024752,
+          "crop_kg": 62841.457302372175,
+          "human_animal_MJ": 40625.75,
+          "nonhuman_meat_kg": 9567.514244437612,
+          "live_harvest_kg": 0,
+          "net_milk_l": 154138.55657668,
+          "task": {
+            "crop": 4341.76132911362,
+            "husbandry_water": 6114.130932742285,
+            "freight": 218.04068916884785
+          },
+          "peak_stock_kg": 636127.3763482033
+        },
+        {
+          "period": "Y1Q4",
+          "scope_rows": 23,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 1957.315004148318,
+          "herd_young": 489.3287510370795,
+          "forage_kg": 1293652.610227947,
+          "water_l": 10222373.019082263,
+          "work_days": 9406.956230742657,
+          "crop_kg": 63853.84319011409,
+          "human_animal_MJ": 41330.875,
+          "nonhuman_meat_kg": 9672.651763607257,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 4693.176030697747,
+            "husbandry_water": 4492.362230011011,
+            "freight": 221.41797003389968
+          },
+          "peak_stock_kg": 636127.3763482033
+        }
+      ],
+      "ledger_sha256": "f1e0ed8ddc1f5f92a22a915c15b22f4e1ef9b8141fd413da4d37c453fb1117b1"
+    },
+    {
+      "scope": "R6:mountain_settlements",
+      "validation": {
+        "periods": [
+          {
+            "period": "Y0Q1",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.9802322387695312e-8
+          },
+          {
+            "period": "Y0Q2",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 5.820766091346741e-11
+          },
+          {
+            "period": "Y0Q3",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.3283064365386963e-10
+          },
+          {
+            "period": "Y0Q4",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 9.313225746154785e-10
+          },
+          {
+            "period": "Y1Q1",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.9802322387695312e-8
+          },
+          {
+            "period": "Y1Q2",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 9.313225746154785e-10
+          },
+          {
+            "period": "Y1Q3",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.3283064365386963e-10
+          },
+          {
+            "period": "Y1Q4",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 9.313225746154785e-10
+          }
+        ],
+        "unresolved_holds": 3,
+        "all_finite_demands_met": false
+      },
+      "quarters": [
+        {
+          "period": "Y0Q1",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 11680.060735532503,
+          "herd_young": 2920.0151838831257,
+          "forage_kg": 7599631.517574222,
+          "water_l": 88344896.3466729,
+          "work_days": 72235.03975188152,
+          "crop_kg": 1491466.174327381,
+          "human_animal_MJ": 1196219.375,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 38810.26789368099,
+            "husbandry_water": 28877.710850928735,
+            "freight": 4547.0610072718
+          },
+          "peak_stock_kg": 3796019.739048063
+        },
+        {
+          "period": "Y0Q2",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 11680.060735532503,
+          "herd_young": 2920.0151838831257,
+          "forage_kg": 9943812.091314878,
+          "water_l": 88344896.3466729,
+          "work_days": 130134.23688367408,
+          "crop_kg": 1512672.5210535717,
+          "human_animal_MJ": 1213265.625,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 651163.3860059369,
+          "net_milk_l": 919804.7829231845,
+          "task": {
+            "crop": 76477.07778009927,
+            "husbandry_water": 48642.879984997126,
+            "freight": 5014.279118577695
+          },
+          "peak_stock_kg": 4447183.125054
+        },
+        {
+          "period": "Y0Q3",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 11680.060735532503,
+          "herd_young": 2920.0151838831257,
+          "forage_kg": 8519436.300497407,
+          "water_l": 88344896.3466729,
+          "work_days": 153619.62140479634,
+          "crop_kg": 1480863.0009642856,
+          "human_animal_MJ": 1187696.25,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 919804.7829231845,
+          "task": {
+            "crop": 108477.35721930725,
+            "husbandry_water": 40375.27063746854,
+            "freight": 4766.99354802057
+          },
+          "peak_stock_kg": 3796019.739048063
+        },
+        {
+          "period": "Y0Q4",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 11680.060735532503,
+          "herd_young": 2920.0151838831257,
+          "forage_kg": 7817179.7216542065,
+          "water_l": 89315719.38344951,
+          "work_days": 145308.21957075607,
+          "crop_kg": 1506574.2102321428,
+          "human_animal_MJ": 1208334.375,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 110083.08637517542,
+            "husbandry_water": 30632.012390652788,
+            "freight": 4593.1208049278775
+          },
+          "peak_stock_kg": 3796019.739048063
+        },
+        {
+          "period": "Y1Q1",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 11680.060735532503,
+          "herd_young": 2920.0151838831257,
+          "forage_kg": 7599631.517574222,
+          "water_l": 88344896.3466729,
+          "work_days": 72235.03975188152,
+          "crop_kg": 1491466.174327381,
+          "human_animal_MJ": 1196219.375,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 38810.26789368099,
+            "husbandry_water": 28877.710850928735,
+            "freight": 4547.0610072718
+          },
+          "peak_stock_kg": 3796019.739048063
+        },
+        {
+          "period": "Y1Q2",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 11680.060735532503,
+          "herd_young": 2920.0151838831257,
+          "forage_kg": 9943812.091314878,
+          "water_l": 88344896.3466729,
+          "work_days": 130134.23688367408,
+          "crop_kg": 1512672.5210535717,
+          "human_animal_MJ": 1213265.625,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 651163.3860059369,
+          "net_milk_l": 919804.7829231845,
+          "task": {
+            "crop": 76477.07778009927,
+            "husbandry_water": 48642.879984997126,
+            "freight": 5014.279118577695
+          },
+          "peak_stock_kg": 4447183.125054
+        },
+        {
+          "period": "Y1Q3",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 11680.060735532503,
+          "herd_young": 2920.0151838831257,
+          "forage_kg": 8519436.300497407,
+          "water_l": 88344896.3466729,
+          "work_days": 153619.62140479634,
+          "crop_kg": 1480863.0009642856,
+          "human_animal_MJ": 1187696.25,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 919804.7829231845,
+          "task": {
+            "crop": 108477.35721930725,
+            "husbandry_water": 40375.27063746854,
+            "freight": 4766.99354802057
+          },
+          "peak_stock_kg": 3796019.739048063
+        },
+        {
+          "period": "Y1Q4",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 11680.060735532503,
+          "herd_young": 2920.0151838831257,
+          "forage_kg": 7817179.7216542065,
+          "water_l": 89315719.38344951,
+          "work_days": 145308.21957075607,
+          "crop_kg": 1506574.2102321428,
+          "human_animal_MJ": 1208334.375,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 110083.08637517542,
+            "husbandry_water": 30632.012390652788,
+            "freight": 4593.1208049278775
+          },
+          "peak_stock_kg": 3796019.739048063
+        }
+      ],
+      "ledger_sha256": "fdf0ad00b31d4a4bdb96f975a50d6cc47f7e085cd218f1b49d532599167ce9e9"
+    },
+    {
+      "scope": "R11:orc_city",
+      "validation": {
+        "periods": [
+          {
+            "period": "Y0Q1",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.862645149230957e-9
+          },
+          {
+            "period": "Y0Q2",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 3.725290298461914e-9
+          },
+          {
+            "period": "Y0Q3",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.6193447411060333e-10
+          },
+          {
+            "period": "Y0Q4",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.862645149230957e-9
+          },
+          {
+            "period": "Y1Q1",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.862645149230957e-9
+          },
+          {
+            "period": "Y1Q2",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 3.725290298461914e-9
+          },
+          {
+            "period": "Y1Q3",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.6193447411060333e-10
+          },
+          {
+            "period": "Y1Q4",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.862645149230957e-9
+          }
+        ],
+        "unresolved_holds": 3,
+        "all_finite_demands_met": false
+      },
+      "quarters": [
+        {
+          "period": "Y0Q1",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 23035.44580065747,
+          "herd_young": 5758.861450164368,
+          "forage_kg": 14988012.81019778,
+          "water_l": 174230446.39299148,
+          "work_days": 129510.27931786828,
+          "crop_kg": 2934940.6592261903,
+          "human_animal_MJ": 2359186.75,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 63609.457978514045,
+            "husbandry_water": 56952.19760794754,
+            "freight": 8948.623731406678
+          },
+          "peak_stock_kg": 7486519.885213677
+        },
+        {
+          "period": "Y0Q2",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 23035.44580065747,
+          "herd_young": 5758.861450164368,
+          "forage_kg": 19552055.19983576,
+          "water_l": 174230446.39299148,
+          "work_days": 217644.76165443394,
+          "crop_kg": 2976768.6502976194,
+          "human_animal_MJ": 2392809.25,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 1284226.1033866531,
+          "net_milk_l": 1814041.3568017755,
+          "task": {
+            "crop": 118515.26303046697,
+            "husbandry_water": 89259.41034336964,
+            "freight": 9870.088280597327
+          },
+          "peak_stock_kg": 8770745.988600332
+        },
+        {
+          "period": "Y0Q3",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 23035.44580065747,
+          "herd_young": 5758.861450164368,
+          "forage_kg": 16802054.166999556,
+          "water_l": 174230446.39299148,
+          "work_days": 257445.0161028736,
+          "crop_kg": 2914026.663690476,
+          "human_animal_MJ": 2342375.5,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 1814041.3568017755,
+          "task": {
+            "crop": 168434.93448017066,
+            "husbandry_water": 79627.71456796974,
+            "freight": 9382.367054733222
+          },
+          "peak_stock_kg": 7486519.885213677
+        },
+        {
+          "period": "Y0Q4",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 23035.44580065747,
+          "herd_young": 5758.861450164368,
+          "forage_kg": 15357078.064129034,
+          "water_l": 176145066.68302435,
+          "work_days": 243933.62677680404,
+          "crop_kg": 2964664.688988095,
+          "human_animal_MJ": 2383079.75,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 170831.82342850466,
+            "husbandry_water": 64062.55115485402,
+            "freight": 9039.252193445347
+          },
+          "peak_stock_kg": 7486519.885213677
+        },
+        {
+          "period": "Y1Q1",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 23035.44580065747,
+          "herd_young": 5758.861450164368,
+          "forage_kg": 14988012.81019778,
+          "water_l": 174230446.39299148,
+          "work_days": 129510.27931786828,
+          "crop_kg": 2934940.6592261903,
+          "human_animal_MJ": 2359186.75,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 63609.457978514045,
+            "husbandry_water": 56952.19760794754,
+            "freight": 8948.623731406678
+          },
+          "peak_stock_kg": 7486519.885213677
+        },
+        {
+          "period": "Y1Q2",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 23035.44580065747,
+          "herd_young": 5758.861450164368,
+          "forage_kg": 19552055.19983576,
+          "water_l": 174230446.39299148,
+          "work_days": 217644.76165443394,
+          "crop_kg": 2976768.6502976194,
+          "human_animal_MJ": 2392809.25,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 1284226.1033866531,
+          "net_milk_l": 1814041.3568017755,
+          "task": {
+            "crop": 118515.26303046697,
+            "husbandry_water": 89259.41034336964,
+            "freight": 9870.088280597327
+          },
+          "peak_stock_kg": 8770745.988600332
+        },
+        {
+          "period": "Y1Q3",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 23035.44580065747,
+          "herd_young": 5758.861450164368,
+          "forage_kg": 16802054.166999556,
+          "water_l": 174230446.39299148,
+          "work_days": 257445.0161028736,
+          "crop_kg": 2914026.663690476,
+          "human_animal_MJ": 2342375.5,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 1814041.3568017755,
+          "task": {
+            "crop": 168434.93448017066,
+            "husbandry_water": 79627.71456796974,
+            "freight": 9382.367054733222
+          },
+          "peak_stock_kg": 7486519.885213677
+        },
+        {
+          "period": "Y1Q4",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 23035.44580065747,
+          "herd_young": 5758.861450164368,
+          "forage_kg": 15357078.064129034,
+          "water_l": 176145066.68302435,
+          "work_days": 243933.62677680404,
+          "crop_kg": 2964664.688988095,
+          "human_animal_MJ": 2383079.75,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 170831.82342850466,
+            "husbandry_water": 64062.55115485402,
+            "freight": 9039.252193445347
+          },
+          "peak_stock_kg": 7486519.885213677
+        }
+      ],
+      "ledger_sha256": "2f388e86fc9dc8a9d924993b8376aaa62fc541c90728b60b42a9acbce2368667"
+    },
+    {
+      "scope": "R6:orc_city",
+      "validation": {
+        "periods": [
+          {
+            "period": "Y0Q1",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 5.002220859751105e-11
+          },
+          {
+            "period": "Y0Q2",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 9.313225746154785e-10
+          },
+          {
+            "period": "Y0Q3",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 4.656612873077393e-10
+          },
+          {
+            "period": "Y0Q4",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 4.656612873077393e-10
+          },
+          {
+            "period": "Y1Q1",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 5.002220859751105e-11
+          },
+          {
+            "period": "Y1Q2",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 9.313225746154785e-10
+          },
+          {
+            "period": "Y1Q3",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 4.656612873077393e-10
+          },
+          {
+            "period": "Y1Q4",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 4.656612873077393e-10
+          }
+        ],
+        "unresolved_holds": 3,
+        "all_finite_demands_met": false
+      },
+      "quarters": [
+        {
+          "period": "Y0Q1",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 5333.619508276621,
+          "herd_young": 1333.4048770691552,
+          "forage_kg": 3470319.5330601833,
+          "water_l": 40342527.262658626,
+          "work_days": 29986.94235760725,
+          "crop_kg": 679555.2581845239,
+          "human_animal_MJ": 546245.375,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 14728.111744381697,
+            "husbandry_water": 13186.869024811185,
+            "freight": 2071.9615884143727
+          },
+          "peak_stock_kg": 1733426.3401899016
+        },
+        {
+          "period": "Y0Q2",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 5333.619508276621,
+          "herd_young": 1333.4048770691552,
+          "forage_kg": 4527076.393423035,
+          "water_l": 40342527.262658626,
+          "work_days": 50393.55414746881,
+          "crop_kg": 689238.6138392858,
+          "human_animal_MJ": 554029.125,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 297349.2875864213,
+          "net_milk_l": 420022.53627678385,
+          "task": {
+            "crop": 27440.97147768187,
+            "husbandry_water": 20667.270385169144,
+            "freight": 2285.312284617795
+          },
+          "peak_stock_kg": 2030775.6277763236
+        },
+        {
+          "period": "Y0Q3",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 5333.619508276621,
+          "herd_young": 1333.4048770691552,
+          "forage_kg": 3890342.069336967,
+          "water_l": 40342527.262658626,
+          "work_days": 59608.912864202255,
+          "crop_kg": 674713.5803571428,
+          "human_animal_MJ": 542353.5,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 420022.53627678385,
+          "task": {
+            "crop": 38999.369216871426,
+            "husbandry_water": 18437.150728270983,
+            "freight": 2172.3929190598456
+          },
+          "peak_stock_kg": 1733426.3401899016
+        },
+        {
+          "period": "Y0Q4",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 5333.619508276621,
+          "herd_young": 1333.4048770691552,
+          "forage_kg": 3555772.772219201,
+          "water_l": 40785851.738072455,
+          "work_days": 56480.48540543467,
+          "crop_kg": 686437.6406249999,
+          "human_animal_MJ": 551777.625,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 39554.33958767292,
+            "husbandry_water": 14833.199869530137,
+            "freight": 2092.9459482316165
+          },
+          "peak_stock_kg": 1733426.3401899016
+        },
+        {
+          "period": "Y1Q1",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 5333.619508276621,
+          "herd_young": 1333.4048770691552,
+          "forage_kg": 3470319.5330601833,
+          "water_l": 40342527.262658626,
+          "work_days": 29986.94235760725,
+          "crop_kg": 679555.2581845239,
+          "human_animal_MJ": 546245.375,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 14728.111744381697,
+            "husbandry_water": 13186.869024811185,
+            "freight": 2071.9615884143727
+          },
+          "peak_stock_kg": 1733426.3401899016
+        },
+        {
+          "period": "Y1Q2",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 5333.619508276621,
+          "herd_young": 1333.4048770691552,
+          "forage_kg": 4527076.393423035,
+          "water_l": 40342527.262658626,
+          "work_days": 50393.55414746881,
+          "crop_kg": 689238.6138392858,
+          "human_animal_MJ": 554029.125,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 297349.2875864213,
+          "net_milk_l": 420022.53627678385,
+          "task": {
+            "crop": 27440.97147768187,
+            "husbandry_water": 20667.270385169144,
+            "freight": 2285.312284617795
+          },
+          "peak_stock_kg": 2030775.6277763236
+        },
+        {
+          "period": "Y1Q3",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 5333.619508276621,
+          "herd_young": 1333.4048770691552,
+          "forage_kg": 3890342.069336967,
+          "water_l": 40342527.262658626,
+          "work_days": 59608.912864202255,
+          "crop_kg": 674713.5803571428,
+          "human_animal_MJ": 542353.5,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 420022.53627678385,
+          "task": {
+            "crop": 38999.369216871426,
+            "husbandry_water": 18437.150728270983,
+            "freight": 2172.3929190598456
+          },
+          "peak_stock_kg": 1733426.3401899016
+        },
+        {
+          "period": "Y1Q4",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 5333.619508276621,
+          "herd_young": 1333.4048770691552,
+          "forage_kg": 3555772.772219201,
+          "water_l": 40785851.738072455,
+          "work_days": 56480.48540543467,
+          "crop_kg": 686437.6406249999,
+          "human_animal_MJ": 551777.625,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 39554.33958767292,
+            "husbandry_water": 14833.199869530137,
+            "freight": 2092.9459482316165
+          },
+          "peak_stock_kg": 1733426.3401899016
+        }
+      ],
+      "ledger_sha256": "c554d615d867e42666875efb9fb3b1acd3c89f82823a91e87d3624fdd4183122"
+    },
+    {
+      "scope": "R11:mountain_settlements",
+      "validation": {
+        "periods": [
+          {
+            "period": "Y0Q1",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.2732925824820995e-10
+          },
+          {
+            "period": "Y0Q2",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.4901161193847656e-8
+          },
+          {
+            "period": "Y0Q3",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.862645149230957e-9
+          },
+          {
+            "period": "Y0Q4",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 5.820766091346741e-11
+          },
+          {
+            "period": "Y1Q1",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.2732925824820995e-10
+          },
+          {
+            "period": "Y1Q2",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.4901161193847656e-8
+          },
+          {
+            "period": "Y1Q3",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.862645149230957e-9
+          },
+          {
+            "period": "Y1Q4",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 5.820766091346741e-11
+          }
+        ],
+        "unresolved_holds": 3,
+        "all_finite_demands_met": false
+      },
+      "quarters": [
+        {
+          "period": "Y0Q1",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 12275.164796542243,
+          "herd_young": 3068.791199135561,
+          "forage_kg": 7986835.97487021,
+          "water_l": 92845638.32426721,
+          "work_days": 75814.73212775502,
+          "crop_kg": 1563975.9241071427,
+          "human_animal_MJ": 1257167.25,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 40697.197554267754,
+            "husbandry_water": 30348.97749012061,
+            "freight": 4768.557083366662
+          },
+          "peak_stock_kg": 3989428.558876229
+        },
+        {
+          "period": "Y0Q2",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 12275.164796542243,
+          "herd_young": 3068.791199135561,
+          "forage_kg": 10450172.185902987,
+          "water_l": 92845638.32426721,
+          "work_days": 136576.100676383,
+          "crop_kg": 1586263.0372023808,
+          "human_animal_MJ": 1275082.25,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 684340.4374072296,
+          "net_milk_l": 966669.2277277015,
+          "task": {
+            "crop": 80195.72186330803,
+            "husbandry_water": 51120.797685777536,
+            "freight": 5259.5811272974115
+          },
+          "peak_stock_kg": 4673768.9962834595
+        },
+        {
+          "period": "Y0Q3",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 12275.164796542243,
+          "herd_young": 3068.791199135561,
+          "forage_kg": 8953505.20259791,
+          "water_l": 92845638.32426721,
+          "work_days": 161183.39267874268,
+          "crop_kg": 1552832.3675595238,
+          "human_animal_MJ": 1248209.75,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 966669.2277277015,
+          "task": {
+            "crop": 113751.35506573932,
+            "husbandry_water": 42432.34283671688,
+            "freight": 4999.694776286458
+          },
+          "peak_stock_kg": 3989428.558876229
+        },
+        {
+          "period": "Y0Q4",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 12275.164796542243,
+          "herd_young": 3068.791199135561,
+          "forage_kg": 8215156.053566185,
+          "water_l": 93865920.0640943,
+          "work_days": 152445.16129799676,
+          "crop_kg": 1579815.4494047621,
+          "human_animal_MJ": 1269899.5,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 115435.30183415474,
+            "husbandry_water": 32193.007723638973,
+            "freight": 4816.85174020305
+          },
+          "peak_stock_kg": 3989428.558876229
+        },
+        {
+          "period": "Y1Q1",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 12275.164796542243,
+          "herd_young": 3068.791199135561,
+          "forage_kg": 7986835.97487021,
+          "water_l": 92845638.32426721,
+          "work_days": 75814.73212775502,
+          "crop_kg": 1563975.9241071427,
+          "human_animal_MJ": 1257167.25,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 40697.197554267754,
+            "husbandry_water": 30348.97749012061,
+            "freight": 4768.557083366662
+          },
+          "peak_stock_kg": 3989428.558876229
+        },
+        {
+          "period": "Y1Q2",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 12275.164796542243,
+          "herd_young": 3068.791199135561,
+          "forage_kg": 10450172.185902987,
+          "water_l": 92845638.32426721,
+          "work_days": 136576.100676383,
+          "crop_kg": 1586263.0372023808,
+          "human_animal_MJ": 1275082.25,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 684340.4374072296,
+          "net_milk_l": 966669.2277277015,
+          "task": {
+            "crop": 80195.72186330803,
+            "husbandry_water": 51120.797685777536,
+            "freight": 5259.5811272974115
+          },
+          "peak_stock_kg": 4673768.9962834595
+        },
+        {
+          "period": "Y1Q3",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 12275.164796542243,
+          "herd_young": 3068.791199135561,
+          "forage_kg": 8953505.20259791,
+          "water_l": 92845638.32426721,
+          "work_days": 161183.39267874268,
+          "crop_kg": 1552832.3675595238,
+          "human_animal_MJ": 1248209.75,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 966669.2277277015,
+          "task": {
+            "crop": 113751.35506573932,
+            "husbandry_water": 42432.34283671688,
+            "freight": 4999.694776286458
+          },
+          "peak_stock_kg": 3989428.558876229
+        },
+        {
+          "period": "Y1Q4",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 12275.164796542243,
+          "herd_young": 3068.791199135561,
+          "forage_kg": 8215156.053566185,
+          "water_l": 93865920.0640943,
+          "work_days": 152445.16129799676,
+          "crop_kg": 1579815.4494047621,
+          "human_animal_MJ": 1269899.5,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 115435.30183415474,
+            "husbandry_water": 32193.007723638973,
+            "freight": 4816.85174020305
+          },
+          "peak_stock_kg": 3989428.558876229
+        }
+      ],
+      "ledger_sha256": "fbb0d79c10251b314205635596bfa9f16a2c7e82af0187cdb6e0664a0b72ff27"
+    },
+    {
+      "scope": "R11:city",
+      "validation": {
+        "periods": [
+          {
+            "period": "Y0Q1",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.2737367544323206e-13
+          },
+          {
+            "period": "Y0Q2",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.9103830456733704e-11
+          },
+          {
+            "period": "Y0Q3",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.9103830456733704e-11
+          },
+          {
+            "period": "Y0Q4",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.9103830456733704e-11
+          },
+          {
+            "period": "Y1Q1",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.0463630789890885e-12
+          },
+          {
+            "period": "Y1Q2",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.9103830456733704e-11
+          },
+          {
+            "period": "Y1Q3",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.9103830456733704e-11
+          },
+          {
+            "period": "Y1Q4",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.9103830456733704e-11
+          }
+        ],
+        "unresolved_holds": 3,
+        "all_finite_demands_met": false
+      },
+      "quarters": [
+        {
+          "period": "Y0Q1",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 275.6017954703503,
+          "herd_young": 68.90044886758757,
+          "forage_kg": 179320.3082227834,
+          "water_l": 2086274.1693900938,
+          "work_days": 1615.6202860639403,
+          "crop_kg": 37795.881095238095,
+          "human_animal_MJ": 28226,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 819.08440090734,
+            "husbandry_water": 681.631604238584,
+            "freight": 114.90428091801608
+          },
+          "peak_stock_kg": 89570.58352786384
+        },
+        {
+          "period": "Y0Q2",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 275.6017954703503,
+          "herd_young": 68.90044886758757,
+          "forage_kg": 234088.88339573998,
+          "water_l": 2086274.1693900938,
+          "work_days": 2719.865749071871,
+          "crop_kg": 38293.500142857134,
+          "human_animal_MJ": 28626,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 15364.800097472009,
+          "net_milk_l": 21703.64139329008,
+          "task": {
+            "crop": 1525.7830356251352,
+            "husbandry_water": 1068.16312238575,
+            "freight": 125.91959106098578
+          },
+          "peak_stock_kg": 104935.38362533587
+        },
+        {
+          "period": "Y0Q3",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 275.6017954703503,
+          "herd_young": 68.90044886758757,
+          "forage_kg": 201023.94961607349,
+          "water_l": 2086274.1693900938,
+          "work_days": 3242.0108977263194,
+          "crop_kg": 37547.07157142857,
+          "human_animal_MJ": 28026,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 21703.64139329008,
+          "task": {
+            "crop": 2168.9852424651294,
+            "husbandry_water": 952.92712165471,
+            "freight": 120.09853360648006
+          },
+          "peak_stock_kg": 89570.58352786384
+        },
+        {
+          "period": "Y0Q4",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 275.6017954703503,
+          "herd_young": 68.90044886758757,
+          "forage_kg": 183922.2672486355,
+          "water_l": 2109200.259163611,
+          "work_days": 3082.505659406572,
+          "crop_kg": 38181.144571428566,
+          "human_animal_MJ": 28512,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 2199.7261027010145,
+            "husbandry_water": 766.7042926233663,
+            "freight": 116.0752640821913
+          },
+          "peak_stock_kg": 89570.58352786384
+        },
+        {
+          "period": "Y1Q1",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 275.6017954703503,
+          "herd_young": 68.90044886758757,
+          "forage_kg": 179320.3082227834,
+          "water_l": 2086274.1693900938,
+          "work_days": 1615.6202860639403,
+          "crop_kg": 37795.881095238095,
+          "human_animal_MJ": 28226,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 819.08440090734,
+            "husbandry_water": 681.631604238584,
+            "freight": 114.90428091801608
+          },
+          "peak_stock_kg": 89570.58352786384
+        },
+        {
+          "period": "Y1Q2",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 275.6017954703503,
+          "herd_young": 68.90044886758757,
+          "forage_kg": 234088.88339573998,
+          "water_l": 2086274.1693900938,
+          "work_days": 2719.865749071871,
+          "crop_kg": 38293.500142857134,
+          "human_animal_MJ": 28626,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 15364.800097472009,
+          "net_milk_l": 21703.64139329008,
+          "task": {
+            "crop": 1525.7830356251352,
+            "husbandry_water": 1068.16312238575,
+            "freight": 125.91959106098578
+          },
+          "peak_stock_kg": 104935.38362533587
+        },
+        {
+          "period": "Y1Q3",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 275.6017954703503,
+          "herd_young": 68.90044886758757,
+          "forage_kg": 201023.94961607349,
+          "water_l": 2086274.1693900938,
+          "work_days": 3242.0108977263194,
+          "crop_kg": 37547.07157142857,
+          "human_animal_MJ": 28026,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 21703.64139329008,
+          "task": {
+            "crop": 2168.9852424651294,
+            "husbandry_water": 952.92712165471,
+            "freight": 120.09853360648006
+          },
+          "peak_stock_kg": 89570.58352786384
+        },
+        {
+          "period": "Y1Q4",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 275.6017954703503,
+          "herd_young": 68.90044886758757,
+          "forage_kg": 183922.2672486355,
+          "water_l": 2109200.259163611,
+          "work_days": 3082.505659406572,
+          "crop_kg": 38181.144571428566,
+          "human_animal_MJ": 28512,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 2199.7261027010145,
+            "husbandry_water": 766.7042926233663,
+            "freight": 116.0752640821913
+          },
+          "peak_stock_kg": 89570.58352786384
+        }
+      ],
+      "ledger_sha256": "ba942979d5ed41a8cc3bbb0976c263093df3f638ad6e6723c5bc71df022b716e"
+    },
+    {
+      "scope": "R12:other_forest",
+      "validation": {
+        "periods": [
+          {
+            "period": "Y0Q1",
+            "stock_rows": 19,
+            "demands": 241,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 5.960464477539063e-8
+          },
+          {
+            "period": "Y0Q2",
+            "stock_rows": 19,
+            "demands": 241,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.4901161193847656e-8
+          },
+          {
+            "period": "Y0Q3",
+            "stock_rows": 19,
+            "demands": 241,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.9802322387695312e-8
+          },
+          {
+            "period": "Y0Q4",
+            "stock_rows": 19,
+            "demands": 241,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.4551915228366852e-11
+          },
+          {
+            "period": "Y1Q1",
+            "stock_rows": 19,
+            "demands": 241,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 5.960464477539063e-8
+          },
+          {
+            "period": "Y1Q2",
+            "stock_rows": 19,
+            "demands": 241,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.4901161193847656e-8
+          },
+          {
+            "period": "Y1Q3",
+            "stock_rows": 19,
+            "demands": 241,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.9802322387695312e-8
+          },
+          {
+            "period": "Y1Q4",
+            "stock_rows": 19,
+            "demands": 241,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.4551915228366852e-11
+          }
+        ],
+        "unresolved_holds": 3,
+        "all_finite_demands_met": false
+      },
+      "quarters": [
+        {
+          "period": "Y0Q1",
+          "scope_rows": 240,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 94587.55332079518,
+          "herd_young": 23646.888330198795,
+          "forage_kg": 61543391.56817538,
+          "water_l": 459783066.10961807,
+          "work_days": 230472.93335843732,
+          "crop_kg": 1243382.5200892857,
+          "human_animal_MJ": 999465.375,
+          "nonhuman_meat_kg": 462351.62037036906,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 26948.035757630976,
+            "husbandry_water": 198350.43655989703,
+            "freight": 5174.4610409093275
+          },
+          "peak_stock_kg": 30740954.829258434
+        },
+        {
+          "period": "Y0Q2",
+          "scope_rows": 240,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 94587.55332079518,
+          "herd_young": 23646.888330198795,
+          "forage_kg": 79625044.82144755,
+          "water_l": 459783066.10961807,
+          "work_days": 386459.34450233023,
+          "crop_kg": 1261102.4233630954,
+          "human_animal_MJ": 1013709.125,
+          "nonhuman_meat_kg": 462351.62037036906,
+          "live_harvest_kg": 5273256.097634329,
+          "net_milk_l": 7448769.824012619,
+          "task": {
+            "crop": 50208.78072870439,
+            "husbandry_water": 331022.0748100545,
+            "freight": 5228.488963571331
+          },
+          "peak_stock_kg": 36014210.926892765
+        },
+        {
+          "period": "Y0Q3",
+          "scope_rows": 240,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 94587.55332079518,
+          "herd_young": 23646.888330198795,
+          "forage_kg": 68992161.392188,
+          "water_l": 459783066.10961807,
+          "work_days": 367977.26788452675,
+          "crop_kg": 1234522.5684523808,
+          "human_animal_MJ": 992343.5,
+          "nonhuman_meat_kg": 462351.62037036906,
+          "live_harvest_kg": 0,
+          "net_milk_l": 7448769.824012619,
+          "task": {
+            "crop": 71357.16672715145,
+            "husbandry_water": 291472.654077797,
+            "freight": 5147.447079578324
+          },
+          "peak_stock_kg": 30740954.829258434
+        },
+        {
+          "period": "Y0Q4",
+          "scope_rows": 240,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 94587.55332079518,
+          "herd_young": 23646.888330198795,
+          "forage_kg": 62306270.09971751,
+          "water_l": 464835627.27565783,
+          "work_days": 304783.41251871,
+          "crop_kg": 1255975.0811011903,
+          "human_animal_MJ": 1009587.625,
+          "nonhuman_meat_kg": 467432.40740740555,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 72372.60318297581,
+            "husbandry_water": 227182.75150948126,
+            "freight": 5228.057826252933
+          },
+          "peak_stock_kg": 30740954.829258434
+        },
+        {
+          "period": "Y1Q1",
+          "scope_rows": 240,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 94587.55332079518,
+          "herd_young": 23646.888330198795,
+          "forage_kg": 61543391.56817538,
+          "water_l": 459783066.10961807,
+          "work_days": 230472.93335843732,
+          "crop_kg": 1243382.5200892857,
+          "human_animal_MJ": 999465.375,
+          "nonhuman_meat_kg": 462351.62037036906,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 26948.035757630976,
+            "husbandry_water": 198350.43655989703,
+            "freight": 5174.4610409093275
+          },
+          "peak_stock_kg": 30740954.829258434
+        },
+        {
+          "period": "Y1Q2",
+          "scope_rows": 240,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 94587.55332079518,
+          "herd_young": 23646.888330198795,
+          "forage_kg": 79625044.82144755,
+          "water_l": 459783066.10961807,
+          "work_days": 386459.34450233023,
+          "crop_kg": 1261102.4233630954,
+          "human_animal_MJ": 1013709.125,
+          "nonhuman_meat_kg": 462351.62037036906,
+          "live_harvest_kg": 5273256.097634329,
+          "net_milk_l": 7448769.824012619,
+          "task": {
+            "crop": 50208.78072870439,
+            "husbandry_water": 331022.0748100545,
+            "freight": 5228.488963571331
+          },
+          "peak_stock_kg": 36014210.926892765
+        },
+        {
+          "period": "Y1Q3",
+          "scope_rows": 240,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 94587.55332079518,
+          "herd_young": 23646.888330198795,
+          "forage_kg": 68992161.392188,
+          "water_l": 459783066.10961807,
+          "work_days": 367977.26788452675,
+          "crop_kg": 1234522.5684523808,
+          "human_animal_MJ": 992343.5,
+          "nonhuman_meat_kg": 462351.62037036906,
+          "live_harvest_kg": 0,
+          "net_milk_l": 7448769.824012619,
+          "task": {
+            "crop": 71357.16672715145,
+            "husbandry_water": 291472.654077797,
+            "freight": 5147.447079578324
+          },
+          "peak_stock_kg": 30740954.829258434
+        },
+        {
+          "period": "Y1Q4",
+          "scope_rows": 240,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 94587.55332079518,
+          "herd_young": 23646.888330198795,
+          "forage_kg": 62306270.09971751,
+          "water_l": 464835627.27565783,
+          "work_days": 304783.41251871,
+          "crop_kg": 1255975.0811011903,
+          "human_animal_MJ": 1009587.625,
+          "nonhuman_meat_kg": 467432.40740740555,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 72372.60318297581,
+            "husbandry_water": 227182.75150948126,
+            "freight": 5228.057826252933
+          },
+          "peak_stock_kg": 30740954.829258434
+        }
+      ],
+      "ledger_sha256": "16e792353520757691fdc975f171f570936c0ac687af2d709480682a086f442a"
+    },
+    {
+      "scope": "R12:wetland",
+      "validation": {
+        "periods": [
+          {
+            "period": "Y0Q1",
+            "stock_rows": 19,
+            "demands": 26,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.862645149230957e-9
+          },
+          {
+            "period": "Y0Q2",
+            "stock_rows": 19,
+            "demands": 26,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 7.450580596923828e-9
+          },
+          {
+            "period": "Y0Q3",
+            "stock_rows": 19,
+            "demands": 26,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.1827872842550278e-11
+          },
+          {
+            "period": "Y0Q4",
+            "stock_rows": 19,
+            "demands": 26,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.4551915228366852e-11
+          },
+          {
+            "period": "Y1Q1",
+            "stock_rows": 19,
+            "demands": 26,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.862645149230957e-9
+          },
+          {
+            "period": "Y1Q2",
+            "stock_rows": 19,
+            "demands": 26,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 7.450580596923828e-9
+          },
+          {
+            "period": "Y1Q3",
+            "stock_rows": 19,
+            "demands": 26,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 5.820766091346741e-11
+          },
+          {
+            "period": "Y1Q4",
+            "stock_rows": 19,
+            "demands": 26,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.4551915228366852e-11
+          }
+        ],
+        "unresolved_holds": 3,
+        "all_finite_demands_met": false
+      },
+      "quarters": [
+        {
+          "period": "Y0Q1",
+          "scope_rows": 25,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 26690.659147477058,
+          "herd_young": 6672.664786869264,
+          "forage_kg": 17366277.37430595,
+          "water_l": 131985713.62102062,
+          "work_days": 68005.54631912812,
+          "crop_kg": 445669.3296130952,
+          "human_animal_MJ": 358241.375,
+          "nonhuman_meat_kg": 130466.10333324014,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 9659.061692709558,
+            "husbandry_water": 56282.13008934958,
+            "freight": 2064.354537068982
+          },
+          "peak_stock_kg": 8674464.222930044
+        },
+        {
+          "period": "Y0Q2",
+          "scope_rows": 25,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 26690.659147477058,
+          "herd_young": 6672.664786869264,
+          "forage_kg": 22474329.3536225,
+          "water_l": 131985713.62102062,
+          "work_days": 114063.45195678223,
+          "crop_kg": 452018.6376488095,
+          "human_animal_MJ": 363345.125,
+          "nonhuman_meat_kg": 130466.10333324014,
+          "live_harvest_kg": 1488004.2474718452,
+          "net_milk_l": 2101889.407863818,
+          "task": {
+            "crop": 17996.461350040623,
+            "husbandry_water": 93983.2770518377,
+            "freight": 2083.7135549039062
+          },
+          "peak_stock_kg": 10162468.47040189
+        },
+        {
+          "period": "Y0Q3",
+          "scope_rows": 25,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 26690.659147477058,
+          "herd_young": 6672.664786869264,
+          "forage_kg": 19468166.782169767,
+          "water_l": 131985713.62102062,
+          "work_days": 110187.18094585565,
+          "crop_kg": 442494.6755952381,
+          "human_animal_MJ": 355689.5,
+          "nonhuman_meat_kg": 130466.10333324014,
+          "live_harvest_kg": 0,
+          "net_milk_l": 2101889.407863818,
+          "task": {
+            "crop": 25576.758230056817,
+            "husbandry_water": 82555.74768764731,
+            "freight": 2054.6750281515197
+          },
+          "peak_stock_kg": 8674464.222930044
+        },
+        {
+          "period": "Y0Q4",
+          "scope_rows": 25,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 26690.659147477058,
+          "herd_young": 6672.664786869264,
+          "forage_kg": 17588147.811935388,
+          "water_l": 133436106.07839446,
+          "work_days": 92709.57640186434,
+          "crop_kg": 450183.0453869048,
+          "human_animal_MJ": 361869.625,
+          "nonhuman_meat_kg": 131899.79677646255,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 25940.717748004008,
+            "husbandry_water": 64682.98895262677,
+            "freight": 2085.869701233563
+          },
+          "peak_stock_kg": 8674464.222930044
+        },
+        {
+          "period": "Y1Q1",
+          "scope_rows": 25,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 26690.659147477058,
+          "herd_young": 6672.664786869264,
+          "forage_kg": 17366277.37430595,
+          "water_l": 131985713.62102062,
+          "work_days": 68005.54631912812,
+          "crop_kg": 445669.3296130952,
+          "human_animal_MJ": 358241.375,
+          "nonhuman_meat_kg": 130466.10333324014,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 9659.061692709558,
+            "husbandry_water": 56282.13008934958,
+            "freight": 2064.354537068982
+          },
+          "peak_stock_kg": 8674464.222930044
+        },
+        {
+          "period": "Y1Q2",
+          "scope_rows": 25,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 26690.659147477058,
+          "herd_young": 6672.664786869264,
+          "forage_kg": 22474329.3536225,
+          "water_l": 131985713.62102062,
+          "work_days": 114063.45195678223,
+          "crop_kg": 452018.6376488095,
+          "human_animal_MJ": 363345.125,
+          "nonhuman_meat_kg": 130466.10333324014,
+          "live_harvest_kg": 1488004.2474718452,
+          "net_milk_l": 2101889.407863818,
+          "task": {
+            "crop": 17996.461350040623,
+            "husbandry_water": 93983.2770518377,
+            "freight": 2083.7135549039062
+          },
+          "peak_stock_kg": 10162468.47040189
+        },
+        {
+          "period": "Y1Q3",
+          "scope_rows": 25,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 26690.659147477058,
+          "herd_young": 6672.664786869264,
+          "forage_kg": 19468166.782169767,
+          "water_l": 131985713.62102062,
+          "work_days": 110187.18094585565,
+          "crop_kg": 442494.6755952381,
+          "human_animal_MJ": 355689.5,
+          "nonhuman_meat_kg": 130466.10333324014,
+          "live_harvest_kg": 0,
+          "net_milk_l": 2101889.407863818,
+          "task": {
+            "crop": 25576.758230056817,
+            "husbandry_water": 82555.74768764731,
+            "freight": 2054.6750281515197
+          },
+          "peak_stock_kg": 8674464.222930044
+        },
+        {
+          "period": "Y1Q4",
+          "scope_rows": 25,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 26690.659147477058,
+          "herd_young": 6672.664786869264,
+          "forage_kg": 17588147.811935388,
+          "water_l": 133436106.07839446,
+          "work_days": 92709.57640186434,
+          "crop_kg": 450183.0453869048,
+          "human_animal_MJ": 361869.625,
+          "nonhuman_meat_kg": 131899.79677646255,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 25940.717748004008,
+            "husbandry_water": 64682.98895262677,
+            "freight": 2085.869701233563
+          },
+          "peak_stock_kg": 8674464.222930044
+        }
+      ],
+      "ledger_sha256": "9ba3285d265e9b8dcceefe91c892544344e1100a9ad0037a46513393ef54a28b"
+    },
+    {
+      "scope": "R11:wetland_settlements",
+      "validation": {
+        "periods": [
+          {
+            "period": "Y0Q1",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 9.313225746154785e-10
+          },
+          {
+            "period": "Y0Q2",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 4.656612873077393e-10
+          },
+          {
+            "period": "Y0Q3",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 3.637978807091713e-12
+          },
+          {
+            "period": "Y0Q4",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.7284841053187847e-12
+          },
+          {
+            "period": "Y1Q1",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 9.313225746154785e-10
+          },
+          {
+            "period": "Y1Q2",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 4.656612873077393e-10
+          },
+          {
+            "period": "Y1Q3",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 3.637978807091713e-12
+          },
+          {
+            "period": "Y1Q4",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.7284841053187847e-12
+          }
+        ],
+        "unresolved_holds": 3,
+        "all_finite_demands_met": false
+      },
+      "quarters": [
+        {
+          "period": "Y0Q1",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 461.4342623696998,
+          "herd_young": 115.35856559242495,
+          "forage_kg": 300232.20281084516,
+          "water_l": 3492053.393782134,
+          "work_days": 2594.5538618830474,
+          "crop_kg": 58791.357886904756,
+          "human_animal_MJ": 47258.125,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 1274.1899611733595,
+            "husbandry_water": 1141.1092576099911,
+            "freight": 179.2546430996967
+          },
+          "peak_stock_kg": 149966.13527015244
+        },
+        {
+          "period": "Y0Q2",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 461.4342623696998,
+          "herd_young": 115.35856559242495,
+          "forage_kg": 391656.75251605257,
+          "water_l": 3492053.393782134,
+          "work_days": 4359.986275681213,
+          "crop_kg": 59626.42485119047,
+          "human_animal_MJ": 47929.375,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 25724.960127110753,
+          "net_milk_l": 36337.94816161386,
+          "task": {
+            "crop": 2374.0117983788373,
+            "husbandry_water": 1788.270810583495,
+            "freight": 197.70366671888058
+          },
+          "peak_stock_kg": 175691.0953972632
+        },
+        {
+          "period": "Y0Q3",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 461.4342623696998,
+          "herd_young": 115.35856559242495,
+          "forage_kg": 336570.150972459,
+          "water_l": 3492053.393782134,
+          "work_days": 5157.284294146928,
+          "crop_kg": 58373.8244047619,
+          "human_animal_MJ": 46922.5,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 36337.94816161386,
+          "task": {
+            "crop": 3374.002696986424,
+            "husbandry_water": 1595.3336096301646,
+            "freight": 187.94798753034
+          },
+          "peak_stock_kg": 149966.13527015244
+        },
+        {
+          "period": "Y0Q4",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 461.4342623696998,
+          "herd_young": 115.35856559242495,
+          "forage_kg": 307625.1143936154,
+          "water_l": 3530427.606900619,
+          "work_days": 4886.621216965085,
+          "crop_kg": 59386.9456845238,
+          "human_animal_MJ": 47736.875,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 3422.0074186992856,
+            "husbandry_water": 1283.5432100691698,
+            "freight": 181.07058819662925
+          },
+          "peak_stock_kg": 149966.13527015244
+        },
+        {
+          "period": "Y1Q1",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 461.4342623696998,
+          "herd_young": 115.35856559242495,
+          "forage_kg": 300232.20281084516,
+          "water_l": 3492053.393782134,
+          "work_days": 2594.5538618830474,
+          "crop_kg": 58791.357886904756,
+          "human_animal_MJ": 47258.125,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 1274.1899611733595,
+            "husbandry_water": 1141.1092576099911,
+            "freight": 179.2546430996967
+          },
+          "peak_stock_kg": 149966.13527015244
+        },
+        {
+          "period": "Y1Q2",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 461.4342623696998,
+          "herd_young": 115.35856559242495,
+          "forage_kg": 391656.75251605257,
+          "water_l": 3492053.393782134,
+          "work_days": 4359.986275681213,
+          "crop_kg": 59626.42485119047,
+          "human_animal_MJ": 47929.375,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 25724.960127110753,
+          "net_milk_l": 36337.94816161386,
+          "task": {
+            "crop": 2374.0117983788373,
+            "husbandry_water": 1788.270810583495,
+            "freight": 197.70366671888058
+          },
+          "peak_stock_kg": 175691.0953972632
+        },
+        {
+          "period": "Y1Q3",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 461.4342623696998,
+          "herd_young": 115.35856559242495,
+          "forage_kg": 336570.150972459,
+          "water_l": 3492053.393782134,
+          "work_days": 5157.284294146928,
+          "crop_kg": 58373.8244047619,
+          "human_animal_MJ": 46922.5,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 36337.94816161386,
+          "task": {
+            "crop": 3374.002696986424,
+            "husbandry_water": 1595.3336096301646,
+            "freight": 187.94798753034
+          },
+          "peak_stock_kg": 149966.13527015244
+        },
+        {
+          "period": "Y1Q4",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 461.4342623696998,
+          "herd_young": 115.35856559242495,
+          "forage_kg": 307625.1143936154,
+          "water_l": 3530427.606900619,
+          "work_days": 4886.621216965085,
+          "crop_kg": 59386.9456845238,
+          "human_animal_MJ": 47736.875,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 3422.0074186992856,
+            "husbandry_water": 1283.5432100691698,
+            "freight": 181.07058819662925
+          },
+          "peak_stock_kg": 149966.13527015244
+        }
+      ],
+      "ledger_sha256": "6ec55317c2a9cc4af4fc1617b1fdcbd0fb22d1b965e16f8e22042d37cbe3e204"
+    },
+    {
+      "scope": "R6:cold_settlements",
+      "validation": {
+        "periods": [
+          {
+            "period": "Y0Q1",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 3.725290298461914e-9
+          },
+          {
+            "period": "Y0Q2",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.4551915228366852e-11
+          },
+          {
+            "period": "Y0Q3",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.3283064365386963e-10
+          },
+          {
+            "period": "Y0Q4",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 5.820766091346741e-11
+          },
+          {
+            "period": "Y1Q1",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 3.725290298461914e-9
+          },
+          {
+            "period": "Y1Q2",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 1.1641532182693481e-10
+          },
+          {
+            "period": "Y1Q3",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 2.3283064365386963e-10
+          },
+          {
+            "period": "Y1Q4",
+            "stock_rows": 19,
+            "demands": 18,
+            "unmet_demands": 0,
+            "unknown_demands": 1,
+            "max_residual": 5.820766091346741e-11
+          }
+        ],
+        "unresolved_holds": 3,
+        "all_finite_demands_met": false
+      },
+      "quarters": [
+        {
+          "period": "Y0Q1",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 2198.628171680528,
+          "herd_young": 549.657042920132,
+          "forage_kg": 1430537.4199039354,
+          "water_l": 16629741.181146402,
+          "work_days": 13579.318662244636,
+          "crop_kg": 280126.7120535714,
+          "human_animal_MJ": 225173.625,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 7289.352597195599,
+            "husbandry_water": 5435.860706767473,
+            "freight": 854.1053582815639
+          },
+          "peak_stock_kg": 714554.1557961715
+        },
+        {
+          "period": "Y0Q2",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 2198.628171680528,
+          "herd_young": 549.657042920132,
+          "forage_kg": 1871750.2652102797,
+          "water_l": 16629741.181146402,
+          "work_days": 24462.402642862107,
+          "crop_kg": 284118.5498511905,
+          "human_animal_MJ": 228382.375,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 122573.52057118935,
+          "net_milk_l": 173141.96851984155,
+          "task": {
+            "crop": 14364.008168365057,
+            "husbandry_water": 9156.341027076414,
+            "freight": 942.053447420635
+          },
+          "peak_stock_kg": 837127.6763673611
+        },
+        {
+          "period": "Y0Q3",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 2198.628171680528,
+          "herd_young": 549.657042920132,
+          "forage_kg": 1603679.388423777,
+          "water_l": 16629741.181146402,
+          "work_days": 28869.862313056437,
+          "crop_kg": 278130.7931547619,
+          "human_animal_MJ": 223569.25,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 173141.96851984155,
+          "task": {
+            "crop": 20374.222043670026,
+            "husbandry_water": 7600.135313265492,
+            "freight": 895.5049561209208
+          },
+          "peak_stock_kg": 714554.1557961715
+        },
+        {
+          "period": "Y0Q4",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 2198.628171680528,
+          "herd_young": 549.657042920132,
+          "forage_kg": 1471432.2642005947,
+          "water_l": 16812485.589730427,
+          "work_days": 27304.740776631905,
+          "crop_kg": 282963.7626488095,
+          "human_animal_MJ": 227454.125,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 20675.836810481207,
+            "husbandry_water": 5766.1484505980025,
+            "freight": 862.7555155526966
+          },
+          "peak_stock_kg": 714554.1557961715
+        },
+        {
+          "period": "Y1Q1",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 2198.628171680528,
+          "herd_young": 549.657042920132,
+          "forage_kg": 1430537.4199039354,
+          "water_l": 16629741.181146402,
+          "work_days": 13579.318662244636,
+          "crop_kg": 280126.7120535714,
+          "human_animal_MJ": 225173.625,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 7289.352597195599,
+            "husbandry_water": 5435.860706767473,
+            "freight": 854.1053582815639
+          },
+          "peak_stock_kg": 714554.1557961715
+        },
+        {
+          "period": "Y1Q2",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 2198.628171680528,
+          "herd_young": 549.657042920132,
+          "forage_kg": 1871750.2652102797,
+          "water_l": 16629741.181146402,
+          "work_days": 24462.402642862107,
+          "crop_kg": 284118.5498511905,
+          "human_animal_MJ": 228382.375,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 122573.52057118935,
+          "net_milk_l": 173141.96851984155,
+          "task": {
+            "crop": 14364.008168365057,
+            "husbandry_water": 9156.341027076414,
+            "freight": 942.053447420635
+          },
+          "peak_stock_kg": 837127.6763673611
+        },
+        {
+          "period": "Y1Q3",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 2198.628171680528,
+          "herd_young": 549.657042920132,
+          "forage_kg": 1603679.388423777,
+          "water_l": 16629741.181146402,
+          "work_days": 28869.862313056437,
+          "crop_kg": 278130.7931547619,
+          "human_animal_MJ": 223569.25,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 173141.96851984155,
+          "task": {
+            "crop": 20374.222043670026,
+            "husbandry_water": 7600.135313265492,
+            "freight": 895.5049561209208
+          },
+          "peak_stock_kg": 714554.1557961715
+        },
+        {
+          "period": "Y1Q4",
+          "scope_rows": 17,
+          "held_rows": 1,
+          "held_unknown": 1,
+          "scope_unmet": 0,
+          "herd_adult": 2198.628171680528,
+          "herd_young": 549.657042920132,
+          "forage_kg": 1471432.2642005947,
+          "water_l": 16812485.589730427,
+          "work_days": 27304.740776631905,
+          "crop_kg": 282963.7626488095,
+          "human_animal_MJ": 227454.125,
+          "nonhuman_meat_kg": 0,
+          "live_harvest_kg": 0,
+          "net_milk_l": 0,
+          "task": {
+            "crop": 20675.836810481207,
+            "husbandry_water": 5766.1484505980025,
+            "freight": 862.7555155526966
+          },
+          "peak_stock_kg": 714554.1557961715
+        }
+      ],
+      "ledger_sha256": "956d3a9d9a650a291de5846ee54ce85c3da4976eed296f6151d5e54b8d36d883"
+    }
+  ]
+}

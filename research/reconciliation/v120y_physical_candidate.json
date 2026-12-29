@@ -1,0 +1,604 @@
+{
+  "active": "V120h",
+  "additional_freshwater_km2": 400.0,
+  "anchor_thermal_failed": [],
+  "annex_land_km2": 76209.49769342663,
+  "baseline_changed": false,
+  "capital_summary": [
+    {
+      "annual_recurring_and_stage_days": 858279.1086518493,
+      "material_area_km2": 47.413799999999995,
+      "missing_after_existing_days": 0.0,
+      "scope": "R4:owner"
+    },
+    {
+      "annual_recurring_and_stage_days": 116490.69358548582,
+      "material_area_km2": 0.7887599999999999,
+      "missing_after_existing_days": 0.0,
+      "scope": "R11:free_urban"
+    },
+    {
+      "annual_recurring_and_stage_days": 13621.433763816547,
+      "material_area_km2": 0.86688,
+      "missing_after_existing_days": 0.0,
+      "scope": "R6:free_urban"
+    },
+    {
+      "annual_recurring_and_stage_days": 3878.1862809000504,
+      "material_area_km2": 0.0262,
+      "missing_after_existing_days": 0.0,
+      "scope": "R11:free_farm"
+    },
+    {
+      "annual_recurring_and_stage_days": 384.06798636783947,
+      "material_area_km2": 0.0262,
+      "missing_after_existing_days": 0.0,
+      "scope": "R4:farm"
+    },
+    {
+      "annual_recurring_and_stage_days": 1779.520854850799,
+      "material_area_km2": 0.018099999999999998,
+      "missing_after_existing_days": 0.0,
+      "scope": "R6:free_wild"
+    },
+    {
+      "annual_recurring_and_stage_days": 4431.801227512183,
+      "material_area_km2": 0.3024,
+      "missing_after_existing_days": 0.0,
+      "scope": "R12:desert"
+    },
+    {
+      "annual_recurring_and_stage_days": 122055.84094906645,
+      "material_area_km2": 1.4238,
+      "missing_after_existing_days": 0.0,
+      "scope": "R12:mountain"
+    },
+    {
+      "annual_recurring_and_stage_days": 170306.65005416996,
+      "material_area_km2": 27.59232,
+      "missing_after_existing_days": 170306.65005416996,
+      "scope": "R6:mountain_settlements"
+    },
+    {
+      "annual_recurring_and_stage_days": 123006.13722672578,
+      "material_area_km2": 33.14052,
+      "missing_after_existing_days": 123006.13722672578,
+      "scope": "R11:orc_city"
+    },
+    {
+      "annual_recurring_and_stage_days": 135189.59891433374,
+      "material_area_km2": 44.3058,
+      "missing_after_existing_days": 0.0,
+      "scope": "R6:orc_city"
+    },
+    {
+      "annual_recurring_and_stage_days": 110221.34630371332,
+      "material_area_km2": 9.80532,
+      "missing_after_existing_days": 0.0,
+      "scope": "R11:mountain_settlements"
+    },
+    {
+      "annual_recurring_and_stage_days": 2367.6887243605697,
+      "material_area_km2": 1.1934162025652413,
+      "missing_after_existing_days": 0.0,
+      "scope": "R11:city"
+    },
+    {
+      "annual_recurring_and_stage_days": 16927.913735324662,
+      "material_area_km2": 0.20916,
+      "missing_after_existing_days": 0.0,
+      "scope": "R12:other_forest"
+    },
+    {
+      "annual_recurring_and_stage_days": 5504.985635793426,
+      "material_area_km2": 1.4439600000000001,
+      "missing_after_existing_days": 0.0,
+      "scope": "R12:wetland"
+    },
+    {
+      "annual_recurring_and_stage_days": 10724.277300690042,
+      "material_area_km2": 5.138280000000001,
+      "missing_after_existing_days": 0.0,
+      "scope": "R11:wetland_settlements"
+    },
+    {
+      "annual_recurring_and_stage_days": 48832.555709577726,
+      "material_area_km2": 0.38051999999999997,
+      "missing_after_existing_days": 48832.555709577726,
+      "scope": "R6:cold_settlements"
+    },
+    {
+      "annual_recurring_and_stage_days": 40369.69111508823,
+      "material_area_km2": 0.37044,
+      "missing_after_existing_days": 0.0,
+      "scope": "R12:cold_land"
+    },
+    {
+      "annual_recurring_and_stage_days": 29625.02276755951,
+      "material_area_km2": 0.46116,
+      "missing_after_existing_days": 0.0,
+      "scope": "R11:cold_settlements"
+    },
+    {
+      "annual_recurring_and_stage_days": 19.34820537011531,
+      "material_area_km2": 0.01162,
+      "missing_after_existing_days": 0.0,
+      "scope": "R6:ag_unassigned"
+    },
+    {
+      "annual_recurring_and_stage_days": 1744252.0147838446,
+      "material_area_km2": 448.1652,
+      "missing_after_existing_days": 0.0,
+      "scope": "R11:capital"
+    },
+    {
+      "annual_recurring_and_stage_days": 2166.59653674605,
+      "material_area_km2": 0.3234,
+      "missing_after_existing_days": 0.0,
+      "scope": "R11:fortress"
+    }
+  ],
+  "census": "V119w",
+  "climate": {
+    "actual_climate_verified": false,
+    "alternatives": [
+      {
+        "occupied_thermal_gap_km2": 6.422737897082698e-10,
+        "parameters": {
+          "A": 203,
+          "D": 1.1,
+          "ecc": 0.0167,
+          "id": "maritime_R17",
+          "r17_reservoir": true,
+          "tilt": 12
+        }
+      }
+    ],
+    "moisture": {
+      "annual_net_export_mm": 70.31649053413238,
+      "land_ET_m3_by_global_quarter": [
+        708346442881.4822,
+        957470085933.6506,
+        790888433052.1366,
+        874928095762.9955
+      ],
+      "net_export_mm_by_quarter": [
+        14.950156600135902,
+        20.208088666930266,
+        16.69226414022369,
+        18.465981126842543
+      ],
+      "net_latent_W_m2_by_quarter": [
+        4.6586136129340865,
+        6.2970361764829,
+        5.201471197541213,
+        5.691633172398882
+      ],
+      "net_runoff_m3_by_global_quarter": [
+        303577046949.2066,
+        410344322542.99286,
+        338952185593.7736,
+        374969183898.42706
+      ],
+      "ocean_absorbed_solar_W_m2_by_quarter": [
+        230.47468212508912,
+        240.40072158492657,
+        240.40072158492657,
+        230.47468212508912
+      ],
+      "ocean_area_km2": 20305944.283315867,
+      "rainfall_and_soil_productivity_verified": false,
+      "runoff_fraction": 0.3
+    },
+    "selected": {
+      "A": 203,
+      "D": 1.1,
+      "ecc": 0.0167,
+      "id": "maritime_R17",
+      "r17_reservoir": true,
+      "tilt": 12
+    }
+  },
+  "cosmological_axioms": {
+    "atmosphere": "Earth-like nitrogen oxygen, water cycle; gravity and atmosphere retention are fantasy axioms, no density/geology inference",
+    "day_hours": 24,
+    "mean_surface_pressure_Pa": 101325,
+    "surface_gravity_m_s2": 9.80665,
+    "year_days": 365
+  },
+  "detail_sha256": "60ee2323b8f47aeffaef81a39ceaf9d25688997b1f317907c6d5a27697eabc73",
+  "distributed_service": [
+    {
+      "annex_tile": "tile:0242",
+      "camp_ration_cart_days": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deployment_workers": [
+        9324,
+        7029,
+        8842,
+        5233
+      ],
+      "distributed_cells": 4637,
+      "finite_far_service_arithmetic_pass": true,
+      "fixed_ventilation_placement_held": true,
+      "food_cart_days": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_work_hours": 4.513794944626409,
+      "maximum_daily_walk_km": 13.944820221494364,
+      "oneway_far_bound_km": 6.972410110747182,
+      "physical_camp_and_road_held": true,
+      "recipient_mosaic": "tile:0242",
+      "renewal_and_local_crew_reserve_only": true,
+      "reserve_fraction": 0.10714285714285715,
+      "round_walk_days": 1,
+      "scope": "R6:mountain_settlements",
+      "service_task_days": [
+        223759.489919327,
+        168673.20605789445,
+        212203.56317990457,
+        125576.66590671518
+      ],
+      "trip_worker_days": [
+        172819.4289980396,
+        130273.83629049019,
+        163894.2716276408,
+        96988.45713895958
+      ]
+    },
+    {
+      "annex_tile": "tile:0243",
+      "camp_ration_cart_days": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deployment_workers": [
+        2495,
+        2585,
+        18921,
+        2542
+      ],
+      "distributed_cells": 4206,
+      "finite_far_service_arithmetic_pass": true,
+      "fixed_ventilation_placement_held": false,
+      "food_cart_days": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_work_hours": 4.506793463081662,
+      "maximum_daily_walk_km": 13.972826147673352,
+      "oneway_far_bound_km": 6.986413073836676,
+      "physical_camp_and_road_held": true,
+      "recipient_mosaic": "tile:0243",
+      "renewal_and_local_crew_reserve_only": true,
+      "reserve_fraction": 0.10714285714285714,
+      "round_walk_days": 1,
+      "scope": "R11:orc_city",
+      "service_task_days": [
+        59872.85170088365,
+        62033.69323967578,
+        454102.3727086734,
+        60986.245531809
+      ],
+      "trip_worker_days": [
+        46407.32677429094,
+        48082.19069924924,
+        351973.8345611696,
+        47270.31609035637
+      ]
+    },
+    {
+      "annex_tile": "tile:0244",
+      "camp_ration_cart_days": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deployment_workers": [
+        0,
+        0,
+        4372,
+        0
+      ],
+      "distributed_cells": 4147,
+      "finite_far_service_arithmetic_pass": true,
+      "fixed_ventilation_placement_held": false,
+      "food_cart_days": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_work_hours": 4.518112284514228,
+      "maximum_daily_walk_km": 13.92755086194309,
+      "oneway_far_bound_km": 6.963775430971545,
+      "physical_camp_and_road_held": true,
+      "recipient_mosaic": "tile:0244",
+      "renewal_and_local_crew_reserve_only": true,
+      "reserve_fraction": 0.10714285714285714,
+      "round_walk_days": 1,
+      "scope": "R6:orc_city",
+      "service_task_days": [
+        0.0,
+        0.0,
+        104906.16413389207,
+        0.0
+      ],
+      "trip_worker_days": [
+        0.0,
+        0.0,
+        80846.0394905404,
+        0.0
+      ]
+    },
+    {
+      "annex_tile": "tile:0245",
+      "camp_ration_cart_days": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deployment_workers": [
+        0,
+        0,
+        9262,
+        0
+      ],
+      "distributed_cells": 3377,
+      "finite_far_service_arithmetic_pass": true,
+      "fixed_ventilation_placement_held": false,
+      "food_cart_days": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_work_hours": 4.503795635278626,
+      "maximum_daily_walk_km": 13.984817458885495,
+      "oneway_far_bound_km": 6.992408729442747,
+      "physical_camp_and_road_held": true,
+      "recipient_mosaic": "tile:0245",
+      "renewal_and_local_crew_reserve_only": true,
+      "reserve_fraction": 0.10714285714285715,
+      "round_walk_days": 1,
+      "scope": "R11:mountain_settlements",
+      "service_task_days": [
+        0.0,
+        0.0,
+        222286.8828893062,
+        0.0
+      ],
+      "trip_worker_days": [
+        0.0,
+        0.0,
+        172556.75725833024,
+        0.0
+      ]
+    },
+    {
+      "annex_tile": "tile:0506",
+      "camp_ration_cart_days": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deployment_workers": [
+        1666,
+        1666,
+        1666,
+        1666
+      ],
+      "distributed_cells": 2879,
+      "finite_far_service_arithmetic_pass": true,
+      "fixed_ventilation_placement_held": false,
+      "food_cart_days": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_work_hours": 4.559000415504613,
+      "maximum_daily_walk_km": 13.763998337981546,
+      "oneway_far_bound_km": 6.881999168990773,
+      "physical_camp_and_road_held": true,
+      "recipient_mosaic": "tile:0506",
+      "renewal_and_local_crew_reserve_only": true,
+      "reserve_fraction": 0.10714285714285712,
+      "round_walk_days": 1,
+      "scope": "R6:cold_settlements",
+      "service_task_days": [
+        39969.755554677504,
+        39969.755554677504,
+        39969.755554677504,
+        39969.755554677504
+      ],
+      "trip_worker_days": [
+        30167.99730666493,
+        30167.99730666493,
+        30167.99730666493,
+        30167.99730666493
+      ]
+    }
+  ],
+  "fish_access_numerical_reopened_kg_y": 28467.188405360706,
+  "fish_access_remaining_kg_y": 0.0,
+  "freshwater_access_physically_closed": false,
+  "freshwater_boat_delivery_annual_minimum_deficit_kg": 948.788405360704,
+  "freshwater_boat_delivery_minimum_area_km2": 413.79133096925574,
+  "freshwater_delivery_crew_days_y": 8824.0,
+  "freshwater_routes_connected": true,
+  "geometry_checks": {
+    "anchor_count": 65,
+    "anchor_secondary_failures": [],
+    "collection_distance_failures": [],
+    "connected_ocean_tiles": 48,
+    "herd_movement_pass": 361,
+    "longest_herd_leg_km": 17.31000271993388,
+    "ocean_tiles": 48,
+    "prides": 240,
+    "track_width_failures": []
+  },
+  "geometry_sha256": "f84d7170fa7035a26f6dd203c5051faf9fac7c832fcaff6bd85a921c6239a32e",
+  "global_feasible": false,
+  "incremental_lake_hydrology": {
+    "adjacent_natural_catchment_tile": "tile:0260",
+    "catchment_ET_mm_y": 500,
+    "catchment_area_km2": 559.9999999999999,
+    "conditional_balance": true,
+    "incremental_lake_km2": 400.0,
+    "net_evaporation_mm_y": 300,
+    "outstanding": "Boundary, slope and distribution of runoff to this specific lake, seasonal ice, water quality and original basin water balance remain holds. Natural runoff is not additional food production.",
+    "receiving_basin": "basin:tile:0253",
+    "required_m3_by_q": [
+      18000000.0,
+      42000000.0,
+      36000000.0,
+      24000000.0
+    ],
+    "runoff_fraction": 0.3,
+    "runoff_m3_by_q": [
+      18000000.0,
+      42000000.0,
+      36000000.0,
+      24000000.0
+    ]
+  },
+  "limbo_gap_days": 0.0,
+  "local_calendar_gap_km2": 2.4920154828578234e-10,
+  "occupied_thermal_gap_km2": 6.428990673157386e-10,
+  "ordinary_before_kg_y": {
+    "RES:animal_edible": 9761405.981824603,
+    "RES:crop_dry": 379047.0935764157,
+    "RES:fish_edible": 670352.0529577483,
+    "RES:forage_dry": 4035604.6560020708
+  },
+  "ordinary_conditional_closed_kg_y": {
+    "RES:animal_edible": 2729782.560431157,
+    "RES:crop_dry": 44405.582203578975,
+    "RES:forage_dry": 438915.3843113813
+  },
+  "ordinary_conditional_remaining_kg_y": {
+    "RES:animal_edible": 7031623.421393447,
+    "RES:crop_dry": 334641.5113728367,
+    "RES:fish_edible": 670352.0529577483,
+    "RES:forage_dry": 3596689.2716906895
+  },
+  "parent": "V120x",
+  "physical_accommodation": false,
+  "planar_capital_extra_km2": 448.4886,
+  "planar_reference_km2": 460916.7549770812,
+  "prime_gap_before_support_days": 1476117.1967978077,
+  "radius_km": 1438.406847937898,
+  "reopened_forage_kg_y": 0.0,
+  "source_driver_gaps": {
+    "gibberling_forest": 5.638867150992155e-11,
+    "mold_wood": 0,
+    "wemic_range": 1.4551915228366852e-11
+  },
+  "source_inputs": {
+    "research/reconciliation/v119w_mandatory_census.json": "cec1601ad9ee136b39a754bee3e0e33b06bc98a5e1187355e89eda77e838923b",
+    "research/reconciliation/v120t_resource_closure_ledger.json.gz": "3706d1d60f0cb3a2eeab3c9197b1ec6afd2cd64e239ff5d890adc3b55d1e1d0e",
+    "research/reconciliation/v120v_geographic_freight_candidate.json": "01276cb2942b5f7156a753e464e393913598b44ea0701f302849ae9904ab729f",
+    "research/reconciliation/v120w_spatial_infrastructure_candidate.json": "146d93dccf6ba1cbfddd4385eb6390c4fe1551b6799daaefafa07017d2bdf314",
+    "research/reconciliation/v120w_spatial_infrastructure_detail.json.gz": "69ff5bc38a78f2946b86812730b0b39c05698921120885c91f000caf700f532c",
+    "research/reconciliation/v120x_physical_candidate.json": "803456ebcc7eb0e467cbe58d25662d04f22af91a1a6234643274815265a46f89",
+    "research/reconciliation/v120x_physical_detail.json.gz": "1ca07a6144404d01e870ff49a174a3b137da63719b5013c46adc2aba6ae897c7",
+    "research/reconciliation/v120x_physical_geometry.json.gz": "643d14ed0d76706f9fe91a94554f78f3f51ba3237f9f1990340d6eb6b93b2bf8"
+  },
+  "support_summary": [
+    {
+      "actual_deployment_bound_pass": true,
+      "area": 4264.57304566193,
+      "residents": 8979,
+      "scope": "R12:desert",
+      "status": "conditional_stage_and_periodic_LP"
+    },
+    {
+      "actual_deployment_bound_pass": true,
+      "area": 281.91467285779163,
+      "residents": 1076,
+      "scope": "R12:mountain",
+      "status": "conditional_stage_and_periodic_LP"
+    },
+    {
+      "actual_deployment_bound_pass": true,
+      "area": 2421.2971362946737,
+      "residents": 31413,
+      "scope": "R6:mountain_settlements",
+      "status": "conditional_stage_and_periodic_LP"
+    },
+    {
+      "actual_deployment_bound_pass": true,
+      "area": 4240.406886018876,
+      "residents": 61949,
+      "scope": "R11:orc_city",
+      "status": "conditional_stage_and_periodic_LP"
+    },
+    {
+      "actual_deployment_bound_pass": true,
+      "area": 981.8446543535379,
+      "residents": 14345,
+      "scope": "R6:orc_city",
+      "status": "conditional_stage_and_periodic_LP"
+    },
+    {
+      "actual_deployment_bound_pass": true,
+      "area": 2544.2437273002697,
+      "residents": 33013,
+      "scope": "R11:mountain_settlements",
+      "status": "conditional_stage_and_periodic_LP"
+    },
+    {
+      "actual_deployment_bound_pass": false,
+      "area": 51.00069382716677,
+      "residents": 743,
+      "scope": "R11:city",
+      "status": "conditional_stage_and_periodic_LP"
+    },
+    {
+      "actual_deployment_bound_pass": true,
+      "area": 12571.333924332353,
+      "residents": 26245,
+      "scope": "R12:other_forest",
+      "status": "conditional_stage_and_periodic_LP"
+    },
+    {
+      "actual_deployment_bound_pass": true,
+      "area": 3590.640171923083,
+      "residents": 9409,
+      "scope": "R12:wetland",
+      "status": "conditional_stage_and_periodic_LP"
+    },
+    {
+      "actual_deployment_bound_pass": true,
+      "area": 85.28507232152266,
+      "residents": 1243,
+      "scope": "R11:wetland_settlements",
+      "status": "conditional_stage_and_periodic_LP"
+    },
+    {
+      "actual_deployment_bound_pass": true,
+      "area": 455.7053354197819,
+      "residents": 5913,
+      "scope": "R6:cold_settlements",
+      "status": "conditional_stage_and_periodic_LP"
+    }
+  ],
+  "surface_km2": 26000000.0,
+  "uncredited_ocean_km2": 19881552.916003585,
+  "version": "V120y"
+}

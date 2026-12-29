@@ -1,3 +1,26 @@
+# Next run — V120y M3-R17 regional candidate (conditional)
+Read docs/REGIONAL_CLOSURE_V120Y.md and the V120y manifest, detail, geometry,
+replay and schematic. Earth-like gravity explicitly owner-approved; 26M km²
+unchanged, other cosmological/climate parameters conditional. Named thermal
+and calendar screens now zero mismatch, 65 anchors conserved/two repaired,
+361 herds and 240 prides retained; actual hydrology, terrain/occupancy held.
+All five formerly failing distant service scopes now pass distributed
+local aggregate time/LP screens; the separate cave/city site still fails.
+Eleven replacement cohorts 194,328 humans, 262,452 cattle-equivalents,
+31,488 km², eight quarters each pass scope accounting, not physical proof.
+Remaining annual ordinary gaps: 7,031.623t animal, 3,596.689t forage,
+334.642t crops, 670.352t fish. Use the 2,554 indexed Y1 residuals and parent
+specialized/unknown index. Basin geometry connects the 400km² extension,
+but actual harvest/boat service is unfunded; 0.949t/y transport-loss lower
+bound and 8,824 crew-days/y conditional comparator, solve locality first.
+No active scope replacement, new owner decisions except gravity, physical
+accommodation or M3 pass; preserve V119w/V120h, Option A, exact stipulations
+and all historical alternatives/biological exceptions. No minimum, no M4.
+Verify `bash scripts/verify_regional_closure_v120y.sh /authorized/MM.pdf`.
+Stop after R17 until explicit next direction.
+
+## Retained V120x handoff (historical)
+
 # Next run — V120x M3-R16 constructive physical and ordinary-resource candidate
 
 Read docs/PHYSICAL_FEASIBILITY_V120X.md, V120x manifest, geometry, detail,

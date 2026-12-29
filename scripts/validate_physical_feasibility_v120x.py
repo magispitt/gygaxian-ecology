@@ -1,13 +1,15 @@
 """Independent R16 conservation checks; no compiler imports. Local witnesses
 are not a global ledger replacement nor a climate/geology certificate."""
 from pathlib import Path
-import math, collections as C, hashlib, copy, json, gzip
+import math, collections as C, hashlib, copy, json, gzip, sys
 from validate_agriculture_candidate_v120l import check_solution, eq, le, read, sha
 R=Path("research/reconciliation")
-m=read(R/"v120x_physical_candidate.json");d=read(R/"v120x_physical_detail.json.gz");g=read(R/"v120x_physical_geometry.json.gz");l=read(R/"v120t_resource_closure_ledger.json.gz");n=read(R/"v120x_physical_replay.json")
+R17="--r17-layout" in sys.argv
+stem="v120y" if R17 else "v120x"
+m=read(R/(stem+"_physical_candidate.json"));d=read(R/(stem+"_physical_detail.json.gz"));g=read(R/(stem+"_physical_geometry.json.gz"));l=read(R/"v120t_resource_closure_ledger.json.gz");n=read(R/(stem+"_physical_replay.json"))
 for p,h in m["source_inputs"].items():assert sha(p)==h
-assert sha(R/"v120x_physical_detail.json.gz")==m["detail_sha256"]
-assert sha(R/"v120x_physical_geometry.json.gz")==m["geometry_sha256"]
+assert sha(R/(stem+"_physical_detail.json.gz"))==m["detail_sha256"]
+assert sha(R/(stem+"_physical_geometry.json.gz"))==m["geometry_sha256"]
 assert not any(m[k] for k in ("global_feasible","physical_accommodation","baseline_changed"))
 assert m["active"]=="V120h" and m["census"]=="V119w"
 T={t["tile_id"]:t for t in g["tiles"]};E={frozenset((x["a"],x["b"])) for x in g["edges"]}
@@ -15,7 +17,16 @@ def nonoverlap(rows):
     ids=set()
     for i,a in enumerate(rows):
         assert a["id"] not in ids;ids.add(a["id"])
-        t=T[a["tile"]];b=a["box"];c=t["box"]
+        t=T[a["tile"]];c=t["box"]
+        if R17 and a.get("distributed"):
+            f=next(f for f in g["farms"] if f["tile_id"]==a["tile"])
+            reserve=next(c for c in f["children"] if c["purpose"]=="R17:distributed support reserve")
+            assert f["id"]==a["owner"];eq(a["parent_reserve_km2"],reserve["area"]);le(a["end_km2"],reserve["area"]);eq(a["fraction_of_each_cell"]*f["area"],a["area_km2"])
+            eq(a["end_km2"]-a["start_km2"],a["area_km2"])
+            for x in rows[:i]:
+                if x["tile"]==a["tile"]:assert min(x["end_km2"],a["end_km2"])-max(x["start_km2"],a["start_km2"])<=1e-7
+            continue
+        b=a["box"]
         assert t["owner"]=="R16:annex:"+a["owner"] and t["medium"]=="land"
         assert c[0]-1e-10<=b[0]<b[2]<=c[2]+1e-10 and c[1]-1e-10<=b[1]<b[3]<=c[3]+1e-10
         eq((b[2]-b[0])*(b[3]-b[1])*m["surface_km2"],a["area_km2"])
@@ -96,4 +107,36 @@ reject(lambda:targets([rows[0]|{"population_id":"SUPPORT:invented"}]))
 x=copy.deepcopy(d["fish_access"][0]);x["phase"]["harvest_live_kg"]+=1;reject(lambda:fish(x))
 x=copy.deepcopy(d["fish_access"][0]);x["phase"]["closing_kg"]-=1;reject(lambda:fish(x))
 z=d["support"][0];reject(lambda:le(z["cohort"]["gross"][0]+1,z["cohort"]["gross"][0]))
+if R17:
+    assert m["surface_km2"]==26000000 and m["cosmological_axioms"]["surface_gravity_m_s2"]==9.80665
+    le(m["occupied_thermal_gap_km2"],1e-5);le(m["local_calendar_gap_km2"],1e-5);assert not m["anchor_thermal_failed"]
+    le(abs(g["best_climate_detail"]["global_radiative_residual_W_m2"]),1e-7)
+    # Five original failing scopes receive distinct replacement local
+    # worker cohorts, with conservative walking-time charge.
+    for a in d["crew_routes"]:
+        if not a.get("distributed_cells"):continue
+        z=next(x for x in d["support"] if x["scope"]==a["scope"])
+        assert a["finite_far_service_arithmetic_pass"]
+        le(a["maximum_daily_walk_km"],14);eq(a["local_work_hours"],8-a["maximum_daily_walk_km"]/4)
+        for i in range(4):eq(a["service_task_days"][i]+a["trip_worker_days"][i],a["service_task_days"][i]*8/a["local_work_hours"])
+    assert len([x for x in d["crew_routes"] if x.get("distributed_cells")])==5
+    # every numerical residual reconciles to the original obligation,
+    # without summing R16 and R17 branches.
+    leftover=C.Counter()
+    for a in d["ordinary_residual_index"]:
+        b=D[a["period"],a["id"]];assert a["population_id"]==b["population_id"]
+        if a["remaining_kg"] is not None:
+            eq(a["opening_deficit_kg"],b["unmet"]);eq(a["remaining_kg"]+a["conditional_credit_kg"],b["unmet"])
+            leftover[a["resource"]]+=a["remaining_kg"]
+    for k,v in m["ordinary_conditional_remaining_kg_y"].items():eq(leftover[k],v)
+    for x in d["freshwater_route_witnesses"]:
+        if x["connected"]:
+            assert x["nodes"][0]==lake["tile_id"]
+            for a,b in zip(x["nodes"],x["nodes"][1:]):assert frozenset((a,b)) in E and T[a]["medium"]==T[b]["medium"]=="freshwater"
+            le(x["kg"]/.9,x["boat_trips"]*300);eq(x["crew_days"],2*x["boat_days"])
+        assert not x["access_certified"] # no unfunded labour credited
+    h=d["incremental_freshwater_hydrology"];eq(sum(h["required_m3_by_q"]),h["incremental_lake_km2"]*300*1000)
+    if h["conditional_balance"]:
+        eq(sum(h["runoff_m3_by_q"]),sum(h["required_m3_by_q"]));le(h["catchment_area_km2"],T[h["adjacent_natural_catchment_tile"]]["area"])
+    print("PASS R17 gravity, area, thermal/calendar screens, local service-time charge, per-obligation residual, freshwater connectivity/conservation (boat/capture still held)")
 print("PASS R16 independent area, recipient crosswalk, seasonal LP, capital bounds, fish replacement and six negative cases. Physical and global feasibility NOT certified.")

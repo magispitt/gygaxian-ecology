@@ -578,3 +578,18 @@ stack shipments fail six months, refuges geometric only. Preserve all
 V120t residuals and literal renewal exceptions. Targeted test
 `bash scripts/verify_spatial_infrastructure_v120w.sh /authorized/MM.pdf`.
 No globally feasible upper bound, adoption, full gate or M4.
+
+### V120y M3-R17 regional closure (active V120h unchanged)
+
+Read docs/REGIONAL_CLOSURE_V120Y.md and the V120y manifest/detail/geometry/
+replay/map. Owner adopts Earth-like gravity; no new implicit owner decisions.
+26M km² retained; narrow cold and polar islands pass configured temperature,
+local calendar and 65-anchor tests. 361 herds, 240 prides, original claim
+intervals and seasonal forage allocation conserved. Five local service
+deployment arithmetic screens repaired; separate city/cave remains held.
+Eleven replacement local cohort accounting witnesses pass; not physical or
+global certification. 7,032t meat, 3,597t forage, 335t crop and 670t fish/y
+remain in indexed ordinary residuals, with separate specialized/unknown
+requirements. Freshwater mass and connected routes pass, actual capture and
+boat supply do not. Run `bash scripts/verify_regional_closure_v120y.sh
+/authorized/MM.pdf`. Stop before M4; no full M3 or minimum-world claim.

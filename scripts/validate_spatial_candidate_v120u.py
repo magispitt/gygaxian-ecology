@@ -1,7 +1,8 @@
 """Independent V120u geometric and freight checks; no compiler import."""
 from pathlib import Path
 import collections as C, gzip, hashlib, json, math, sys
-R16="--r16-layout" in sys.argv
+R17="--r17-layout" in sys.argv
+R16="--r16-layout" in sys.argv or R17
 R15="--r15-layout" in sys.argv
 R14="--r14-layout" in sys.argv
 R=Path("research/reconciliation")
@@ -10,8 +11,8 @@ def read(n):
     with (gzip.open(p,"rt") if str(p).endswith(".gz") else p.open()) as f:return json.load(f)
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def eq(a,b,rel=2e-8):assert math.isclose(a,b,rel_tol=rel,abs_tol=1e-6),(a,b)
-m=read("v120x_physical_candidate.json" if R16 else "v120w_spatial_infrastructure_candidate.json" if R15 else "v120v_geographic_freight_candidate.json" if R14 else "v120u_spatial_candidate.json");g=read("v120x_physical_geometry.json.gz" if R16 else "v120w_spatial_infrastructure_geometry.json.gz" if R15 else "v120v_geographic_freight_geometry.json.gz" if R14 else "v120u_spatial_geometry.json.gz");l=read("v120t_resource_closure_ledger.json.gz")
-assert digest(R/("v120x_physical_geometry.json.gz" if R16 else "v120w_spatial_infrastructure_geometry.json.gz" if R15 else "v120v_geographic_freight_geometry.json.gz" if R14 else "v120u_spatial_geometry.json.gz"))==m["geometry_sha256"]
+m=read("v120y_physical_candidate.json" if R17 else "v120x_physical_candidate.json" if R16 else "v120w_spatial_infrastructure_candidate.json" if R15 else "v120v_geographic_freight_candidate.json" if R14 else "v120u_spatial_candidate.json");g=read("v120y_physical_geometry.json.gz" if R17 else "v120x_physical_geometry.json.gz" if R16 else "v120w_spatial_infrastructure_geometry.json.gz" if R15 else "v120v_geographic_freight_geometry.json.gz" if R14 else "v120u_spatial_geometry.json.gz");l=read("v120t_resource_closure_ledger.json.gz")
+assert digest(R/("v120y_physical_geometry.json.gz" if R17 else "v120x_physical_geometry.json.gz" if R16 else "v120w_spatial_infrastructure_geometry.json.gz" if R15 else "v120v_geographic_freight_geometry.json.gz" if R14 else "v120u_spatial_geometry.json.gz"))==m["geometry_sha256"]
 for name,h in g["source_hashes"].items():assert digest(R/name)==h,name
 total=g["surface_km2"];radius=g["radius_km"];eq(total,4*math.pi*radius**2)
 tiles={x["tile_id"]:x for x in g["tiles"]};assert len(tiles)==len(g["tiles"])
@@ -51,7 +52,10 @@ for f in farm.values():
     eq(1-(1-f["track_fraction"])**2,f["road_area"]/f["area"])
     assert sum(r["nx"] for x in sub for r in x["rows"])==f["cells"]
     eq(sum(r["nx"]*r["cell_area"] for x in sub for r in x["rows"]),f["area"])
-    for c in f["children"]:fragment(c)
+    for c in f["children"]:
+        if R17 and c.get("purpose")=="R17:distributed support reserve":
+            assert not c.get("claim") and c["face"]=="R16:annex:"+f["id"]
+        else:fragment(c)
     if not f["plane"]:eq(tiles[f["tile_id"]]["area"],f["area"])
 for p in g["planar_city_sites"]:
     orig=next(c for c in l["ownership"]["claims"] if c["id"]==p["claim"])
@@ -142,4 +146,4 @@ def finite_budget(uses,cap):assert sum(uses)<=cap
 reject(lambda:finite_budget([6,5],10))
 reject(lambda:finite_budget([4,4],7))
 assert workgap(12,4,5)==3
-print(("V120x reused geometry" if R16 else "V120w reused geometry" if R15 else "V120v reused geometry" if R14 else "V120u independent")+" PASS: exclusive claims, spherical/planar geometry, herd/pride identity, adjacency, volume, cross flows and labour; six negative fixtures PASS. Physical feasibility NOT certified.")
+print(("V120y reused geometry" if R17 else "V120x reused geometry" if R16 else "V120w reused geometry" if R15 else "V120v reused geometry" if R14 else "V120u independent")+" PASS: exclusive claims, spherical/planar geometry, herd/pride identity, adjacency, volume, cross flows and labour; six negative fixtures PASS. Physical feasibility NOT certified.")

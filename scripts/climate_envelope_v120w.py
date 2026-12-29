@@ -80,6 +80,18 @@ def bounds(temp,kind,ag=False,water=False):
     # Crop calendar alignment matters separately; no automatic crop yield.
     if ag:ok=ok&(np.sum(temp>=10,axis=0)>=4)&(hi<=32)
     return ok
+def reservoir_temperature(temp,kind,medium):
+    # 30m mixed-water reservoir (1.254e8 J/m²/K), effective exchange
+    # 12 W/m²/K; monthly implicit integration to a periodic solution.
+    # Cold freshwater uses the oxygenated deeper water, not an ice-free surface.
+    C=4.18e6*30; k=12.; z=temp.mean(axis=0)
+    for _ in range(25):
+        rows=[]
+        for row in temp:
+            z=(C/DT*z+k*row)/(C/DT+k);rows.append(z.copy())
+    floor=0. if medium=="freshwater" else -1.8
+    return np.maximum(np.array(rows),floor)
+
 def screen(tiles,farms,p):
     frac=np.zeros(N)
     for t in tiles:
@@ -99,7 +111,13 @@ def screen(tiles,farms,p):
         # best uniform-height tile witness, no per-month terrain tuning.
         best=None
         for h in options:
-            z=temp-.0065*h;ok=bounds(z,kind,ag,iswater)
+            z=temp-.0065*h
+            if p.get("r17_reservoir") and iswater and kind in ("cold","polar") and t["medium"]!="marine_reserve":
+                z=reservoir_temperature(z,kind,t["medium"])
+            ok=bounds(z,kind,ag,iswater)
+            if p.get("r17_reservoir") and ag:
+                cal=np.roll(z,-6,axis=0) if t["band"].endswith("S") else z
+                ok=ok & (np.sum(cal[3:9]>=10,axis=0)>=4)
             fine=float(np.dot(w[ix],ok))*t["area"]
             cand=(fine,-h,z,ok)
             if best is None or cand[:2]>best[:2]:best=cand

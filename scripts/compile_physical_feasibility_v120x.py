@@ -3,6 +3,7 @@ The overlay does not replace V120t or V120h. Explicitly separate successful
 mass/time screens from terrain, technology, climate and source holds."""
 import sys,math,collections as C,json,gzip,hashlib
 import numpy as np
+R17="--r17-layout" in sys.argv
 sys.argv.append("--r16-layout")
 import compile_spatial_infrastructure_v120w as w
 from physical_supply_v120x import candidate,materials,STAGE,WOOD_YIELD
@@ -10,10 +11,17 @@ from climate_envelope_v120w import X,overlap,bounds,climate
 from compile_agriculture_candidate_v120l import DAYS
 v=w.v;r=w.r;L=w.L;R=w.R;A=w.A;P=w.P;T=v.tmap;F=v.farmmap;Q=L["periods"]
 annual=lambda xs:sum(xs)/2
-def pack(obj):return gzip.compress(json.dumps(obj,sort_keys=True,separators=(",",":"),allow_nan=False).encode(),mtime=0)
+def pack(obj):return gzip.compress(json.dumps(obj,sort_keys=True,separators=(",",":"),allow_nan=False,default=lambda x:x.item() if isinstance(x,np.generic) else x).encode(),mtime=0)
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def close(a,b):assert math.isclose(a,b,rel_tol=1e-8,abs_tol=1e-4),(a,b)
 annex={t["owner"].removeprefix("R16:annex:"):t for t in v.tiles if t.get("owner","").startswith("R16:annex:")}
+distributed={}
+if R17:
+    for f in v.farms:
+        child=next((c for c in f["children"] if c["purpose"]=="R17:distributed support reserve"),None)
+        if child:
+            distributed[f["id"]]=child
+            annex[f["id"]]={**T[f["tile_id"]],"area":child["area"]}
 # R16 geometry has an actual area-preserving annex and freshwater extension;
 # no productive capacity in the other ocean. Retain V120v,w as alternatives.
 selected=w.best
@@ -57,6 +65,8 @@ source_rules={
  ("S0173","RES:fish_edible"):("RES:managed_animal_edible","R12:mountain",133,"Can subsist on varied animal or plant food; wet mass comparator, no strict fish-only source requirement."),
  ("S0359","RES:forage_dry"):("RES:forage_dry","R12:other_forest",285,"Feeds on grass and other plants; conditional mixed conserved forage.")
 }
+if R17:
+    source_rules["S0311","RES:animal_edible"]=("RES:managed_animal_edible","R12:desert",245,"Manscorpions accept practically any meat, including carrion. Managed renewable meat is compatible; tunnel-side receipt remains held.")
 for prof in ("S0076","S0080","S0082","S0083"):source_rules[prof,"RES:forage_dry"]=("RES:forage_dry","R12:wetland",54 if prof=="S0080" else 55,"Herbivorous dinosaur; mixed plant forage proxy, not evidence of actual cultivated grass diet.")
 pool={x["id"]:x for a in v.read("v119w_mandatory_census.json")["parts"] if a.get("pools") for x in json.load(open(a["path"]))["pools"]}
 # For each positive obligation, actual land route with conservative path
@@ -65,6 +75,16 @@ pool={x["id"]:x for a in v.read("v119w_mandatory_census.json")["parts"] if a.get
 def route(scope,tid,point):
     a=annex[scope];p=v.landpath(a["tile_id"],tid)
     if p is None:return None
+    if R17 and (e:=v.direct(a["tile_id"],tid)):
+        # Producer to the common edge, then destination. No artificial
+        # round trip through the recipient's tile centre. The full producer
+        # corner bound remains charged, plus within-cell collection.
+        mid=e["mid_a"] if e["a"]==a["tile_id"] else e["mid_b"]
+        dst=e["mid_b"] if e["a"]==a["tile_id"] else e["mid_a"]
+        b=a["box"]
+        internal=max(v.path([x,y],mid) for x in (b[0],b[2]) for y in (b[1],b[3]))+7.
+        rec=v.path(dst,point)
+        return dict(source_tile=a["tile_id"],target_tile=tid,source_point=mid,target_point=point,land_nodes=p[0],oneway_km=internal+rec,contact_route_km=0.,source_internal_km_bound=internal,recipient_internal_km=rec,local_border=True)
     # Entire annex corner-bound covers producer-to-collection transport;
     # crop LP also pays local 360kg/day, so extra route not undercharged.
     internal=sum(v.size(a["box"]))
@@ -194,13 +214,20 @@ for s,f in resmap.items():
     a=annex[s];base=F[s];e=v.direct(a["tile_id"],base["tile_id"])
     # Bound route to every existing mosaic cell, not just shared border.
     # If crews cannot return inside one working quarter, hold access.
-    if e:
+    if R17 and s in distributed:
+        d=2*base["max_collection_km"]
+    elif e:
         d=v.path(v.center(a["box"]),e["mid_a"] if e["a"]==a["tile_id"] else e["mid_b"])+sum(v.size(base["box"]))
     else:d=math.inf
     round_days=math.ceil(2*d/24) if math.isfinite(d) else None
     # 24 actual on-site service days with finite outbound/return travel.
     # Large far-end routes may fail even where aggregate day budget passes.
     travel=[math.ceil(x/24)*round_days if round_days is not None and round_days+24<=50 else 0 for x in task]
+    if R17 and s in distributed:
+        # Local daily return: 8-hour working day, 4km/h walking;
+        # compensate for lost on-site time, do not take it from farming.
+        walking_hours=2*d/4
+        travel=[x*walking_hours/(8-walking_hours) for x in task]
     # Portable rations/water already included in same households' demand.
     # Charge 14 kg/person-day (13L water, 1kg food), 24 service days plus
     # travel. All onsite supplies carted rather than assuming unused water.
@@ -209,15 +236,21 @@ for s,f in resmap.items():
         n=math.ceil(x/24)
         kg=n*(24+(round_days or 0))*14 if travel[q] or x==0 else 0
         z=r.trip_cost(np.array([kg]),np.array([d if math.isfinite(d) else 0]),"hand")
-        ration_cart.append(z["operating_days"])
+        ration_cart.append(0. if R17 and s in distributed else z["operating_days"])
     service=[task[q]+travel[q]+ration_cart[q]+outbound[s][q] for q in range(4)]
     # If this explicit far-route scenario exceeds plausible LP bounds,
     # retain a distinct aggregate-only scenario, NOT a physical credit.
     cap=a["area"]-capital_by[s]["extra_plant_area_km2"]
-    factor=.8 if ("cold" in s or "mountain" in s) else 1.
+    factor=.8 if ("cold" in s or "mountain" in s or (R17 and s=="R12:desert")) else 1.
     z=candidate(s,external[s],service,[ration_cart[q]+outbound[s][q] for q in range(4)],cap,factor)
     deployed=z.get("area_pass",False) and round_days is not None and round_days+24<=50
-    if deployed:
+    if R17 and not any(task):
+        deployed=z.get("area_pass",False)
+    if R17 and s in distributed:
+        # Local dense settlement wards. These are delivered role-days, not
+        # an assignment of each worker to a distant fixed operation.
+        deployed=z.get("area_pass",False) and 2*d/4<8
+    if deployed and not (R17 and s in distributed):
         c=z["cohort"]
         deployed=all(math.ceil(task[q]/24)<=c["workers"] and (not task[q] or round_days+24<=c["replay_days"][q]) for q in range(4))
     if not deployed and (not z.get("area_pass",False) or service!=[task[q]+outbound[s][q] for q in range(4)]):
@@ -226,6 +259,8 @@ for s,f in resmap.items():
         alt=candidate(s,external[s],[task[q]+outbound[s][q] for q in range(4)],outbound[s],cap,factor)
         if alt.get("area_pass",False):z=alt
     crew_routes.append(dict(scope=s,annex_tile=a["tile_id"],recipient_mosaic=base["tile_id"],oneway_far_bound_km=d if math.isfinite(d) else None,round_walk_days=round_days,deployment_workers=[math.ceil(x/24) for x in task],service_task_days=task,trip_worker_days=travel,camp_ration_cart_days=ration_cart,food_cart_days=outbound[s],finite_far_service_arithmetic_pass=bool(deployed),physical_camp_and_road_held=True))
+    if R17 and s in distributed:
+        crew_routes[-1].update(distributed_cells=base["cells"],reserve_fraction=a["area"]/base["area"],maximum_daily_walk_km=2*d,local_work_hours=8-2*d/4,renewal_and_local_crew_reserve_only=True,fixed_ventilation_placement_held=bool(scope_extra[s][0]))
     z["scope"]=s;z["annex_tile"]=a["tile_id"];z["actual_deployment_bound_pass"]=bool(deployed)
     z["mandatory_target_ids"]=sorted({x["population_id"] for x in targets[s]})
     support.append(z)
@@ -241,12 +276,15 @@ for s,a in annex.items():
     if sum(comps.values())>a["area"]+1e-5:continue
     for k,n in comps.items():
         if n<=1e-9:continue
+        if R17 and s in distributed:
+            # Per-cell exclusive fractional lanes, NOT a second tile claim.
+            land_uses.append(dict(id="R17:"+s+":"+k,owner=s,tile=a["tile_id"],purpose=k,start_km2=off,end_km2=off+n,area_km2=n,conditional=True,distributed=True,parent_reserve_km2=a["area"],fraction_of_each_cell=n/F[s]["area"]));off+=n;continue
         b=a["box"];lo=b[0]+(b[2]-b[0])*off/a["area"];hi=b[0]+(b[2]-b[0])*(off+n)/a["area"]
         land_uses.append(dict(id="R16:"+s+":"+k,owner=s,tile=a["tile_id"],purpose=k,start_km2=off,end_km2=off+n,box=[lo,b[1],hi,b[3]],area_km2=n,conditional=True));off+=n
 # Distinguish scoped numerical ordinary demand closure from actual ecology.
 # Credit the overlay only for full local LP, annex fit and finite cargo route.
 # Source compatibility, real terrain and material/skills remain conditional.
-passed={z["scope"] for z in support if z.get("area_pass")}
+passed={z["scope"] for z in support if z.get("area_pass") and (not R17 or z.get("actual_deployment_bound_pass"))}
 for s,rows in targets.items():
     for x in rows:x["conditional_numeric_delivered_kg"]=x["unmet_kg"] if s in passed else 0.
         # Actual demand remains unchanged in V120t; crosswalk a separate candidate.
@@ -273,12 +311,29 @@ geo.update(version="V120x",parent="V120w",new_land_reserve_km2=obj["annex_land_k
 # with actual cell weights separately stored for independent validation.
 geo["best_climate_detail"]=selected;geo["post_commute_residual"]=w.residual;geo["commuter_certificates"]=w.commutes;geo["capital_service"]=w.capital_service
 geo.pop("detail",None);geo.pop("detail_sha256",None)
+if R17:
+    obj.update(version="V120y",parent="V120x",cosmological_axioms={"surface_gravity_m_s2":9.80665,"day_hours":24,"year_days":365,"mean_surface_pressure_Pa":101325,"atmosphere":"Earth-like nitrogen oxygen, water cycle; gravity and atmosphere retention are fantasy axioms, no density/geology inference"},source_inputs={**obj["source_inputs"],str(R/"v120x_physical_candidate.json"):sha(R/"v120x_physical_candidate.json"),str(R/"v120x_physical_detail.json.gz"):sha(R/"v120x_physical_detail.json.gz"),str(R/"v120x_physical_geometry.json.gz"):sha(R/"v120x_physical_geometry.json.gz")})
+    from regional_closure_v120y import freshwater,lake_hydrology,residual_index
+    obj["freshwater_route_witnesses"]=freshwater(v,lake,basin,fish)
+    obj["incremental_freshwater_hydrology"]=lake_hydrology(v,lake,basin)
+    obj["freshwater_transport_loss_bound"]=[dict(period=x["period"],required_edible_kg=x["prior_local_gap_kg"],max_delivered_kg=x["phase"]["accessible_kg"]*.65*.9,minimum_deficit_kg=max(0,x["prior_local_gap_kg"]-x["phase"]["accessible_kg"]*.65*.9),conditional_minimum_area_km2=lake["area"]*x["prior_local_gap_kg"]/(x["phase"]["accessible_kg"]*.65*.9)) for x in fish]
+    obj["ordinary_residual_index"]=residual_index(Q,P,targets,pool)
+    # Extra support-water runoff: separate reserved LP catchment lanes. The
+    # solver draws no more than 8000 L/day/km², compare with 400mm/y ET,
+    # 30% net runoff over the same local seasonal calendar.
+    obj["support_water_bounds"]=[dict(scope=z["scope"],catchment_km2=z["result"]["land"]["water"],annual_required_capacity_l=z["result"]["land"]["water"]*z["config"]["water_rate"]*365,raw_runoff_l_by_q=[z["result"]["land"]["water"]*400*.3/.7*1e6*f for f in (.15,.35,.30,.20)]) for z in support if z.get("area_pass")]
+    geo.update(version="V120y",parent="V120x")
 gdat=pack(geo);detail=pack(obj)
 manifest={k:obj[k] for k in ("version","parent","active","census","source_inputs","surface_km2","radius_km","uncredited_ocean_km2","annex_land_km2","additional_freshwater_km2","planar_reference_km2","planar_capital_extra_km2","ordinary_before_kg_y","ordinary_conditional_closed_kg_y","ordinary_conditional_remaining_kg_y","physical_accommodation","global_feasible","baseline_changed")}
 manifest.update(climate={k:obj["climate"][k] for k in ("selected","alternatives","moisture","actual_climate_verified")},local_calendar_gap_km2=sum(x["calendar_gap_km2"] for x in local_calendar if not x["scope"].startswith("R16:annex:")),source_driver_gaps=selected["source_driver_gaps_km2"],anchor_thermal_failed=[a["id"] for a in w.anchor_thermal if not a["thermal_analogue_pass"]],geometry_checks={k:v.summary[k] for k in ("anchor_count","anchor_secondary_failures","herd_movement_pass","longest_herd_leg_km","prides","connected_ocean_tiles","ocean_tiles","track_width_failures","collection_distance_failures")},prime_gap_before_support_days=w.summary["prime_operating_gap_after_commute"]+w.summary["prime_road_gap_after_commute"],limbo_gap_days=w.summary["limbo_operating_gap"]+w.summary["limbo_road_gap"],fish_access_remaining_kg_y=annual(x["remaining_access_gap_kg"] for x in fish),fish_access_numerical_reopened_kg_y=annual(x["prior_local_gap_kg"] for x in fish),support_summary=[dict(scope=z["scope"],status=z["status"],residents=z.get("cohort",{}).get("residents"),area=z.get("exclusive_area_km2"),actual_deployment_bound_pass=z.get("actual_deployment_bound_pass")) for z in support],capital_summary=[dict(scope=c["scope"],annual_recurring_and_stage_days=c["years"][0]["annual_needed_days"],missing_after_existing_days=c["years"][0]["remaining_days"],material_area_km2=c["extra_plant_area_km2"]) for c in capital],detail_sha256=hashlib.sha256(detail).hexdigest(),geometry_sha256=hashlib.sha256(gdat).hexdigest())
 # Map uses the generated actual equal-area chart including annexes and lake.
 svg=v.svg().replace("V120u — conditional equal-area spatial arrangement (not a feasible world certificate)","V120x — seasonal maritime world candidate (conditional; not physically certified)")
-for path,data in [(R/"v120x_physical_candidate.json",(json.dumps(manifest,indent=2,sort_keys=True,allow_nan=False)+"\n").encode()),(R/"v120x_physical_detail.json.gz",detail),(R/"v120x_physical_geometry.json.gz",gdat),(R/"v120x_physical_candidate.svg",svg.encode())]:
+if R17:
+    manifest.update(cosmological_axioms=obj["cosmological_axioms"],occupied_thermal_gap_km2=sum(x["thermal_gap_km2"] for x in selected["tiles"] if not T[x["tile"]].get("conditional_latitude_slack")),distributed_service=[c for c in crew_routes if c.get("distributed_cells")],reopened_forage_kg_y=annual(x["unpicked_kg"] for x in geo["forage_reconciliation"]))
+    manifest.update(freshwater_routes_connected=all(x["connected"] for x in obj["freshwater_route_witnesses"]),freshwater_delivery_crew_days_y=annual(x.get("crew_days") or 0 for x in obj["freshwater_route_witnesses"]),freshwater_access_physically_closed=False,freshwater_boat_delivery_annual_minimum_deficit_kg=annual(x["minimum_deficit_kg"] for x in obj["freshwater_transport_loss_bound"]),freshwater_boat_delivery_minimum_area_km2=max(x["conditional_minimum_area_km2"] for x in obj["freshwater_transport_loss_bound"]),incremental_lake_hydrology=obj["incremental_freshwater_hydrology"])
+    svg=svg.replace("V120x — seasonal maritime world candidate","V120y — regional maritime world candidate")
+for path,data in [(R/"v120x_physical_candidate.json",(json.dumps(manifest,indent=2,sort_keys=True,allow_nan=False,default=lambda x:x.item())+"\n").encode()),(R/"v120x_physical_detail.json.gz",detail),(R/"v120x_physical_geometry.json.gz",gdat),(R/"v120x_physical_candidate.svg",svg.encode())]:
+    if R17:path=path.with_name(path.name.replace("v120x","v120y"))
     if "--write" in sys.argv:path.write_bytes(data)
     else:assert path.read_bytes()==data,path
-print(json.dumps(manifest,indent=2))
+print(json.dumps(manifest,indent=2,default=lambda x:x.item()))

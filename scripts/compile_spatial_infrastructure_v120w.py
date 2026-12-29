@@ -3,7 +3,8 @@ All V120t flows and census remain intact; additional budgets are candidate only.
 """
 import sys,math,json,gzip,hashlib,collections as C,heapq
 import numpy as np
-R16="--r16-layout" in sys.argv
+R17="--r17-layout" in sys.argv
+R16="--r16-layout" in sys.argv or R17
 if not R16:sys.argv.append("--r15-layout")
 import compile_geographic_freight_v120v as r
 from climate_envelope_v120w import PARAMS,screen,overlap,climate,N
@@ -28,6 +29,7 @@ for face,profile,kind in [("gibberling_forest","V6A001","temperate forest or und
 if R16:
     pset=[PARAMS[0],dict(id="maritime_seasonal",tilt=18,ecc=.0167,A=205,D=.9),dict(id="maritime_mild",tilt=12,ecc=.0167,A=203,D=1.1)]
 else:pset=PARAMS
+if R17:pset=[{**pset[-1],"id":"maritime_R17","r17_reservoir":True}]
 climates=[screen(v.tiles,v.farms,p) for p in pset]
 best=min(climates,key=lambda z:sum(t["thermal_gap_km2"] for t in z["tiles"] if not v.tmap[t["tile"]].get("conditional_latitude_slack"))) if R16 else min(climates,key=lambda z:z["mismatch_km2"]);btiles={t["tile"]:t for t in best["tiles"]}
 # Distinguish source-driver mismatch, whole analog labels, and producer
@@ -416,7 +418,11 @@ for a in v.anchors:
     qtemp=np.array([np.interp(latx,X,m)-.0065*height for m in T])
     kind={"arctic":"polar","subarctic":"cold","temperate":"temperate","subtropical":"warm","tropical":"tropical"}.get(a["historical_climate"])
     if kind is None:continue
-    marine=t["medium"]!="land";ok=bool(bounds(qtemp[:,None],kind,False,marine)[0])
+    marine=t["medium"]!="land"
+    if R17 and marine and kind in ("cold","polar"):
+        from climate_envelope_v120w import reservoir_temperature
+        qtemp=reservoir_temperature(qtemp[:,None],kind,t["medium"])[:,0]
+    ok=bool(bounds(qtemp[:,None],kind,False,marine)[0])
     if a["id"]=="sahuagin_capital":
         # source explicitly warm temperate saltwater, not just original
         # subtropical template. Marine skin temperature still unverified.

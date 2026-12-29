@@ -6,7 +6,8 @@ import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import {run} from './compile_agriculture_candidate_v120l.mjs';
 const root='research/reconciliation/', read=p=>JSON.parse(p.endsWith('.gz')?zlib.gunzipSync(fs.readFileSync(p)):fs.readFileSync(p));
-const plan=root+'v120x_physical_detail.json.gz', D=read(plan), base=read(root+'v120t_resource_closure_ledger.json.gz'), W=read(root+'v119w_mandatory_census.json');
+const R17=process.argv.includes('--r17-layout'), version=R17?'V120y':'V120x', stem=version.toLowerCase();
+const plan=root+stem+'_physical_detail.json.gz', D=read(plan), base=read(root+'v120t_resource_closure_ledger.json.gz'), W=read(root+'v119w_mandatory_census.json');
 const canon=new Map(W.parts.filter(x=>x.pools).flatMap(x=>read(x.path).pools.map(p=>[p.id,p])));
 const near=(a,b)=>assert.ok(Math.abs(a-b)<=1e-4+1e-8*Math.max(a,b),[a,b]);
 const results=[],seen=new Set();
@@ -25,9 +26,9 @@ for(const z of D.support){
   const key=p=>JSON.stringify(p.demands.map(d=>[d.population_id,d.resource_id,d.required]).sort());
   assert.equal(key(parent.periods[q]),key(parent.periods[4+q]),'periodic target vector');
  }
- const supportIds=[],adultId='SUPPORT:V120x:'+scope+':adult';
+ const supportIds=[],adultId='SUPPORT:'+version+':'+scope+':adult';
  for(const [stage,n] of [['adult',c.adults],['child',c.children]]){
-  const id='SUPPORT:V120x:'+scope+':'+stage;supportIds.push(id);cs.set(id,{id,n,taxon:'GROUP:HUMAN',stage:stage==='adult'?'adult':'juvenile'});
+  const id='SUPPORT:'+version+':'+scope+':'+stage;supportIds.push(id);cs.set(id,{id,n,taxon:'GROUP:HUMAN',stage:stage==='adult'?'adult':'juvenile'});
   parent.populations.push({id,quantity:n,habitat_id:hab,role:'conditional_additional_support',original_unit:'individual'});
   for(let q=0;q<4;q++)for(const [r,k] of [['RES:crop_dry','crop'],['RES:managed_animal_edible','meat'],['RES:potable_water','water']]){
    let n=z.support_demand[q][stage+'_'+k];
@@ -37,11 +38,11 @@ for(const z of D.support){
  }
  const providers=[{pool:adultId,start:0,workers:c.workers,role:'general',days:c.replay_days,habitat:hab}];
  const ext={supportIds,census:cs,adultId,cohort:c,planPath:plan,externalForage:true,massDietIds:[...targetIds],extraServiceDays:z.service_days.map(n=>n+z.own_conditional_days_q)};
- const r=run('R16_'+scope,z,z.result,hab,providers,parent,false,ext);
+ const r=run((R17?'R17_':'R16_')+scope,z,z.result,hab,providers,parent,false,ext);
  assert(r.quarters.every(q=>q.scope_unmet===0));assert.equal(r.quarters.length,8);
  results.push({scope,validation:r.validation,quarters:r.quarters,ledger_sha256:crypto.createHash('sha256').update(JSON.stringify(r.ledger)).digest('hex')});
  console.log('PASS GE-RESOURCE-1 eight quarters',scope);
 }
-const out={version:'V120x',physical_verified:false,results};
-const path=root+'v120x_physical_replay.json',txt=JSON.stringify(out,null,2)+'\n';
+const out={version,physical_verified:false,results};
+const path=root+stem+'_physical_replay.json',txt=JSON.stringify(out,null,2)+'\n';
 if(process.argv.includes('--write'))fs.writeFileSync(path,txt);else assert.equal(fs.readFileSync(path,'utf8'),txt);

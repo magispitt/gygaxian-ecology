@@ -4,7 +4,8 @@ import collections as C, gzip, hashlib, json, math, sys
 from pathlib import Path
 R=Path("research/reconciliation")
 R15="--r15-layout" in sys.argv # R14 topology, original surface (no slack ocean)
-R16="--r16-layout" in sys.argv
+R17="--r17-layout" in sys.argv
+R16="--r16-layout" in sys.argv or R17
 R14="--r14-layout" in sys.argv or R15 or R16 # opt-in layout reuse; default V120u unchanged
 def read(x):
     p=R/x
@@ -56,9 +57,16 @@ if R16:
     from spatial_layout_v120x import annex_area
     for s,a in ags.items():
         n=annex_area(s,a["area"])
+        if R17 and s=="R12:desert":n=max(n,5000.) # 555t/y broad meat demand; bounded local production candidate
         if n:
             q=dict(id="R16:annex:"+s,face="R16:annex:"+s,habitat="R16:annex:"+s,owner="R16:annex:"+s,purpose="conditional reserve only",medium="land",area=n)
-            ags[s]=dict(id=s,kind="annex_district",area=a["area"]+n,medium="land",children=[a,q]);annex_total+=n
+            if R17 and s in ("R6:mountain_settlements","R11:mountain_settlements","R6:orc_city","R11:orc_city","R6:cold_settlements"):
+                q["purpose"]="R17:distributed support reserve"
+                # Keep the original road fraction across the enlarged mosaic; the extra
+                # support road area is charged inside the reserve by its own LP.
+                ags[s]={**a,"area":a["area"]+n,"children":a["children"]+[q]}
+            else:ags[s]=dict(id=s,kind="annex_district",area=a["area"]+n,medium="land",children=[a,q])
+            annex_total+=n
 # Surface groups; all boxes are area-proportional, x longitude turns,
 # y=(sin(latitude)+1)/2. Explicit groups, no overlapping geographies.
 bands=C.defaultdict(list);forest=next(c for c in parts if c["face_id"]=="gibberling_forest");parts.remove(forest)
@@ -108,6 +116,12 @@ for c in parts:
     elif f=="marine_unassigned_reserve":split(c,"tempN","tempS")
     elif f in ("temperate_mixed","R6:free_wild_extension","banshee_buffer","githzerai_buffer","legacy_other"):add("tempS",item(c))
     else:add("tempN",item(c))
+if R17:
+    # A local managed-food producer alongside the actual forest claim.
+    xs=bands["tempN"];a=next(z for z in xs if z["id"]=="R12:other_forest")
+    woods=max((z for z in xs if z.get("face")=="other_forest"),key=lambda z:z["area"])
+    xs.remove(a);xs.remove(woods)
+    xs.append(dict(id="R17:forest_food_district",kind="forest_food_district",area=a["area"]+woods["area"],medium="land",children=[a,woods]))
 # Balance the two temperate halves using whole disjoint R3 herd territories.
 forest_areas=C.Counter();forests=C.defaultdict(list);offset=forest["start"]
 for g in sorted(K["forest"]["groups"],key=lambda g:-g["area_km2"]):
@@ -213,8 +227,17 @@ def herd(i,b):
 def dispatch(i,b):
     if i.get("kind")=="annex_district":
         a,c=i["children"];axis=0 if size(b)[0]>=size(b)[1] else 1
-        left,right=cut(b,axis,a["area"]/i["area"])
-        dispatch(a,left);plain(c,right)
+        if R17 and i["id"]=="R11:cold_settlements":
+            left,right=cut(b,0,c["area"]/i["area"]);plain(c,left);dispatch(a,right)
+        else:
+            left,right=cut(b,axis,a["area"]/i["area"])
+            dispatch(a,left);plain(c,right)
+    elif i.get("kind")=="forest_food_district":
+        a,woods=i["children"]
+        axis=0 if size(b)[0]>=size(b)[1] else 1
+        prod,forest=cut(b,axis,a["area"]/i["area"])
+        farm0,ann=a["children"];left,right=cut(prod,axis,farm0["area"]/a["area"])
+        dispatch(farm0,left);plain(ann,right);plain(woods,forest)
     elif i.get("kind")=="farm":farm(i,b)
     elif i.get("kind")=="herd_district":pack(i["children"],b,herd)
     elif i.get("kind")=="ag_district":pack(i["children"],b,dispatch)
@@ -318,6 +341,18 @@ for name in order:
         Y=(math.sin(math.radians(climate_design["bands"][name]["latitude_deg"][1]))+1)/2
         b=[0,y,1,Y];close(a,ba(b))
     latbands.append(dict(id=name,box=b,area=a,latitude_deg=[math.degrees(lat(y)),math.degrees(lat(Y))],climate=name.rstrip("NS"),conditional_climate=True))
+    if R17 and name in ("coldN","coldS","polarN","polarS"):
+        # Concentrate the actual obligations in maritime islands at the
+        # indicated latitude. The remaining area stays unproductive ocean.
+        lo,hi={"coldN":(54,57.5),"coldS":(-59,-56),"polarN":(78,85),"polarS":(-85,-78)}[name]
+        l,h=[(math.sin(math.radians(z))+1)/2 for z in (lo,hi)]
+        slack=next(z for z in xs if z.get("conditional_latitude_slack"))
+        occupied=[z for z in xs if z is not slack]
+        for j,(aa,bb) in enumerate([(y,l),(h,Y)]):
+            if bb>aa:plain({**slack,"id":slack["id"]+":"+str(j),"area":(bb-aa)*total},[0,aa,1,bb])
+        b=[0,l,1,h];a=ba(b);rem=a-sum(z["area"] for z in occupied)
+        assert rem>0,(name,rem)
+        xs=occupied+[{**slack,"area":rem}]
     o=[x for x in xs if x["medium"] in ("marine","marine_reserve") or x.get("face")=="tropical_island"];land=[x for x in xs if x not in o]
     lb,ob=cut(b,0,sum(x["area"] for x in land)/a)
     # Freshwater lake frame beside ocean, explicit land ring. Mountain
@@ -446,7 +481,7 @@ for k,t in enumerate(tiles):
         f=farmmap[t["owner"]];f["tile_id"]=tid
         for c in f["children"]:fmap[c["face"]].append(tid);hmap[c["habitat"]].append(tid)
         t["terrain"]=["crop","pasture","housing","water_catchment","wood","earth_tracks"]
-        t["elevation_m"]=[80,350] if "mountain" in t["owner"] or t["owner"]=="R11:city" else [10,100]
+        t["elevation_m"]=[250,450] if R17 and "cold" in t["owner"] else [80,350] if "mountain" in t["owner"] or t["owner"]=="R11:city" else [10,100]
     else:
         fmap[t["face"]].append(tid);hmap[t["habitat"]].append(tid)
         t["terrain"]=origfaces.get(t["face"],{}).get("terrain",[]) or ([t["medium"]] if t["medium"]!="land" else ["land"])
@@ -545,6 +580,9 @@ for a in G["historical_anchors"]:
         es=interface(fmap[face],fmap[secondary]);secondary_hit=bool(es)
         if es:
             e=es[0];host=e["a"] if e["a"] in fmap[face] else e["b"];point=e["mid_a"] if host==e["a"] else e["mid_b"]
+    if R17 and face=="other_forest" and not secondary:
+        hit=next((e for t in fmap["R16:annex:R12:other_forest"] if (e:=direct(host,t))),None)
+        if hit:point=hit["mid_a"] if hit["a"]==host else hit["mid_b"]
     if a["id"]=="sahuagin_capital":host=sahuagin["tile"];point=sp
     if a["id"]=="orc_city":
         host=farmmap["R11:orc_city"]["tile_id"];point=at(host)
@@ -647,6 +685,9 @@ for p in P.values():
             own=next((f for f in farms if not f["plane"] and (pid.startswith("SUPPORT:") and any(x["population_id"]==pid and x["scope"]==f["id"] for x in A.values()))),None)
             tile=own["tile_id"] if own else max(ts,key=lambda x:tmap[x]["area"])
             point=at(tile);layer="water" if tmap[tile]["medium"] in ("marine","freshwater") else "surface";mode="producer_grid" if tmap[tile].get("kind")=="mosaic" else "provisional_habitat"
+            if R17 and tmap[tile].get("face")=="other_forest":
+                hit=next((e for t in fmap["R16:annex:R12:other_forest"] if (e:=direct(tile,t))),None)
+                if hit:point=hit["mid_a"] if hit["a"]==tile else hit["mid_b"]
             status="habitat-level candidate point; no group-level room/territory proof"
     placements.append(dict(id=pid,habitat_id=h,census_interval=p.get("census_interval"),quantity=p["quantity"],role=p["role"],tile=tile,point=point,layer=layer,mode=mode,anchor=anc,status=status,water_source_habitats=sorted(fish_recipients[pid])))
 place={p["id"]:p for p in placements}
