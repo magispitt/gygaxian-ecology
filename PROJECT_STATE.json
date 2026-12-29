@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R17 V120y separate regional climate/ordinary-resource candidate; thermal and scoped accounting PASS, actual climate, ordinary resources and global physical feasibility FAIL/UNVERIFIED; no M4",
+  "phase": "M3-R18 V120z separate ordinary food/access candidate; six local cohort and conditional fish-access accounting PASS; ordinary food and physical/global feasibility FAIL/UNVERIFIED; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -7289,6 +7289,37 @@
     "local_aggregate_service_pass": 10,
     "former_far_service_scopes_pass": 5,
     "transport_loss_fish_minimum_deficit_kg_y": 948.788405360704,
+    "physical_accommodation_verified": false,
+    "global_feasibility": false,
+    "active_baseline_unchanged": true,
+    "minimum_proven": false,
+    "no_m4": true
+  },
+  "v120z_ordinary_closure": {
+    "manifest": "research/reconciliation/v120z_ordinary_candidate.json",
+    "detail": "research/reconciliation/v120z_ordinary_detail.json.gz",
+    "ordinary_replay": "research/reconciliation/v120z_ordinary_replay.json",
+    "fish_replay": "research/reconciliation/v120z_fish_replay.json",
+    "geometry_reference": "research/reconciliation/v120y_physical_geometry.json.gz",
+    "report": "docs/ORDINARY_CLOSURE_V120Z.md",
+    "verification": "bash scripts/verify_ordinary_closure_v120z.sh /authorized/MM.pdf",
+    "surface_km2": 26000000.0,
+    "radius_km": 1438.406847937898,
+    "new_support_humans": 21765,
+    "new_support_cattle_equivalents": 39045.663166914244,
+    "new_exclusive_used_land_km2": 4621.057118633668,
+    "ordinary_conditional_remaining_kg_y": {
+      "RES:animal_edible": 6547504.420897879,
+      "RES:crop_dry": 334641.5113728367,
+      "RES:fish_edible": 626941.4381340435,
+      "RES:forage_dry": 2492582.5793507295
+    },
+    "ordinary_terminal_hold_kg_y": {
+      "RES:animal_edible": 387964.7458311644,
+      "RES:forage_dry": 1038440.3269696767
+    },
+    "fish_access_conditional_numeric_kg_y": 28467.188405360706,
+    "fish_access_physically_certified_kg_y": 0,
     "physical_accommodation_verified": false,
     "global_feasibility": false,
     "active_baseline_unchanged": true,

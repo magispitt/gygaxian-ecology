@@ -1,3 +1,29 @@
+# Next run — V120z M3-R18 ordinary closure (conditional)
+
+Read docs/ORDINARY_CLOSURE_V120Z.md and the V120z manifest/detail/two
+replays. Retain V119w, V120h, V120y geometry/map, 1 g, 26M km², Option A,
+exact stipulations, approved conventions/biological exceptions and history.
+Six new conditional self-supporting cohorts (21,765 humans, 39,046
+cattle-equivalents, 4,621.057 km² previously unused reserve); all eight
+quarters in each pass GE-RESOURCE-1. R17 eleven cohorts retained, not
+re-counted. 121/2,554 indexed annual rows receive conditional credit;
+116 numerically close, five partial. Remaining annual conditional gaps:
+6,547.504t animal, 2,492.583t dry forage proxy, 334.642t crop and
+626.941t fish proxy. Cave terminal and diet equivalence holds persist.
+Freshwater 28.467t access: 400km² exchange fails fixed seasonal access;
+in-place 90% conditional capture ceiling on 3,310.331km² existing water,
+reduced expiry, original harvest preserved, no extra area or resource credit.
+Two paid local crew cohorts and eight seasonal deployment screens pass;
+actual catch, camp, infrastructure, acceptance and ecological rate held.
+Numerical access branch not added to old extension or ordinary fish.
+Focus next only if owner directs: large native prey, island and cave
+ordinary deficits, proxy/source contradictions, then infrastructure and
+specialized/planar requirements. No expansion of catalogue or planetary
+surface, no full historical gate, minimum claim or M4.
+Verify: bash scripts/verify_ordinary_closure_v120z.sh /authorized/MM.pdf
+
+## Retained V120y handoff (historical)
+
 # Next run — V120y M3-R17 regional candidate (conditional)
 Read docs/REGIONAL_CLOSURE_V120Y.md and the V120y manifest, detail, geometry,
 replay and schematic. Earth-like gravity explicitly owner-approved; 26M km²

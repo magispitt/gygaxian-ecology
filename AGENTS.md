@@ -593,3 +593,18 @@ remain in indexed ordinary residuals, with separate specialized/unknown
 requirements. Freshwater mass and connected routes pass, actual capture and
 boat supply do not. Run `bash scripts/verify_regional_closure_v120y.sh
 /authorized/MM.pdf`. Stop before M4; no full M3 or minimum-world claim.
+
+### V120z M3-R18 ordinary food and local access (active V120h unchanged)
+
+Read docs/ORDINARY_CLOSURE_V120Z.md and the V120z manifest/detail/replays.
+Preserve V119w, Option A, exact owner counts, approved conventions and 1 g,
+V120y 26M km² geometry and all previous witnesses/failures. Only 121 of
+2,554 indexed rows receive new conditional provision; 116 close numerically,
+five partial. Six separate support cohorts replay eight seasons. Fish access
+28.467t/y numerical replacement for prior extension via existing local
+fishery recruitment surplus and fully costed service comparator; no actual
+capture/landing certificate, no extra area or ordinary-fish credit. The
+remaining ordinary residuals and actual infrastructure/specialized/planar
+holds prevent M3 passing. Run `bash scripts/verify_ordinary_closure_v120z.sh
+/authorized/MM.pdf`. Do not adopt assumptions, perform full historical gate
+solely for a scoped failed candidate, optimize or begin M4.
