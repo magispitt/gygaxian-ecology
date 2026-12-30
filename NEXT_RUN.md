@@ -1,3 +1,33 @@
+# Next run — V121d M3-R22 global demand calibration and capacity solver
+
+Read docs/CAPACITY_SOLVER_V121D.md, manifest, detail and replay. Preserve
+V119w/V120h, Option A, exact owner decisions/exceptions, 26M km², 1 g,
+V121c and all prior witnesses/failures. No active baseline change.
+2554 ordinary IDs, 2177 originally positive / 255 profiles, now 2172
+positive / 254. 2200 hold refs, 17353 nonordinary/unknown snapshot-period
+records and 416 physical refs (not distinct/additive obligations).
+Retyping conserved energy: fish/forage proxies mostly terrestrial food.
+Conditional common bat + osquip conservative demand calibration reduces
+1.310503 TJ/y; new conditional production 0.633540 TJ/y; combined 3.85%.
+Annual residuals 6132.342t animal, 1095.561t forage, 253.906t crop,
+112.727t fish. No additional crop/fish production. Three fresh live-herd
+trade producer districts for stone giants yield 98.428t/year (50.781t
+still held), 2364 new conditional self-support humans, 5177 giant-goat
+and ~1096 support cattle-equivalents. Native and small managed herd
+outputs also recorded. ~2551km² exclusive existing reserve, planet
+unchanged. Higher giant/griffon/purple-worm physiological branches
+may increase demand enormously; no unsupported downward adjustment.
+Bullywug Q1 needs 28.72kg/day at residual time; Q2/Q3/Q4 no meaningful
+spare time. Regional placement, further renewable food capacity,
+extraplanar power/inputs, specialized mechanisms and physical holds
+remain. Two-year GE-RESOURCE-1 and independent accounting pass for
+scoped model, global ecological/physical feasibility NOT established.
+Next only by owner instruction; no broad historical regression,
+minimum-world optimization, active ledger replacement or M4.
+Verify: bash scripts/verify_capacity_solver_v121d.sh /authorized/MM.pdf
+
+## Retained V121c handoff (historical)
+
 # Next run — V121c M3-R21 subterranean closure (conditional)
 
 Read docs/SUBTERRANEAN_CLOSURE_V121C.md, manifest, detail and replay.

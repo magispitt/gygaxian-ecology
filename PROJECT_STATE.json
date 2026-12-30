@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R21 V121c separate conditional subterranean candidate; scope accounting PASS; ordinary resource feasibility FAIL; physical/global accommodation UNVERIFIED; no M4",
+  "phase": "M3-R22 V121d demand-first conditional capacity solver; scoped accounting PASS; ordinary resource feasibility FAIL; physical/global accommodation UNVERIFIED; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -7503,5 +7503,91 @@
       "physical underground infrastructure",
       "specialized dependency holds"
     ]
+  },
+  "v121d_capacity_solver": {
+    "active": false,
+    "baseline_changed": false,
+    "before_kg": {
+      "RES:animal_edible": 5702368.735905509,
+      "RES:crop_dry": 253906.40451730444,
+      "RES:fish_edible": 585829.9332122047,
+      "RES:forage_dry": 1403899.6529927657
+    },
+    "calibrated_kg": {
+      "RES:animal_edible": 6237046.448530813,
+      "RES:crop_dry": 253906.40451730444,
+      "RES:fish_edible": 112727.37436469657,
+      "RES:forage_dry": 1096320.162810646
+    },
+    "credit_kg": {
+      "RES:animal_edible": 104704.31236577025,
+      "RES:crop_dry": 0.0,
+      "RES:fish_edible": 0.0,
+      "RES:forage_dry": 759.1190795432154
+    },
+    "demand_delta_MJ": -1310502.9497606286,
+    "detail_sha256": "1c13291c62e843363a4ed580e3a0a76e5104eeb17fec316547937bafc66fc528",
+    "domain_count": 4,
+    "global_feasible": false,
+    "gravity_g": 1,
+    "hold_records": 2200,
+    "input_sha256": {
+      "v120h_global_audit.json.gz": "b4abf0efdc1fb76c879439de240c1f8237d3d35dd066770bff4bf21a72a103a5",
+      "v120h_global_ledger.json.gz": "ab33eb947c9454a7494b0a0fcb94923965b5c4c13d24ef5e6bb68ece46a66b50",
+      "v120t_resource_closure_ledger.json.gz": "3706d1d60f0cb3a2eeab3c9197b1ec6afd2cd64e239ff5d890adc3b55d1e1d0e",
+      "v120y_physical_detail.json.gz": "60ee2323b8f47aeffaef81a39ceaf9d25688997b1f317907c6d5a27697eabc73",
+      "v120y_physical_geometry.json.gz": "f84d7170fa7035a26f6dd203c5051faf9fac7c832fcaff6bd85a921c6239a32e",
+      "v120z_ordinary_detail.json.gz": "cfb1481d1dca7ad84fd7e5497b2858a8ed45dd4737a71830b65314ff2b8adec1",
+      "v121a_creature_detail.json.gz": "7a7abd83b0e8e81448fe639093c97d6d40263ee62e18eae7dcb0572ca6e28603",
+      "v121b_prey_detail.json.gz": "9788cd94c56c300399c49085cb4172dc4a46c1934155579ec6ea0249d9a00aca",
+      "v121c_subterranean_detail.json.gz": "127088d181a7e242ea43043acf488b44b0db349e602bd31246e7ffa0825fc507"
+    },
+    "managed_count": 1,
+    "managed_opening_heads": 6.997944196794396,
+    "native_opening_head_equiv": 5804.944079942981,
+    "new_humans": 2364,
+    "new_managed_area_km2": 3.4707046129550894,
+    "new_native_area_km2": 1018.3699089909001,
+    "owner": {
+      "annual_brain_equivalent": 104285.71428571429,
+      "annual_humanoid_flesh_kg": 30279791.666666664,
+      "eligible_events": 0
+    },
+    "parent": "ad351ae22ccca6321f3300c2b6cc634917b87fb8",
+    "physical_global_verified": false,
+    "physical_records": 416,
+    "positive_after": 2172,
+    "positive_before": 2177,
+    "production_credit_MJ": 633539.7077514244,
+    "profiles_positive_after": 254,
+    "profiles_positive_before": 255,
+    "radius_km": 1438.406847937898,
+    "remaining_kg": {
+      "RES:animal_edible": 6132342.136165046,
+      "RES:crop_dry": 253906.40451730444,
+      "RES:fish_edible": 112727.37436469657,
+      "RES:forage_dry": 1095561.0437311032
+    },
+    "retyped_kg": {
+      "RES:animal_edible": 6385165.8513165815,
+      "RES:crop_dry": 253906.40451730444,
+      "RES:fish_edible": 112727.37436469657,
+      "RES:forage_dry": 1156575.3818172175
+    },
+    "rows": 2554,
+    "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "special_demand_records": 17353,
+    "surface_km2": 26000000.0,
+    "trade_area_km2": 1529.098625904075,
+    "trade_count": 3,
+    "trade_opening_heads": 5177.0,
+    "trade_support_cattle_equiv": 1096.0197507107205,
+    "version": "V121d",
+    "manifest": "research/reconciliation/v121d_capacity_candidate.json",
+    "detail": "research/reconciliation/v121d_capacity_detail.json.gz",
+    "replay": "research/reconciliation/v121d_capacity_replay.json",
+    "report": "docs/CAPACITY_SOLVER_V121D.md",
+    "verification": "bash scripts/verify_capacity_solver_v121d.sh /authorized/MM.pdf",
+    "no_m4": true
   }
 }
