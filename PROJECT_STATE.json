@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R22 V121d demand-first conditional capacity solver; scoped accounting PASS; ordinary resource feasibility FAIL; physical/global accommodation UNVERIFIED; no M4",
+  "phase": "M3-R23 V121e creature physiology and calibrated reference demand; scoped accounting PASS; indexed ordinary resource feasibility FAIL; physical/global accommodation UNVERIFIED; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -7588,6 +7588,124 @@
     "replay": "research/reconciliation/v121d_capacity_replay.json",
     "report": "docs/CAPACITY_SOLVER_V121D.md",
     "verification": "bash scripts/verify_capacity_solver_v121d.sh /authorized/MM.pdf",
+    "no_m4": true
+  },
+  "v121e_physiology": {
+    "active": false,
+    "baseline_changed": false,
+    "before_MJ": 48581306.65817346,
+    "before_kg": {
+      "RES:animal_edible": 6132342.136165046,
+      "RES:crop_dry": 253906.40451730444,
+      "RES:fish_edible": 112727.37436469657,
+      "RES:forage_dry": 1095561.0437311032
+    },
+    "calibrated_pool_quarters": 132,
+    "calibrated_profiles": 22,
+    "census_pools": 1173,
+    "decrease_MJ": 4612094.609594631,
+    "desert_crop_capacity_summary": {
+      "additional_irrigation_L_y": [
+        9336933656.515358,
+        13071707119.121502,
+        18673867313.030716
+      ],
+      "conditional_area_km2": 285.19210900278836,
+      "conditional_humans": 1876,
+      "credited": false,
+      "delivered_kg_y": 973639.6919442563,
+      "gross_kg_y": 1081821.8799380625,
+      "status": "conditional_stage_and_periodic_LP"
+    },
+    "detail_sha256": "7b31d7e3f1508bf634165238fcfab386e12a35426c94ab58b572155462cea62d",
+    "excess_prior_provision_held_MJ": 879752.2225580822,
+    "global_feasible": false,
+    "global_reference_populations": 1987,
+    "global_reference_rows": 13444,
+    "gravity_g": 1,
+    "hold_refs": 2200,
+    "increase_MJ": 51104255.987994686,
+    "input_sha256": {
+      "v119w_mandatory_census.json": "cec1601ad9ee136b39a754bee3e0e33b06bc98a5e1187355e89eda77e838923b",
+      "v120h_global_audit.json.gz": "b4abf0efdc1fb76c879439de240c1f8237d3d35dd066770bff4bf21a72a103a5",
+      "v120h_global_ledger.json.gz": "ab33eb947c9454a7494b0a0fcb94923965b5c4c13d24ef5e6bb68ece46a66b50",
+      "v120t_resource_closure_ledger.json.gz": "3706d1d60f0cb3a2eeab3c9197b1ec6afd2cd64e239ff5d890adc3b55d1e1d0e",
+      "v120y_physical_detail.json.gz": "60ee2323b8f47aeffaef81a39ceaf9d25688997b1f317907c6d5a27697eabc73",
+      "v120y_physical_geometry.json.gz": "f84d7170fa7035a26f6dd203c5051faf9fac7c832fcaff6bd85a921c6239a32e",
+      "v120z_ordinary_detail.json.gz": "cfb1481d1dca7ad84fd7e5497b2858a8ed45dd4737a71830b65314ff2b8adec1",
+      "v121a_creature_detail.json.gz": "7a7abd83b0e8e81448fe639093c97d6d40263ee62e18eae7dcb0572ca6e28603",
+      "v121b_prey_detail.json.gz": "9788cd94c56c300399c49085cb4172dc4a46c1934155579ec6ea0249d9a00aca",
+      "v121c_subterranean_detail.json.gz": "127088d181a7e242ea43043acf488b44b0db349e602bd31246e7ffa0825fc507",
+      "v121d_capacity_detail.json.gz": "1c13291c62e843363a4ed580e3a0a76e5104eeb17fec316547937bafc66fc528"
+    },
+    "new_area_km2": 64.91145839368828,
+    "new_humans": 142,
+    "new_modules": 1,
+    "new_supply_MJ": 23562.566359660756,
+    "new_supply_kg": {
+      "RES:animal_edible": 3927.094393276794,
+      "RES:crop_dry": 0.0,
+      "RES:fish_edible": 0.0,
+      "RES:forage_dry": 0.0
+    },
+    "original_rows": 2554,
+    "owner": {
+      "annual_brain_equivalent": 104285.71428571429,
+      "annual_humanoid_flesh_kg": 30279791.666666664,
+      "eligible_events": 0
+    },
+    "parent": "b60cd4a2526fed5329066c49cad13416c293d7f6",
+    "physical_global_verified": false,
+    "physical_refs": 416,
+    "positive_after": 2237,
+    "profiles_positive_after": 255,
+    "radius_km": 1438.406847937898,
+    "remaining_MJ": 95049905.47021386,
+    "remaining_kg": {
+      "RES:animal_edible": 10075875.379441049,
+      "RES:crop_dry": 1625131.583932392,
+      "RES:fish_edible": 112727.37436469657,
+      "RES:forage_dry": 1611310.5923843181
+    },
+    "rows": 2618,
+    "selected_full_energy_before_MJ": 28615967.79523215,
+    "selected_full_energy_high_MJ": 172496982.4530397,
+    "selected_full_energy_low_MJ": 34967814.916710876,
+    "selected_full_energy_reference_MJ": 74228376.95107412,
+    "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "special_refs": 17353,
+    "stone_trade_bound": {
+      "conditional_humans": 37772,
+      "giant_goat_equiv": 61845.0,
+      "land_km2": 18983.123905053304,
+      "opening_stone_kg": 3092250.0,
+      "own_cattle_equiv": 17366.578346013797,
+      "reference_template_id": "R22:stone-trade:2",
+      "renewal_stone_kg_y": 61845.0,
+      "required_whole_modules": 266,
+      "residual_kg_q": [
+        281378.0600577341,
+        279477.03127843124,
+        279477.03127843124,
+        282542.3228192427
+      ],
+      "seasonal_delivery_kg": [
+        327185.49724525405,
+        279741.20095510536,
+        279741.20095510536,
+        282668.4164545652
+      ],
+      "status": "sufficient numerical template multiplier if independent compatible parcels/access and finite input infrastructure; not placed, not credit"
+    },
+    "support_refs": 121,
+    "surface_km2": 26000000.0,
+    "unrepresented_scope_rows": 1355,
+    "version": "V121e",
+    "manifest": "research/reconciliation/v121e_physiology_candidate.json",
+    "detail": "research/reconciliation/v121e_physiology_detail.json.gz",
+    "replay": "research/reconciliation/v121e_physiology_replay.json",
+    "report": "docs/PHYSIOLOGY_V121E.md",
+    "verification": "bash scripts/verify_physiology_v121e.sh /authorized/MM.pdf",
     "no_m4": true
   }
 }

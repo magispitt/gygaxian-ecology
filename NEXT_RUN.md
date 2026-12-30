@@ -1,3 +1,32 @@
+# Next run — V121e M3-R23 creature physiology and calibrated demands
+
+Read docs/PHYSIOLOGY_V121E.md, manifest/detail/replay. V119w, V120h,
+Option A, exact owner stipulations/exceptions, 26M km² and 1g unchanged.
+22 profiles / 132 pool-quarters calibrated using full demand, not residual.
+13,444 reference demand records, 1,987 population IDs, 121 support refs,
+2,554 original IDs + 64 new incremental IDs. 1,355 positive non-indexed
+H:held / H:reference_support_held records explicitly indexed, require
+scope/replacement reconciliation; not additive or assumed closed.
+Indexed residual 95.050TJ/y vs 48.581, +51.104TJ upward/-4.612TJ
+downward, 0.023563TJ new supply, 0.880TJ pre-existing excess held.
+Animal 10,075.875t, forage 1,611.311t, crop 1,625.132t, fish 112.727t/y.
+New fresh live-herd trade only: 3.927t/y, 142 self-support humans,
+207.7 goat-equivalents, 65.288 own cattle-equivalents, 64.911km² existing
+reserve. Independent two-year replays pass; actual infrastructure held.
+Desert giant crop unplaced comparator 973.64t/year delivered, 1,876
+self-support humans, 285.192km², extra irrigation 9.34–18.67B L/year;
+no area or resource credit. Stone residual ~1122.87t fresh meat + 307.43t
+fresh dry-equivalent plant; 266 small independent trade modules if
+same yield/seasonal route compatible, NOT placed. See capacity summaries.
+Suggested R24: reconcile historical scope pointers and construct giant/
+large flying predator producer models; R25 remaining wetland/land prey;
+R26 underground; R27 planar/specialized; R28 integration/access/final gate
+if ready. Next only by owner direction; no broad full M3 re-gate, area
+optimization, active baseline replacement or M4.
+Verify: bash scripts/verify_physiology_v121e.sh /authorized/MM.pdf
+
+## Retained V121d handoff (historical)
+
 # Next run — V121d M3-R22 global demand calibration and capacity solver
 
 Read docs/CAPACITY_SOLVER_V121D.md, manifest, detail and replay. Preserve
