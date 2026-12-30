@@ -1,3 +1,31 @@
+# Next run — V121f M3-R24 giant and large flying predator resources
+
+Read docs/GIANT_RESOURCES_V121F.md and manifest/detail/replay. Preserve
+V119w, V120h, Option A, exact stipulations/exceptions, 26M km² and 1g.
+1355 held finite records resolved by scope: 140 historical reference
+support (nonadditive), 1215 distinct mandatory restored (+20.073 TJ/y),
+3833 unique ordinary IDs. 115.123 TJ reconciled ordinary residual before
+new supply; 42.283 TJ supplied (36.73%), 72.840 TJ remains. Annual global
+residuals 8992.551t animal, 2023.354t forage, 296.955t crop, 112.727t fish.
+12 selected conditional modules / 19 numeric model replays, 115740 new
+conditional self-support humans, 57724.217km² productive/service land,
+65488.964km² entire exclusive footprint incl 43909.421km² converted
+unassigned ocean and idle annex slack. No change in surface or radius.
+Desert oasis 973.64t crops plus desert live pastoral meat closed under
+declared runoff/irrigation/lag/paid labour assumptions; finite catchment
+873.520km², 25.741B L/y, 3.978B L storage; actual soils/canal alignment held.
+Stone fresh meat 1122.9t closed, fresh plant 307.4t remains. Frost, griffon,
+hippogriff, owlbear, roc, wyvern remaining: reference capacities computed,
+not granted. Griffon 11/11 lair-range alternative placements, protected
+prey still unresolved; hippogriff preferred territory and local land.
+No permanent owner adoption or active baseline change. R25 terrestrial
+and wetland prey including remaining flying predators, frost and stone
+fresh-food, R26 underground, R27 planar/specialized, R28 integration/gate
+IF ready. Not a promise that all work finishes in four prompts.
+Verify: bash scripts/verify_giant_resources_v121f.sh /authorized/MM.pdf
+
+## Retained V121e handoff (historical)
+
 # Next run — V121e M3-R23 creature physiology and calibrated demands
 
 Read docs/PHYSIOLOGY_V121E.md, manifest/detail/replay. V119w, V120h,

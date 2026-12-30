@@ -1,0 +1,440 @@
+{
+  "active": false,
+  "baseline_changed": false,
+  "detail_sha256": "094d29882f175510c091316b9369367290419cf0f66674c7c63f4ab9dc603210",
+  "global_feasible": false,
+  "gravity_g": 1,
+  "gross_exclusive_footprint_km2": 65488.9635194535,
+  "hold_refs": 2200,
+  "input_sha256": {
+    "v119w_mandatory_census.json": "cec1601ad9ee136b39a754bee3e0e33b06bc98a5e1187355e89eda77e838923b",
+    "v120h_global_audit.json.gz": "b4abf0efdc1fb76c879439de240c1f8237d3d35dd066770bff4bf21a72a103a5",
+    "v120t_resource_closure_delta.json.gz": "e9cf93f1ef94093db6ff2587b64f5f4b4b26bbe98c99b6df27d0ef59066d76b5",
+    "v120t_resource_closure_ledger.json.gz": "3706d1d60f0cb3a2eeab3c9197b1ec6afd2cd64e239ff5d890adc3b55d1e1d0e",
+    "v120t_resource_closure_residual.json.gz": "b8cff7f4f6ba9a6ca3b00ed58fc4d482641ce99135ae96118cb5e577d9e098e9",
+    "v120y_physical_detail.json.gz": "60ee2323b8f47aeffaef81a39ceaf9d25688997b1f317907c6d5a27697eabc73",
+    "v120y_physical_geometry.json.gz": "f84d7170fa7035a26f6dd203c5051faf9fac7c832fcaff6bd85a921c6239a32e",
+    "v120z_ordinary_detail.json.gz": "cfb1481d1dca7ad84fd7e5497b2858a8ed45dd4737a71830b65314ff2b8adec1",
+    "v121a_creature_detail.json.gz": "7a7abd83b0e8e81448fe639093c97d6d40263ee62e18eae7dcb0572ca6e28603",
+    "v121b_prey_detail.json.gz": "9788cd94c56c300399c49085cb4172dc4a46c1934155579ec6ea0249d9a00aca",
+    "v121c_subterranean_detail.json.gz": "127088d181a7e242ea43043acf488b44b0db349e602bd31246e7ffa0825fc507",
+    "v121d_capacity_detail.json.gz": "1c13291c62e843363a4ed580e3a0a76e5104eeb17fec316547937bafc66fc528",
+    "v121e_physiology_detail.json.gz": "7b31d7e3f1508bf634165238fcfab386e12a35426c94ab58b572155462cea62d"
+  },
+  "model_count": 19,
+  "new_annex_land_km2": 43909.420847971865,
+  "new_area_km2": 57724.21653389364,
+  "new_existing_reserve_km2": 21579.54267148163,
+  "new_residents": 115740,
+  "new_supply_MJ": 42282892.09303588,
+  "new_supply_kg": {
+    "RES:animal_edible": 3814962.235858164,
+    "RES:crop_dry": 1372581.863588893,
+    "RES:fish_edible": 0.0,
+    "RES:forage_dry": 25281.79823462319
+  },
+  "parent": "c17eb66e68315650c10496c028bfd4ad0af2f175",
+  "parent_MJ": 95049905.47021386,
+  "parent_kg": {
+    "RES:animal_edible": 10075875.379441049,
+    "RES:crop_dry": 1625131.583932392,
+    "RES:fish_edible": 112727.37436469657,
+    "RES:forage_dry": 1611310.5923843181
+  },
+  "physical_global_verified": false,
+  "physical_refs": 416,
+  "positive_after": 3304,
+  "radius_km": 1438.406847937898,
+  "reference_nonadditive_rows": 140,
+  "remaining_MJ": 72839794.58079489,
+  "remaining_kg": {
+    "RES:animal_edible": 8992551.00832479,
+    "RES:crop_dry": 296955.3025470773,
+    "RES:fish_edible": 112727.37436469657,
+    "RES:forage_dry": 2023353.917623451
+  },
+  "restored_MJ": 20072781.203616902,
+  "restored_kg": {
+    "RES:animal_edible": 2729782.560431238,
+    "RES:crop_dry": 44405.582203578975,
+    "RES:fish_edible": 0.0,
+    "RES:forage_dry": 438915.3843113814
+  },
+  "restored_rows": 1215,
+  "rows": 3833,
+  "scoped_profiles": {
+    "S0173": {
+      "credit_kg": {
+        "RES:animal_edible": 92832.36618271048
+      },
+      "name": "Giant, Cyclopskin",
+      "positive": 0,
+      "remaining_kg": {
+        "RES:animal_edible": 0.0
+      },
+      "required_kg": {
+        "RES:animal_edible": 92832.36618271048
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0
+      }
+    },
+    "S0174": {
+      "credit_kg": {
+        "RES:animal_edible": 50569.815183528524,
+        "RES:crop_dry": 10407.949662934523
+      },
+      "name": "Giant, Cyclops",
+      "positive": 0,
+      "remaining_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      },
+      "required_kg": {
+        "RES:animal_edible": 50569.815183528524,
+        "RES:crop_dry": 10407.949662934523
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      }
+    },
+    "S0175": {
+      "credit_kg": {
+        "RES:animal_edible": 866644.6202728661,
+        "RES:crop_dry": 973639.6919442563
+      },
+      "name": "Giant, Desert",
+      "positive": 0,
+      "remaining_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      },
+      "required_kg": {
+        "RES:animal_edible": 866644.620272866,
+        "RES:crop_dry": 973639.6919442563
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      }
+    },
+    "S0176": {
+      "credit_kg": {
+        "RES:animal_edible": 50479.71946826792
+      },
+      "name": "Giant, Ettin",
+      "positive": 0,
+      "remaining_kg": {
+        "RES:animal_edible": 5.4569682106375694e-12
+      },
+      "required_kg": {
+        "RES:animal_edible": 50479.719468267926
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0
+      }
+    },
+    "S0177": {
+      "credit_kg": {
+        "RES:animal_edible": 23807.63869638652,
+        "RES:crop_dry": 57818.55111979584
+      },
+      "name": "Giant, Firbolg",
+      "positive": 0,
+      "remaining_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      },
+      "required_kg": {
+        "RES:animal_edible": 23807.63869638652,
+        "RES:crop_dry": 57818.55111979584
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      }
+    },
+    "S0178": {
+      "credit_kg": {
+        "RES:animal_edible": 350920.66204257257,
+        "RES:crop_dry": 94880.55148532288
+      },
+      "name": "Giant, Fire",
+      "positive": 0,
+      "remaining_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      },
+      "required_kg": {
+        "RES:animal_edible": 350920.66204257257,
+        "RES:crop_dry": 94880.55148532288
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      }
+    },
+    "S0180": {
+      "credit_kg": {
+        "RES:animal_edible": 31334.111187310824,
+        "RES:crop_dry": 7457.465748442571
+      },
+      "name": "Giant, Fomorian",
+      "positive": 0,
+      "remaining_kg": {
+        "RES:animal_edible": 2.7284841053187847e-12,
+        "RES:crop_dry": 0.0
+      },
+      "required_kg": {
+        "RES:animal_edible": 31334.11118731083,
+        "RES:crop_dry": 7457.465748442571
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      }
+    },
+    "S0181": {
+      "credit_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      },
+      "name": "Giant, Frost",
+      "positive": 8,
+      "remaining_kg": {
+        "RES:animal_edible": 483424.21960163116,
+        "RES:crop_dry": 49777.01654546664
+      },
+      "required_kg": {
+        "RES:animal_edible": 483424.21960163116,
+        "RES:crop_dry": 49777.01654546664
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      }
+    },
+    "S0182": {
+      "credit_kg": {
+        "RES:animal_edible": 614986.3505515269,
+        "RES:crop_dry": 82024.1568889978
+      },
+      "name": "Giant, Hill",
+      "positive": 0,
+      "remaining_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      },
+      "required_kg": {
+        "RES:animal_edible": 614986.3505515269,
+        "RES:crop_dry": 82024.1568889978
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      }
+    },
+    "S0184": {
+      "credit_kg": {
+        "RES:animal_edible": 31565.35105082777,
+        "RES:crop_dry": 7523.534280875982
+      },
+      "name": "Giant, Mountain",
+      "positive": 0,
+      "remaining_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      },
+      "required_kg": {
+        "RES:animal_edible": 31565.35105082777,
+        "RES:crop_dry": 7523.534280875982
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      }
+    },
+    "S0186": {
+      "credit_kg": {
+        "RES:animal_edible": 1122874.4454338397,
+        "RES:forage_dry": 0.0
+      },
+      "name": "Giant, Stone",
+      "positive": 32,
+      "remaining_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 307434.49168825493
+      },
+      "required_kg": {
+        "RES:animal_edible": 1122874.4454338397,
+        "RES:forage_dry": 307434.49168825493
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0.0
+      }
+    },
+    "S0187": {
+      "credit_kg": {
+        "RES:forage_dry": 25281.79823462319
+      },
+      "name": "Giant, Wood (Voadkyn)",
+      "positive": 0,
+      "remaining_kg": {
+        "RES:forage_dry": 0.0
+      },
+      "required_kg": {
+        "RES:forage_dry": 25281.79823462319
+      },
+      "restored_kg": {
+        "RES:forage_dry": 0.0
+      }
+    },
+    "S0227": {
+      "credit_kg": {
+        "RES:animal_edible": 0.0
+      },
+      "name": "Griffon",
+      "positive": 4,
+      "remaining_kg": {
+        "RES:animal_edible": 545556.8599661668
+      },
+      "required_kg": {
+        "RES:animal_edible": 545556.8599661668
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0
+      }
+    },
+    "S0243": {
+      "credit_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0.0
+      },
+      "name": "Hippogriff",
+      "positive": 8,
+      "remaining_kg": {
+        "RES:animal_edible": 383595.20715416037,
+        "RES:forage_dry": 376503.71697519836
+      },
+      "required_kg": {
+        "RES:animal_edible": 383595.20715416037,
+        "RES:forage_dry": 376503.71697519836
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:forage_dry": 0.0
+      }
+    },
+    "S0340": {
+      "credit_kg": {
+        "RES:animal_edible": 470968.2960985647
+      },
+      "name": "Ogre",
+      "positive": 0,
+      "remaining_kg": {
+        "RES:animal_edible": 1.4551915228366852e-11
+      },
+      "required_kg": {
+        "RES:animal_edible": 0.0
+      },
+      "restored_kg": {
+        "RES:animal_edible": 470968.29609856464
+      }
+    },
+    "S0358": {
+      "credit_kg": {
+        "RES:animal_edible": 0.0
+      },
+      "name": "Owlbear",
+      "positive": 5,
+      "remaining_kg": {
+        "RES:animal_edible": 197890.5344378546
+      },
+      "required_kg": {
+        "RES:animal_edible": 197890.5344378546
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0
+      }
+    },
+    "S0389": {
+      "credit_kg": {
+        "RES:animal_edible": 0.0
+      },
+      "name": "Roc",
+      "positive": 10,
+      "remaining_kg": {
+        "RES:animal_edible": 2473.739080751314
+      },
+      "required_kg": {
+        "RES:animal_edible": 2208.695607813673
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0
+      }
+    },
+    "S0483": {
+      "credit_kg": {
+        "RES:animal_edible": 0.0
+      },
+      "name": "Wyvern",
+      "positive": 4,
+      "remaining_kg": {
+        "RES:animal_edible": 17316.173565259192
+      },
+      "required_kg": {
+        "RES:animal_edible": 17316.173565259192
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0
+      }
+    },
+    "V7A005": {
+      "credit_kg": {
+        "RES:animal_edible": 73441.18464253609,
+        "RES:crop_dry": 94424.38025468924
+      },
+      "name": "Giant, Storm",
+      "positive": 0,
+      "remaining_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      },
+      "required_kg": {
+        "RES:animal_edible": 73441.18464253609,
+        "RES:crop_dry": 94424.38025468924
+      },
+      "restored_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      }
+    },
+    "V7A006": {
+      "credit_kg": {
+        "RES:animal_edible": 34537.675047228084,
+        "RES:crop_dry": 44405.582203578975
+      },
+      "name": "Giant, Verbeeg",
+      "positive": 0,
+      "remaining_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      },
+      "required_kg": {
+        "RES:animal_edible": 0.0,
+        "RES:crop_dry": 0.0
+      },
+      "restored_kg": {
+        "RES:animal_edible": 34537.675047228084,
+        "RES:crop_dry": 44405.582203578975
+      }
+    }
+  },
+  "selected_count": 12,
+  "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "special_refs": 17353,
+  "surface_km2": 26000000.0,
+  "version": "V121f"
+}
