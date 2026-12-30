@@ -1,0 +1,120 @@
+{
+  "active": false,
+  "astral_support_residents": 179,
+  "baseline_changed": false,
+  "conditional_surface_if_expanded_km2": 26002296.138652995,
+  "demand_delta_MJ": -667909.5518028546,
+  "detail_sha256": "0a259a4735720dc1a559c9b2d8d5d6e82eb8e66eb87cf08cb15821c9b109d935",
+  "earth_support_residents": 178,
+  "expansion_area_km2": 2296.1386529958904,
+  "expansion_residents": 14522,
+  "global_feasible": false,
+  "gravity_g": 1,
+  "hold_refs": 2200,
+  "indexed_nonordinary_period_rows": 2080,
+  "input_sha256": {
+    "v119w_mandatory_census.json": "cec1601ad9ee136b39a754bee3e0e33b06bc98a5e1187355e89eda77e838923b",
+    "v120e_owner_economy.json": "63878efa7347493f31186138597159b388c7e1101f734a7d3a06bea86a94c784",
+    "v120h_global_audit.json.gz": "b4abf0efdc1fb76c879439de240c1f8237d3d35dd066770bff4bf21a72a103a5",
+    "v120t_resource_closure_ledger.json.gz": "3706d1d60f0cb3a2eeab3c9197b1ec6afd2cd64e239ff5d890adc3b55d1e1d0e",
+    "v120y_physical_geometry.json.gz": "f84d7170fa7035a26f6dd203c5051faf9fac7c832fcaff6bd85a921c6239a32e",
+    "v121h_subterranean_detail.json.gz": "9f3079a4a57f476b0bd102b719bf9074d82b464a2e63985e480f5ef384ea940c"
+  },
+  "model_count": 30,
+  "new_annex_land_km2": 1454.131947089052,
+  "new_prime_area_km2": 9534.714463294104,
+  "new_prime_residents": 85143,
+  "new_supply_MJ": 8120609.423718602,
+  "parent": "047387f64492334430887bea62857e036569abb9",
+  "parent_MJ": 18163494.645551153,
+  "physical_global_verified": false,
+  "physical_refs": 416,
+  "planar_area_km2": {
+    "Astral Plane": 0.031382944859095985,
+    "Elemental Plane of Earth": 64.91769415765418
+  },
+  "positive_after": 679,
+  "radius_km": 1438.406847937898,
+  "remaining_MJ": 9374975.670029696,
+  "remaining_kg": {
+    "RES:animal_edible": 1416161.991832632,
+    "RES:crop_dry": 6.821210263296962e-13,
+    "RES:fish_edible": 36014.483410975095,
+    "RES:forage_dry": 99704.4717112873
+  },
+  "remaining_profiles": 73,
+  "rows": 3833,
+  "scope_totals": {
+    "R25_ordinary": {
+      "after_MJ": 5867454.155298112,
+      "before_MJ": 5867454.155298112,
+      "delta_MJ": 0.0,
+      "new_supply_MJ": 0.0
+    },
+    "deferred_aquatic": {
+      "after_MJ": 470.64089278640665,
+      "before_MJ": 470.64089278640665,
+      "delta_MJ": 0.0,
+      "new_supply_MJ": 0.0
+    },
+    "deferred_planar": {
+      "after_MJ": 2.0479618001445488e-11,
+      "before_MJ": 1796639.57740247,
+      "delta_MJ": 0.0,
+      "new_supply_MJ": 1796639.57740247
+    },
+    "deferred_subterranean": {
+      "after_MJ": 79159.65058404212,
+      "before_MJ": 234154.97475777497,
+      "delta_MJ": 0.0,
+      "new_supply_MJ": 154995.3241737329
+    },
+    "held_aquatic_or_amphibious_diet": {
+      "after_MJ": 18430.915314943057,
+      "before_MJ": 18430.915314943057,
+      "delta_MJ": 0.0,
+      "new_supply_MJ": 0.0
+    },
+    "held_diet_evidence": {
+      "after_MJ": 52973.352246899376,
+      "before_MJ": 52973.352246899376,
+      "delta_MJ": 0.0,
+      "new_supply_MJ": 0.0
+    },
+    "held_fish_specific_diet_or_access": {
+      "after_MJ": 156710.80904751102,
+      "before_MJ": 156710.80904751102,
+      "delta_MJ": 0.0,
+      "new_supply_MJ": 0.0
+    },
+    "held_small_prey_or_insect_trophic_class": {
+      "after_MJ": 2641632.824242646,
+      "before_MJ": 2641632.824242646,
+      "delta_MJ": 0.0,
+      "new_supply_MJ": 0.0
+    },
+    "held_specialized_diet": {
+      "after_MJ": 14842.434484507883,
+      "before_MJ": 14842.434484507883,
+      "delta_MJ": 0.0,
+      "new_supply_MJ": 0.0
+    },
+    "held_specialized_source_mechanism": {
+      "after_MJ": 412880.8790878516,
+      "before_MJ": 7249764.953033114,
+      "delta_MJ": -667909.5518028546,
+      "new_supply_MJ": 6168974.522142406
+    },
+    "held_unplaced": {
+      "after_MJ": 130420.00883038662,
+      "before_MJ": 130420.00883038662,
+      "delta_MJ": 0.0,
+      "new_supply_MJ": 0.0
+    }
+  },
+  "selected_count": 30,
+  "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "special_refs": 17353,
+  "surface_km2": 26000000.0,
+  "version": "V121i"
+}

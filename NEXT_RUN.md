@@ -1,3 +1,35 @@
+# Next run — V121i M3-R27 specialized and planar resource capacities
+
+Read docs/SPECIALIZED_RESOURCES_V121I.md, matching manifest/detail/replay.
+Preserve V119w, V120h, Option A, exact owner stipulations, approved
+conventions and literal illithid exception, provenance, all prior failures.
+3833 stable ordinary IDs, 679 positive / 73 profiles; 18.163495 TJ/y
+−0.667910 TJ/y source-based gargoyle demand correction −8.120609 TJ/y
+conditional new supply = 9.374976 TJ/y. Specialized 7.249765→0.412881;
+subterranean .234155→.079160; planar-tagged 1.796640→0 TJ/y conditional
+reference (incl separate Prime gith groups).
+30 selected conditional models; 85,143 additional residents and
+9,534.714 km² local provisional land, plus 14,522 residents and
+2,296.139 km² proposed separate expansion districts; 26M km² / 1g
+base unchanged; alternative if all expansions external 26.002296M km².
+Separate Astral 0.031383 km² / 179 support and Earth 64.917694 km² /
+178 support, finite native mechanisms; actual planar sites, access,
+young stages, geology, climate, housing and infrastructure held.
+No actual ordinary food required on timeless Astral; 10% off-plane ×1.5
+conditional only; no Prime demand reduction. Grimlock literal raw
+humanoid flesh; illithid brains any creature, conversion uncertain.
+Owner demographic/food irresolution retained, zero certified supply,
+no demographic attrition or mandatory identity resource credits.
+2080 original nonordinary period rows (1856 unknown), 88 source reviews,
+112 dependency routes; comparator blood and finite spell-energy/ore
+capacity not integrated or credited. Remaining specialized blood/host/
+aquatic holds detailed. R28 terrestrial/wetland/small-prey including
+bullywug winter work; R29 physical integration; R30 full regression
+only when gate ready. Do not begin M4. Verify:
+bash scripts/verify_specialized_resources_v121i.sh /authorized/MM.pdf
+
+## Retained V121h handoff (historical)
+
 # Next run — V121h M3-R26 subterranean resources and Astral conventions
 
 Read docs/SUBTERRANEAN_RESOURCES_V121H.md and manifest/detail/replay.
