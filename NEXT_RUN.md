@@ -1,3 +1,37 @@
+# Next run — V121j M3-R28 ordinary conditional resource capacities
+
+Read docs/ORDINARY_RESOURCES_V121J.md, manifest/detail/replay. Preserve V119w,
+V120h active baseline, Option A, exact owner populations, approved conventions,
+literal illithid exception, stable IDs, provenance/history and 1g.
+3833 stable rows; 679 positive / 73 profiles to 12 / 3.
+9.374976 TJ/y −0.314713 TJ/y source/analogue demand correction (small
+individual leech swarm) −9.051540 TJ/y conditional new supply =
+0.008723 TJ/y ordinary residual. Numerical accounting PASS, ordinary
+and global feasibility FAIL, no physical certificate. 53 selected
+districts, 343,190 additional self-support residents, 57,672.392 km² fully
+additional local conditional footprint (37,108.925 land / 20,563.468
+water); no existing reserve credit. 26M km² base unchanged, external
+incl R27 = 26,059,968.531 km² / 1,440.065 km radius comparator.
+4,502.589 m³ new cave volume bounds, shafts/routes
+physical holds. Separate planar budgets unchanged.
+Bullywug 71 camp preserved-game terminals paid by producers; no recipient
+cooperation or collection assumed, actual acceptance/access held.
+Polar seal/native fish dedicated shelf; protected small prey, live donor,
+cave substrate, fish water exchange, fruit/grain producers. No mandatory
+stock credited. Source uncertainty in report.
+Residual yellow musk creeper 4947.478 MJ/y (host/intelligence), tarrasque
+3710.609 MJ/y (bursty unknown full rate), throat leech 65.253 MJ/y
+(ingestion/host access). Other ordinary deficits closed conditionally;
+prior work, placement and actual access held. Owner demographic/resource
+system and 2080 historical nonordinary period rows unchanged.
+R29 integrate compatible actual climate, spatial, freight and construction
+witnesses, specific remaining source mechanisms and owner system holds.
+R30 full gate only if ready. Do not begin M4.
+Verify:
+bash scripts/verify_ordinary_resources_v121j.sh /authorized/MM.pdf
+
+## Retained V121i handoff (historical)
+
 # Next run — V121i M3-R27 specialized and planar resource capacities
 
 Read docs/SPECIALIZED_RESOURCES_V121I.md, matching manifest/detail/replay.

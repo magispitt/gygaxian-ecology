@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R27 V121i specialized and planar resource capacities; scoped accounting and selected eight-quarter replay PASS; ordinary/global feasibility FAIL; physical accommodation UNVERIFIED; no M4",
+  "phase": "M3-R28 V121j ordinary conditional resource capacities; scoped accounting and selected eight-quarter replay PASS; ordinary/global feasibility FAIL; physical accommodation UNVERIFIED; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -8430,5 +8430,129 @@
     "replay": "research/reconciliation/v121i_specialized_replay.json",
     "verify": "scripts/verify_specialized_resources_v121i.sh",
     "remaining_gate": "R28 terrestrial, wetland and small-prey capacity, plus specialty blood/host holds; R29 actual physical, climate, planar and freight placement; R30 final gate only if ready. V120h remains active; no M4."
+  },
+  "v121j_ordinary_resources": {
+    "active": false,
+    "additional_cave_volume_m3": 4502.588986237401,
+    "baseline_changed": false,
+    "conditional_radius_if_expanded_km": 1440.0647222499845,
+    "conditional_surface_if_expanded_km2": 26059968.531062584,
+    "demand_delta_MJ": -314712.5832647298,
+    "detail_sha256": "8f346d932a84a8e67436b214412bc483fa558f3ec6766a2978ffd487667c8267",
+    "global_feasible": false,
+    "gravity_g": 1,
+    "hold_refs": 2200,
+    "inherited_planar_area_km2": {
+      "Astral Plane": 0.031382944859095985,
+      "Elemental Plane of Earth": 64.91769415765418
+    },
+    "input_sha256": {
+      "v119w_mandatory_census.json": "cec1601ad9ee136b39a754bee3e0e33b06bc98a5e1187355e89eda77e838923b",
+      "v120h_global_audit.json.gz": "b4abf0efdc1fb76c879439de240c1f8237d3d35dd066770bff4bf21a72a103a5",
+      "v120t_resource_closure_ledger.json.gz": "3706d1d60f0cb3a2eeab3c9197b1ec6afd2cd64e239ff5d890adc3b55d1e1d0e",
+      "v121b_prey_detail.json.gz": "9788cd94c56c300399c49085cb4172dc4a46c1934155579ec6ea0249d9a00aca",
+      "v121e_physiology_detail.json.gz": "7b31d7e3f1508bf634165238fcfab386e12a35426c94ab58b572155462cea62d",
+      "v121i_specialized_detail.json.gz": "0a259a4735720dc1a559c9b2d8d5d6e82eb8e66eb87cf08cb15821c9b109d935"
+    },
+    "model_count": 53,
+    "new_expansion_area_km2": 57672.392409590335,
+    "new_land_surface_km2": 37108.92490542818,
+    "new_supply_MJ": 9051539.746577034,
+    "new_support_residents": 343190,
+    "new_water_surface_km2": 20563.46750416215,
+    "parent": "86c5ce86758b533f0617ee08559427619c2ff403",
+    "parent_MJ": 9374975.670029696,
+    "physical_global_verified": false,
+    "physical_refs": 416,
+    "positive_after": 12,
+    "positive_before": 679,
+    "radius_km": 1438.406847937898,
+    "remaining_MJ": 8723.340187932272,
+    "remaining_kg": {
+      "RES:animal_edible": 835.455261134195,
+      "RES:crop_dry": 6.821210263296962e-13,
+      "RES:fish_edible": 5.329070518200751e-15,
+      "RES:forage_dry": 530.0869458752987
+    },
+    "remaining_profiles": 3,
+    "rows": 3833,
+    "scope_totals": {
+      "R25_ordinary": {
+        "after_MJ": 3710.608621127449,
+        "before_MJ": 5867454.155298112,
+        "delta_MJ": 0.0,
+        "new_supply_MJ": 5863743.546676986
+      },
+      "deferred_aquatic": {
+        "after_MJ": 0.0,
+        "before_MJ": 470.64089278640665,
+        "delta_MJ": 0.0,
+        "new_supply_MJ": 470.64089278640665
+      },
+      "deferred_planar": {
+        "after_MJ": 2.0479618001445488e-11,
+        "before_MJ": 2.0479618001445488e-11,
+        "delta_MJ": 0.0,
+        "new_supply_MJ": 0.0
+      },
+      "deferred_subterranean": {
+        "after_MJ": 1.0065548394777579e-10,
+        "before_MJ": 79159.65058404212,
+        "delta_MJ": 0.0,
+        "new_supply_MJ": 79159.65058404203
+      },
+      "held_aquatic_or_amphibious_diet": {
+        "after_MJ": 0.0,
+        "before_MJ": 18430.915314943057,
+        "delta_MJ": 0.0,
+        "new_supply_MJ": 18430.915314943057
+      },
+      "held_diet_evidence": {
+        "after_MJ": 0.0,
+        "before_MJ": 52973.352246899376,
+        "delta_MJ": 0.0,
+        "new_supply_MJ": 52973.35224689938
+      },
+      "held_fish_specific_diet_or_access": {
+        "after_MJ": 1.2759571177411999e-11,
+        "before_MJ": 156710.80904751102,
+        "delta_MJ": 0.0,
+        "new_supply_MJ": 156710.80904751102
+      },
+      "held_small_prey_or_insect_trophic_class": {
+        "after_MJ": 5.4569682106375694e-11,
+        "before_MJ": 2641632.824242646,
+        "delta_MJ": 0.0,
+        "new_supply_MJ": 2641632.824242646
+      },
+      "held_specialized_diet": {
+        "after_MJ": 0.0,
+        "before_MJ": 14842.434484507883,
+        "delta_MJ": 0.0,
+        "new_supply_MJ": 14842.434484507883
+      },
+      "held_specialized_source_mechanism": {
+        "after_MJ": 5012.731566804634,
+        "before_MJ": 412880.8790878516,
+        "delta_MJ": -314712.58326472976,
+        "new_supply_MJ": 93155.56425631704
+      },
+      "held_unplaced": {
+        "after_MJ": 0.0,
+        "before_MJ": 130420.00883038662,
+        "delta_MJ": 0.0,
+        "new_supply_MJ": 130420.00883038662
+      }
+    },
+    "selected_count": 53,
+    "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "special_refs": 17353,
+    "surface_km2": 26000000.0,
+    "version": "V121j",
+    "report": "docs/ORDINARY_RESOURCES_V121J.md",
+    "detail": "research/reconciliation/v121j_ordinary_detail.json.gz",
+    "replay": "research/reconciliation/v121j_ordinary_replay.json",
+    "verify": "scripts/verify_ordinary_resources_v121j.sh",
+    "remaining_gate": "R29 physical integration and actual access, three source-specific ordinary profiles, prior specialized and owner system requirements; R30 full M3 re-gate only when ready. V120h remains active, no M4."
   }
 }
