@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R25 V121g terrestrial/wetland/flying predator resource capacities; scoped accounting and selected two-cycle replay PASS; ordinary/global feasibility FAIL; physical accommodation UNVERIFIED; no M4",
+  "phase": "M3-R26 V121h subterranean resource capacities and Astral demand conventions; scoped accounting and selected eight-quarter replay PASS; ordinary/global feasibility FAIL; physical accommodation UNVERIFIED; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -8229,5 +8229,81 @@
       "deferred_aquatic": 470.64089278640665
     },
     "remaining_gate": "Bullywug winter worker depletion; remote/island/freshwater access; small prey and specialized diets; underground/planar; physical placement and infrastructure. No active ledger replacement."
+  },
+  "v121h_subterranean_resources": {
+    "active": false,
+    "astral_demand_rows": 24,
+    "astral_reference_remaining_MJ": 591847.5,
+    "baseline_changed": false,
+    "demand_delta_MJ": -3353802.5,
+    "detail_sha256": "9f3079a4a57f476b0bd102b719bf9074d82b464a2e63985e480f5ef384ea940c",
+    "global_feasible": false,
+    "gravity_g": 1,
+    "gross_exclusive_footprint_km2": 22576.950140855723,
+    "hold_refs": 2200,
+    "input_sha256": {
+      "v119w_mandatory_census.json": "cec1601ad9ee136b39a754bee3e0e33b06bc98a5e1187355e89eda77e838923b",
+      "v120e_owner_economy.json": "63878efa7347493f31186138597159b388c7e1101f734a7d3a06bea86a94c784",
+      "v120y_physical_geometry.json.gz": "f84d7170fa7035a26f6dd203c5051faf9fac7c832fcaff6bd85a921c6239a32e",
+      "v121e_physiology_detail.json.gz": "7b31d7e3f1508bf634165238fcfab386e12a35426c94ab58b572155462cea62d",
+      "v121g_terrestrial_detail.json.gz": "d8ccc26e28f829815984c18aabd67c02c05a98874a5e30a753b4646e2668ef23"
+    },
+    "model_count": 10,
+    "new_annex_land_km2": 0,
+    "new_area_km2": 22576.950140855697,
+    "new_residents": 166582,
+    "new_supply_MJ": 9076628.393214172,
+    "new_supply_kg": {
+      "RES:animal_edible": 1338084.5379247328,
+      "RES:crop_dry": 3180.5216752516885,
+      "RES:fish_edible": 0.0,
+      "RES:forage_dry": 143370.55174460818
+    },
+    "parent": "3c409af96df8d111547f002de8883e8687c8b299",
+    "parent_MJ": 30593925.538765326,
+    "parent_kg": {
+      "RES:animal_edible": 3806228.413345776,
+      "RES:crop_dry": 247178.28600161066,
+      "RES:fish_edible": 112727.37436469657,
+      "RES:forage_dry": 533203.1689777926
+    },
+    "physical_global_verified": false,
+    "physical_refs": 416,
+    "positive_after": 1344,
+    "radius_km": 1438.406847937898,
+    "remaining_MJ": 18163494.645551153,
+    "remaining_kg": {
+      "RES:animal_edible": 2315414.974413776,
+      "RES:crop_dry": 67510.29493018208,
+      "RES:fish_edible": 112727.37436469657,
+      "RES:forage_dry": 394603.39974605985
+    },
+    "remaining_profiles": 139,
+    "rows": 3833,
+    "selected_count": 10,
+    "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "special_refs": 17353,
+    "subterranean_after_MJ": 234154.97475777508,
+    "subterranean_before_MJ": 9310783.367971947,
+    "surface_km2": 26000000.0,
+    "version": "V121h",
+    "report": "docs/SUBTERRANEAN_RESOURCES_V121H.md",
+    "detail": "research/reconciliation/v121h_subterranean_detail.json.gz",
+    "replay": "research/reconciliation/v121h_subterranean_replay.json",
+    "verify": "scripts/verify_subterranean_resources_v121h.sh",
+    "remaining_scopes_MJ": {
+      "R25_ordinary": 5867454.155298112,
+      "held_specialized_source_mechanism": 7249764.953033114,
+      "deferred_subterranean": 234154.97475777497,
+      "deferred_planar": 1796639.57740247,
+      "held_small_prey_or_insect_trophic_class": 2641632.824242646,
+      "held_fish_specific_diet_or_access": 156710.80904751102,
+      "held_unplaced": 130420.00883038662,
+      "held_aquatic_or_amphibious_diet": 18430.915314943057,
+      "held_diet_evidence": 52973.352246899376,
+      "held_specialized_diet": 14842.434484507883,
+      "deferred_aquatic": 470.64089278640665
+    },
+    "remaining_gate": "R27 planar/specialized diet, native Astral production and developmental provisioning, captive-population resource eligibility/demographic renewal, residual cave mechanism; R28 terrestrial and integrated spatial/freight holds incl bullywug winter labour; gate only when ready. V120h remains active."
   }
 }

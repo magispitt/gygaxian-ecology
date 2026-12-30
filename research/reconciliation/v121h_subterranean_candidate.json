@@ -1,0 +1,58 @@
+{
+  "active": false,
+  "astral_demand_rows": 24,
+  "astral_reference_remaining_MJ": 591847.5,
+  "baseline_changed": false,
+  "demand_delta_MJ": -3353802.5,
+  "detail_sha256": "9f3079a4a57f476b0bd102b719bf9074d82b464a2e63985e480f5ef384ea940c",
+  "global_feasible": false,
+  "gravity_g": 1,
+  "gross_exclusive_footprint_km2": 22576.950140855723,
+  "hold_refs": 2200,
+  "input_sha256": {
+    "v119w_mandatory_census.json": "cec1601ad9ee136b39a754bee3e0e33b06bc98a5e1187355e89eda77e838923b",
+    "v120e_owner_economy.json": "63878efa7347493f31186138597159b388c7e1101f734a7d3a06bea86a94c784",
+    "v120y_physical_geometry.json.gz": "f84d7170fa7035a26f6dd203c5051faf9fac7c832fcaff6bd85a921c6239a32e",
+    "v121e_physiology_detail.json.gz": "7b31d7e3f1508bf634165238fcfab386e12a35426c94ab58b572155462cea62d",
+    "v121g_terrestrial_detail.json.gz": "d8ccc26e28f829815984c18aabd67c02c05a98874a5e30a753b4646e2668ef23"
+  },
+  "model_count": 10,
+  "new_annex_land_km2": 0,
+  "new_area_km2": 22576.950140855697,
+  "new_residents": 166582,
+  "new_supply_MJ": 9076628.393214172,
+  "new_supply_kg": {
+    "RES:animal_edible": 1338084.5379247328,
+    "RES:crop_dry": 3180.5216752516885,
+    "RES:fish_edible": 0.0,
+    "RES:forage_dry": 143370.55174460818
+  },
+  "parent": "3c409af96df8d111547f002de8883e8687c8b299",
+  "parent_MJ": 30593925.538765326,
+  "parent_kg": {
+    "RES:animal_edible": 3806228.413345776,
+    "RES:crop_dry": 247178.28600161066,
+    "RES:fish_edible": 112727.37436469657,
+    "RES:forage_dry": 533203.1689777926
+  },
+  "physical_global_verified": false,
+  "physical_refs": 416,
+  "positive_after": 1344,
+  "radius_km": 1438.406847937898,
+  "remaining_MJ": 18163494.645551153,
+  "remaining_kg": {
+    "RES:animal_edible": 2315414.974413776,
+    "RES:crop_dry": 67510.29493018208,
+    "RES:fish_edible": 112727.37436469657,
+    "RES:forage_dry": 394603.39974605985
+  },
+  "remaining_profiles": 139,
+  "rows": 3833,
+  "selected_count": 10,
+  "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "special_refs": 17353,
+  "subterranean_after_MJ": 234154.97475777508,
+  "subterranean_before_MJ": 9310783.367971947,
+  "surface_km2": 26000000.0,
+  "version": "V121h"
+}

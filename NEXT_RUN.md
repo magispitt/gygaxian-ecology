@@ -1,3 +1,30 @@
+# Next run — V121h M3-R26 subterranean resources and Astral conventions
+
+Read docs/SUBTERRANEAN_RESOURCES_V121H.md and manifest/detail/replay.
+Preserve V119w, V120h, permanent Option A, exact owner populations,
+approved conventions/exceptions, all prior witnesses and failures,
+26M km² and 1g. 3833 unique ordinary IDs, 1344 positive / 139 profiles.
+V121g 30.593926 TJ/y - 9.076628 TJ/y new conditional supply
+- 3.353803 TJ/y conditional Astral demand correction = 18.163495 TJ/y.
+Underground 9.310783 -> 0.234155 TJ/y; 10 selected conditional models;
+166582 new self-support residents, 22576.950km² exclusive land.
+Numerical capacity not physical accommodation. Kuo-toa fish systems,
+myconid & decomposer substrates, protected game, osquip, medusa and
+umber hulk conditional ordinary maintenance. Unknown host, stage,
+specialized and literal renewal constraints preserved.
+A Guide to Astral Plane pp46,47,51 indexed primary prose verified;
+no ordinary Astral sustenance; off-plane 10% x1.5 conditional branch,
+0.591848 TJ/y provisions held; separate 61 Prime githyanki unchanged.
+Native finite g'lathk comparator, not credited mechanism. Captive
+opening census unchanged; historic brain-equivalent & humanoid-food
+proxies zero certified supply; no demographic losses used as food.
+R27 planar/specialized & remaining source/identity requirements; R28
+remaining terrestrial access, bullywug winter labour and physical
+integration. Do not start M4 or full gate unless ready. Verify:
+bash scripts/verify_subterranean_resources_v121h.sh /authorized/MM.pdf
+
+## Retained V121g handoff (historical)
+
 # Next run — V121g M3-R25 terrestrial resource capacities
 
 Read docs/TERRESTRIAL_RESOURCES_V121G.md and manifest/detail/replay.
