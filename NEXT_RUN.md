@@ -1,3 +1,32 @@
+# Next run — V121g M3-R25 terrestrial resource capacities
+
+Read docs/TERRESTRIAL_RESOURCES_V121G.md and manifest/detail/replay.
+Preserve V119w, V120h, permanent Option A, exact owner stipulations,
+conventions, biological exceptions, all prior witnesses and failures,
+26M km² and 1g. 3833 unique ordinary residual IDs, 1504 positive.
+V121f 72.839795 TJ/y + 1.802986 TJ/y upward
+wyvern/roc correction - 44.048855 TJ/y new supply =
+30.593926 TJ/y remaining. 33 selected / 46
+scoped models, 291641 conditional additional self-support humans;
+156633.337km² necessary modelled capacity, 198665.490km² full exclusive
+footprint incl 165622.908km² unassigned marine reserve conversions.
+No global physical, climate, source-diet or renewal certificate.
+Frost/stone, griffon/hippogriff, wyvern/roc, owlbear, elf, manscorpion,
+both death-dog sectors and thri-kreen numeric deficits closed under
+reversible assumptions. All prior supplies and source group IDs retained.
+Bullywug 540.726t(y) remains; Q4 1429.126 additional collection days
+needed vs zero, not solved by more area; direct provider delivery or
+verified prior productivity release is conditional and uncredited. Other
+remote/island/cold models, small-prey diets and specialized mechanisms
+remain held. Ordinary/global feasibility FAIL, accounting/replay PASS.
+Next owner-authorized R26 subterranean; R27 planar/specialized; remaining
+R25 scope needs local delivery and diet-specific mechanisms; R28
+integration/gate only if ready. No full M3 re-gate, active baseline change,
+minimum-world optimization or M4. Verify:
+bash scripts/verify_terrestrial_resources_v121g.sh /authorized/MM.pdf
+
+## Retained V121f handoff (historical)
+
 # Next run — V121f M3-R24 giant and large flying predator resources
 
 Read docs/GIANT_RESOURCES_V121F.md and manifest/detail/replay. Preserve
