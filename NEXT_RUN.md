@@ -1,3 +1,26 @@
+# Next run — V121n M3-R32 integrated geographic access
+
+Read docs/GEOGRAPHIC_ACCOMMODATION_V121N.md and candidate/detail/map/replay.
+Preserve V119w, V120h, Option A, exact owner stipulations, conventions,
+exceptions, 1 g, R30 and all valid witnesses/history. 26M km² / 1438.407 km
+unchanged. 29 transfer IDs / 162,902.323 kg/y: 4 physically mapped
+land/sea corridors, no certified new delivery; two seasonal round trips
+fail, origin labour deficit 116,270 worker-days/y, ports/material held.
+Four adjacent replacement farms (288 residents, 23.249 km², eight-quarter
+LP/ledger replay PASS) are exclusive conditional alternatives, not adopted.
+All 2,318 demand IDs re-indexed (2,306 exact current matches, 12 distinct
+historical fish rows), 161 source-tagged unique gateway patches, actual
+native placement held. Preserve original bullywug fish 1,397,201 kg/y
+and Eye of Deep 895 kg/y; no additive production or diet credit. R31
+2.83M people / 440,915 km² comparator not adopted; four yellow-musk rows
+4,947.478 MJ/y and 2,080 specialized rows unchanged. Physical/global
+gate NOT PASS; recover native habitats/catchments and actual access before
+adopting the local producer branch, resolve specialized and owner holds
+in requested future work. No full M3 gate or M4.
+Verify: bash scripts/verify_geographic_accommodation_v121n.sh /authorized/MM.pdf
+
+## Retained V121m handoff (historical)
+
 # Next run — V121m M3-R31 specialized reconciliation
 
 Read docs/SPECIALIZED_CLOSURE_V121M.md and candidate/detail/replay.

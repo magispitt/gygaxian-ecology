@@ -1,0 +1,743 @@
+{
+  "access_count": 2318,
+  "access_status_counts": {
+    "calibrated or inherited reference; exact supply path held": 514,
+    "historical native supply access held": 14,
+    "local producer corridor conditional; native recipient and earlier credits held": 1732,
+    "marine freight corridor conditional; diet and port capital held": 58
+  },
+  "annual_freight_kg": 162902.32318478113,
+  "area": {
+    "base_unchanged": true,
+    "former_uncredited_ocean_km2": 60654.77019572265,
+    "new_freshwater_km2": 0.00017586579465212767,
+    "new_land_km2": 40091.3026915605,
+    "new_protected_marine_km2": 20563.467328296352
+  },
+  "destination_budgets": [
+    {
+      "available_worker_days_q": [
+        19258.35725034893,
+        28140.304830930432,
+        4351.389895946875,
+        4288.504367183072
+      ],
+      "block": "R30:region:R28:insect:tile:0474",
+      "capital_held": "cart fleet reallocation, actual port and terminal store not certified",
+      "required_worker_days_q": [
+        123,
+        123,
+        123,
+        123
+      ],
+      "shortfall_worker_days_q": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "available_worker_days_q": [
+        18612.055832859478,
+        26315.4627779222,
+        4299.755149131346,
+        7162.298256648595
+      ],
+      "block": "R30:region:R28:rabbit:tile:0202",
+      "capital_held": "cart fleet reallocation, actual port and terminal store not certified",
+      "required_worker_days_q": [
+        480,
+        480,
+        480,
+        484
+      ],
+      "shortfall_worker_days_q": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "available_worker_days_q": [
+        138971.5835823579,
+        197416.38288516778,
+        30566.088822016056,
+        53179.043634625734
+      ],
+      "block": "R30:region:R28:rabbit:tile:0474",
+      "capital_held": "cart fleet reallocation, actual port and terminal store not certified",
+      "required_worker_days_q": [
+        43,
+        43,
+        43,
+        43
+      ],
+      "shortfall_worker_days_q": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "available_worker_days_q": [
+        12361.548639949024,
+        17357.818478591023,
+        3071.784479508229,
+        4928.064425939661
+      ],
+      "block": "R30:region:R28:rabbit:tile:0522",
+      "capital_held": "cart fleet reallocation, actual port and terminal store not certified",
+      "required_worker_days_q": [
+        173,
+        173,
+        173,
+        175
+      ],
+      "shortfall_worker_days_q": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "detail_sha256": "0b8827444a30858fcaed7216b64d9d1b9e110ee46a5f1b27ed78a51f85c53f23",
+  "geometric_transfer_count": 29,
+  "global_feasible": false,
+  "gravity_g": 1,
+  "habitat_count": 161,
+  "habitat_reason_counts": {
+    "changed latitude band; seasonal temperature and production compatibility need joint validation": 8,
+    "connected cave/refuge volume and air/water not assigned": 26,
+    "connected native water, depth, flow or wetland catchment not assigned": 37,
+    "exclusive gateway patch is not a native territory/association certificate": 161,
+    "native terrain, movement and territory not certified by gateway strip": 85,
+    "plane/Prime identity branch and native access not verified": 3,
+    "strict polar climate not established": 14,
+    "warm native climate not established": 6
+  },
+  "local_replacement_alternatives": [
+    {
+      "adopted": false,
+      "area_km2": 5.389296640711892,
+      "placement": {
+        "area_km2": 5.389296640711892,
+        "box": [
+          0.6754192970072841,
+          0.7217523143786346,
+          0.6757058893387623,
+          0.7224755739262932
+        ],
+        "km_upper": 3.55089791225588,
+        "reserve_tile": "tile:0496"
+      },
+      "residents": 72,
+      "route_id": "R32:route:1",
+      "status": "conditional_stage_and_periodic_LP"
+    },
+    {
+      "adopted": false,
+      "area_km2": 5.386265377748929,
+      "placement": {
+        "area_km2": 5.386265377748929,
+        "box": [
+          0.6697119691494631,
+          0.7269116777600012,
+          0.670000146523724,
+          0.7276305546444951
+        ],
+        "km_upper": 3.5503388403681395,
+        "reserve_tile": "tile:0496"
+      },
+      "residents": 72,
+      "route_id": "R32:route:2",
+      "status": "conditional_stage_and_periodic_LP"
+    },
+    {
+      "adopted": false,
+      "area_km2": 6.639343188326904,
+      "placement": {
+        "area_km2": 6.639343188326904,
+        "box": [
+          0.01566941328915113,
+          0.2957884610549899,
+          0.015981754126735543,
+          0.29660602738852504
+        ],
+        "km_upper": 3.941272822587694,
+        "reserve_tile": "tile:0205"
+      },
+      "residents": 72,
+      "route_id": "R32:route:3",
+      "status": "conditional_stage_and_periodic_LP"
+    },
+    {
+      "adopted": false,
+      "area_km2": 5.833632187411975,
+      "placement": {
+        "area_km2": 5.833632187411975,
+        "box": [
+          0.6122216085594292,
+          0.1381537492844509,
+          0.6126088498684508,
+          0.13873315665530592
+        ],
+        "km_upper": 3.709449791126432,
+        "reserve_tile": "tile:0200"
+      },
+      "residents": 72,
+      "route_id": "R32:route:4",
+      "status": "conditional_stage_and_periodic_LP"
+    }
+  ],
+  "matched_current_count": 2306,
+  "native_access_holds": [
+    {
+      "annual_kg": 1397201.0480150997,
+      "kg_q": [
+        0.0,
+        608108.9651796841,
+        654258.7910972192,
+        134833.29173819633
+      ],
+      "recipient": "ENCOUNTER/S0042:encounter",
+      "resource": "RES:fish_edible"
+    },
+    {
+      "annual_kg": 895.367453743244,
+      "kg_q": [
+        152.56799278339759,
+        246.69617134067892,
+        246.69617134067892,
+        249.4071182784886
+      ],
+      "recipient": "ENCOUNTER/V5003:encounter",
+      "resource": "RES:fish_edible"
+    }
+  ],
+  "ordinary_remaining_MJ": 4947.478161503362,
+  "parent": "V121m",
+  "parent_commit": "dc3559eefd6e117819c8674a35178d3a07ee456d",
+  "physical_global_verified": false,
+  "radius_km": 1438.406847937898,
+  "route_count": 4,
+  "route_summary": [
+    {
+      "block": "R30:region:R28:insect:tile:0474",
+      "delivered_kg_q": [
+        8305.998074903757,
+        8305.998074903757,
+        8305.998074903757,
+        8397.272779023577
+      ],
+      "distances_km": {
+        "gateway": 0.06774036015144475,
+        "land": 484.3573846366171,
+        "sea": 2527.797048308302
+      },
+      "id": "R32:route:1",
+      "producer": "R25:regional:13:plant:tile:0474",
+      "quarters": [
+        {
+          "cart_forage_kg": 20800,
+          "cart_water_L": 104000,
+          "crew_days": 352,
+          "delivered_kg": 8305.998074903757,
+          "destination_cart_days": 52,
+          "gross_kg": 9228.886749893063,
+          "loss_kg": 922.8886749893063,
+          "minimum_ship_km_day_for_same_quarter": 73.2694796611102,
+          "q": 1,
+          "round_trip_days": 88,
+          "sea_crew_food_MJ": 3520,
+          "sea_crew_water_L": 1056,
+          "ship_days": 88,
+          "ship_fleet_lower_bound": 2,
+          "source_cart_days": 2548,
+          "time_pass": false,
+          "voyages": 1
+        },
+        {
+          "cart_forage_kg": 20800,
+          "cart_water_L": 104000,
+          "crew_days": 352,
+          "delivered_kg": 8305.998074903757,
+          "destination_cart_days": 52,
+          "gross_kg": 9228.886749893063,
+          "loss_kg": 922.8886749893063,
+          "minimum_ship_km_day_for_same_quarter": 73.2694796611102,
+          "q": 2,
+          "round_trip_days": 88,
+          "sea_crew_food_MJ": 3520,
+          "sea_crew_water_L": 1056,
+          "ship_days": 88,
+          "ship_fleet_lower_bound": 2,
+          "source_cart_days": 2548,
+          "time_pass": false,
+          "voyages": 1
+        },
+        {
+          "cart_forage_kg": 20800,
+          "cart_water_L": 104000,
+          "crew_days": 352,
+          "delivered_kg": 8305.998074903757,
+          "destination_cart_days": 52,
+          "gross_kg": 9228.886749893063,
+          "loss_kg": 922.8886749893063,
+          "minimum_ship_km_day_for_same_quarter": 73.2694796611102,
+          "q": 3,
+          "round_trip_days": 88,
+          "sea_crew_food_MJ": 3520,
+          "sea_crew_water_L": 1056,
+          "ship_days": 88,
+          "ship_fleet_lower_bound": 2,
+          "source_cart_days": 2548,
+          "time_pass": false,
+          "voyages": 1
+        },
+        {
+          "cart_forage_kg": 20800,
+          "cart_water_L": 104000,
+          "crew_days": 352,
+          "delivered_kg": 8397.272779023577,
+          "destination_cart_days": 52,
+          "gross_kg": 9330.303087803974,
+          "loss_kg": 933.0303087803968,
+          "minimum_ship_km_day_for_same_quarter": 72.22277280880863,
+          "q": 4,
+          "round_trip_days": 88,
+          "sea_crew_food_MJ": 3520,
+          "sea_crew_water_L": 1056,
+          "ship_days": 88,
+          "ship_fleet_lower_bound": 2,
+          "source_cart_days": 2548,
+          "time_pass": false,
+          "voyages": 1
+        }
+      ],
+      "status": "geometric corridor; labour/capital/port/seasonal screens separate"
+    },
+    {
+      "block": "R30:region:R28:rabbit:tile:0474",
+      "delivered_kg_q": [
+        2775.3319275826384,
+        2775.3319275826384,
+        2775.3319275826384,
+        2805.8300806329967
+      ],
+      "distances_km": {
+        "gateway": 0.06813414470875956,
+        "land": 484.3573846366171,
+        "sea": 2545.6989479294452
+      },
+      "id": "R32:route:2",
+      "producer": "R25:regional:13:plant:tile:0474",
+      "quarters": [
+        {
+          "cart_forage_kg": 7200,
+          "cart_water_L": 36000,
+          "crew_days": 352,
+          "delivered_kg": 2775.3319275826384,
+          "destination_cart_days": 18,
+          "gross_kg": 3083.702141758487,
+          "loss_kg": 308.37021417584856,
+          "minimum_ship_km_day_for_same_quarter": 73.78837530230275,
+          "q": 1,
+          "round_trip_days": 88,
+          "sea_crew_food_MJ": 3520,
+          "sea_crew_water_L": 1056,
+          "ship_days": 88,
+          "ship_fleet_lower_bound": 2,
+          "source_cart_days": 882,
+          "time_pass": false,
+          "voyages": 1
+        },
+        {
+          "cart_forage_kg": 7200,
+          "cart_water_L": 36000,
+          "crew_days": 352,
+          "delivered_kg": 2775.3319275826384,
+          "destination_cart_days": 18,
+          "gross_kg": 3083.702141758487,
+          "loss_kg": 308.37021417584856,
+          "minimum_ship_km_day_for_same_quarter": 73.78837530230275,
+          "q": 2,
+          "round_trip_days": 88,
+          "sea_crew_food_MJ": 3520,
+          "sea_crew_water_L": 1056,
+          "ship_days": 88,
+          "ship_fleet_lower_bound": 2,
+          "source_cart_days": 882,
+          "time_pass": false,
+          "voyages": 1
+        },
+        {
+          "cart_forage_kg": 7200,
+          "cart_water_L": 36000,
+          "crew_days": 352,
+          "delivered_kg": 2775.3319275826384,
+          "destination_cart_days": 18,
+          "gross_kg": 3083.702141758487,
+          "loss_kg": 308.37021417584856,
+          "minimum_ship_km_day_for_same_quarter": 73.78837530230275,
+          "q": 3,
+          "round_trip_days": 88,
+          "sea_crew_food_MJ": 3520,
+          "sea_crew_water_L": 1056,
+          "ship_days": 88,
+          "ship_fleet_lower_bound": 2,
+          "source_cart_days": 882,
+          "time_pass": false,
+          "voyages": 1
+        },
+        {
+          "cart_forage_kg": 7200,
+          "cart_water_L": 36000,
+          "crew_days": 352,
+          "delivered_kg": 2805.8300806329967,
+          "destination_cart_days": 18,
+          "gross_kg": 3117.5889784811075,
+          "loss_kg": 311.7588978481108,
+          "minimum_ship_km_day_for_same_quarter": 72.734255655127,
+          "q": 4,
+          "round_trip_days": 88,
+          "sea_crew_food_MJ": 3520,
+          "sea_crew_water_L": 1056,
+          "ship_days": 88,
+          "ship_fleet_lower_bound": 2,
+          "source_cart_days": 882,
+          "time_pass": false,
+          "voyages": 1
+        }
+      ],
+      "status": "geometric corridor; labour/capital/port/seasonal screens separate"
+    },
+    {
+      "block": "R30:region:R28:rabbit:tile:0202",
+      "delivered_kg_q": [
+        17723.976097383595,
+        17723.976097383595,
+        17723.976097383595,
+        17918.74506548671
+      ],
+      "distances_km": {
+        "gateway": 10.543881829858652,
+        "land": 1369.7602512251572,
+        "sea": 291.4763924540552
+      },
+      "id": "R32:route:3",
+      "producer": "R25:regional:19:plant:tile:0202",
+      "quarters": [
+        {
+          "cart_forage_kg": 122320,
+          "cart_water_L": 611600,
+          "crew_days": 104,
+          "delivered_kg": 17723.976097383595,
+          "destination_cart_days": 220,
+          "gross_kg": 19693.30677487066,
+          "loss_kg": 1969.3306774870653,
+          "minimum_ship_km_day_for_same_quarter": 8.448591085624788,
+          "q": 1,
+          "round_trip_days": 13,
+          "sea_crew_food_MJ": 1040,
+          "sea_crew_water_L": 312,
+          "ship_days": 26,
+          "ship_fleet_lower_bound": 1,
+          "source_cart_days": 15070,
+          "time_pass": true,
+          "voyages": 2
+        },
+        {
+          "cart_forage_kg": 122320,
+          "cart_water_L": 611600,
+          "crew_days": 104,
+          "delivered_kg": 17723.976097383595,
+          "destination_cart_days": 220,
+          "gross_kg": 19693.30677487066,
+          "loss_kg": 1969.3306774870653,
+          "minimum_ship_km_day_for_same_quarter": 8.448591085624788,
+          "q": 2,
+          "round_trip_days": 13,
+          "sea_crew_food_MJ": 1040,
+          "sea_crew_water_L": 312,
+          "ship_days": 26,
+          "ship_fleet_lower_bound": 1,
+          "source_cart_days": 15070,
+          "time_pass": true,
+          "voyages": 2
+        },
+        {
+          "cart_forage_kg": 122320,
+          "cart_water_L": 611600,
+          "crew_days": 104,
+          "delivered_kg": 17723.976097383595,
+          "destination_cart_days": 220,
+          "gross_kg": 19693.30677487066,
+          "loss_kg": 1969.3306774870653,
+          "minimum_ship_km_day_for_same_quarter": 8.448591085624788,
+          "q": 3,
+          "round_trip_days": 13,
+          "sea_crew_food_MJ": 1040,
+          "sea_crew_water_L": 312,
+          "ship_days": 26,
+          "ship_fleet_lower_bound": 1,
+          "source_cart_days": 15070,
+          "time_pass": true,
+          "voyages": 2
+        },
+        {
+          "cart_forage_kg": 123432,
+          "cart_water_L": 617160,
+          "crew_days": 104,
+          "delivered_kg": 17918.74506548671,
+          "destination_cart_days": 222,
+          "gross_kg": 19909.716739429678,
+          "loss_kg": 1990.9716739429678,
+          "minimum_ship_km_day_for_same_quarter": 8.32789692725872,
+          "q": 4,
+          "round_trip_days": 13,
+          "sea_crew_food_MJ": 1040,
+          "sea_crew_water_L": 312,
+          "ship_days": 26,
+          "ship_fleet_lower_bound": 1,
+          "source_cart_days": 15207,
+          "time_pass": true,
+          "voyages": 2
+        }
+      ],
+      "status": "geometric corridor; labour/capital/port/seasonal screens separate"
+    },
+    {
+      "block": "R30:region:R28:rabbit:tile:0522",
+      "delivered_kg_q": [
+        11808.697762637083,
+        11808.697762637083,
+        11808.697762637083,
+        11938.463672116613
+      ],
+      "distances_km": {
+        "gateway": 7.40767877611251,
+        "land": 49.43024914747395,
+        "sea": 656.1464526236189
+      },
+      "id": "R32:route:4",
+      "producer": "R25:regional:23:plant:tile:0522",
+      "quarters": [
+        {
+          "cart_forage_kg": 3504,
+          "cart_water_L": 17520,
+          "crew_days": 200,
+          "delivered_kg": 11808.697762637083,
+          "destination_cart_days": 73,
+          "gross_kg": 13120.77529181898,
+          "loss_kg": 1312.0775291818973,
+          "minimum_ship_km_day_for_same_quarter": 19.018737757206345,
+          "q": 1,
+          "round_trip_days": 25,
+          "sea_crew_food_MJ": 2000,
+          "sea_crew_water_L": 600,
+          "ship_days": 50,
+          "ship_fleet_lower_bound": 1,
+          "source_cart_days": 365,
+          "time_pass": true,
+          "voyages": 2
+        },
+        {
+          "cart_forage_kg": 3504,
+          "cart_water_L": 17520,
+          "crew_days": 200,
+          "delivered_kg": 11808.697762637083,
+          "destination_cart_days": 73,
+          "gross_kg": 13120.77529181898,
+          "loss_kg": 1312.0775291818973,
+          "minimum_ship_km_day_for_same_quarter": 19.018737757206345,
+          "q": 2,
+          "round_trip_days": 25,
+          "sea_crew_food_MJ": 2000,
+          "sea_crew_water_L": 600,
+          "ship_days": 50,
+          "ship_fleet_lower_bound": 1,
+          "source_cart_days": 365,
+          "time_pass": true,
+          "voyages": 2
+        },
+        {
+          "cart_forage_kg": 3504,
+          "cart_water_L": 17520,
+          "crew_days": 200,
+          "delivered_kg": 11808.697762637083,
+          "destination_cart_days": 73,
+          "gross_kg": 13120.77529181898,
+          "loss_kg": 1312.0775291818973,
+          "minimum_ship_km_day_for_same_quarter": 19.018737757206345,
+          "q": 3,
+          "round_trip_days": 25,
+          "sea_crew_food_MJ": 2000,
+          "sea_crew_water_L": 600,
+          "ship_days": 50,
+          "ship_fleet_lower_bound": 1,
+          "source_cart_days": 365,
+          "time_pass": true,
+          "voyages": 2
+        },
+        {
+          "cart_forage_kg": 3552,
+          "cart_water_L": 17760,
+          "crew_days": 200,
+          "delivered_kg": 11938.463672116613,
+          "destination_cart_days": 74,
+          "gross_kg": 13264.959635685125,
+          "loss_kg": 1326.4959635685118,
+          "minimum_ship_km_day_for_same_quarter": 18.747041503531968,
+          "q": 4,
+          "round_trip_days": 25,
+          "sea_crew_food_MJ": 2000,
+          "sea_crew_water_L": 600,
+          "ship_days": 50,
+          "ship_fleet_lower_bound": 1,
+          "source_cart_days": 370,
+          "time_pass": true,
+          "voyages": 2
+        }
+      ],
+      "status": "geometric corridor; labour/capital/port/seasonal screens separate"
+    }
+  ],
+  "source_budgets": [
+    {
+      "capital_held": "ships, seaworthy timber, rigging, harbour, storage, maintenance and skills not funded by cart allowance",
+      "old_cart_days_q": [
+        23925,
+        23925,
+        23925,
+        23725
+      ],
+      "producer": "R25:regional:13:plant:tile:0474",
+      "released_worker_days_q": [
+        3400,
+        3400,
+        3400,
+        3450
+      ],
+      "required_worker_days_q": [
+        7590,
+        7590,
+        7590,
+        7590
+      ],
+      "rerouted_kg_q": [
+        11081.330002486395,
+        11081.330002486395,
+        11081.330002486395,
+        11203.102859656574
+      ],
+      "retained_kg_q": [
+        143878.424014292,
+        143878.424014292,
+        143878.424014292,
+        142509.40381022054
+      ],
+      "shortfall_worker_days_q": [
+        4190,
+        4190,
+        4190,
+        4140
+      ]
+    },
+    {
+      "capital_held": "ships, seaworthy timber, rigging, harbour, storage, maintenance and skills not funded by cart allowance",
+      "old_cart_days_q": [
+        2925,
+        2925,
+        2925,
+        2950
+      ],
+      "producer": "R25:regional:19:plant:tile:0202",
+      "released_worker_days_q": [
+        5450,
+        5450,
+        5450,
+        5500
+      ],
+      "required_worker_days_q": [
+        30284,
+        30284,
+        30284,
+        30558
+      ],
+      "rerouted_kg_q": [
+        17723.976097383595,
+        17723.976097383595,
+        17723.976097383595,
+        17918.74506548671
+      ],
+      "retained_kg_q": [
+        1164.7075530201218,
+        1164.7075530201218,
+        1164.7075530201218,
+        1177.5065371192468
+      ],
+      "shortfall_worker_days_q": [
+        24834,
+        24834,
+        24834,
+        25058
+      ]
+    },
+    {
+      "capital_held": "ships, seaworthy timber, rigging, harbour, storage, maintenance and skills not funded by cart allowance",
+      "old_cart_days_q": [
+        1825,
+        1825,
+        1825,
+        1850
+      ],
+      "producer": "R25:regional:23:plant:tile:0522",
+      "released_worker_days_q": [
+        3600,
+        3600,
+        3600,
+        3700
+      ],
+      "required_worker_days_q": [
+        957,
+        957,
+        957,
+        967
+      ],
+      "rerouted_kg_q": [
+        11808.697762637083,
+        11808.697762637083,
+        11808.697762637083,
+        11938.463672116613
+      ],
+      "retained_kg_q": [
+        1.8189894035458565e-12,
+        1.8189894035458565e-12,
+        1.8189894035458565e-12,
+        0.0
+      ],
+      "shortfall_worker_days_q": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "specialized_alternative_adopted": false,
+  "specialized_rows": 2080,
+  "support": {
+    "extra_track_commissioning_years": 30,
+    "inherited_R27_R28_residents": 357712,
+    "new_residents": 0,
+    "unbuilt_R29_freight_comparator_excluded": 142503
+  },
+  "surface_km2": 26000000.0,
+  "transfer_count": 29,
+  "version": "V121n"
+}
