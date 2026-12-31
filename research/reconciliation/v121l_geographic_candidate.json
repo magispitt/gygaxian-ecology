@@ -1,0 +1,55 @@
+{
+  "active": "V120h",
+  "area": {
+    "base_unchanged": true,
+    "former_uncredited_ocean_km2": 60654.77019572265,
+    "new_freshwater_km2": 0.00017586579465212767,
+    "new_land_km2": 40091.3026915605,
+    "new_protected_marine_km2": 20563.467328296352
+  },
+  "base_demand_access_hold_count": 2318,
+  "camp_count": 71,
+  "cart_days_saved_y": 322130,
+  "detail_sha256": "aa9f686f8004320126e88fbf0f22308d318b70cd45d1b25a047a73b950c7e70c",
+  "distance_pass_count": 65,
+  "district_count": 65,
+  "extra_road_easement_km2": 0.045925177449664095,
+  "extra_road_km": 62.27597789731551,
+  "flag_counts": {},
+  "funded_cart_pass_count": 64,
+  "global_feasible": false,
+  "gravity_g": 1,
+  "held_specialized_rows": 2080,
+  "historical_transfer_hold_count": 29,
+  "infrastructure_count": 10,
+  "infrastructure_labour_failures": 0,
+  "infrastructure_worker_days_y": 333.51919509157807,
+  "input_sha256": {
+    "v120t_resource_closure_ledger.json.gz": "3706d1d60f0cb3a2eeab3c9197b1ec6afd2cd64e239ff5d890adc3b55d1e1d0e",
+    "v120y_physical_geometry.json.gz": "f84d7170fa7035a26f6dd203c5051faf9fac7c832fcaff6bd85a921c6239a32e",
+    "v121i_specialized_detail.json.gz": "0a259a4735720dc1a559c9b2d8d5d6e82eb8e66eb87cf08cb15821c9b109d935",
+    "v121j_ordinary_detail.json.gz": "8f346d932a84a8e67436b214412bc483fa558f3ec6766a2978ffd487667c8267",
+    "v121k_integrated_detail.json.gz": "5588d3730e26e1daeaec9827eb17e31624a28d71c98803fdba35c9b8588a2c33"
+  },
+  "local_geometry_count": 65,
+  "notes": [
+    "Candidate local gateway geometry only. Native range, all relocated prior flows, construction funding and local environmental conditions remain explicit holds. R29 extra sites held separately, not granted credit.",
+    "No opening or replacement food, workforce, transport, infrastructure or ore credits beyond inherited models. Existing base geography unchanged; former R29 expansion positions superseded only as alternative."
+  ],
+  "ordinary_remaining_MJ": 4947.478161503362,
+  "parent": "V121k",
+  "physical_global_verified": false,
+  "radius_km": 1438.406847937898,
+  "region_count": 61,
+  "relocated_pools": 161,
+  "road_unfunded_count": 0,
+  "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+  "support": {
+    "extra_track_commissioning_years": 30,
+    "inherited_R27_R28_residents": 357712,
+    "new_residents": 0,
+    "unbuilt_R29_freight_comparator_excluded": 142503
+  },
+  "surface_km2": 26000000.0,
+  "version": "V121l"
+}

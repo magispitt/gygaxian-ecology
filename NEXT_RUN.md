@@ -1,3 +1,27 @@
+# Next run — V121l M3-R30 local geographic and infrastructure reconciliation
+
+Read docs/GEOGRAPHIC_CLOSURE_V121L.md and manifest/detail/map/replay.
+V119w, V120h, Option A, exact owner stipulations, conventions, exceptions,
+1 g and all history preserved. Conditional 26M km² / 1438.407 km sphere.
+65 districts / 61 local regions; all route-distance screens within
+inherited budgets, 64 cart/fleet screens pass + natural polar shelf;
+71 disjoint bullywug camp intervals. 357,712 existing expansion
+residents, no new labour population; prior detached 142,503 comparator
+not adopted. 322,130 cart-days/y saved; extra road and channel/cave
+work funded conditionally. 60,654.770 km² new exclusive overlay on
+previously uncredited ocean; no production credited to slack.
+Physical gate NOT PASS: new gateway geometry is not full native habitat;
+161 pools relocated conditionally, 29 prior producer links and 2,318
+base demands need compatible access. Natural cavern, freshwater/tidal
+closure, climate/historical anchors, roads/materials and planar
+location remain conditional. 4 yellow musk ordinary rows 4,947.478 MJ/y;
+2,080 specialized indexed rows (1,856 unknown) and owner subsystem
+unchanged. R31 specialized mechanisms only when requested; retain
+remaining geographic/access work; no full M3 gate or M4 yet.
+Verify: bash scripts/verify_geographic_closure_v121l.sh /authorized/MM.pdf
+
+## Retained V121k handoff (historical)
+
 # Next run — V121k M3-R29 integrated conditional feasibility
 
 Read docs/INTEGRATED_FEASIBILITY_V121K.md and candidate/detail/replay/map.
