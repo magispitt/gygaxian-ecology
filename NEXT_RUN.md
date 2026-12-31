@@ -1,3 +1,25 @@
+# Next run — V121m M3-R31 specialized reconciliation
+
+Read docs/SPECIALIZED_CLOSURE_V121M.md and candidate/detail/replay.
+Preserve V119w, V120h, Option A, exact owner stipulations, conventions,
+exceptions, 1 g and all prior witnesses. 26M km² / 1438.407 km unchanged.
+All 2080 special rows / 260 recurring series preserved; 1856 original nulls
+retained, 216 nonadditive, 192 linked, 728 new conditional, 32 prior
+conditional, 16 prior numerical, 856 held/capacity-held and 40 owner-held.
+15 separately costed scoped resource/service models replay eight quarters;
+conditional 440,915.137 km² and 2,830,230 support humans NOT adopted.
+Native extensive alternative analytical only, not additive. Four ordinary
+yellow-musk rows 4.947 GJ/y still held; literal host/cognition dependency,
+owner brain/flesh/age structure, magical, mineral, planar and other
+unknowns explicit. No credit to mandatory identities or attrition.
+R32: preserve 29 prior transfers, 2318 access demands, 161 habitat checks;
+reconcile actual regional producer/recipient and host/plane links,
+prioritize native food-web alternative to huge managed-feed comparator.
+Physical and ecological gates NOT PASS. Final M3 gate only when justified.
+Verify: bash scripts/verify_specialized_closure_v121m.sh /authorized/MM.pdf
+
+## Retained V121l handoff (historical)
+
 # Next run — V121l M3-R30 local geographic and infrastructure reconciliation
 
 Read docs/GEOGRAPHIC_CLOSURE_V121L.md and manifest/detail/map/replay.
