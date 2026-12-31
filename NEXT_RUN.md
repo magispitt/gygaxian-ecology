@@ -1,3 +1,39 @@
+# Next run — V121k M3-R29 integrated conditional feasibility
+
+Read docs/INTEGRATED_FEASIBILITY_V121K.md and candidate/detail/replay/map.
+Preserve V119w, V120h, Option A, exact owner stipulations, approved
+conventions and literal exceptions, source provenance and all history.
+26M km² / 1g conditional sphere, 65 inherited expansion districts
+positioned without duplicate parcels; 39 connected, 26 detached, 59
+exceed inherited route bounds, six within, only two without added flags.
+Incremental 3.201M cart-days/y and 142,503 residents numerical support
+comparator passes eight-quarter replay but both depots detached: NOT a
+physical/access certificate. Prior 357,712 conditional expansion residents
+unchanged. Approx. 73,735 km² new positioned footprint, 12,379 km² former
+uncredited ocean assigned land, 20,563 km² new polar shelf. No planetary
+enlargement or resource credit on slack. Previous local producer witnesses
+retained; source-tagged footprint register of 138 R24–R28 selected models.
+Ordinary 3833 IDs; 12→4 positive, 8,723.340 +42,462.929 −46,238.791 =
+4,947.478 MJ/y held yellow musk creeper (cognition/live developmental host).
+Tarrasque full 12-year feeding/dormancy reference ~46,236 MJ/y annualized,
+24-year renewable biomass accounting, 3600 km² separate island and unique
+identity relocation held; throat leech 2.52 MJ/y bounded donor comparator,
+actual natural host access/stages held. Nonordinary 2080 period rows
+1856 unknown; 32 finite conditional references (thought eater, native
+homewind, galeb duhr, vampiric mist), no new certified historical credits.
+Owner demographic and compatible renewable resource constraints still
+unresolved: no mandatory or attrition supply; literal illithid exception
+unchanged. Limbo/Astral/Earth footprint separate, physical access held.
+R29 accounting/regressions PASS; global ecology/physical FAIL; not ready
+for R30. Next action only if requested: solve actual local catchment,
+depot, water/cave and planetary-region connections, and source/owner
+dependency decisions, NOT another catalogue sweep. Full M3 gate R30 only
+when ready. No M4 or area optimization.
+Verify:
+bash scripts/verify_integrated_feasibility_v121k.sh /authorized/MM.pdf
+
+## Retained V121j handoff (historical)
+
 # Next run — V121j M3-R28 ordinary conditional resource capacities
 
 Read docs/ORDINARY_RESOURCES_V121J.md, manifest/detail/replay. Preserve V119w,

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline": "V119g",
-  "phase": "M3-R28 V121j ordinary conditional resource capacities; scoped accounting and selected eight-quarter replay PASS; ordinary/global feasibility FAIL; physical accommodation UNVERIFIED; no M4",
+  "phase": "M3-R29 V121k integrated conditional positions and scoped renewable resource witnesses; accounting PASS; global ordinary and specialized feasibility FAIL; physical accommodation UNVERIFIED; not ready R30; no M4",
   "primary_source": "MM2E_1994",
   "catalogue": {
     "full_profiles": 567,
@@ -8554,5 +8554,130 @@
     "replay": "research/reconciliation/v121j_ordinary_replay.json",
     "verify": "scripts/verify_ordinary_resources_v121j.sh",
     "remaining_gate": "R29 physical integration and actual access, three source-specific ordinary profiles, prior specialized and owner system requirements; R30 full M3 re-gate only when ready. V120h remains active, no M4."
+  },
+  "v121k_integrated_feasibility": {
+    "active": false,
+    "baseline_changed": false,
+    "composition_km2": {
+      "freshwater": 43070.15507665747,
+      "land": 5663365.991566745,
+      "marine": 441352.107129597,
+      "marine_reserve": 19852211.746226996
+    },
+    "connected_count": 39,
+    "detail_sha256": "5588d3730e26e1daeaec9827eb17e31624a28d71c98803fdba35c9b8588a2c33",
+    "expansion_count": 65,
+    "expansions_positioned": 65,
+    "former_ocean_to_land_km2": 12379.470710743772,
+    "freight_additional_residents": 142503,
+    "freight_capacity_modules": 2,
+    "freight_extra_cart_days_y": 3200855,
+    "global_feasible": false,
+    "gravity_g": 1,
+    "historical_physical_refs": 416,
+    "inherited_R27_R28_expansion_residents": 357712,
+    "input_sha256": {
+      "v120t_resource_closure_ledger.json.gz": "3706d1d60f0cb3a2eeab3c9197b1ec6afd2cd64e239ff5d890adc3b55d1e1d0e",
+      "v120y_physical_geometry.json.gz": "f84d7170fa7035a26f6dd203c5051faf9fac7c832fcaff6bd85a921c6239a32e",
+      "v121i_specialized_detail.json.gz": "0a259a4735720dc1a559c9b2d8d5d6e82eb8e66eb87cf08cb15821c9b109d935",
+      "v121j_ordinary_detail.json.gz": "8f346d932a84a8e67436b214412bc483fa558f3ec6766a2978ffd487667c8267"
+    },
+    "local_route_bound_count": 2,
+    "new_footprint_km2": 73734.58073547659,
+    "new_saltwater_nursery_km2": 0.04158983481272337,
+    "new_shelf_km2": 20563.42573846154,
+    "new_surface_water_km2": 1.020175865794652,
+    "ordinary_conditional_supply_MJ": 46238.791139168374,
+    "ordinary_delta_MJ": 42462.92911273946,
+    "ordinary_ids": 3833,
+    "ordinary_parent_MJ": 8723.340187932272,
+    "ordinary_positive_after": 4,
+    "ordinary_positive_before": 12,
+    "ordinary_remaining_MJ": 4947.478161503362,
+    "owner_status": "Without independently source-compatible eligible renewable flows, no mass or identity resource credit. The same aggregate resource cannot be credited twice. Headcounts alone cannot verify any annual flow; 100% reference demand remains held.",
+    "parent": "05e4c7ab978b01381f99e38c9aaa015979b92eb8",
+    "physical_global_verified": false,
+    "placement_trials": [
+      {
+        "connected": 39,
+        "extra_cart_days_y": 3200855,
+        "local": 2,
+        "order": "largest_first",
+        "placed": 65
+      },
+      {
+        "connected": 39,
+        "extra_cart_days_y": 3520700,
+        "local": 2,
+        "order": "smallest_first",
+        "placed": 65
+      },
+      {
+        "connected": 39,
+        "extra_cart_days_y": 3308761,
+        "local": 2,
+        "order": "tight_routes_first",
+        "placed": 65
+      }
+    ],
+    "planar": {
+      "astral_km2": 0.031382944859095985,
+      "earth_km2": 64.91769415765418,
+      "limbo_km2": 460916.7549770812,
+      "models": [
+        {
+          "area_km2": 0.031382944859095985,
+          "id": "R27:astral_native",
+          "plane": "Astral Plane",
+          "status": "conditional_planar_numeric"
+        },
+        {
+          "area_km2": 64.91769415765418,
+          "id": "R27:earth_pocket",
+          "plane": "Elemental Plane of Earth",
+          "status": "conditional_planar_numeric"
+        }
+      ],
+      "status": "separate numerical conditional native economies; no Prime surface credit, actual planar location and access remain held"
+    },
+    "producer_register_count": 138,
+    "radius_km": 1438.406847937898,
+    "ready_for_R30": false,
+    "selected_order": "largest_first",
+    "source_sha256": "3fdd6ccddf4a6fb0b96bf2f9466953cb11f26a154afd7e6de988ea3e266e5977",
+    "spatial_flags": {
+      "bullywug_terminal_acceptance_and_actual_shore_access_held": 5,
+      "cave_shafts_ventilation_held": 5,
+      "funded_route_exceeded": 59,
+      "no_connected_route": 26,
+      "producer_climate_differs_from_recipient": 5,
+      "recipient_anchor_missing": 3,
+      "seasonal_ice_and_productive_shelf_depth_held": 1,
+      "waterbody_depth_exchange_and_recipient_compatibility_held": 4
+    },
+    "specialized_additional_support_residents": 812,
+    "specialized_conditional_known_reference_rows": 32,
+    "specialized_indexed_rows": 2080,
+    "specialized_known_Y1_reference": {
+      "RES:blood_game_point": 8760,
+      "RES:brain_victim_equivalent": 104285.71428571429,
+      "RES:homewind_feed_event": 12.166666666666664,
+      "RES:humanoid_flesh": 30279791.666666664,
+      "RES:mineral_meal_event": 40.0,
+      "RES:psionic_feed_event": 7508.571428571428,
+      "RES:psionic_point": 157680,
+      "RES:ventilation_air": 1419908400
+    },
+    "specialized_unknown_rows": 1856,
+    "surface_km2": 26000000.0,
+    "version": "V121k",
+    "within_funded_bound_count": 6,
+    "report": "docs/INTEGRATED_FEASIBILITY_V121K.md",
+    "detail": "research/reconciliation/v121k_integrated_detail.json.gz",
+    "replay": "research/reconciliation/v121k_integrated_replay.json",
+    "map": "research/reconciliation/v121k_integrated_map.svg",
+    "verify": "scripts/verify_integrated_feasibility_v121k.sh",
+    "gate": "conditional scoped numerical accounting pass; full M3 gate not ready",
+    "next": "construct actual regional catchments/transport and resolve source/owner dependency decisions; R30 only after complete acceptance criteria"
   }
 }
